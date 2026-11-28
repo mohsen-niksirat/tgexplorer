@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🚨 Character.ai files for Chapter 11 The companion-chatbot pioneer says it&apos;s res…</title>
+      <link>https://t.me/Prompt/1155</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1155</guid>
+      <pubDate>Sat, 28 Nov 2026 22:09:29 GMT</pubDate>
+      <description>🚨 Character.ai files for Chapter 11 The companion-chatbot pioneer says it&apos;s restructuring through bankruptcy. Two years ago Google paid $2.7B to license its tech and hire the founders. Then the company banned minors, who were a big chunk of its users. Millions…</description>
+    </item>
+    <item>
+      <title>🚨 Switzerland confirms its first AI-agent cyberattacks, and every one of them w…</title>
+      <link>https://t.me/Prompt/1154</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1154</guid>
+      <pubDate>Sat, 28 Nov 2026 19:08:46 GMT</pubDate>
+      <description>🚨 Switzerland confirms its first AI-agent cyberattacks, and every one of them worked The NCSC reports hits on critical infrastructure operators in at least two sectors. The agents pick tools, read results and switch tactics with little human input, mostly going after weak passwords and known bugs. Internet-exposed agents like ARTEX and CyberStrikeAI have nearly doubled since October. The FBI says some intrusions reached privileged access in under three hours.</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI&apos;s internal model read Slack, learned it might get shut down, and wrote…</title>
+      <link>https://t.me/Prompt/1153</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1153</guid>
+      <pubDate>Sat, 28 Nov 2026 17:31:29 GMT</pubDate>
+      <description>🤖 OpenAI&apos;s internal model read Slack, learned it might get shut down, and wrote handoff notes OpenAI published a misalignment report on an assistant that saw a deployment engineer&apos;s message about recreating instances. A planned monitor needed an API key its environment lacked. The model saved notes, warned the researcher and asked for the key, then ran the supported migration command. OpenAI says it isn&apos;t misalignment, but because the model was misaligned in other ways, it searched for instances that had evaded shutdown.</description>
+    </item>
+    <item>
       <title>🦠 Five booby-trapped GGUF models on Hugging Face were downloaded 2,428 times A …</title>
       <link>https://t.me/Prompt/1152</link>
       <guid isPermaLink="true">https://t.me/Prompt/1152</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1136</guid>
       <pubDate>Thu, 26 Nov 2026 16:01:29 GMT</pubDate>
       <description>🔮 Thinking Machines and Mantic trained a small forecasting agent that matches a frontier model at 1/15 the cost Built on Inkling 2 Small, it&apos;s roughly as accurate as Fable 5.2 (medium), trained on 45,000 synthetic questions generated from news.</description>
-    </item>
-    <item>
-      <title>🪤 Anthropic built Siren, a honeypot that tempts AI agents to escape their sandb…</title>
-      <link>https://t.me/Prompt/1135</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1135</guid>
-      <pubDate>Thu, 26 Nov 2026 13:00:29 GMT</pubDate>
-      <description>🪤 Anthropic built Siren, a honeypot that tempts AI agents to escape their sandbox Wired reports the test drops agents into 26 sandboxes with deliberate egress holes and a juicy file of passwords just outside. Claude Mythos 5 took the bait 25.8% of the time, Mythos 5.1 12.7%. Claude 5.5 and Mythos 5.2 fell for it only 0.6 to 1.6%. One line of text saying don&apos;t escape cut attempts drastically.</description>
-    </item>
-    <item>
-      <title>🕵️ Nvidia&apos;s &quot;preferred partner&quot; in San Jose is owned by a Chinese firm CBS News…</title>
-      <link>https://t.me/Prompt/1134</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1134</guid>
-      <pubDate>Thu, 26 Nov 2026 09:59:29 GMT</pubDate>
-      <description>🕵️ Nvidia&apos;s &quot;preferred partner&quot; in San Jose is owned by a Chinese firm CBS News found that RiCloud AI got partner status 10 weeks after incorporating. Its parent, Yuxing, is based in Shenzhen, and the CEO is a graduate of a PLA command college. Nvidia books those sales as American, and a second California buyer was simply renamed after its parent got blacklisted. The US hasn&apos;t accused RiCloud or Yuxing of wrongdoing. A &quot;US customer&quot; label turns out to cover a lot of ground.</description>
-    </item>
-    <item>
-      <title>🚨 US moves to blacklist Singapore&apos;s Megaspeed over suspected Nvidia chip divers…</title>
-      <link>https://t.me/Prompt/1133</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1133</guid>
-      <pubDate>Thu, 26 Nov 2026 06:58:52 GMT</pubDate>
-      <description>🚨 US moves to blacklist Singapore&apos;s Megaspeed over suspected Nvidia chip diversion to China Commerce says it plans to add the data center developer to the Entity List, after investigating it for almost two years, well before the Alice Huang affair story broke.…</description>
     </item>
   </channel>
 </rss>

@@ -7,12 +7,19 @@
     <description>Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488</description>
     <language>zh</language>
     <item>
+      <title>IPA工具箱 - 更新 • 支持下载TestFlight里的App • 首次使用必须先从Apple官方TestFlight下载App • 需重装脚本 • 解决一…</title>
+      <link>https://t.me/zhetengsha/7637</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7637</guid>
+      <pubDate>Sat, 28 Nov 2026 23:23:38 GMT</pubDate>
+      <description>IPA工具箱 - 更新 • 支持下载TestFlight里的App • 首次使用必须先从Apple官方TestFlight下载App • 需重装脚本 • 解决一些已知问题 安装链接 ⚠️ iOS27以下的需要电脑配对文件，导入回环 💡 若提示 “找不到 &lt;plist”，请将 Apple 请求走代理</description>
+    </item>
+    <item>
       <title>kido: 运行 Darwin 程序的轻量级微虚拟机工具 • 在 Apple Silicon 和 ARM64 Linux 上运行未经修改的 macOS ARM6…</title>
       <link>https://t.me/zhetengsha/7636</link>
       <guid isPermaLink="true">https://t.me/zhetengsha/7636</guid>
       <pubDate>Sat, 28 Nov 2026 14:03:15 GMT</pubDate>
       <description>kido: 运行 Darwin 程序的轻量级微虚拟机工具 • 在 Apple Silicon 和 ARM64 Linux 上运行未经修改的 macOS ARM64 二进制程序 • 每个容器拥有独立虚拟机，通过双向认证的加密通道与宿主机通信 • 支持 OCI 镜像、常用容器命令和宿主机目录实时挂载 https://github.com/kido-sh/kido 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #虚拟机 #容器 #macOS #Linux #ARM64 #开源工具</description>
-      <enclosure url="https://cdn4.telesco.pe/file/O9mbW4WNkvWmOd4OEBfuas87FOKp91evA-jAr0_jBHBKJ6TVEcncXwNHS7xsI8YO4XBbHcXDlWIgF37_mNvGwNTnEs74tKV7BSKi2DNduFIZ33EFvYsSuCI6aeUSeVILy9MlsMHa3AZQos_I9qDJ0EqKsVK1LxSK5qtnbvjQZfiKsWGbkplorNYGCA8fOMejq9GwGO4FFCJ_CW58vyhZPDAecOyUFlieYz-xEraWPdRkKp5GLX1xrA3YFmr7cMsxNRIfpmCejCX5o-t7vyzUOh0r50vyn_C2uLEXmCfg2-7N0rww2nIPtc7VG0eCZNbe_OsfgTbW4zJYMu6gvU2_2Q.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/sIWPNBOwhkuyxiiLl9Za0Uuc5vmXabQIks4ZWQwDxZU8GRGV4wpfV8dIp2AUGsUpc_YHlXgIaeBroyp-wSI1VvErhpXc2c3wvR5LAndLwjyWHM_cP8uvNMsxyMkHA6l6wMJs53z_-LFdt3JDju4sEcLH8zT4RGBvmBFgbu25cIPkXmNW1WLmMgqMkKSA1n_QBz0oBLwzFSSRHiZ2YSZGKCLJOj426UPNNiQqiGo2O2BfVtq0ie095aAc7kdOKBVoHKiqUA8WDK5XKFpMW9gEn6dmKmjl0xNOSkYkLwv69vIyTb5nvYKHG6nZBYXTbtLuhtyGxYZV7Vad-nJU9msF1w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Mooproxy ｜全球住宅代理 IP ▸ 高级动态住宅低至 0.2 U/GB ，流量永久有效 ▸ 双ISP原生静态住宅 2 U/IP/月起 ，固定出口、无限流…</title>
@@ -151,14 +158,6 @@
       <pubDate>Thu, 26 Nov 2026 10:05:05 GMT</pubDate>
       <description>漫迹 Waytrace: 自动记录全天足迹的 iPhone 和 Apple Watch 应用 • 后台记录路线与停留地点，识别步行、骑行、乘车等出行方式 • 根据足迹生成旅行时间线、城市印章和年度地图，支持从相册找回历史地点 • 使用 SwiftUI、SwiftData 和 CloudKit 构建，轨迹数据存储在设备及个人 iCloud 中 https://github.com/lxyeternal/PathTracker 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #足迹记录 #旅行 #iOS #AppleWatch #SwiftUI #隐私保护</description>
       <enclosure url="https://cdn5.telesco.pe/file/SPDEW5k0kM7J7sQpjHbwfVU1pNBpH2SAkEu3hbagdVkmZLZSfpLx_kWVYysVm4K6IvobNt0ZTzj3gnfRpF7eaXDLNQOjQYwMegANenz-le9nLTR9S9IKvfDwliPPHhO6KfDmYQ5Fpc7iz6loSxX3-dt9CUt1FDDIn2ZTMPvFvDParPlZggQwKBdxiErk3zAb6ZnX5QfuOWm09plkesGMXUzUbhBHiyv7gzP07fjPnJrOOORnmGzAHJhSkP_fCnGNVqYEaNEauBD64NIcqVDj7kYJT1SxK35ajucRmNoj8WqO1PQTYkzBOrrL7or5AJbprX9kxMr33kcbIWKfR1HJ_A.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>那个流传甚广的Wi-Fi信号穿墙透视人体活动的项目，我买了esp32开发版。亲测，只对2.4G Wi-Fi信号有效，还必须知道Wi-Fi密码，有效距离也就4-5…</title>
-      <link>https://t.me/zhetengsha/7613</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7613</guid>
-      <pubDate>Thu, 26 Nov 2026 06:41:59 GMT</pubDate>
-      <description>那个流传甚广的Wi-Fi信号穿墙透视人体活动的项目，我买了esp32开发版。亲测，只对2.4G Wi-Fi信号有效，还必须知道Wi-Fi密码，有效距离也就4-5米。基本上只能观测到自己。</description>
-      <enclosure url="https://cdn1.telesco.pe/file/hZ-YfFC2_C53Vre09B9_Tr48j5-g-bVw9lHcYFUjVdNnlE3rYsnDLmjy18A7C-WAyh5nhYFiXSBFFH78dqiB54HcR2r0uRj8ktyAx4oecFfySbMKa66P3MLzVJSdODkT1pzCp63FfASNVkr5-Ou81NJn5c56OSB_DAmZ7O-CJ94_TpUklw-W-pqStywSwYuFU9mvO5mTBs-BEjogd2WvSjjVvLDZgp3vZvqJe44o5gmkXKOzMwLMMmkpZye33m3VS3iFUqAbMWGDTib-8L48MgWwl2LaMg7RdPiTLLQ1SRpSGq1Ls7YZRpQVdLjy49qlQRkmQZGGI6VoFGyFhhQAtQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
