@@ -12,7 +12,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16704</guid>
       <pubDate>Fri, 27 Nov 2026 10:16:45 GMT</pubDate>
       <description>opensetlabs/openset-llm Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server. Language: Python Total stars: 1952 #python #ai , #avx512 , #cpuinference , #edgeai , #gguf , #inferenceengine , #llamacpp , #llm , #llminference , #localai , #localllm , #nogpu , #ondeviceai , #openaiapi , #openaicompatible , #quantization , #qwen , #selfhosted , #speculativedecoding , #ternary</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iU2iUTBZRvIRMi9QYeAPQsXeBI6Tzbi9meGzlHTdouSFgHOfKsjr9o3CFO2EmrOnyD7D3VsOEwI36_HR_BGfX5ILJRdo4SV-zeHavr8iQYtneIvprsggX0jTJdnjdng2KatDNpZUkCoH_a8ouPh-kT4XyykZETbGPpfIpAtZKuftJVoNT2odlA0RLkO9b5VC3ZohPvZwcAPZlfMSz8fOrYP13xKvGjXJZIgS25RQ1MMO3dhjcWIZIHVd06YV1jTA3V_04D7B7imeoO-lp8ZWZ4NUXB5G6kyHC4mHTZyKqJ8GpJkM7I7FZJjPHNuV9crogkdPfNKhtC6St4fRnQGIqQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/HBL-UqRp8Kbmyo-v95gS_qC37fgQcjx_rrBr4I7caaXFrd80tOsQIOYCMJ6SNSLdV43x8h2JAT88sTJB2B7EvgovDNv8VT09S934ZxGEdcGsynqgEU7j8NGlU-tY9OuzTVfc4O6CbDGpSbH_k08lgOzsWfRJ8SK5RQvjgbOLQ-OWh6U5Fygt6o7BJ9u_Ip6zIwcVhz36qmwOlEZJ_uisFQfLN2hR5fYy7LWrGKR9qwyOySCLtuAe6vJrZgTTAhqgfYxkkCr58SxfpFdlV_XknpGD8EVBU1aRXumqFx6Jx4AkcE6K2s6y6CLyHBvKf6bduXYLXMeOZJyBKkc1ofDYOw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>WhiteBr1ck/agy-powertools Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存…</title>
@@ -20,7 +20,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16703</guid>
       <pubDate>Fri, 27 Nov 2026 09:17:01 GMT</pubDate>
       <description>WhiteBr1ck/agy-powertools Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 Language: JavaScript Total stars: 1663 #javascript #antigravity , #antigravityplugin , #codex , #telemetry , #uienhancement</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PwGthlVs5D76y0pPQAM9_Kqd_E1sC61BwJ2t9VWS3migFPrDj8MvCjMexUhWET8h5BaVlCzlvusWNHxdZPq-lTIU5xwAtEmQKLqHDJDU7tQsgmcCRWA1FNkcu0NApGGubJC0W_P-0v-M52tvDAYFb8DMtFqeMn5fwl2yOBxO4YvkPNIdViTxmvw9vyY38Qvmoez-PTZT-4-MprGJ5h_UpBTmmMDuDtOYFVqV2aBGOFmlzvYpaFnJNL47vWxricTc0fGinpx-jumZpxHnPKT5qno6vmiSel2jgSCN6J3CJPuLxAf_4Stg_MgR5cSF0D_NES6QjPmAcbPMwTsHM1ykwA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/NfVYD9m31WJhnR_yGWbdi9zF_57F7AecSC6u16Q8r9vh3rq63WD-vUddluyd8EjJtR-o_nqeZEQr_go1HvpPJM9yneM-s_X3fFhYXjAjHKc9AHFOrx87qKpRzK8GfnCOCUKwnrzDBRxoexeuqMOk9REBoWnHmAiS9qlDNiONWCPi6PkF-8Bfmk1Bm-G8HKzsz1SILuXxZqR97d3dn6w46wOHo3gLi7uOEHebOPh8oO3Afay-GY7zxYJCtuRdkGLAeJUL9SxWYuZwJTGpkObM_iMwkwFj27GDKDmJ8ZKzcbEd7M38xznEH_CCposm39_hBzgjfQtFS15TfiVmizyShg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>shogunakatsukiremedy/capri-ai-desktop Capri Capri Capri | AI Desktop Assistant a…</title>
@@ -61,38 +61,6 @@
       <pubDate>Fri, 27 Nov 2026 00:16:52 GMT</pubDate>
       <description>alesha-pro/llm.asm Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. Language: Assembly Total stars: 1509 #assembly #assembly , #avx2 , #baremetal , #llm , #machinelearning , #nasm , #osdev , #qwen , #transformer , #x8664</description>
       <enclosure url="https://cdn4.telesco.pe/file/lW4gaXxcPOH58ZyGamtqX4RDEn7IonN0v0tOMxMgVDIXNGjlTQPYt_92DQLOVTKVIHCW5W4-nIu8pKoWFAq_mJRyo-MYg2WJgneTrbNYRKk0End3xVdqb_Mizct8fANelB4Dlp2vossc_5QtXFs9rY6gnabu7XhUP6eq009g1CTIhDQ3uhEqZLfEzcKK2Bn5v4oIyPGwOnxcHeD8C2b7dmQ5a1sSNA5nI9kOIxbca0oo5JUqywo3je4tyxdUgyHhTY9rtEHD3P9f7J4bsRg0K41UXURY_cDB32K8cfyWDMm-ZH76_dSoMdrX-QbUAAeG0l0qUPvY_JI5Vff9Ua3pVw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>antigravity-cn-community/Antigravity-Chinese-Localization antigravity一键汉化 Langua…</title>
-      <link>https://t.me/code_stars/16697</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16697</guid>
-      <pubDate>Thu, 26 Nov 2026 15:16:57 GMT</pubDate>
-      <description>antigravity-cn-community/Antigravity-Chinese-Localization antigravity一键汉化 Language: JavaScript Total stars: 2920 #javascript</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lFPzraPXRlHFNenE3kcBCElQU97-DyivVMk2uAmOAnpbNgpADeaZoawDy3dYoTpDnC1UFG21HBFc4Jt9mVpN3dutkhjF4OWBICIbJFlTBnE5vITxAoIJlVPUUtEKDZVfFFda27U3P-nRHmJPv9bIUvLtphDKXVnWIth-vLH3NR6w6O5Ssz_LhrTG7kC8-2Mdu9nSRMz-ladqUhfwOsNivFORfZB9AYfAfmV2MtwFtjCoglMfs4OE-xUIY6ZCRKXQ4d2em7GgIj8Ldq2VtMNyBMkXwfXeI6_Mc26WvVARoHNhl2UJYzYW3r05D8U5daNsSf5mV0FZxaHY-wem2LWNvQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>qianyiai/kurocat KuroCat — Free open-source 3D/2D desktop typing cat &amp; AI coding…</title>
-      <link>https://t.me/code_stars/16696</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16696</guid>
-      <pubDate>Thu, 26 Nov 2026 12:16:54 GMT</pubDate>
-      <description>qianyiai/kurocat KuroCat — Free open-source 3D/2D desktop typing cat &amp; AI coding companion (Bongo Cat alternative · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣 Language: TypeScript Total stars: 1257 #typescript #3d , #aicompanion , #android , #bongocat , #bongocat , #claudecode , #codex , #crossplatform , #desktoppet , #keyboardvisualizer , #kurocat , #linux , #macos , #mcp , #obsstudio , #opensource , #rust , #tauri , #typingcat , #windows</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QrUM2s2fQYyqtfXoUdANLP1fXevEniBqRyohdQhqc-s_5d7B6hu2dhsIynduZMyravjYeWiB_LBI6oyT34PO7T22aMdTuJyoOUI-tQRchOyjfonNWFEXA03OBk4WW0kUX7YvgA1Ip3faStQ8tKwakU_nWrFo2JDvIhYOkbQNV-Ey_j31LehEEHGSBR2I_O1Dk8eRLyQiCqCQvwIwaFRztiEpydjyyjilCwYo5F6rTcMn2_Hp3X1d64_asieiIByi7M9NPlRR0d0R29PnrdQqUYjJb0zkQa0Ixuk4p5XUKVWuRgtxSAnHEN1ig3IcoKPgjyjGys9poNb0-2MVlSV-TA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>RMvdesi/obsidian-prism Optical UI, damped-spring choreography, 512K shallow-wate…</title>
-      <link>https://t.me/code_stars/16695</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16695</guid>
-      <pubDate>Thu, 26 Nov 2026 10:16:41 GMT</pubDate>
-      <description>RMvdesi/obsidian-prism Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots &amp; dual-mode thought suite for Antigravity (GPL-3.0) Language: JavaScript Total stars: 1673 #javascript #antigravity , #desktopcustomization , #developertools , #gplv3 , #opticalui , #springanimation , #theme , #uitheme , #webgl2</description>
-      <enclosure url="https://cdn4.telesco.pe/file/SqvW1wHtk4veRwF7BK9Se7KjGT97bd_OqbARAkQvJybkn9-dMkic5VtdopFcVJt4iAzujn1VCvFWp3X5ZG-02QeehXBKKhctJ9Gr0AhfO0HNPwriPhVso2Of0wYpAWio5ip0tW6n4zrt8H5KFw3GY8dNUv60Sg2QC8jf6Kg7KfagXfbqaKkREzpEqsvUiNv-cAHgr2_jflTeeWNQtCXQ2j0ALj6WOPDS3scmbHHspjEjJERsKE2AvRBj2VdTegf_VQTlQc6HQaL0pcgPH6i_8MwylHvPNOsInBmsJECvT9idHBE_24vm7abkjgs1rYwTro_HZbRTVtAFICv3I2QAZQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Avaneesh-Inamdar/Stream-Tube-Desktop Native YouTube client for Windows in Rust, …</title>
-      <link>https://t.me/code_stars/16694</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16694</guid>
-      <pubDate>Thu, 26 Nov 2026 08:16:46 GMT</pubDate>
-      <description>Avaneesh-Inamdar/Stream-Tube-Desktop Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in Language: Rust Total stars: 1314 #rust #dearrow , #desktopapp , #gpui , #mpv , #rust , #sponsorblock , #windows , #youtube , #youtubeclient</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WN4Jcn3B7sCgXfiVnrzXGUTrK-QWkuRtmJZKRQVSzOnS8Blk-Rvc-vI5ncxyuthqshiAjV4nvRuFmkZQ5GWzOHOUF1HdtZBnJoIbNCl1rzg8ZNzbJGPgXMOpys272QSU2ncKrXZOwipRuSMP6I1_0v3IE3tE1navaUlNKTHzYaohj5dAQ1MdHVECMQ4ZEd1KE_Tud5Qfrjdm9Gw2cZEWMbqPxUrmnDG39N2ze-oHwmQIvS0CC0TvOOmQWa9A55v8rs2ggO6AiwPHj3e-xRfRGmU7eOcHiykgcEPH6JfsJFjxFo3PEASFqC2c1EMDvmNM30rWZ0MJhq6GNxE22Juq3g.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

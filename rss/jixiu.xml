@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/jixiu.xml" rel="self" type="application/rss+xml"/>
     <description>发一些小众的东西。</description>
     <language>zh</language>
-
+    <item>
+      <title>https://support.google.com/googleone/thread/458301653 Google One 试用优惠目录</title>
+      <link>https://t.me/jixiu/1013</link>
+      <guid isPermaLink="true">https://t.me/jixiu/1013</guid>
+      <pubDate>Sun, 29 Nov 2026 12:12:26 GMT</pubDate>
+      <description>https://support.google.com/googleone/thread/458301653 Google One 试用优惠目录</description>
+    </item>
   </channel>
 </rss>

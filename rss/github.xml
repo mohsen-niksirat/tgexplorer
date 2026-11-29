@@ -7,6 +7,38 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Rift сравнивает большие текстовые файлы с ограничением по объему памяти, которое…</title>
+      <link>https://t.me/github/11889</link>
+      <guid isPermaLink="true">https://t.me/github/11889</guid>
+      <pubDate>Sun, 29 Nov 2026 17:31:24 GMT</pubDate>
+      <description>Rift сравнивает большие текстовые файлы с ограничением по объему памяти, которое вы задаете в командной строке ( --mem , по умолчанию 256 МБ). Он создает унифицированный diff, который patch применяется к первому файлу для получения второго, и имеет представление в терминале, позволяющее просматривать различия до завершения сравнения. Используйте его для сравнения дампов баз данных до и после миграции, экспорта в формате CSV или NDJSON, сгенерированных фикстур и больших эталонных файлов: для входных данных, при работе с которыми diff или git diff не хватает памяти. На данный момент самая большая сравнявшаяся пара файлов имеет размер 50 ГиБ. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/iB17d73qcX6IEHQiSHWJ4SaTExa26tUmmbJvQRJ7oRISm5Zow5G_6vY9dzKD9uQBSA8iF9wkZN2BAMOHl0C3ZMz2CQuU1CmMMXAdjreqJ7XhxU4tZZKeug0hiqnuePjHLBlR-CyIooKxJzP4ykTmFllbrAl1sLJoHXz8Dj28bizP1Vz7pqHfmo_RoMiCOOQbKlZ1Bh0rgSnwuIxQNbgK4UtYMyCteJkMu-BuGdhleBE8kUmrv5IE1xc6G9gXmqwiyK2NBFg0gaFWfXC6zpHBSQNtpY9IoqVIxxMVivtiSLgP7hUu4-zHNehMnSh0_EPYxWBXgGIbkUKJx4uQnOVJMg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Lyrimuse — это приложение с текстами песен для macOS с открытым исходным кодом. …</title>
+      <link>https://t.me/github/11888</link>
+      <guid isPermaLink="true">https://t.me/github/11888</guid>
+      <pubDate>Sun, 29 Nov 2026 14:31:08 GMT</pubDate>
+      <description>Lyrimuse — это приложение с текстами песен для macOS с открытым исходным кодом. Оно находится в строке меню и подсвечивает слова по мере воспроизведения песни: оно всегда поверх ваших окон, в строке меню, в капсуле в стиле Dynamic-Island под вырезом, на Touch Bar или в полноценном окне с текстами песен. Он работает с двадцатью двумя плеерами, включая Apple Music, Spotify, Amazon Music и приложение Kaset для YouTube Music, а также с веб-плеерами в вашем браузере, и выбирает наиболее подходящий вариант из шестнадцати источников текстов песен, с переводом и романизацией, если они вам нужны. Он также сохраняет профиль прослушивания на Last.fm и записывает ваши прослушивания. 🐱 GitHub</description>
+      <enclosure url="https://cdn5.telesco.pe/file/n2LH1TdHrMpWowK8ffUXGpJR--DRwafMr-n6n5HlLqB0tWVlABSQNzUNF0JqMktTC_20GhkYVmSBTcQqMX4-39HvoLz5oqfm2ooeSDjibxDf_hvWgKX1MAf2eyJ-DQNF68PRDlacKYdASbw7MSiYiFwu-QdrMGrn3OSz_tsXIkZRrnFN2niDZTXyOnQDfSU5oeBVER2yCUyYk4rLKh69UC88i1Cu51OO5dCndpvRqM_EECPqVLtaOI85ZTqQdRzhIfRzLvSCAOrFcMj6HraiK4P82fnXc-GX6TDtLJhsnvdzXnnjZOsNOc9Iny9gDIAn5AOQVfBzbC03uwEMxdCUow.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Проверяем, сколько информации о нас видит интернет Сервис анализирует интернет-п…</title>
+      <link>https://t.me/github/11885</link>
+      <guid isPermaLink="true">https://t.me/github/11885</guid>
+      <pubDate>Sun, 29 Nov 2026 11:34:30 GMT</pubDate>
+      <description>Проверяем, сколько информации о нас видит интернет Сервис анализирует интернет-подключение и показывает, какие технические данные о вас могут быть доступны сайтам. Проверяет IP и DNS-утечки, WebRTC, IPv6, браузерный fingerprint, попадание IP в чёрные списки, использование VPN / Proxy / Tor и другие параметры приватности. В конце показывает Privacy Score и подсказывает, на какие уязвимости стоит обратить внимание в первую очередь. Полезно для проверки VPN, подключения через публичные сети и общей оценки своей приватности в интернете. Проверяем подключение бесплатно — тут . 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/XRpbnJ1SasYPZ5vkCRWrrgPvkutrQq87omwKbXQ0ZkRgczA6oBF8VgU8VJ8XMbu2UuID14Z7vbgZ3IyuMSsPO45bIe8gRa_P15pj-C0ZbynDxnlfhK45erjEyKnWnD4uQQQC1aBdo8QoCrGXNDJpy0iXcqRwkaFATZg9zXFqfb_q7o0t-qoSbbESoAWmfy7ia5sgz8Nf-XhBhV48nla7yjOCx7tMAhy0suazN5jwESw_zL-sJJ8xxU5Ipur-9x-TSzPnKMb2ZPWFYEjgbAIHCnmBRhAGQXH1tih5fMw028ymx-AN0QWwdpHewT5VuSevco7M9M9juX3HQflXMLvNKg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>VulnDog — локальный прокси для активного поиска уязвимостей. Он отслеживает запр…</title>
+      <link>https://t.me/github/11884</link>
+      <guid isPermaLink="true">https://t.me/github/11884</guid>
+      <pubDate>Sun, 29 Nov 2026 08:32:57 GMT</pubDate>
+      <description>VulnDog — локальный прокси для активного поиска уязвимостей. Он отслеживает запросы, которые вы отправляете в рамках программы Bug Bounty или пентеста, и выделяет те из них, которые соответствуют известным шаблонам уязвимостей из 456 тысяч записей CVE/CWE/эксплойтов, — так что вам не придется листать дальше, и вы сразу приступите к делу. Нулевые зависимости, стандартная библиотека Python, автономная база знаний, только рекомендуемые кандидаты — никаких результатов. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ms3LwNF5BpXaUmPr_JN4vmDLpPOVPNgga7u2ejIKQVjLhMP6ZAi-k6_ErvvNZZYuwykUDb2KhRLvq4zFekfTi8Jk6pY24BPs6NUgqggpX65T6QiC9ae4g3IXK5h72arRpwER20iy6dhSzv-DbbJhlVAxBQFRyXBnPh0jh-umqY4TuucJa6yDNKb_Xk-sTZNcWHMc7y68zcKKhG7bqT49Csvvv3hYOKFfOT0_0HfaEq5JJOxX0zJLJZp7jwVnRC8fppX4DCnnVWHIbcDlZvKZEdcu0OtWEolfOg2FN26GqO5mBxztIl6XCA3J34tYTIHT3Z2IKo_vI_L4T_Jze-z9lA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Kestrel Agent — автономный ИИ-агент для взлома: тестирования на проникновение, «…</title>
       <link>https://t.me/github/11883</link>
       <guid isPermaLink="true">https://t.me/github/11883</guid>
@@ -44,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/11879</guid>
       <pubDate>Sat, 28 Nov 2026 18:00:39 GMT</pubDate>
       <description>⚡️ Сбер, Т‑Банк и MAX — снова доступны на iPhone! Не веб‑версия, не «аналог» — оригинал из App Store. Ваш Apple ID, iCloud и фото остаются нетронутыми. Всего 790₽ за приложение НАВСЕГДА. Админ ручается за сервис! Выбирайте, что хотите скачать 👇</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XJAI4ghTGWwVU76wCs3oGyk7DDvoyZUhTkfvfoXffJyhgESry6Hb-4i1sn04PnksVIFC4EYeZj9_LahOh0jZR_x-CATmwE85o1PYFDLWvZ4XMdJGPI3z-uyMgnLlcspE7omaW0S7623cvcLMfhacyeevU4yEV2XZRrHIMO_46nnQvRVb6sWlLaNZyFsuU1UFAgl1qcxEtCWrJ5ADeZU79bHC8NASOaI7fRIadYyFTkAO2VEHmHVnpfMX1i5RxULgJpgycICgHCXP1q-okwnVq-7LjanlqX679wYciwl1MfJgXbmQnvmN5YexGkZ_VRURcysUFYQ_rNBgJ8Kc_5Nbnw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/MCoRy9FY-jpEJhVmdlGPSn5VyjUUSqbC32wq0vP4wGPzf0jj0maMZ3OuciME3m1UjOcuXcyvCD24PytxDRcvfslkdafg1dso-GHkV-pR24WDa09Rvey2obaM1iv5U72IjX-Ix0ncih9_ZQym0rGu0UuXBtcuQoaTV9H9ltfGFDlJ60xq4Db0uK3GAE4-7Tgase-p8WFQ9ZaEuFWVaK9KzCBh4IH6HXQSwIQ8KTMoWvGRWu3Mhj2CjoOGd33n8jn3iOnw3h0-UVCLBoX02neDqU36DbJPnhgwxEQ4Bz7Ru7COGuFKCEnhClcabfYOwG9baEphpsBmU9ewabwcdXXsmQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Ku — быстрый пользовательский интерфейс Kubernetes с управлением с клавиатуры. П…</title>
@@ -52,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/11878</guid>
       <pubDate>Sat, 28 Nov 2026 14:30:45 GMT</pubDate>
       <description>Ku — быстрый пользовательский интерфейс Kubernetes с управлением с клавиатуры. Просматривайте любые ресурсы, редактируйте объекты, следите за журналами и запускайте оболочки в подах. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/b9-xfxYUXQaUHcA5g6EegwOuci86CbrgaTnwJUa8goSyFOPFf0iVfAmPyo3NCvqXPAXBhDgpEmevgNRsk2m3eAdEDEql9XDt_pXmng39oQ40hMwAUgkmxn8lmF4SbYzkOa_WD5Zjrtp35a_CnSdFvGfZi1Ko5-AfZylQPK8OX9Fr4VUHwVwELJNVwf-yKCodgrvF2HDL0U4HM94EnqaPTmGP4qxp0Dwrvw_4MyMEfV_qwIJguDt11PWg4bUzneCGXzrQyiDUbrzeIvZb63AvjWnUMmsClUhJyc1UbIJcsgVBFTHcGaNwjS7iW6xteeByfKq2xu95KysByY6rfN9AvQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qVgUKhYpnhXkwlKVcz-Je_rKyQG6CECdBqZFFILE52M4gNsIFZ1dBBLiGmr1rY8j-rhT5qlsgu33pBEABGzT5SzlyjI1TO9q0LWkYoDZo0B2oVqlOS_oadPPpr05u_12Rm__Yh5zaearx0eQcUvqwII4mu5VBQftfLh8I78oaOY1FulOq-FUVic-w2-IpjJdAQSvmbs_G81bwJvKmXKW5c24FlfY27uP_z__7CH85O9DC9fuzzCdzTI4wENbvJUcFQnLyf-0YnF39MB1UAOxWDDvhPokWaDQWOiBfS0WR-alYt3PVdqV-e3jFRbauxB6m2Xn90rp1Y9IkLp3mZVxyw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>DeepClaude — используйте автономный цикл агента Claude Code с DeepSeek V4 Pro, O…</title>
@@ -60,7 +92,7 @@
       <guid isPermaLink="true">https://t.me/github/11877</guid>
       <pubDate>Sat, 28 Nov 2026 11:05:24 GMT</pubDate>
       <description>DeepClaude — используйте автономный цикл агента Claude Code с DeepSeek V4 Pro, OpenRouter или любым другим бэкендом, совместимым с Anthropic. Тот же пользовательский интерфейс, в 17 раз дешевле. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lVIYnUHia8xAqXb98bfJRqcs9Ao4JjVAQPdZSBdJJt2f8uUIEhBOBK30M-9OQEy2csWaPEUCpso11j4J8M-qAReCgasH9wRViBM5pZ97P7S5106PgPsOV8MSEBI7mxqPgn2c81Zyn7tzQ7H5VEY-tuzFspWa0MMONjFjab68mfnPkxyTaD5z761BrXL8eSbeUa4Ojqk0aK7AEN1oU1nDxnJ0OGyogE96bfJpglywMWqW2fM4DftnbnNgExn86CT6uE0avB1zULq67f2KW3e9Kpv8z83Mxqn2hsS0GuHKslH7JxPsKt0J3Khowh9bb5n_oNeADiLHEpIF-mkj_IssiQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/EBuS_yZZfySM4JCwLMBOPmSrNnpgU6cK8Hj03WcumHFSaIFzQGIvCIPxTd1QvfKHbXMTXKrUoIyRDLLRJ-6BrUJdA3NIRu6aUEWBfwbbtBvF95moJi93aUb21Bh5zpUvsRsDKmRjR-f3s40JIRIGRRGWb9Y-JmpPsE45FiJopGw-ma9DNzH9xTeztm7iwYmRBgrMA37TGMPybbT65YD4vJDkzaEGSYsgP6ukVxuiTpfzcRsqRfyD98UgIMaTZ5gdzLKo6KAupqJ_R3rUNaLlwtGg7KNxf3WY7AIrtelGDwf5jQI4LX4MiaPRTQGIhq-t_S2l52v1bL9l6yOGeiatPw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>200+ международных компаний, которые нанимают на удалёнку Нашли большую подборку…</title>
@@ -68,7 +100,7 @@
       <guid isPermaLink="true">https://t.me/github/11876</guid>
       <pubDate>Sat, 28 Nov 2026 10:54:02 GMT</pubDate>
       <description>200+ международных компаний, которые нанимают на удалёнку Нашли большую подборку зарубежных компаний, где можно искать удалённую работу русскоязычным специалистам с оплатой в долларах и евро. В списке — вакансии и направления из разработки, программирования, Data Science, аналитики, маркетинга, финтеха и других областей IT. Некоторые компании предлагают дополнительные бонусы и возможность релокации. Хорошая отправная точка для тех, кто хочет выйти на международный рынок и найти работу за пределами локальных площадок. Сохраняем список — тут . 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iHJyblPIL3jm2M04cEFDBjrHbjaDjT7Ksp_WIw0RTVeAW0YgXPXP42EIrsu1IS23Cs2fmigT7rORY7Fljr29TXpwb7UE_ETi7vm5HOhpExXlcFIYZWbe_MC4rytjXhMeQ38VYpClt3w8zYmPEf-xpnuqfJOB4UiMbPrB_BCymYybI0gW9UYL2hwOAoV1_91ccju6yL2ut8cn20ik18ZCwhlSqI8whJq0ES0u84rygtSOZVOCSWdljREK12tLUWGFdxbt0GH4XLvwlWL5ID7RVnHH_psvoNWmuE28vHN7oeWzNh99J5L7rjRbotBth0fMGaGzXHo5mDYM7wOFcThGOQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/DzxGnLhz5EDX_qqpO3seJMcUFbU7DqTR8zMRriaQ3ggjexim220b5ggtAAAYVLDokFTyI5wnL4JXLPVEk_7Wua4jJtvzRCMUJQrshMXK_CFpCBmlFdIdQrz4-ZdIThXWkwhTFKFr7AXFbvUFkJ6H26_2mfFskL-10XlWm-Zy0HVk-6FJCwai-Ng3WoAzABaVnl_oSSG-fFOeHz5PO4xmblSTgWSrw6n3xblWm6Aunqn4Uzcxex1w2hrZE_i2BiHO58YtxNUFw1QcPCk6oEf21U9JCINhLkdV5MPJfKwN9VRpRreyPr12HGvE1lOHfGj51PXfFD7jY8mnv3T0lzbj_w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Наконец-то, доступная техника собрана в одном месте — в Peach Store ! Наша коман…</title>
@@ -76,7 +108,7 @@
       <guid isPermaLink="true">https://t.me/github/11875</guid>
       <pubDate>Sat, 28 Nov 2026 09:53:43 GMT</pubDate>
       <description>Наконец-то, доступная техника собрана в одном месте — в Peach Store ! Наша команда, совместно с Apple Media , открыла магазин оригинальной техники, с гарантией. — Apple, Android — PlayStation, Xbox — RayBan, DJI, Garmin — Dyson Работаем с проверенными поставщиками. Самовывоз и доставка по Москве, отправка в регионы РФ. Если у вас или знакомых свой магазин, открыты к сотрудничеству. Новогодний подарок уже готов: @peachstore</description>
-      <enclosure url="https://cdn4.telesco.pe/file/C8fjIjZ8I_ssr8T_JyKXIBlf2u9vd5aXsaSkR5swjOTiituGxzjH-dIOzYPw90ozQniBS-tF6XYYfcGzn5tTD7_zJXL87KNPbivF7AeiX1Cd22m9YgBAMmq5g4jd2gr2HU_sfxvH_rfzXYB_iUgpWpnUfeYP4CYpvlVNGtW3QIWYyezDpB0Ew8sXlqPZUD-0ftLjK1BeoNzM5L_LjrFW0U4PGku-vZD833K6i4pzlYKE_b6se8J4lVpPVThwnxBbgzKiaLDy3x4t7JodjBWkW-1x47oDETmDYaTmGi3aL0n1N05qqKW8W2RNqQJTQypOTDkK5-tSaWBHkdVGtmNWnw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/nL2VeIm8dvAUOhmal1pMJaqyha5zsyLuhZF3vOGWlhNMvXYWkfuoGoAadtVHpwEUX4MbWskFYeXRsW3BQc1q-dEVclwHbDUOTc5mP6eUjLvQV6PuRpCi-Zb8kLBljUrqzCT3eSC6x73uvjI4RUC-5N-o6QJ0x0jq3V9-mRd2Z4kQlFY-q7pYdpc24J9AnKzQmDay2epMMtoOL6jU-6iM8_7g218bTmYeAJvjPWSpmGNTto7OJvBqouajBLr0hMyMCLpBGKTwWFmSNEPVa-2uXnjCw9KibYYf_3Sq0ycwa3W0ouWgdp5D2ljPKM9na6sGRCoc9pV2Nmlqm5MH5t14tA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Awesome OpenClaw Agents — коллекция из 205 готовых AI-агентов для экосистемы Ope…</title>
@@ -84,7 +116,7 @@
       <guid isPermaLink="true">https://t.me/github/11874</guid>
       <pubDate>Sat, 28 Nov 2026 08:34:26 GMT</pubDate>
       <description>Awesome OpenClaw Agents — коллекция из 205 готовых AI-агентов для экосистемы OpenClaw, упакованных в единый формат SOUL.md . 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/nWxHZjF8TWXB46x7aElQvJMV2-u9U3p5sxVrXBihdBlRgxajsn_U-YfTdTLLbMjesgKIvp5jERvzeKEmai3TOJBklW5EqM2Sp7xj7P0wt6cpgwkE1QkzRmEYWCUn-dnovnd5Uw2SuRfeSdJOe7fy3aqQm3MPktd9v7nvk1g9audl_f6136iKK91hthZQHw_DozLJP8ht0SXrXpmvfORr_W2Pidfk2et2qUSQOwhJkp3qwBgZKLRoxOclfch2I1mhAoBxt5P7jgSUxJ1UJkHqs0Og7ubL5Mq9UGHRB985gZNk0aUHOm0FRjkT1C8RS0Na9dKDhB5_Oo1TUgcbX4YiXA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/CRUn5TunT2CWuZfSwfjIwbJHZ6oASWPhoVjvxWGwRg6GSjUaVO_q9KxJhI0TQC_UJl9J-fpentOF5zRZLt-DVunBSQt0P5PrOI4ZANCF_TSV89lCrj69NxhKt8K66IMZlpg2ugMl9f4ybJRJBPY9UnxhUsJB85yE1YQ8NdD2mtVrjZVybruJMKNoJKN3Wfr_JRV1hAHz6cZfpHhoRbW12V2xRSqHAFAfSzdJ_DhQVpSMoD77lSOm2YjmqfERPpr0m7yxQAS5x1Hfqlcpcs1SjaWmmuStuTf9MDjHF4zh8w0U1oO-0_KIkfZrAhMZSRMDg4dAH_L645JiCj-Aq6Ag3Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Проверяем, какие наши данные уже утекли в сеть Serus позиционирует себя как серв…</title>
@@ -116,7 +148,7 @@
       <guid isPermaLink="true">https://t.me/github/11870</guid>
       <pubDate>Fri, 27 Nov 2026 16:54:01 GMT</pubDate>
       <description>OpenBao — это программное решение для управления, хранения и распространения конфиденциальных данных, включая секреты, сертификаты и ключи. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lehiDRsp6eX-C145CI17eYfA8AFuzRYeOsR8R5d1OeJfp7Si77ZqMdgAfsz484owHcRKfNk9iKn30bYqHWmyEpx_Vp13P1E3b7qlWXmqCKhGFaCPgs-QiFwRpHzdtnHwA_06o2gy5cTLlrJD6j0wrN0-baqwiNnOv0q26WUypUZstLM5yZt5UDJyIivpt21QPBSsEidQ-_TaPmI5HYbo5sSRvOOV2XuHpTKEhat4B9n-IykabLlFCXGUig6wRFtEdsMkkYD7OA559gyuYTS7opkyMuexezUXbemllhFAHnRdsmDisLWCLeqzDB5iEsqvAJ1R1mwZS5PMAFZ5FiS_5w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/iEvBzKZKn7td0IeOYi7Dj1XJjq8f88fxNS5h3kxqiiOeOn0Kd07tdpDeVLIzmU9UIPNBNckuaIfwRbdfMytmtBm0svfBq1ijYYzwuPjvytyfHz8zqpXFmBBv0cTzxgCKp-htQcGW6iKYajxHc8kWYRH_lnyFkbLTAbYI0sVonkBDvjZPC_3UN76sAr2VUyRK1vPvg1nU4dgjJ4u87TKq1mZaozbj8Ur3q3O-rkG_nT0lYGy4p4ccHd9FwfpU0ePfIAIbYLohMb3qWdZaXJLU-fTTcMU0DsOWOYY7iwPdFJKpzUTkWNmylwkEBSMqdnQB8F5lNO2NLHtEZR9OYLdKvw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Как уместить голосовое управление в колонку? В семействе моделей GigaEdge для эт…</title>
@@ -124,7 +156,7 @@
       <guid isPermaLink="true">https://t.me/github/11869</guid>
       <pubDate>Fri, 27 Nov 2026 15:54:31 GMT</pubDate>
       <description>Как уместить голосовое управление в колонку? В семействе моделей GigaEdge для этого есть LLM на 73 МБ GigaEdge, семейство открытых моделей для работы прямо на устройстве. В GigaEdge LLM всего 129 млн параметров, а после квантования веса занимают 73 МБ. В тестах на управление умным домом она обходит универсальные 2B-модели и сопоставима с Gemma 4 E4B без режима рассуждений. Модель обучили под умный дом. На CPU колонки она отвечает за 0,3–0,4 секунды и учитывает контекст. GigaEdge Enhance подавляет шум и выравнивает громкость речи. С GigaEdge SDK можно собрать собственного голосового помощника с обработкой звука, распознаванием речи и передачей команд устройству. Вся цепочка работает локально. Карточка LLM ⁠ · Карточка Enhance ⁠ · SDK на GitHub ⁠ Подробнее на Хабре: GigaEdge LLM ⁠ · GigaEdge Enhance ⁠ На Хабре команда рассказала ещё о двух задачах GigaEdge. Первая знакома каждому, кто пользуется умной колонкой. Как она понимает, что обращаются именно к ней? В статье про GigaEdge KWS ⁠ авторы показывают, как научить колонку отзываться на выбранное имя. А о том, как роботу понять, откуда его зовут, посвящена статья про GigaEdge VQE ⁠. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ouQhKooU-fDzNMkDY5YjfaAohBcnCOk-hfKNpV8Btmk4_A0Ql6V9U5aePuZgIomOZgGNu20auIbMfHtzZ2nRDZp0gKduW2RYvWiaA52xCg3hjwm07HDCeyfKxniJljos6_mhLitcEI6OBU-Fu3T4uwrVsBAJvhzLjXbvexthgrEPZEcnn4pfawNkfZWnpOS3yoWst95_9stRDRxQ3KZxWk2DJDi4Aa11di06tL0O4nlXLREbTRbUmAxFCp18igATZgDcKfKvWqEW0MzXXbdZXv5etgxyizK-ptD2MJWmXHlMJM-J8p5fv5L2tZUzcshd6NY88WKeiomsuJoM0IhagA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/R-Ck542l6nvqSUo7lkJ8vARjqE-Ax47pl7OTkVOucwyQtx6Pzm1gWvgu-98psdUzD7OhDRiqMBYjFpdZ6-CCdRl_eRkm-dJB0cgW2sRPRRlhFxiVXHMpsMo3Tara1Iu4UoZO7_AHaRU4Mfk3R_uo3Fd1x102DNfyCPfvy5Afd8YhWoBTWa460B0Gq8UUJjfd7N0kqCw7LgF2KfB5-LExIYF9nJr9bGV_MwXbqhjVNYM0YxFMane9Gl4-fOfynO79cMhkKmny0C_E4lRpN2mXFMtGzKHk27vOzKykMNcgHlJRa9LjvYHResMR8FhwAkv9IaPM8me2TYNid6ToUgbwlg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Claude-tap — это локальный прокси и средство просмотра трассировки для агентов И…</title>
@@ -132,39 +164,7 @@
       <guid isPermaLink="true">https://t.me/github/11868</guid>
       <pubDate>Fri, 27 Nov 2026 14:31:43 GMT</pubDate>
       <description>Claude-tap — это локальный прокси и средство просмотра трассировки для агентов ИИ, занимающихся кодированием. Запустите через него интерфейс командной строки или прослушайте расшифровку работы локального приложения, а затем изучите реальный трафик API и контекст агента: системные запросы, историю диалогов, схемы инструментов, вызовы инструментов, потоковые ответы, использование токенов и различия в запросах. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ffcWQmAsfcgiFCMzEpQZ2aBlmZbrcy4HszbG-Tx7fX7JwENGInYghy9XcYtVBaaoQ1JLDYK3SGb3s5vfjYpUK_etxNUmF07h4nAP7hGHzhj2Q2Evt6u7Pl9hm397-Bxk0ZJQtSpoaNRRVE-vSyTWIFHRxh7P754haTOenVawypOEgDUxLrcfD4RRVLb-xypdJTvm5TmCxmpmD3yNsphEqHJUrxTNBz6DQ1B4IUcDBaWxx4kbFBJFxTzkTlNZp7EDvS9Bj-0U-mdpkYbpGfFTWoyBg8y7ws8OnxGZeKf7nDR8NJ5z8oFkTs9qDnsj1ezgImuVYORBoKfV7PNUOuFWew.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>VaultUI — терминальный пользовательский интерфейс в стиле k9s для HashiCorp Vaul…</title>
-      <link>https://t.me/github/11867</link>
-      <guid isPermaLink="true">https://t.me/github/11867</guid>
-      <pubDate>Fri, 27 Nov 2026 11:33:49 GMT</pubDate>
-      <description>VaultUI — терминальный пользовательский интерфейс в стиле k9s для HashiCorp Vault — просматривайте секреты, политики, методы аутентификации, PKI, Transit и Identity, не выходя из терминала. Возможности ▫️ Панель управления - состояние печати, версия, количество узлов HA, серверная часть хранилища, количество ресурсов, быстрая навигация ▫️ Браузер секретных движков — список всех подключений KV, PKI, Transit, Identity и других ▫️ KV v2 path browser — просмотр каталогов, чтение секретных данных, копирование значений в буфер обмена ▫️ История версий KV v2 — просмотр истории версий, просмотр конкретных версий, различие между версиями ▫️ Браузер политик — список и просмотр органов политики ACL с подсветкой синтаксиса 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/JOf6UT89sZXsHZXW0_Jujkn2gfOI9GuPOz-s3gQljz_AWTzmjF3OzqfTyIHuZ13xNT2JNgEJmgbL71MnxdAgv2sZ4AyHyTNR8FlYXPn7ny9yJKsyAt8wz_evptKrrBImd8a-FCW7iuK0-bAHYhTPDVAQlquueFItt0XMOHyi3ppBfMXhKoB1MrtPyMr-sYZ-UXmFUn8VMdvRAqbsHRG4KzGERqa4wpePHMsaECFNYRqFw5itW8h3_A1hiTK_LSCQEgzBsweWZvpR9BkrvtwYK5u6Jo2_6R4HINoT2THWcg1dmDHzUDC40cwS2LMDK58niK463P8m_FuPSpr5Navuvw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dbx — легкий кроссплатформенный клиент для работы с более чем 100 базами данных,…</title>
-      <link>https://t.me/github/11866</link>
-      <guid isPermaLink="true">https://t.me/github/11866</guid>
-      <pubDate>Fri, 27 Nov 2026 08:31:24 GMT</pubDate>
-      <description>Dbx — легкий кроссплатформенный клиент для работы с более чем 100 базами данных, включая MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server и Dameng. Встроенный искусственный интеллект, MCP-сервер, интерфейс командной строки, десктопная версия и Docker. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AnMGIhWGxrRbK52f93s_WaRJdgq16G_wUXI_3q2moasIgNcMKgRLoVS51GYxptSUNezWcjMg6Q9OnPeoQWXWh6upsTbhss8Tlwqq5UPc5f0nj1MtPpiEQDB0dCvwI4CcJiKO8S9KEBdJseDutXZpAVjH0-WpjQ8S19ewiTpUL-oLjHSeSzFSc6RWfn4_KMSWh9CpTsnN4u6l4Qs3NU07-apBs4B_fEfat7T1684doHiS5qVdNP8WLAI4Zow4VyKMTryTmcPeBNOK06nN23rrqcuosyTNCKaaJObOhUYRSHx4PvGCuXHIWL5wjMQQZNSzNyciMtb6-b8zxk2gEWOZcw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>OwnCloud Infinite Scale — современная платформа для синхронизации и обмена файла…</title>
-      <link>https://t.me/github/11865</link>
-      <guid isPermaLink="true">https://t.me/github/11865</guid>
-      <pubDate>Fri, 27 Nov 2026 05:32:06 GMT</pubDate>
-      <description>OwnCloud Infinite Scale — современная платформа для синхронизации и обмена файлами с микросервисной архитектурой нового поколения. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZuExvlvAngHTCXXY6fg1KqqpC-sXW8SmwKctZGqVh_365yuU4NIq3GkgOucVK3JuJKWTToEYeeR-RDWsxhxmHTG8gdEzuMDAw0tan54g76V_6YRrzcSz8ZCXoo-dQDbiwkeZJPQwFwData2p3CbODbKvA3W4rIGJc-_ATfwdirC-y9jG9PgE_wS2ox-EHB03YFlSl6Cs0S7CfMiX6VnZv9XgNz2mLUx3v59eEIFK2mEAp9MO-aBIEVnYpF9lj5M928UeoG3GjqZvmZzJyOtnbax0kD0zD_G0KrWx1Ybm1F3DuGvp_B2_yAtLTg1jX-1JS_SOEoZ8fIPGLoOwE-Pwhg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dolt — это база данных SQL, которую можно форкнуть, клонировать, создать в ней в…</title>
-      <link>https://t.me/github/11864</link>
-      <guid isPermaLink="true">https://t.me/github/11864</guid>
-      <pubDate>Thu, 26 Nov 2026 21:45:14 GMT</pubDate>
-      <description>Dolt — это база данных SQL, которую можно форкнуть, клонировать, создать в ней ветку, выполнить слияние, отправить и получить данные, как в репозитории Git. Подключайтесь к Dolt, как к любой другой базе данных MySQL, чтобы читать или изменять схему и данные. Функции контроля версий реализованы в SQL с помощью системных таблиц, функций и процедур. Или используйте интерфейс командной строки, похожий на Git, чтобы импортировать CSV-файлы, фиксировать изменения, отправлять их на удаленный сервер или объединять изменения, внесенные вашим коллегой. Все команды, которые вы знаете для Git, работают точно так же в Dolt. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tmf5IZXmZNuN8NFGDUQen5AMWMOmjsj-PCKxlB4qmWI6Hc38a2l8zcRwzKKsfCn5CJX4Qx0ARY3dmqc3VRmCzbCweW0bUUOxHr7RfGSzwTsc_4xc5v6YLvl1tXeaX0r0OpTLMpPgrAniehe8CK2yVjDUJqStmn1J3Zhkq5T8ReIO88Fhri_cRUY_Pa-41zG_GJxlHMlHAXhHqb64a3WWi7SQQfd1rWhtIzJU_tH1RGuiTtiQ_f61jSgrYTXur0zFmI2w5F6eNIYxYfxhnVnTA7swEeud6-KiTZw5A5ISHtbr_Xfp__VjDWXpQwQwgx4RM5pKPZ5fa9n2mNwK3s1i_w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Rh4LUX9ApaN4MDf_9B_VxvTMcvsK1F9t3MKWE_pFyZBT02HM-L_mOuHqmUgr-TxGqdFXPNKJekAi42MdCZPhE7QLfUbiysV3e3-X7kp2tKzWBs1jw6ZooV7vvYnmKODU9qpRiN8qQfXRweMjsfF_fgk--1Ru07TeHtTHHpkSL5Aj6Iw6v8douD5JRooI8TxYLVSC3hRpj8kw-30tXEDGtPXtA8d99HeTjd6w5RRwP9fepjFNFk4BGnydXwooi_NoSvVRmidizpkBhf01hudRxKZjEe5glu1qtRybYOl5HcGFnOhgnEIn-ziPZvWRttdDxd-aFBNgA4liL0rIJiKbYw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

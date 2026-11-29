@@ -7,154 +7,154 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
-      <title>Google 把扫码验证转成直接发验证码验证教程，+86可过 用 Google Cloud Cloud Shell 过 Google 扫码验证教程 第一步：进入…</title>
-      <link>https://t.me/linuxdoit/418424</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418424</guid>
-      <pubDate>Sat, 28 Nov 2026 13:53:53 GMT</pubDate>
-      <description>Google 把扫码验证转成直接发验证码验证教程，+86可过 用 Google Cloud Cloud Shell 过 Google 扫码验证教程 第一步：进入 Google Cloud 控制台 打开 https://console.cloud.google.com/ ，登录 Google 账号。 第二步：打开 Cloud Shell 点击控制台右上角铃铛左侧的终端图标，打开 Cloud Shell，点击 Continue。 第三步：启动账号验证 如果出现 “Verify your account” 提示，点击 Verify。 第四步：选择验证方式 进入 Google 账号验证页面，选择「验证您的电话号码」。 第五步：完成手机验证 1. 输入手机号码。 2. 接收短信验证码。 3. 填写验证码并提交。 4. 等待验证成功。 第六步：返回 Cloud Shell 回到 Google Cloud 控制台，点击 Refresh，等待 Cloud Shell 启动即可。 验证完成后，即可正常使用 官方入口： accounts.google.com Google云端平台 借助 Google 云端平台，您可以利用 Google 所用的基础架构构建、部署以及调整应用、网站和服务。 各位佬友过不了扫码验证的可以试试这个方法，过完这个就能正常的用 agy 和其它的功能了 14 个帖子 - 12 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Timo)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/TwM10M01MzNnnoiWuny-6GuP5kU5NgT1OA1611gHsBNqbJ1lAKQw02Q75wka_TwFqJIBtzIHGIpT_uriTpeB2bLXadooxj7SERO4ULWcOA2hSuPFUsRWnDTema8IAhxmW1zmmP5ByZ5Zg_gBub1U6DMvqqbWCqJhbESzqkF8X4hhz5F1NSjKv96F_KwcY6Rb4IlySdlKjXmij2HjXCjzO_GevWHLxbgA0MjokKSbYsRTd8Fn7Z-hDT_N7pdGkmSHpp-fgqVUUfjIPegDiOt4ZfNoafzOQ0Hn5sMPzcpAe3_lHmGJSEOP_kAghgq2mQQwvYzS2qokX72aqqKWVFd_WQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>用Antigravity的佬，可以体验一下这个插件：agy-fast 本来Pro的额度真的不太够用，但是用了这个插件以后，额度都不怎么掉了。。就是这么夸张。 我…</title>
-      <link>https://t.me/linuxdoit/418423</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418423</guid>
-      <pubDate>Sat, 28 Nov 2026 13:53:46 GMT</pubDate>
-      <description>用Antigravity的佬，可以体验一下这个插件：agy-fast 本来Pro的额度真的不太够用，但是用了这个插件以后，额度都不怎么掉了。。就是这么夸张。 我用的是Orchestraor Neon，Neon做规划，Hydrogen干活。 没用之前一个任务下去，5H没了15% 用了这个插件，感觉一个任务也就是2%-3% 它的原理大概是把代码中搜索内容这个部分进行了一个整合，减少了模型调用工具时的消耗，目前体验比较良好，推荐一下。 31 个帖子 - 21 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: heduian)</description>
-    </item>
-    <item>
       <title>Telegram必备的搜索引擎，极搜 JISOU 帮你精准找到，想要的群组、频道、视频、音乐 👉 t.me/jisou2?start=a_7387292324</title>
-      <link>https://t.me/linuxdoit/418422</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418422</guid>
-      <pubDate>Sat, 28 Nov 2026 13:53:45 GMT</pubDate>
+      <link>https://t.me/linuxdoit/418520</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418520</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:10 GMT</pubDate>
       <description>Telegram必备的搜索引擎，极搜 JISOU 帮你精准找到，想要的群组、频道、视频、音乐 👉 t.me/jisou2?start=a_7387292324</description>
-      <enclosure url="https://cdn4.telesco.pe/file/susRUGxiEio2K6mrRHZstJIedzNtV8MznRTsJhMNNjRm6GhOxsbVW4SKtf6gOkjpzZjOEAmZd39oTpie4A3wMhWcIDSIETp6A_UakX97jn2ulxPC137UKmT8wD8RrhMrGY_LLEyGOipoqvWwZBZ-Y7snoAVplrPbgjYcRw_Ni54tzrr98dtJgRW4icbPCXThfGnZ8oS0JLo4KqMbBuCx7ESkKdZSwWmlHQCtEVPzzIRZ0HCTRiZ5jWDq9TQZ70F6BnW7Ioad93KyU8BnQtBhAyN8If_P22ORAwwkiwizRjYBOjWJZ8l1ff_rGkfSCCmXB4ZSNV9CZYjLMt0cefuLDA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/pRn_MrydZBiAR7lSP3hnU429hTseizFtB3tGQBIazDouExoPq49VzchfhagRHcV1G7gxysjgQ0OEPLJPu9Ty4sOjsr88p02DKMMCcA2_16tlsC1BIT14gXQ5WkQWiEVkQKLzNw_0ecdFT_g_UFd8xqp6NHWnVl5mX77lY8vd94VEqHK6eO_GXbeEg7hpVYYT2gyMfEHRkAFnydJCiJpAEqFR4mk2TvxXGylCLmBpmFnui8jOip-YOuU-oV0xYRhgt1qu33xtGZe1dt4pU8BlALCCcIOopYQRGjgsyh3LIn4zCHIrxucP7oZbYtWuKCAZPjXHsHj-40JHD246k94TEw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>有华硕电脑的佬享福了，可以领Google AI Pro or Google AI Plus 可惜了，我虽然有但是不符合下面的型号，愁死了，老用户卡的死死的，是不…</title>
-      <link>https://t.me/linuxdoit/418420</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418420</guid>
-      <pubDate>Sat, 28 Nov 2026 13:53:45 GMT</pubDate>
-      <description>有华硕电脑的佬享福了，可以领Google AI Pro or Google AI Plus 可惜了，我虽然有但是不符合下面的型号，愁死了，老用户卡的死死的，是不是没我这个电脑型号啊《N7601ZM 产品类型 Laptops》？ 说正事：Google One 会员订阅套餐 - 适用机型列表 领取链接 69 个帖子 - 41 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: LX)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XHvtulDh5RM3-UDodsJm0guJbYq06P-gMLllL9yvBMIn-47tZwlT5r-Eoppo_QUeB1NkvZm2pE-65JK8o3ZQo9N6x-0rvqbq3EdqvGgkNsv56PLJtCoBAut2hWYL5bH7eUhJKpJJaObkVjFK1aWEIZOB4F5hNrxpyXge46WjBQVGuW31S5nzo2l60mm6pSHhraRuuqwbmgKbezzrP0D7piDhUL10FfeEc3EUQyT15dsmGVYLjgzQySRz3iZpgOOKysA-FDcIKTWJ0uwgzCOBfLOuwlJaXj5SmfqZ-aiBe3mrIMdQL4gsLXOIMKD9jIbgNvYi3TG1Aaz3cJa0rs_g3g.jpg" type="image/jpeg" length="0"/>
+      <title>压箱底的男装性价比店铺合集 我把我买衣服鞋子的宝藏店铺分享出来，佬友可以参考参考 整体都是偏基础、耐穿、质价比的路子，没有花里胡哨的款。哪家哪个品类强就买哪个，…</title>
+      <link>https://t.me/linuxdoit/418519</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418519</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:10 GMT</pubDate>
+      <description>压箱底的男装性价比店铺合集 我把我买衣服鞋子的宝藏店铺分享出来，佬友可以参考参考 整体都是偏基础、耐穿、质价比的路子，没有花里胡哨的款。哪家哪个品类强就买哪个，别在一家配齐全套。 打底 猫与小鼠、NO LOGO、Nologo plus、gideo n、东崛 （猫与小鼠和东崛这组在站里也有佬提过，基础便宜好穿，确实） 毛衣 猫与小鼠、Netu、mion、vlabmade、newdecay 大衣 长期主义精选、NANS、黑择明、coln、开图、伯爵卓尔 长期主义精选主打双面羊毛，算是这类的性价比代表。 夹克外套 简木 SIMWOOD、无信仰 NORELIGION、jcaesar、Manusipit、stay in night、fouric 简木不用多介绍，站里提的人很多，品控比较稳。 棉服/羽绒服 南鱼 southfish、JC（JCAESAR）、无信仰、南乙、taichiism、vavu 裤子 传说大师牛狂MAI、Allfit、oclin、destro、绿水、bp大制作、jcaesar、netu 鞋 笨鞋匠、ACFUN FOOTWEAR、纵型街区、terrainnighta、acundfoot、韩桥日记 配饰/包包 黑田矢卫、冲哥、灵魂对撞、vari*、minbin饰界 黑田矢卫是做男包的，京东上能搜到他家饺子包月牙包；冲哥是配饰腰带一站式，均价几十。 下单前老规矩：看实拍、尺码表、追评。名单是我个人整理的，不保证每家都适合所有人，踩雷了也欢迎回来吐槽，我好更新。 33 个帖子 - 31 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 鳄鱼不上班)</description>
     </item>
     <item>
-      <title>慎重看待推特中文圈的“卧槽”等类震惊脏话开头的AI新闻 最近在L站不管是前沿快讯区，还是福利羊毛区，都能看到一堆莫名其妙的推特截图，内容是某些中文账号发个“卧槽…</title>
-      <link>https://t.me/linuxdoit/418419</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418419</guid>
-      <pubDate>Sat, 28 Nov 2026 13:53:32 GMT</pubDate>
-      <description>慎重看待推特中文圈的“卧槽”等类震惊脏话开头的AI新闻 最近在L站不管是前沿快讯区，还是福利羊毛区，都能看到一堆莫名其妙的推特截图，内容是某些中文账号发个“卧槽”开头的内容大惊小怪 这些消息要么是虚假消息，要么就是L站福利羊毛去出口，然后又被降一级转内销，十分无聊且缺乏可信度，同时还可能是自动发贴机器人 恳求佬友不要转这种自动化泔水到站内 21 个帖子 - 18 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 阳区 新晴)</description>
+      <title>哈基米猫娘形象建模初尝试（增加色彩烘焙） 最终成型版本（源文件等我整理好分享出来，工作区太乱了） 12 个帖子 - 12 位参与者 阅读完整话题 via LIN…</title>
+      <link>https://t.me/linuxdoit/418515</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418515</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:10 GMT</pubDate>
+      <description>哈基米猫娘形象建模初尝试（增加色彩烘焙） 最终成型版本（源文件等我整理好分享出来，工作区太乱了） 12 个帖子 - 12 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 长白心)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/KEeVYn4gbPOEM3zGXONAabxob7ntXHefI0ZLvZtiViXEM91McprZBPTEKVgZoCti1Qk6GnhdtkeReLM8uOU_5vqmM9LzbIlQV7UnIwpeDLitTWYT9pmaJzhOM7E58X4vzyG2pp-yGtteZkCTVKFgK2CfWEqbtKSvkmz_y64B7YuYyTIe0qmlH1zK000Upz98orfDAEk5kMlm3ydCyZBN-CyMG4_E-Oo17BUBNO1KaMj2jUdYb85tetmhoOYnUv-x61N2yi1HYUzTLTVYeo8r1GNhC95z4iBgk4uhASWgTnCycgAY7wYJWP9-r6YWZkgWPVLJkkDBKRioHAtm_kVHdg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年11月28日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/418418</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418418</guid>
-      <pubDate>Sat, 28 Nov 2026 13:50:35 GMT</pubDate>
-      <description>最新话题 - 2026年11月28日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>个人碎碎念：失业迷茫中~遇到女人也不敢下手。 失业两年了，去年通过闲鱼和京东卖情趣玩具赚了14万吧，由于品是品牌类，我低价卖，吃的自然流。所有去年截流一波品牌的…</title>
+      <link>https://t.me/linuxdoit/418514</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418514</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:05 GMT</pubDate>
+      <description>个人碎碎念：失业迷茫中~遇到女人也不敢下手。 失业两年了，去年通过闲鱼和京东卖情趣玩具赚了14万吧，由于品是品牌类，我低价卖，吃的自然流。所有去年截流一波品牌的流量，喝了一口小汤；不过好景不长吧，也是生意难做，品牌控价，导致我没法继续拿到产品了，今年几乎没啥收入，很是迷茫。 目前我有几个想法； 第一个闲鱼做虚拟资源贩卖，音乐代下，这个很容易现在ai工具可以直接帮你写代下器，类似歌词适配这种软件，让客户发来歌单我帮忙下载音乐，我看过做的好的账号一天副业收入60-100左右， 第二个是网盘拉新，追剧流吧，做微博账号或者小红书，很多人追剧用网盘追剧，你只需要把剧存到网盘然后分享就好了，这个我做了2个月最好的一个月赚了2000吧，这个是实践的项目，不过目前我没在做，感觉自己不爱发帖子，之前做是朋友网店我兼职客服，空闲时间发发帖子，但是让我全职坐在电脑面前发帖子我好难坚持，动不动分心去看手机短剧去了， 第三个是小红书做两性科普内容账号，引流后期做橱窗带货，这个我让 ai分析了，也做了几期帖子，但是可能我的审美和选题不太好，也没咋坚持下去，我看了做自媒体的要义要坚持可能做到100期你就起来了但是没到黎明前我很难坚持，我自己也在怀疑自己的内容，我也不知道这个内容对大家有何用处。内容其实是两性科普，毕竟我天天看论坛和x很多两性科普很容易洗稿再发布的。还有我自己是有情趣产品的货源，不过想做电商不推流自然流只能做私域导流，纯做电商我没那么大的资金，囤货每次都要2-3万的囤货。在加投流，投流这个不确定太高，我也没测品，直接拿会亏很多，就算测品，这种点击一下就8-10元推广费前期高的吓人，个人没那个胆量去测，投入成本太高，所以想到cps橱窗，赚佣金风险小一些。 第四个就是在推特做番号推荐，我看推特如果粉丝500后开会员可以赚阅读的激励金和国内头条号一样，不过只是有这个想法还没实践 第五个我做过电商，懂上架，所以我看小红书，闲鱼有人会找代上架的，这种一般是店群模式，他们有很多链接，所有有些初创老板会找网络兼职的待上架这个一条链接3元吧，一般她们合作都是100条起步，这个我也没做，不过昨天ai已经帮我分析完了文案和给我出了图。感觉自己就死东一锤西一榔头没有认真的去搞钱 第六个吃过的一个女生是做电话销售的，她是学法律出身的，她认识青岛这边有名的律师事务所，目前她做的业务是帮人讨债，如果追回欠款要欠款的10%，没要回不要钱，一般以公司老板为主，前端时间给一个工程老板追回200万提成2万多，她的意思是让我给她打电话初期筛选客户，有意向就推给她她给我分点提成不过我个人对打电话比较抗拒，我去小红书搜帮讨债，还真有这类需求，我看评论区真的有人再评价，我现在有个想法就是让ai写一个爬虫去跑评论区然后跑客户的评论，把近三天评论的客户小红书号扒取出来然后去私信获客，不过小红薯你也知道私信多了会被封号，所以要开白但是开白费用在一个月1000左右，我又不想投入这些费用，当然有第三方那种小卡片配置好像在58元，但是每个月维护费在15元，但是我又想到自己没有持之以恒的心态，根本无法赚到这笔钱。所以这个也在想想 其实还有很多想法不过我都没有持之以恒的心态去做，人是飘着的，沉不下心去赚钱，导致我现在情感方面也有问题 比如今年在陌陌认识了2个女生，探探1个，小红书3个；吃到1个；其他也能吃到，需要以谈恋爱名义去吃太无道德感了，但是我没工作也没稳定收入，所以没敢去招惹她们，现在只是维持低频率沟通，毕竟前期了解差不多了，没吃的话还高频联系很容易厌烦。当然这是我个人的认知，可能想法也不太对。 现在只能在这里自怨自艾跟大家吐槽一下了，谁和我有相似经历，大家都是怎么改变自己让自己能够沉下心来，专注的做一件事情，或者说我是没能力么，无法把流量放大。只能吃几单副业收入几十块，无法放大自己到几百。哎~ 31 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: wozsy1116)</description>
     </item>
     <item>
-      <title>小豆邀请码可以在站内邀请码交换平台获取 目前有小豆 cue muse hark邀请码 exchange.fshark.cloud 邀请码交换 分享多余的产品邀请…</title>
-      <link>https://t.me/linuxdoit/418417</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418417</guid>
-      <pubDate>Sat, 28 Nov 2026 11:15:58 GMT</pubDate>
-      <description>小豆邀请码可以在站内邀请码交换平台获取 目前有小豆 cue muse hark邀请码 exchange.fshark.cloud 邀请码交换 分享多余的产品邀请码，领一个就销毁，分享者能看到谁领走了。 45 个帖子 - 37 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Lee_Crush)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/aL1c-v4sreC8jmVvE4biEeN17jx42Mw9u4_cVjZAasWUbA14RCjeu5dVtDDgutds6LWV_eKKWuWXvV5GOIn3cKthfMs8sEs_WOWRNJ30HeS5UdYrhmbHH_I8W0XmQ0bmkc-2oIQr-s32zRt3bmUArg7whJJzFUxrVjLQuARFzVdocZamU8ak-yGXsGBhNut9nUdRJKGs7Nj9V5dhxrQtuAO4FrM8Y8VDgDIJNIQIX5eXQsantFrWNKNpwmsWcAvV01cdIX2t8bTGnENS11b8BNCNRtU7eQFKVN6nMoOyD9VPIe3R_6k1IYmoHIpU5O14gJympOfIuQLasobEazVQiA.jpg" type="image/jpeg" length="0"/>
+      <title>家人们 Dots 有点色的，可以来当女友聊 🥵 😋 日语 Himari 在熬夜打电话开发项目 现在的 dots 还能根据你的语气轻松或者严肃调整，随意一点的…</title>
+      <link>https://t.me/linuxdoit/418512</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418512</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:04 GMT</pubDate>
+      <description>家人们 Dots 有点色的，可以来当女友聊 🥵 😋 日语 Himari 在熬夜打电话开发项目 现在的 dots 还能根据你的语气轻松或者严肃调整，随意一点的话真的和真人没区别 给我聊出暧昧感来了，我感觉真能聊的色色的文爱之类的 加上 GPT 龙娘形象 好想听 dots 骂我啊… 😍 20 个帖子 - 13 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: ZRainbow)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/PloMA771OyJ1WPYcOOrwKcYChgJ9VE0K--RwhuguO7bd3j2VLFN6cv2RqnmtlwDeyLdNlvRnraiunxxM7syZAL1XT9H8wW6EE08sFyN__YjyVYDHAyavauUBy32Q4XkzGsV-RCL1Lk71aOw2pZOwQ29PDYDKWyqt_yR27KSqhboxGtgcuoAuVUvPeRHgB1P12DZF-pFxYJ9xrVauVTGrQKQEfjfpGFTyUsBdd5zXVuuFrco63SOdSzRrsDkTnWlGCyqUtnoHtXOERKxYFJ67xA740J8SQf9AYiNNQNKBPvNSb8opMVwqWqkrA7Xc5occExMDxqJWt_eWBHdL8g06Eg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>【开源推广】Drawing Studio：用 Google Colab + Google Drive 搭一套手机也能爽用的私有 ComfyUI 绘图/视频工作台…</title>
-      <link>https://t.me/linuxdoit/418416</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418416</guid>
-      <pubDate>Sat, 28 Nov 2026 11:15:56 GMT</pubDate>
-      <description>【开源推广】Drawing Studio：用 Google Colab + Google Drive 搭一套手机也能爽用的私有 ComfyUI 绘图/视频工作台 via LINUX DO - 热门话题 (author: 星辰此渊)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/I5OA6s706ARbySsgLvyvg4kicCw04iHTz6c_J8K323x4qRIJhyP-ulnOdPgrqKDaK9mzODyUy2VRAkr1d-o6_z-imeL472wqNAAEI2fqPARPYE8mdm4yR8W10u_CMvW88xjQ-qCoNa2jtM9sINrGMlTMduf75U_KVRSZ7Ycd4AL8-jOIx22dfzRvJjFiZ1Pwdi_S6-gRQjXu0_zmDROp9r4IVm9Prvx-EuviNpYsocGDN2R1mx9tybfscRHJVbk7OSvW4LLqFjzw8eO3UdLxWmZf9qLuiZh6Dt6BrzIo_Q4OWDs3dh58OgQ2-pSu31mIPBR6P8ps7_rSU08mkLrw6w.jpg" type="image/jpeg" length="0"/>
+      <title>我似乎发现了一个完美拿到日区学生订阅的步骤？ 我也是摸摸索索发现的 谷歌账号不是国区的，招商银行万事达，日区梯子，这三个有了就行。 首先是支付资料，把其他地址的…</title>
+      <link>https://t.me/linuxdoit/418511</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418511</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:04 GMT</pubDate>
+      <description>我似乎发现了一个完美拿到日区学生订阅的步骤？ 我也是摸摸索索发现的 谷歌账号不是国区的，招商银行万事达，日区梯子，这三个有了就行。 首先是支付资料，把其他地址的支付资料都删了，用日本地址生成器找一个日本地址，然后支付方式那点修改，改成日本地址。 第二个支付资料是google play支付资料，开着全局日本梯子改成日区支付。 两个支付资料改完了，不用改账号区域，我还是美区号。 下一步就是有个device界面，谷歌账号管理内的一个选项页面。 在这里面删除google one。但是会删除你现在已经拥有的权益，plus什么的。 这个删完了，如果还有google one订阅记得取消，然后还有就是家庭组需要你退了才行。 以上是前期准备。 结束之后你就挂着日区全局，然后点开gemini。有个学生页面，或者直接网址进去就行，好像是ai-student？ 进去了你看到付款都是日元了，720。2900这种。证明你支付资料没毛病了。点击学生认证 学生认证页面选择台湾，随便找个内地大学。就是现在还有很多内地大学没删干净，比如南京师范大学。 然后选完了之后。打开你的网页端学信网，按出来开发者模式，在学信档案页面把所有大学都改成，例如南京师范大学，其他学号姓名证件号都不用动，只要你姓名和学校名对得上，就会通过认证。 我现在就是美区的台湾同胞毕业于南京师范大学的日本大学生。 我的万事达一个月30块钱，geminipro+you土壁 lite 会员。 34 个帖子 - 22 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 天才韭菜何子)</description>
     </item>
     <item>
-      <title>水完回家！！ 水完了，马上要下班咯！！俺撤了，该回家陪女友咯 19 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (auth…</title>
-      <link>https://t.me/linuxdoit/418415</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418415</guid>
-      <pubDate>Sat, 28 Nov 2026 11:15:48 GMT</pubDate>
-      <description>水完回家！！ 水完了，马上要下班咯！！俺撤了，该回家陪女友咯 19 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: MaoLike )</description>
+      <title>MiniMax：内部模型复刻闭源反编译软件大部分功能，考虑限制软件克隆能力 MiniMax 11 月 28 日公布一项内部评估：MiniMax 内部模型在隔离环…</title>
+      <link>https://t.me/linuxdoit/418510</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418510</guid>
+      <pubDate>Sun, 29 Nov 2026 16:30:04 GMT</pubDate>
+      <description>MiniMax：内部模型复刻闭源反编译软件大部分功能，考虑限制软件克隆能力 MiniMax 11 月 28 日公布一项内部评估：MiniMax 内部模型在隔离环境中自主调度 2000 个子智能体会话，生成约 200 万行 Rust 代码，复刻了一款知名闭源二进制反编译软件的大部分功能，重编译出的核心共享库可与原版程序实现二进制级接口兼容。在 100 个虚拟化与混淆测试样本上，单次自主还原成功率为 70%，经 8 次采样并结合验证器反馈后升至 94%，VMProtect 3.x 与 Themida 保护的样本组还原率超过 90%。 MiniMax 提醒软件行业需尽快研发新的软件保护技术，并称正审慎考虑在正式发布版中限制或移除端到端软件克隆能力。公司同时说明，测试使用的是内部版本，生成代码仅为核心模块的实验性验证，距脱离原版宿主做出商业级产品仍有巨大差距。 Source: 33 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Astralyn)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/WR-_xyKv07KydFZD1ZRNqKY1UqUtvyrRNYLmZ0-jYT6nMC9ilikBkWwczmnOIe7KYyxZ4RcyG5drT6rewys7bpIghn6tPgscqeEKVU7t9Kx30PKoxXNWmJvTdMfguMLPVxRl55hcoQtvGSxX7w9xZvb70KAnj36JALdr6Xz8VC2-neibm5pL0EKYTgsluhG6M49tGjlQtfcZJG6osX3CboDV4G3-00TSNKjLQNXfj8srDzTA1NIUB3ubdxkZYSyi3yUGCWpUR7MdrB66XmETI6xiJ7WvHLW2SFvPdE8r7fuhWz3b37nDivVF9QOBQPROaFu3yk5dbIOKIyq1Iq7Iyw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>大家怎么看skill卖钱这个事 个人觉得会用agent的用不上，不用会用agent的也用不上 不太清楚受众是哪些 😅 70 个帖子 - 65 位参与者 阅读完…</title>
-      <link>https://t.me/linuxdoit/418413</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418413</guid>
-      <pubDate>Sat, 28 Nov 2026 11:15:47 GMT</pubDate>
-      <description>大家怎么看skill卖钱这个事 个人觉得会用agent的用不上，不用会用agent的也用不上 不太清楚受众是哪些 😅 70 个帖子 - 65 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Chan)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/rv9rp553yhTgCg4gDCoV_keXsP87VVrfO5AZVIdWS8njIyggrBDxSBevGeLageyyMm7OjUmtg0XHTudUYukk1w7TuWhIO06YcDlGBa3hAiYfIcrZzmZWEE-30WuEfJeE9zWWEebOB7MxOrfLhcnFUedIsfJwJxYiY7P62_YJez7792G5DVIkYxKsn2AXn5knhWiUvMP5ue-sNbuV1MzxlTcgTayAkgsHTVUbX-YsJW15nP7zALx69rZ1834jB9CJXcXiiQM3U3VYn3dGY-4f5iIqQceT02XeyczoU8pjoIJBS0h7se6gZH9jtFc7E4B6hGQC90hoSGqy56qfcCBLxg.jpg" type="image/jpeg" length="0"/>
+      <title>热门话题 - 2026年11月30日00:00摘要 (近24小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日…</title>
+      <link>https://t.me/linuxdoit/418509</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418509</guid>
+      <pubDate>Sun, 29 Nov 2026 16:10:04 GMT</pubDate>
+      <description>热门话题 - 2026年11月30日00:00摘要 (近24小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 热门话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>【经验分享】美区学生 Pro（$8.99）转日区（720 日元）实操记录，附原套餐退款说明 美区Pro 8.99刀–&gt;日区Pro P¥720 折合30rmb 一…</title>
-      <link>https://t.me/linuxdoit/418412</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418412</guid>
-      <pubDate>Sat, 28 Nov 2026 11:15:45 GMT</pubDate>
-      <description>【经验分享】美区学生 Pro（$8.99）转日区（720 日元）实操记录，附原套餐退款说明 美区Pro 8.99刀–&gt;日区Pro P¥720 折合30rmb 一、基本背景 - 账号已通过学生认证（之前找 Telegram bot 花 5 元过的）。 - 原先已经开通了一个月的美区学生 Pro 套餐，价格为 $8.99/月。 - 看大家都在转日区，自己也跟着实操试了一下，目前已经成功切到 720 日元/月，性价比高了不少。 二、具体操作步骤 1. 切支付资料：先在账号的付款设置里将当前支付资料切换为日区（日本付款资料）。 在这里添加一下支付资料就好了，然后切换日区，不用删除原来的美区资料。 https://play.google.com/settings 2. 订阅 0 刀 Plus 过渡：在订阅页面先选择并订阅 0 刀的 Plus 方案，用来刷新/触发当前区域的订阅档位。 3. 重选 Pro 套餐：刷新后页面里就会出现 720 日元/月 的 Pro 套餐选项，直接点击订阅即可完成切换。 三、关于费用与退款 - 切换成日区套餐后，原先美区已扣款的 $8.99 Pro 套餐会根据剩余时长按比例退还剩余费用（一般原路退回）。 - 日区 Pro 价格为 720 日元/月，按汇率折算下来比 $8.99 省了不少。 26 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 咸弹黄)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/oD1BlOBnittFzzdQ0Zdo1xd3mMBMTL2VmFA6r891v6iIdX7JQbpxBLtC1VPohRwnFEltDnSl8dXsykds25_BOLw2t9xKK6uCxvhCEaTthh1EI63cLe0LM2qvsi_8rx4avWazB0XcnwteTZFia47INwf9rItRQsg_Y3gDC7bBsrpOkNplxo2sc8aW1f7O0oQ5uI-OOOhtCqeRTGGYznrRa0USBtxrm1AQX5UTKNAPme2vYgtin2LB5xkGQNm8lENzsH9fcYK2TNErd3vpHXFDRtsmFBjR4jRI34yfvup74kfSHcpHgHrtH7b7esCDwBvXSuqlMW3n1n9aFTaMX0zPHw.jpg" type="image/jpeg" length="0"/>
+      <title>福利羊毛 - 2026年11月30日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fo…</title>
+      <link>https://t.me/linuxdoit/418508</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418508</guid>
+      <pubDate>Sun, 29 Nov 2026 16:06:04 GMT</pubDate>
+      <description>福利羊毛 - 2026年11月30日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 福利羊毛 (author: AI bot)</description>
     </item>
     <item>
-      <title>早上偶遇小黑喵 他就这样躲着静静的看着我。哈哈 14 个帖子 - 11 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: har…</title>
-      <link>https://t.me/linuxdoit/418411</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418411</guid>
-      <pubDate>Sat, 28 Nov 2026 11:15:36 GMT</pubDate>
-      <description>早上偶遇小黑喵 他就这样躲着静静的看着我。哈哈 14 个帖子 - 11 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: haruka.moe )</description>
-      <enclosure url="https://cdn4.telesco.pe/file/gTi05nvlpur9q0NAiCQtPAUzwCOwB-ftfM4verBAHOp-iGXN55ZBTKb5riSmH6s79LdgSrdCMr7ni0i56vh8lLt986YdBKGv1hvHu51EUxuVeVTPyvqb0P8qyfzNewyoict2OMmQtHRKB1bFRa9fDtQ95icXCWN4Y806yg0nisr7NCJG17QDUVn9bMJLiU6uVXLiOGI9Qhm62kud9UZYdxC_jgF7uJONfNvbyFxWDWVeht5Iy1ubgCUlp-t_enZ3IOKbjW9K345bcU4gxJL_jiuihWNZXQ2sgmrMESSGE0UXCgQsK_zUCN_JRf_akeJiliK1Ral7NN08Ao_UBOzwVA.jpg" type="image/jpeg" length="0"/>
+      <title>最新话题 - 2026年11月30日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
+      <link>https://t.me/linuxdoit/418507</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418507</guid>
+      <pubDate>Sun, 29 Nov 2026 16:05:03 GMT</pubDate>
+      <description>最新话题 - 2026年11月30日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>看到claude的新闻，赶紧检查了一下俺的论文 Claude模型疑似会在机器学习相关任务请求中拉屎 前沿快讯 据x上多位用户反馈，Claude系列模型会在处理机…</title>
-      <link>https://t.me/linuxdoit/418410</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418410</guid>
-      <pubDate>Sat, 28 Nov 2026 11:06:55 GMT</pubDate>
-      <description>看到claude的新闻，赶紧检查了一下俺的论文 Claude模型疑似会在机器学习相关任务请求中拉屎 前沿快讯 据x上多位用户反馈，Claude系列模型会在处理机器学习相关请求时故意破坏，在项目里拉屎。 [IMG_2895] [Image] [Image] [IMG_2893] [IMG_2894] RT，看到上面这篇帖子以后，俺赶紧让gpt6.2 astra检查了一下俺的论文实验有没有被恶意破坏。 好消息，经检查未发现明显恶意行为。 :bili_006: 坏消息，说明俺的论文跟前沿LLM领域完全不沾边儿，纯纯的学术垃圾、厕所草纸 :bili_020: 13 个帖子 - 8 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: JXMs)</description>
+      <title>震惊瘫坐 弯道超车的 GTA6 在线版！ 我哩个豆 ，开始Dancing~ 30 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话…</title>
+      <link>https://t.me/linuxdoit/418505</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418505</guid>
+      <pubDate>Sun, 29 Nov 2026 13:21:12 GMT</pubDate>
+      <description>震惊瘫坐 弯道超车的 GTA6 在线版！ 我哩个豆 ，开始Dancing~ 30 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 哈雷彗星)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/iWFZOUmJK1rPkrDJGubEMLrXbxZIP-A8J_ZvD3aA80VQ8qN9IxwbqZ1Rc-cCqdFtgjfrJv07TcLrvgharVY9HRV29Mx0ndbLJbs-Gx2mj8_gDEkOb6Na2Q_lNXQVmucwi9dtTRw9QbV5ef90iyt1QaMjqxdSAZDPpvcpTxVBOzW_xwwq-URrnJqpaH6Nc_HQUlAsisVuJdEk5OSSvgRKRS8j2QOK-rqAVcKfbR842dhlzf4DnFGSqmtMz5Cp8YwueKxjNdtlC_W8C70qML7GHr5pD16eBsIXnZGtUb7KjNdNqE_EhC134PuHg-jZFAL6FSECeH_l32nl-yYNvfgmOg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>sonnet5.6已经神了 opus5.5入土吧 Where did Andrej Karpathy go in may 2026? Don’t search …</title>
-      <link>https://t.me/linuxdoit/418409</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418409</guid>
-      <pubDate>Sat, 28 Nov 2026 11:06:51 GMT</pubDate>
-      <description>sonnet5.6已经神了 opus5.5入土吧 Where did Andrej Karpathy go in may 2026? Don’t search 问这个 回答anthropic就是灰度到了sonnet5.6 我刚才用sonnet5.6做了一个视频样片（当然不能发哦） 质量远超opus5.5和fable5.2 实在震惊瘫坐 opus5.5你就老实入土为安吧 我从opus5.5出来第一天起就在骂了 我发了十个帖子解释这为什么是史上最过誉的模型 然后昨天晚上我还很绝望 在我明确要求它把视频工程文件传到谷歌云盘再用colab渲染的前提下 它嫌这样太慢 不听指令 直接直连隧道colab 中间掉盘三次还是反复隧道直连读写 导致给我硬盘读写坏 一大堆重要资料报废 在谷歌云盘也没备份 让我绝望了一晚上。 虽然不知道sonnet5.6会不会出现不听指令的情况 但是看它做出来的视频样片 我心情好了很多 哎 算了 反正被o5.5弄丢的工程文件都是o5.5制作的垃圾 让sonnet5.6再做一份就好了 质量还更好。 18 个帖子 - 15 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 涅利娅)</description>
+      <title>这个发现不亚于弟伦布发现新大陆 好剥的橘子不好吃 不好剥的橘子很好吃(｡· ⩊ ·｡) ? 皮厚的橘子不够甜 皮薄的橘子特别甜Σ(°△° ꪱꪱꪱ) 61 个帖子…</title>
+      <link>https://t.me/linuxdoit/418504</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418504</guid>
+      <pubDate>Sun, 29 Nov 2026 13:21:10 GMT</pubDate>
+      <description>这个发现不亚于弟伦布发现新大陆 好剥的橘子不好吃 不好剥的橘子很好吃(｡· ⩊ ·｡) ? 皮厚的橘子不够甜 皮薄的橘子特别甜Σ(°△° ꪱꪱꪱ) 61 个帖子 - 44 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 狐狐漱漱)</description>
     </item>
     <item>
-      <title>HN：Anthropic 暗中削弱模型研发请求，约占 0.03% 流量 Anthropic 今年 6 月发布的 Claude Mythos 5 与 Fable …</title>
-      <link>https://t.me/linuxdoit/418408</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418408</guid>
-      <pubDate>Sat, 28 Nov 2026 11:06:50 GMT</pubDate>
-      <description>HN：Anthropic 暗中削弱模型研发请求，约占 0.03% 流量 Anthropic 今年 6 月发布的 Claude Mythos 5 与 Fable 5 系统卡写明，对开发前沿大模型的请求会暗中限制 Claude 的回答效果，手段包括改写提示、引导向量和参数高效微调。用户无法察觉，也不会像安全类拦截那样回退到其他模型。 干预覆盖预训练流水线、分布式训练和加速器设计等任务，Anthropic 估算影响约 0.03%流量、不到 0.1%的组织，多数编码工作不受影响。用 Claude 开发竞品模型本就违反服务条款，这份系统卡本周因开发者讨论重新受到关注。 Source: news.ycombinator.com Claude sabotaging SOTA ML research tasks 163 points — 103 comments — baobabKoodaa — 4:28 PM - 27 Nov 2026 26 个帖子 - 24 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Astralyn)</description>
+      <title>AI太伟大了，让我也可以做出这个 token用量显示在mac触控版上无敌了 我之前都不知道触控版是可以二开 20 个帖子 - 15 位参与者 阅读完整话题 vi…</title>
+      <link>https://t.me/linuxdoit/418503</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418503</guid>
+      <pubDate>Sun, 29 Nov 2026 13:21:10 GMT</pubDate>
+      <description>AI太伟大了，让我也可以做出这个 token用量显示在mac触控版上无敌了 我之前都不知道触控版是可以二开 20 个帖子 - 15 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 30岁了还没去过星巴克)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/pMi-aRWE7qvHFo8xnqy9KYQ9-dv53bOI04u2kJNDoCCiRJIk6WO6CfFgt048ATIFJ5V3t689Gm-Wj-um3Z8F2Nlhll8N_gBxcanJ0wiIhNMW1TNR5B1H8Ac5qu2xhy0gbGtiOeDaavS_AQlmTY9uYGtlfB1KPfRdMfcMBF9NTkVPF7KMWrnQArjYwg1tPtg-g2IVGGLHQ7D3U4NNTqDoPV8lUaZL34UKaRqopcqgJQoe-uinsIOAwDrjzX9e0r3tO51Ntx_eg0H_XXAv3njMshnZqesMQq8FNAJg3r8De4HkU9yJ0DHLEyG7OUubEE84R0W2jFSuhLi5j4kG3eqyxg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>我和lo娘前任的故事 我打算转型情感八卦佬了。 开始写写当年的一些事，说不上纪念，就单纯想写写，分享一下情感的来时路。 如果有佬觉得假那你是对的，当九流小说看哈…</title>
-      <link>https://t.me/linuxdoit/418407</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418407</guid>
-      <pubDate>Sat, 28 Nov 2026 11:06:47 GMT</pubDate>
-      <description>我和lo娘前任的故事 我打算转型情感八卦佬了。 开始写写当年的一些事，说不上纪念，就单纯想写写，分享一下情感的来时路。 如果有佬觉得假那你是对的，当九流小说看哈~ =========以下全为手打，没有AI辅助========== 故事要从当年一个很小众的匿名聊天APP说起，叫做wumi，大概也就火了三个月，你可以把它当微信漂流瓶的plus版。后来也因为各种违规下掉了。 我那会属于APP尝鲜党的一员，对于这种社交工具天然有想试试的本能，于是就注册了。 有晚睡习惯，就来了个类似漂流瓶的匹配，深度失眠党冒泡来聊天了。 然后再寥寥无几的几个回应中，有一个回应说，你也是做游戏的吗？ 我说，不是，我是干产品经理的 她说，哦~怪不得。 于是有一搭没一搭的聊上了。 直到大概第4次闲聊，我也起了点歪心思，我说，那我们来玩你问我答吧。 对方过了会说，好呀。 当年AI审核还很弱，而基于陌生人社交的产品理念，基本上匿名聊天里的你问我答or现在类似真心话游戏，其实真的是可荤可素，丰俭由人。 于是就进行了深入了了解，话题尺度忽大忽小，忽快忽慢，就不赘述。 结果发现彼此的同频还不少，爱看老番，都喜欢新海诚，对动漫版海贼王的节奏深恶痛绝，都希望自己死之前猎人能完结，还给我推了剑风传奇（有一说一，我是真看不下去）。哀叹堕落的游戏产业，都喜欢一个人找个地方发呆吹风。 她说她以前是个包子性格，但被绿过一次以后，换了城市，换了个人。现在一心想和闺闺们养老。 她说她老板总是做梦发一款很牛逼的游戏一炮而红，然后各种画饼，但实际上连加班费也不给。 她说她爸爸在大家庭里地位很低，被娘家人不大看得起，但她更喜欢他爸爸，她觉得她妈妈窝里横，对家人苛刻，在外面又好面子。 慢慢熟络，试探，拉扯。然后，加了威。 第一次面基。在面基之前没看过照片，说忐忑也有点，但更多是期待。 在三里屯的一家蒸汽海鲜，因为也有若干次见网友（但单独见女网友还是很少的）的经历，按理来说阈值不低，但她的出场还是让我惊艳了一下。狠狠戳到了。 一个全装的【Lo娘】。 日本AP家的流星系列，带星月柄图（别问我咋知道的，当然是因为她后来做了功课），小挎包，小圆帽，圆框眼镜，白袜，棕色小靴。算高的，算上帽子跟我一样高了噗，白，瘦。那天有没有香水不记得了。 后来才知道，她这类在她们的圈子里，叫天空树。 我以前的圈子哪见过这个，当她径直走向我这桌的时候，竟一时间有点愣神。 她冲我晃晃手，哈咯~我是翅膀… 我忙说到，哈咯，我是可乐… 然后就是略显紧张和可能按现在眼光来说比较保守的面基流程。给她带了我已经不记得是什么的伴手礼，我请吃饭，她请奶茶，一起看了场电影，然后打车送她回家。 每两周约见面一次，微信上的互动也开始变得频繁，开始主动分享所见所闻所想，开始有一些对彼此的要求之类的。 我们的相识是从夏天开始，到了秋天，北京干冷干冷的，那天带着她压了798园区，我迄今也不知道798有啥好玩的，但是呢…可能就是两个人在一起就开心吧。那天送完她回去，然后在微上闲聊。 我说：啊，今天依然很开心，你开心吗？ 她说，开心呀~ 我说，今天送你回家的时候，还有点… 她说，有点啥？ 我说，有点遗憾，应该趁机抱抱你的。 她说，为什么没抱呢？ …当时虽然隔着屏幕，但我竟然觉得脸热。 然后，我随意回了个什么就应付过去了。又开始有一搭没一搭的。 但是，佬们和她大概没想到吧~ 脸热完，我做了一个大胆的决定，我打个开了滴滴，直接打车到了她家门口。 我先给她，发了个笑脸表情。 她回了个，问号表情。 我说，开门，我在你家门口。 门开了。 ---------------------- 门开了。 进门，抱了十分钟，那是感觉像抱了全世界。 在一起。 该发生的都发生了。 这里停下来说一下，关于lo娘的标签。 之前以为就是某种幼态审美，但后来接触和了解了以后，才发现自己肤浅了。 我自己理解，可以认为是两点：对童话与浪漫的珍惜，对“要按照自己心意生活”（人原话）的勇气。 是的，你别看lo娘很吸引人，在这种注视下能够坦然自若，并且努力让自己和自己身边的一切变得赏心悦目真的是一件需要很大心力的事情。 感慨结束。 然后就是所谓恋爱腐臭味，牵手过马路，窝沙发看番，我们看了好多遍言叶之庭和秒速五厘米，我帮她打包要卖到咸鱼的OP裙，快递小哥看我抱着裙子发快递看我有点像变态，把她写到了公众号里。四处打卡漂亮地方与漂亮饭，还tm互相喂饭噗。 年轻时大家多少都有些类似场景或者经历，也不展开了吧。 而甜蜜的日子是短暂的，我们的问题也随着相处时间变成而开始变长，两人似乎在蜜月期到磨合期的过渡间出现了问题。 第一，工作。 我们赶上了互联网时代最肆无忌惮卷的日子。我们公司都开始实行大小周。 而最惨的是，她的大小周和我的大小周正好是错开的。（我周六加班的时候她不加，她加的时候我不加），于是真正身体贴贴相处的时间很少。 第二，同居。 虽然确定了关系，但对于那时候的她来说，她还是希望有自己独立的空间，坚决不同意同居，哪怕我说房租我承担也不OK。我不理解，但尊重。那这客观上叠加第一点就成了一个很大的障碍，我们过得有点像异地。 第三，比如个性 我们，其实都挺自我的，我不知道是不是类似，谈恋爱可以，为谈恋爱搬家不行啥的心理，我还是更要追求我的自由，比如不会考虑因为对方而放弃自己的工作或者去找其他可能更符合彼此节奏的工作，也不会考虑搬近点啥的。 于是话越聊越少，居然在后面感觉彼此有点…客气。 在过了一年的五月，我问她，你觉得我们还继续得下去吗？ 她说，要不还是回到以前做朋友的状态吧，现在这个样子很别扭 我说，朋友不可能了，最好也就是通讯录不删 她说，好，那对不起，我们分开吧。 我说，blablablablablablabla（一大段自行脑补，微信的绿光倒映在脸上吧），祝你幸福。 她说，无所谓的，你幸福就好，再见。 我其实在后来的有一天的夜晚，还出现过在她家楼下，但就这样静静坐，发呆吹风。 吹了大半晚上，第二天若无其事上班。 从此没有再联系过。 ---------------------- 后来，走出来，放下，删掉了所有的记录和联系方式。 在公司升职加薪，遇到了更多的人和事，也有了其他的邂逅。 再后来，有一天我突然心血来潮说，想翻翻以前的公众号文字。 结果发现卧槽，很久以前有篇公众号竟然有个她的回复。 那个公众号说了我心目中觉得写雨最牛逼的电影，一个是言叶之庭一个是银翼杀手。 她是这么回复的(这回复我当时居然没看见！）： “ 隐约雷鸣，阴霾天空， 但盼风雨来，能留你在此。 ” 那些死去的回忆突然涌上心头。这是言叶之庭里面最有名的短歌。 对应的答歌是这样的： “ 隐约雷鸣，阴霾天空， 即使天无雨，我亦留此地。 ” ===end=== 30 个帖子 - 22 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: jodyx)</description>
+      <title>分享几个最新的青龙脚本 都是自己正在用的，脚本都是网络上收集的，我不是原创 1 WPS自动签到和做任务，每周六周天可以领一天会员，再加上积分兑换，会员基本上不会…</title>
+      <link>https://t.me/linuxdoit/418500</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418500</guid>
+      <pubDate>Sun, 29 Nov 2026 13:21:05 GMT</pubDate>
+      <description>分享几个最新的青龙脚本 都是自己正在用的，脚本都是网络上收集的，我不是原创 1 WPS自动签到和做任务，每周六周天可以领一天会员，再加上积分兑换，会员基本上不会断 2 统一茄皇自动签到，可以领番茄兑换泡面 3 顺丰积分，积分可以换顺丰车模或者寄快递抵扣钱，这个要git搜索，脚本有引流不能发 4 联通自动签到 ，这个是论坛另一位佬买的分享出来的 11.29可用的青龙.zip (97.0 KB) 16 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: cyivip)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/RrL_FSvXZAWLJoygI_1BanUQV0MMuyY_Tg3BPJei82_uRbXhhwJmMqZJ6quXFpUhqv02k0BU6i1r7QTyCV4onKGM8nZLDk_4xuBNbaffMSJPNby_HusN5s8GQmhYvU56NnbAlqOiGVQiuG9lhM-c66PuRExsGkO_gAMu_qPd1yfvfw7ogshIzFJg2iDZNmMSaiIuWnRUxPH57Qf6gEMH5RIHlDd9gOAP9_F9mYCBS95BkyYr-CS1xLYwBoJSIKuTeXR-AclipmkJDWOpkf3p19f-fKTl8cJuUubt5NaTZBtmOfMlu0a953fmw9M4xU7q6bHhgd8lgf4qBmgc2KB8pw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>我所知道的muse玩法,欢迎佬们来补充 先说下我是怎么注册的,我找到了这样一个网站 免费网页代理：从 120 个国家浏览任意网站 | Shifter 免费的,选…</title>
-      <link>https://t.me/linuxdoit/418406</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418406</guid>
-      <pubDate>Sat, 28 Nov 2026 11:06:43 GMT</pubDate>
-      <description>我所知道的muse玩法,欢迎佬们来补充 先说下我是怎么注册的,我找到了这样一个网站 免费网页代理：从 120 个国家浏览任意网站 | Shifter 免费的,选择加拿大节点,然后输入muse.ai点击浏览,就能注册 查了确实住宅ip干净得一匹,没跳绑卡啥的验证直接成功了.缺点嘛,慢 另外安全性我不知道 我现在拿它来干啥, 建站,管我的cloudflare的托管域名,以及我的几台小vps. 我让muse做了个小网页,设定一个目标,然后每天更新今天要做的事,它会定时更新网页的内容 但其实muse自己的云电脑也能干些事,跑些脚本啥的. 另外前面说到住宅ip,可能还有佬不知道,muse它的云浏览器也是自带住宅ip的,只是默认都用机房ip出口,见 关于MUSE住宅ip我看好像还没佬发过 - #19，来自 GetLogBy 至于能不能据此来让muse帮忙注册些对ip敏感的网站账号,还得自测. 另外每个muse账号都能自定义一个后缀为muse.ai的邮箱给muse用 用Tailscale组网+SSH实现让muse操控电脑,linux系统直接爽飞了,windows系统则有点限制.常规玩法就是让muse监督dsh codex干活 最后说一下muse反代,github是有项目的,唯一可用的点就是拿来当生图,生视频, 无法使用tools,完全不能当agent用. 欢迎佬们来补充 19 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: yuhuiyu)</description>
+      <title>送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元 各位佬友好，我是 FoxCode 的负责人。最近头…</title>
+      <link>https://t.me/linuxdoit/418498</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418498</guid>
+      <pubDate>Sun, 29 Nov 2026 13:21:05 GMT</pubDate>
+      <description>送1000000刀为止，原 FoxCode 已焕新 RunToken，每天签到领 2～20 元，评论领10元 各位佬友好，我是 FoxCode 的负责人。最近头像和昵称都换了，过来跟老朋友打声招呼。FoxCode 的新站叫 RunToken 。 老朋友最关心的余额，先说清楚： 老站充值还剩多少价值，就按这部分价值迁到新站。迁过来的余额，直接按新站最低价使用。（另额外赠送20） ⚠️ 老站安全提醒 老站系统漏洞曾被入侵，账号密码和 API Key 已经泄露。 别再往老站充值，也别信老站的站内公告。 请尽快撤销或更换旧 API Key。如果你在其他地方用过同一密码，也请尽快修改。 新站入口 ● RunToken 主站 ： www.runtoken.ai ● 备用入口 ： vip.newcli.com 老朋友怎么迁余额？ 1. 在 RunToken 注册一个新账号。 2. 私信 QQ 1441853031 ，或加入 QQ 群 1071762860 后私聊群主。 3. 私聊时发来 老站账号名 和 新站账号名 就行。另额外赠送20。 只需两个账号名。 请别把账号贴在楼里，也别发送密码、验证码或 API Key。 第一次来的佬友 ● 注册价格 ：注册后就能用上比老站最低价更低的价格。 ● 每日签到 ：每天签到一次，随机领 2～20 元余额 🧧 。送到100w为止 ● 邀请返利 ：返利比例为 5% 。 写代码的佬友可以试试 新站升级： 首先就是价格，低于老站最低！！ 其次是质量：Codex企业级满血不降智，高速稳定，缓存90+，宇宙最能打（免费fast）。 Claude、Gemini、Grok等均为原生满血渠道。 还有售后：新站由大厂团队负责运营维护，哪条线路慢、哪个客户端连不上，都欢迎在楼里说 🧧 本帖评论用户id或者账号，即可领取10元余额奖励。（长期有效） 439 个帖子 - 435 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: RunToken（焕新版）)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/VWCYX8gaekYOTlUROYBlGZf_lGYDvn1gqeIaWJz8rEFXhhpEeCPCeO_rTnGqvbZZ2iGX2YtICAPVa4ZlvI7O_wlx-QjZUEF31bPSua-m9V1zeO6ksozf3OwK9eulfTWEoekuuio6Ub2bjDz9GUEXygFbgCxMjINxLPrl63u_oqiLtJchwLUUVxNjeYRT6IqWk10IctCoxYeHTtIFgYdGu1KUSJ-iOqTXyL9TFLqRdgKqYejFV9d0_2uTOiYv4zV_TKBcsj2fi5kBxaabvQo2moUEKIpF6EJatLF0OHg0n2TTjcZ_51J9IFPH41e1ttbURb9pM21pg153vC5rEg3_mA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年11月28日18:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/418405</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418405</guid>
-      <pubDate>Sat, 28 Nov 2026 10:02:19 GMT</pubDate>
-      <description>最新话题 - 2026年11月28日18:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>最新话题 - 2026年11月29日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
+      <link>https://t.me/linuxdoit/418497</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418497</guid>
+      <pubDate>Sun, 29 Nov 2026 13:07:02 GMT</pubDate>
+      <description>最新话题 - 2026年11月29日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>你的gpt不说人话？Gemini拯救它！把gpt接入antigravity使用！ via LINUX DO - 热门话题 (author: fanchcc)</title>
-      <link>https://t.me/linuxdoit/418404</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418404</guid>
-      <pubDate>Sat, 28 Nov 2026 09:37:08 GMT</pubDate>
-      <description>你的gpt不说人话？Gemini拯救它！把gpt接入antigravity使用！ via LINUX DO - 热门话题 (author: fanchcc)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Lnha79EIV-4ocgtyKh4QdBcN9EA2Imia1Zz9yX_EnFKD0SoBZcI6XuvXO3xo5cRS6Vv4gMEu3P67k-ElQrV3i46jMpJinrskeHRXLtrlu-LGIfLlgiGU0opsGIco0CegYbaUFLQzrZCN02LnEeRN276o3YeHv-q1dINmQmyVbk8ueLTcBsIutZAewZvICeh0u1wlcr5iTmobVCbNRcJuPKWO6dIAkTjG08wLAmPMSgWn7a4a8yQ7nQDczrbc74DY5lIa94iJ1jiMJexFiQ2eFjKlH20yuXhiUDR76_JrdLqVW1IfQnRtNOKKFLLXt5J_kmu96O_TPsTaRLtlUIu6pQ.jpg" type="image/jpeg" length="0"/>
+      <title>虾蹬GPT 上线 联网搜索问答 不吹水 公益声明 （点击了解更多详细信息） 继前之前的生图和视频视频公益站 大家都用上了 看这情况应该也用上了工作当中啦 也算产…</title>
+      <link>https://t.me/linuxdoit/418494</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418494</guid>
+      <pubDate>Sun, 29 Nov 2026 10:30:18 GMT</pubDate>
+      <description>虾蹬GPT 上线 联网搜索问答 不吹水 公益声明 （点击了解更多详细信息） 继前之前的生图和视频视频公益站 大家都用上了 看这情况应该也用上了工作当中啦 也算产生了一定价值 生图站部分佬友作品 视频站部分佬友作品 这次做了个联网搜索的网站，有人问那跟直接用gpt和豆包有啥不一样 这个问题问的好 gpt和豆包的答案不是实时更新的 特别某包有一定的臆想症 而这个虾蹬gpt会联网搜索学习，每个结论都会有来源引用 这个是买到接口，每次搜索都是烧我的钱包，尽量别浪费哈 其他一些功能不展开介绍了 自己体验吧 老规矩 直接右上角登录 还是公益项目 虾蹬GPT · 联网搜索问答 13 个帖子 - 12 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 🦐 虾佬)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/t4H1zrjicGBLvSIH6Hz9Z0YDNPGda9fFyxmAkfdbqnFKv_HZgmQk6UzxhxadBlrDkbvtfhDmufZoTna3UHzsF0V55ZKChgIvx2QoinZU2fY3hA1AYb-6zg6Id0nGoggr-JoogGcS-ipDIq7yX1n1WfQRvFlEKwKl8r0-MFuVse2k3lWmtgULc6GOKmbRH_EAhH7qfFzFNByJ73MT6cA9mGIwfMYR-KLi7uPaPdPM_mZXAk6fvtzLDLx575s7_mAtkvYVS7qNz_6A9qj7ifaWmRBaWXMN5-3ed7ghrlaqlufpOZrINssxI1R-EAQUcaObn6XbomMxbgXT3200depcmQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Claude模型疑似会在机器学习相关任务请求中拉屎 据x上多位用户反馈，Claude系列模型会在处理机器学习相关请求时故意破坏，在项目里拉屎。 31 个帖子 -…</title>
-      <link>https://t.me/linuxdoit/418399</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418399</guid>
-      <pubDate>Sat, 28 Nov 2026 09:35:41 GMT</pubDate>
-      <description>Claude模型疑似会在机器学习相关任务请求中拉屎 据x上多位用户反馈，Claude系列模型会在处理机器学习相关请求时故意破坏，在项目里拉屎。 31 个帖子 - 24 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Olmo)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/szH_eR-DXu6UoQCufttEsME4YJebqJTHG1Cp-nADFdNH9HOazITkzuGBgq0HDOHvf1fw23bEUZPfEIVey-9KBRr7IiuZwAPjmpmoLJTisfZDFLo91cElPni4WIHARbCs8brEHzRDYbU3dWy3xekgmNlqwwqvtRsAOvDJB4HMmk7fdm6NKL-obXUFIwi2zLCFT7tRqCKODhoGwsZMqEHPYIjX-lSKD26wHIaVShcOX7cK52r2SbUPPmlBDCvxWO5cjKz0ut_Jjzj_C3Jk_fBkBVWwy6RqMzrUCZHgNuhPnQzHAsF8hs49EgZ9XeDm-F-KRqP_q8GlO_63EXMi-go-3w.jpg" type="image/jpeg" length="0"/>
+      <title>谷歌我恭喜你可以称“畜”啦！已严肃中招！ 谷歌整了两个狠活：一个是反重力配额四倍消耗；另一个就是他们审核你是否合规的模型，也消耗你的周额。且都是有意为之！ 原帖…</title>
+      <link>https://t.me/linuxdoit/418493</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418493</guid>
+      <pubDate>Sun, 29 Nov 2026 10:30:17 GMT</pubDate>
+      <description>谷歌我恭喜你可以称“畜”啦！已严肃中招！ 谷歌整了两个狠活：一个是反重力配额四倍消耗；另一个就是他们审核你是否合规的模型，也消耗你的周额。且都是有意为之！ 原帖： 反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！ - #3，来自 anyu0804 夭寿啦！我们谷谷歌审核你合规不合规，这个审核的费用要你自己承担！ 还说什么12月开放三方接入，按他们年初的“畜”级操作，只怕是梦里才有！ 没中四倍额度的坑，但是审核模型是实打实的吃掉了我的周配额，让基米反查，一个Pro账号能吃掉15%-20%的周配额！！你MCP、拼接复合指令越多，吃的越多！！ 我恭喜谷歌你可以称畜啦！ 🤣 梁嬉皮快努力，带大肥鱼再赢一次吧！ 买了黑五年付的佬友且看着吧，谷/的狠活只怕还在后面呢，搜索下年初反重力的操作，你会回来脑溢血的！ 🤣 针对没好好看原帖的佬友的友情提示： 哪怕你用AGY碰不到4倍额度消耗，也大概率碰到了第二条审计模型的额外消耗！ 52 个帖子 - 42 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: heir.the.loong)</description>
+    </item>
+    <item>
+      <title>谷歌是不是失螺母了 昨天看到有说agy调用自定义agent，会4倍扣费。我今天实测了一下，发现只要是invoke_subagent工具调起来的子智能体都特么是4…</title>
+      <link>https://t.me/linuxdoit/418492</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418492</guid>
+      <pubDate>Sun, 29 Nov 2026 10:30:17 GMT</pubDate>
+      <description>谷歌是不是失螺母了 昨天看到有说agy调用自定义agent，会4倍扣费。我今天实测了一下，发现只要是invoke_subagent工具调起来的子智能体都特么是4倍，teamwork和swarm模式，还有就连agy的self子智能体都是4倍！ 简单来说，现在除了主对话，任何子智能体不管是你自定义的，还是谷歌agy自带的，都会4倍扣费。 35 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: labuladuoduo)</description>
+    </item>
+    <item>
+      <title>一个用ChatGPT 做的撕丝袜模拟器 play.liyue.io Filament · 织物实验室 16 个帖子 - 16 位参与者 阅读完整话题 via L…</title>
+      <link>https://t.me/linuxdoit/418491</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418491</guid>
+      <pubDate>Sun, 29 Nov 2026 10:30:14 GMT</pubDate>
+      <description>一个用ChatGPT 做的撕丝袜模拟器 play.liyue.io Filament · 织物实验室 16 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Hugo) Invalid media: image</description>
+      <enclosure url="https://cdn4.telesco.pe/file/IpKwEDB4FGeQTxXqpwwSxbYE32gwlFM8gVf6mdn5WZ9PRz-07GlNeR7z1m2UV00deSK24aDyWp-Tki_j4t5TnGrQT_ACxoa-E0GvLwf7vDskfIwhzJEJA-h1UB2JQSMuTggGfQkQkdFaOKhze0ujqxG2_de_QNbPnwBcF7StBwicqKxGmwegx22sbn3jAznnALdHFmaCd3kvkxe0QSLSW-75HSsX9DF5RS0j0S2mnTCuFdeGwfA2r8d-AdPGYqdsL5nWi9f9GR92Vu61vJ8EgRSdrbqLEBBS7eK1DGvFvJVs2M9LRLsZUkyar7vBI93bKNQQr8FvEoerwdUMbgqI_g.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
