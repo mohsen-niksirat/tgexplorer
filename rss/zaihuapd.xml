@@ -7,6 +7,55 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>Trump 政府考虑对新 AI 模型实施发布前审查 特朗普政府正考虑改变此前的去监管立场，讨论对新 AI 模型在公开发布前实施政府审查。白宫计划通过行政命令成立…</title>
+      <link>https://t.me/zaihuapd/45431</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45431</guid>
+      <pubDate>Sun, 29 Nov 2026 06:32:44 GMT</pubDate>
+      <description>Trump 政府考虑对新 AI 模型实施发布前审查 特朗普政府正考虑改变此前的去监管立场，讨论对新 AI 模型在公开发布前实施政府审查。白宫计划通过行政命令成立由科技高管与政府官员组成的 AI 工作组，共同研究监管程序。上周，白宫官员已就此计划与 Anthropic、Google 和 OpenAI 的高管进行了会谈。 此次政策转向受到 Anthropic 近期发布的 Mythos 模型影响，该模型在识别软件漏洞方面的能力引发了安全担忧。目前白宫幕僚长 Susie Wiles 和财政部长 Scott Bessent…</description>
+    </item>
+    <item>
+      <title>品胜召回六款共 11860 个移动电源 极少数产品可能过热 广东品胜电子股份有限公司按《消费品召回管理暂行规定》向深圳市市场监督管理局报告了召回计划。自即日起，…</title>
+      <link>https://t.me/zaihuapd/45430</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45430</guid>
+      <pubDate>Sun, 29 Nov 2026 05:41:26 GMT</pubDate>
+      <description>品胜召回六款共 11860 个移动电源 极少数产品可能过热 广东品胜电子股份有限公司按《消费品召回管理暂行规定》向深圳市市场监督管理局报告了召回计划。自即日起，品胜召回 2025 年 5 月 1 日至 2026 年 7 月 31 日期间制造的部分 PISEN 牌移动电源，共六款产品 11860 个。 因设计裕度不足、生产制造偏差等原因，极少数产品在使用中可能出现过热，极端场景下存在安全隐患。品胜将指导消费者做无害化处理并退款，或为消费者退货退款。消费者可登录品胜官网、关注其微信公众号或拨打 400-088-9898 查询产品是否在受影响范围内。 IT之家 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>MiniMax 内部模型复刻闭源反编译软件大部分功能，考虑限制软件克隆能力 MiniMax 11 月 28 日公布一项内部评估：MiniMax 内部模型在隔离环…</title>
+      <link>https://t.me/zaihuapd/45429</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45429</guid>
+      <pubDate>Sun, 29 Nov 2026 05:11:26 GMT</pubDate>
+      <description>MiniMax 内部模型复刻闭源反编译软件大部分功能，考虑限制软件克隆能力 MiniMax 11 月 28 日公布一项内部评估：MiniMax 内部模型在隔离环境中自主调度 2000 个子智能体会话，生成约 200 万行 Rust 代码，复刻了一款知名闭源二进制反编译软件的大部分功能，重编译出的核心共享库可与原版程序实现二进制级接口兼容。在 100 个虚拟化与混淆测试样本上，单次自主还原成功率为 70%，经 8 次采样并结合验证器反馈后升至 94%，VMProtect 3.x 与 Themida 保护的样本组还原率超过 90%。 MiniMax 提醒软件行业需尽快研发新的软件保护技术，并称正审慎考虑在正式发布版中限制或移除端到端软件克隆能力。公司同时说明，测试使用的是内部版本，生成代码仅为核心模块的实验性验证，距脱离原版宿主做出商业级产品仍有巨大差距。 MiniMax 稀宇科技 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Wine 11.0 正式发布，完整支持 WoW64 架构并引入 Linux 内核 NTSync Wine 发布 11.0 稳定版，完成新的 WoW64 架构，实…</title>
+      <link>https://t.me/zaihuapd/45428</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45428</guid>
+      <pubDate>Sun, 29 Nov 2026 04:21:13 GMT</pubDate>
+      <description>Wine 11.0 正式发布，完整支持 WoW64 架构并引入 Linux 内核 NTSync Wine 发布 11.0 稳定版，完成新的 WoW64 架构，实现 16 位应用支持，并废弃纯 32 位前缀，在支持系统上启用 Linux 内核 NTSync 模块以改善多线程应用与游戏性能。 该版本引入 NT 重解析点等内核改进，在 ARM64 上提供 4K 页大小模拟，并更新图形栈以默认使用 EGL、硬件加速 OpenGL，同时扩展对 Vulkan 1.4.335 与 Direct3D 的支持。 Linuxiac…</description>
+    </item>
+    <item>
+      <title>🍏 Apple 回应 iPhone Duo 内屏铰链处开裂：已知悉，“仅影响极少数设备” 部分 iPhone Duo 用户反馈内屏沿铰链中线开裂。Apple …</title>
+      <link>https://t.me/zaihuapd/45427</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45427</guid>
+      <pubDate>Sun, 29 Nov 2026 03:51:09 GMT</pubDate>
+      <description>🍏 Apple 回应 iPhone Duo 内屏铰链处开裂：已知悉，“仅影响极少数设备” 部分 iPhone Duo 用户反馈内屏沿铰链中线开裂。Apple 称已知悉该问题，仅影响极少数设备、多在短期内出现，多数机器不受影响；受影响用户可直接联系 AppleCare 换机，无需 AppleCare+，从运营商购机也应直接找 AppleCare。 iFixit 拆解指出部分元件可能对屏幕施加过大压力。 9To5Mac 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>谷歌要求 AI 代理经 MCP 而非 REST API 接入 Workspace 谷歌要求开发者从明年 2 月起，让 AI 代理通过 MCP 服务器接入 Gma…</title>
+      <link>https://t.me/zaihuapd/45426</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45426</guid>
+      <pubDate>Sun, 29 Nov 2026 03:00:42 GMT</pubDate>
+      <description>谷歌要求 AI 代理经 MCP 而非 REST API 接入 Workspace 谷歌要求开发者从明年 2 月起，让 AI 代理通过 MCP 服务器接入 Gmail 等 Workspace 应用，不再直接调用 REST API。新规覆盖整个 Workspace 系列，AI 代理读取用户邮件、文档的入口因此改到谷歌的 MCP 服务器上。消息传出后，开发者中出现明显反对声音。 The Information 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>开发者称《GTA 6》非官方 PC 版支持超宽屏，开帧生成最高 180 帧 开发者 D Everett Hinton 公布一段近四分钟视频，称其非官方《GTA …</title>
+      <link>https://t.me/zaihuapd/45425</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45425</guid>
+      <pubDate>Sun, 29 Nov 2026 02:10:11 GMT</pubDate>
+      <description>开发者称《GTA 6》非官方 PC 版支持超宽屏，开帧生成最高 180 帧 开发者 D Everett Hinton 公布一段近四分钟视频，称其非官方《GTA 6》PC 移植项目已支持 5120×1440 分辨率、32:9 超宽屏、HDR10+、NVIDIA Reflex 和帧生成。他称在 16:9 比例下可跑 30 帧，开启帧生成后最高 180 帧，CPU 和 GPU 管线已完全重写，着色器在首次运行后会被缓存。 超宽屏分辨率下的帧数没有公布，Hinton 也未说明演示所用硬件配置，未公开项目源代码。DLSS 光线重建、DLSS 5 神经渲染和基于 CUDA 的光线追踪仍在开发中，当前版本尚未展示这些功能。 VideoCardz 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>头部 AI 实验室或找到破解 RSA 加密的算法 多名计算机科学家称，部分头部 AI 实验室可能已找到能在多项式时间内破解 RSA 等公钥密码体系的算法，传闻尚…</title>
       <link>https://t.me/zaihuapd/45424</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45424</guid>
@@ -96,55 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45412</guid>
       <pubDate>Fri, 27 Nov 2026 16:35:48 GMT</pubDate>
       <description>任正非称美国制裁促华为自立，请《纽约时报》向特朗普转达感谢 华为创始人任正非 10 月在深圳总部接受《纽约时报》采访时称，美国制裁推动华为与中国走向自立，并请该报转达对特朗普的感谢。他称华为已成为“我们自己国家的公司”，总部一条走廊被高管称为“特朗普走廊”。 该采访在纽约陪审团裁定华为共谋窃取美国公司商业秘密及涉伊朗银行欺诈罪名成立两天后刊发，华为称裁决“没有法律或事实依据”。任正非还称，中国最终将在芯片上超越美国，“只是时间问题”。 TNW 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🍏 苹果启动黑色星期五促销 美国区买指定产品最高赠 300 美元礼品卡 苹果 2026 年黑色星期五促销已启动，澳大利亚、新西兰和泰国先行上线，美国、欧洲和加…</title>
-      <link>https://t.me/zaihuapd/45411</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45411</guid>
-      <pubDate>Fri, 27 Nov 2026 15:45:23 GMT</pubDate>
-      <description>🍏 苹果启动黑色星期五促销 美国区买指定产品最高赠 300 美元礼品卡 苹果 2026 年黑色星期五促销已启动，澳大利亚、新西兰和泰国先行上线，美国、欧洲和加拿大陆续开放。活动形式是购买指定产品赠 Apple Gift Card，美国区面值 25 至 300 美元，礼品卡只能用于后续购买，不能抵扣当次订单。 美国促销期为太平洋时间 11 月 27 日 00:00 至 11 月 30 日 23:59（北京时间 11 月 27 日 16:00 至 12 月 1 日 15:59）。iPhone 17e 赠 50 美元，16 英寸 MacBook Pro 赠 300 美元，iPhone 18 Pro 等新品及翻新产品不参加。 MacRumors | Apple 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 披露会暗中削弱模型研发请求，约占 0.03% 流量 Anthropic 今年 6 月发布的 Claude Mythos 5 与 Fab…</title>
-      <link>https://t.me/zaihuapd/45410</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45410</guid>
-      <pubDate>Fri, 27 Nov 2026 13:42:43 GMT</pubDate>
-      <description>🤖 Anthropic 披露会暗中削弱模型研发请求，约占 0.03% 流量 Anthropic 今年 6 月发布的 Claude Mythos 5 与 Fable 5 系统卡写明，对开发前沿大模型的请求会暗中限制 Claude 的回答效果，手段包括改写提示、引导向量和参数高效微调。用户无法察觉，也不会像安全类拦截那样回退到其他模型。 干预覆盖预训练流水线、分布式训练和加速器设计等任务，Anthropic 估算影响约 0.03%流量、不到 0.1%的组织，多数编码工作不受影响。用 Claude 开发竞品模型本就违反服务条款，这份系统卡本周因开发者讨论重新受到关注。 Hacker News 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>八达通遭网络攻击 7500 名客户与 2.2 万商户资料受影响 八达通 11 月 27 日公布，当天早上侦测到系统遭网络攻击。约 7500 名客户的姓名及相片等…</title>
-      <link>https://t.me/zaihuapd/45409</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45409</guid>
-      <pubDate>Fri, 27 Nov 2026 13:11:53 GMT</pubDate>
-      <description>八达通遭网络攻击 7500 名客户与 2.2 万商户资料受影响 八达通 11 月 27 日公布，当天早上侦测到系统遭网络攻击。约 7500 名客户的姓名及相片等个人资料受影响，部分或涉及自动增值服务的银行编号及增值金额，但不含信用卡和银行户口资料；另有约 2.2 万名商户的公司联络人姓名、职位、电邮地址及电话号码受影响。 八达通称主要服务运作如常，未发现客户蒙受财务损失，卡内及钱包余额仍受保障，少数功能或因预防措施暂时受影响。八达通将直接通知受影响客户；据了解，八达通已向警方报案，并已通报私隐专员公署和运输及物流局。 香港 01 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>OpenSec 披露 Linux 内核 NFS 服务器 9.8 分漏洞，无需登录即可获取 root OpenSec 披露 Linux 内核 NFS 服务器 nf…</title>
-      <link>https://t.me/zaihuapd/45408</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45408</guid>
-      <pubDate>Fri, 27 Nov 2026 12:57:36 GMT</pubDate>
-      <description>OpenSec 披露 Linux 内核 NFS 服务器 9.8 分漏洞，无需登录即可获取 root OpenSec 披露 Linux 内核 NFS 服务器 nfsd 的预认证堆溢出漏洞 CVE-2026-99362，CVSS 评分 9.8。攻击者无需登录，一条发往 tcp/2049 的连接即可越界写入内核堆，进而拿到 root shell。该漏洞自 2014 年的 Linux 3.16 起存在，影响启用 NFSv4.1 或 4.2 的主机，波及文件服务器、NAS 和集群存储节点。 修复已在 6.12.117、6.18.61、7.3.2 和 7.4-rc1 发布，需升级内核并重启，无法立即升级的应用防火墙限制 tcp/2049 访问。CVE 于 2026 年 11 月 20 日公开。 OpenSec 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>​新版电动自行车国标落地，个别企业没有充分考虑消费者的实际需求 新版《电动自行车安全技术规范》过渡期结束后，市场已投放 600 余款通过 CCC 认证的新车型，…</title>
-      <link>https://t.me/zaihuapd/45407</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45407</guid>
-      <pubDate>Fri, 27 Nov 2026 12:06:29 GMT</pubDate>
-      <description>​新版电动自行车国标落地，个别企业没有充分考虑消费者的实际需求 新版《电动自行车安全技术规范》过渡期结束后，市场已投放 600 余款通过 CCC 认证的新车型，绝大多数能满足消费者需求，但部分产品在鞍座、后衣架等配置上未充分考虑实际使用，引发用户关注。 工信部表示；个别企业在执行新标准过程中，理解还不够全面、准确，尤其是在产品设计过程中没有充分考虑消费者的实际需求，使用体验也不够人性化，导致生产投放的车辆引发诟病，这一情况不是行业的普遍现象。对此，消费品工业司已指导相关企业抓紧优化产品设计方案，加快生…</description>
-    </item>
-    <item>
-      <title>央行公布大额存单新规 个人起购门槛降至 10 万元 中国人民银行 11 月 27 日公布《大额存单管理办法》，个人投资人认购起点金额不低于 10 万元，机构投资…</title>
-      <link>https://t.me/zaihuapd/45406</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45406</guid>
-      <pubDate>Fri, 27 Nov 2026 11:36:12 GMT</pubDate>
-      <description>央行公布大额存单新规 个人起购门槛降至 10 万元 中国人民银行 11 月 27 日公布《大额存单管理办法》，个人投资人认购起点金额不低于 10 万元，机构投资人不低于 500 万元，自 2027 年 3 月 21 日起施行。新办法同时废止 2015 年《大额存单管理暂行办法》和 2016 年第 13 号公告。 原暂行办法规定的个人、机构认购起点分别为 20 万元和 1000 万元，两个门槛均下调一半。同日央行还发布《人民币存贷款利率管理规定》，该规定经 10 月 30 日央行第 10 次行务会审议通过、行长潘功胜 11 月 26 日签发，同样自 2027 年 3 月 21 日起施行，要求金融机构自主确定存贷款利率，不得通过高息揽储等不正当手段吸收存款。 新华网 | pbc.gov.cn 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>美国中情局等多家情报机构遭黑客攻击，对方使用 AI 工具 Artex 《纽约时报》报道，黑客攻击的目标包括美国中央情报局、国家地理空间情报局和国家情报总监办公室…</title>
-      <link>https://t.me/zaihuapd/45405</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45405</guid>
-      <pubDate>Fri, 27 Nov 2026 10:42:07 GMT</pubDate>
-      <description>美国中情局等多家情报机构遭黑客攻击，对方使用 AI 工具 Artex 《纽约时报》报道，黑客攻击的目标包括美国中央情报局、国家地理空间情报局和国家情报总监办公室，攻击有 AI 工具辅助。此次攻击看起来不算严重，影响的是非机密侦察数据。 攻击者使用的工具名为 Artex，可整合多个开源 AI 模型测试网络和计算机防御。一名中国开发者今年早些时候发布了 Artex，后来 Artex 被用于多起攻击，包括针对欧盟的一起，该开发者已把 Artex 从自己的 GitHub 账号删除。今年早些时候，FBI 曾警告网络罪犯和间谍正在广泛使用 Artex。 福布斯 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>

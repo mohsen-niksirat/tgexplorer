@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧠 DeepMind&apos;s new chief says the recent jump in model capability comes from self…</title>
+      <link>https://t.me/Prompt/1158</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1158</guid>
+      <pubDate>Sun, 29 Nov 2026 07:12:29 GMT</pubDate>
+      <description>🧠 DeepMind&apos;s new chief says the recent jump in model capability comes from self-improvement Koray Kavukcuoglu told the FT the gains trace back to recursive self-improvement techniques. No benchmark or system was named in the coverage I could see. He also says Google won&apos;t fully remove human supervision, to keep AI from running out of control.</description>
+    </item>
+    <item>
+      <title>📉 Aschenbrenner&apos;s Situational Awareness fund lost 65% in Q3, per the WSJ The AI…</title>
+      <link>https://t.me/Prompt/1157</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1157</guid>
+      <pubDate>Sun, 29 Nov 2026 04:11:29 GMT</pubDate>
+      <description>📉 Aschenbrenner&apos;s Situational Awareness fund lost 65% in Q3, per the WSJ The AI-thesis hedge fund told investors about the drop. It still reports being up 88.5% after fees for the year through September.</description>
+    </item>
+    <item>
+      <title>🏫 LA Unified blocks Google&apos;s AI Mode on student devices and says it can swap th…</title>
+      <link>https://t.me/Prompt/1156</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1156</guid>
+      <pubDate>Sun, 29 Nov 2026 01:10:29 GMT</pubDate>
+      <description>🏫 LA Unified blocks Google&apos;s AI Mode on student devices and says it can swap the default search engine overnight The district&apos;s CIO told a school board committee that it&apos;s weighing a full exit from Google products. Staff still have access.</description>
+    </item>
+    <item>
       <title>🚨 Character.ai files for Chapter 11 The companion-chatbot pioneer says it&apos;s res…</title>
       <link>https://t.me/Prompt/1155</link>
       <guid isPermaLink="true">https://t.me/Prompt/1155</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1139</guid>
       <pubDate>Fri, 27 Nov 2026 01:04:29 GMT</pubDate>
       <description>🧪 DeepMind now lets AI agents run part of the compute for Gemini experiments VP of Research Koray Kavukcuoglu said on the lab&apos;s podcast that agents control a slice of the compute themselves. He says full recursive self-improvement is still far off. DeepMind doesn&apos;t reward the agents&apos; chain of thought in training, so their reasoning stays readable before they act. Each Gemini generation is still a hand-built one-off.</description>
-    </item>
-    <item>
-      <title>🧩 The Netherlands is lobbying Washington to kill a chip bill aimed at ASML The …</title>
-      <link>https://t.me/Prompt/1138</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1138</guid>
-      <pubDate>Thu, 26 Nov 2026 22:03:29 GMT</pubDate>
-      <description>🧩 The Netherlands is lobbying Washington to kill a chip bill aimed at ASML The US MATCH Act would push allies like the Netherlands and Japan to tighten export controls on chipmaking tools for China. If they don&apos;t, Washington could restrict their equipment unilaterally, including ASML&apos;s immersion DUV lithography machines. Dutch lawmakers called it disastrous for ASML. Supporters want it attached to the annual defense bill in December, so The Hague has a few weeks to change minds.</description>
-    </item>
-    <item>
-      <title>🐧 Linus to AI-assisted kernel contributors: your bug fixes add bugs too Linus T…</title>
-      <link>https://t.me/Prompt/1137</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1137</guid>
-      <pubDate>Thu, 26 Nov 2026 19:02:29 GMT</pubDate>
-      <description>🐧 Linus to AI-assisted kernel contributors: your bug fixes add bugs too Linus Torvalds told contributors to stop assuming that fixes, whether human or AI-written, never introduce new bugs. • Dump fixes for a thousand bugs at once and you&apos;ve also shipped an unknown number of new ones • Using an agent doesn&apos;t exempt you from the kernel&apos;s usual rules for working with the rest of the team Fixing a thousand bugs is easy to brag about. Counting what you broke is the hard part.</description>
-    </item>
-    <item>
-      <title>🔮 Thinking Machines and Mantic trained a small forecasting agent that matches a…</title>
-      <link>https://t.me/Prompt/1136</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1136</guid>
-      <pubDate>Thu, 26 Nov 2026 16:01:29 GMT</pubDate>
-      <description>🔮 Thinking Machines and Mantic trained a small forecasting agent that matches a frontier model at 1/15 the cost Built on Inkling 2 Small, it&apos;s roughly as accurate as Fable 5.2 (medium), trained on 45,000 synthetic questions generated from news.</description>
     </item>
   </channel>
 </rss>
