@@ -6,13 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/NeuralZone.xml" rel="self" type="application/rss+xml"/>
     <description>@NeuralZone – Curated, hand-picked AI tools and services that are actually useful. Buy ads: https://telega.io/c/NeuralZone contact us via @photofixer</description>
     <language>en</language>
-    <item>
-      <title>Go from “I should learn AI” to “I built that with AI.” Want to get into AI but d…</title>
-      <link>https://t.me/NeuralZone/439</link>
-      <guid isPermaLink="true">https://t.me/NeuralZone/439</guid>
-      <pubDate>Fri, 27 Nov 2026 11:24:22 GMT</pubDate>
-      <description>Go from “I should learn AI” to “I built that with AI.” Want to get into AI but don’t know where to start? That’s what AI Lab is for. We cover what’s new in AI, explain why it matters, and show you how to use it for something you actually need to do. • Turn messy meeting notes into a plan you can act on. • Draft better customer replies with a workflow your team can reuse. • Build your first Telegram bot, even if you’ve never written code. Start with one task. We’ll show you which tool to open, what to type, and how to tell if the result is good enough to use. Join AI Lab and try your first AI workflow today. https://t.me/AISystemAgentLab/294</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hUOL2_BYu3Ax9zEGMO5MXkSTMENrvVvyK4ZkZDnAP-mV4LabWaV0NyWruVBJIZJTfzs_Ni9v9t4aiwRkWx0004389pvhiln4EZKI_Z10RpZwRgvtFLUYJiVMKQEi2hGmaQoxCALU8Lx5g74Hk9wt2C_5bmeZ-gUqkA1Z-V6X7YynXzkzJFpioilG6dWXg7_qU10gNl9nL9WO0Kk2RjxCt9vmHJx4Xb3MLmeSpcvDmANevfpN717rOL9aB4RjV6muqSjKXsxyb_0tUOJ3ca8svgekd_qUShBzB2eh-sjZ2RNHUFtXuZ0JsRU_Bg57fB-azg3nvQitbTnYXMUzJTONKA.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>

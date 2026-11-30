@@ -7,6 +7,20 @@
     <description>JavaScript ecosystem news</description>
     <language>en</language>
     <item>
+      <title>JavaScript #3632</title>
+      <link>https://t.me/javascript/3632</link>
+      <guid isPermaLink="true">https://t.me/javascript/3632</guid>
+      <pubDate>Mon, 30 Nov 2026 06:31:06 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>CHALLENGE const target = { a: 1, b: 2 }; const handler = { get(obj, prop, receiv…</title>
+      <link>https://t.me/javascript/3631</link>
+      <guid isPermaLink="true">https://t.me/javascript/3631</guid>
+      <pubDate>Mon, 30 Nov 2026 06:31:06 GMT</pubDate>
+      <description>CHALLENGE const target = { a: 1, b: 2 }; const handler = { get(obj, prop, receiver) { if (prop in obj) return Reflect.get(obj, prop, receiver); return `missing:${String(prop)}`; }, has(obj, prop) { if (typeof prop === &apos;string&apos; &amp;&amp; prop.startsWith(&apos;a&apos;)) return true; return prop in obj; } }; const proxy = new Proxy(target, handler); console.log(proxy.a, proxy.c, &apos;a&apos; in proxy, &apos;z&apos; in proxy, &apos;abc&apos; in proxy);</description>
+    </item>
+    <item>
       <title>JavaScript #3630</title>
       <link>https://t.me/javascript/3630</link>
       <guid isPermaLink="true">https://t.me/javascript/3630</guid>
