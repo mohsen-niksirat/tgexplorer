@@ -7,6 +7,14 @@
     <description>Track GitHub repos gaining stars in real time. Discover trending projects in AI, Python, JavaScript, React, and DevOps before they go viral. Updated hourly.</description>
     <language>en</language>
     <item>
+      <title>trustno1-coder/VIctory-NVIDIA VIctory (Xbox Series compatibility layer) tuned fo…</title>
+      <link>https://t.me/code_stars/16705</link>
+      <guid isPermaLink="true">https://t.me/code_stars/16705</guid>
+      <pubDate>Mon, 30 Nov 2026 00:08:39 GMT</pubDate>
+      <description>trustno1-coder/VIctory-NVIDIA VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included. Language: Rust Total stars: 9365 #rust #compatibilitylayer , #directx12 , #dlss , #framegeneration , #nvidia , #rust</description>
+      <enclosure url="https://cdn4.telesco.pe/file/eHkNbrfAyb5jt158B5go40xaWXvyogYZoLL271h3-IVXmD1Z_aLv9jjdsC96CqY1gML3zkmhACWt2HWyCfhu8oInsZFFoydPDma_YZ6hh6Bc9IXMvhpJONW2CM6YeCG6APgGE5UdLI75pRLZ99-bE8hJcNBgX8JSydkM-8lQiGsi3OtftKUGrGEWYjGK_ras8CeRkb37OAaB9PFo_DIu6m9GvXarwENwc7TnqaUQoZ3_KC9gUGHG8SeTdkjr5hEWJ5ZZFgg0GLNdfFUs44zqcGRrmfZJWmrlcIqjAkxZSs_TMn7-eavVf75tB-ax-kEaqWp14sqhEid_VIN7YQ-sxQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>opensetlabs/openset-llm Fast local LLM inference on plain CPUs. No GPU, 8 GB of …</title>
       <link>https://t.me/code_stars/16704</link>
       <guid isPermaLink="true">https://t.me/code_stars/16704</guid>
@@ -60,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16698</guid>
       <pubDate>Fri, 27 Nov 2026 00:16:52 GMT</pubDate>
       <description>alesha-pro/llm.asm Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. Language: Assembly Total stars: 1509 #assembly #assembly , #avx2 , #baremetal , #llm , #machinelearning , #nasm , #osdev , #qwen , #transformer , #x8664</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lW4gaXxcPOH58ZyGamtqX4RDEn7IonN0v0tOMxMgVDIXNGjlTQPYt_92DQLOVTKVIHCW5W4-nIu8pKoWFAq_mJRyo-MYg2WJgneTrbNYRKk0End3xVdqb_Mizct8fANelB4Dlp2vossc_5QtXFs9rY6gnabu7XhUP6eq009g1CTIhDQ3uhEqZLfEzcKK2Bn5v4oIyPGwOnxcHeD8C2b7dmQ5a1sSNA5nI9kOIxbca0oo5JUqywo3je4tyxdUgyHhTY9rtEHD3P9f7J4bsRg0K41UXURY_cDB32K8cfyWDMm-ZH76_dSoMdrX-QbUAAeG0l0qUPvY_JI5Vff9Ua3pVw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/gQmTAtWOzrM5qBLbGLhWDqJQXkpHL-ymoTegANPgVT-UTvBU2mnEc1qdRBN-k2DbWqIGWdI4-ZTYg0APUjEFzGQ_CM_Gf4bjNOwScqNpIadnI5S4B-l6-xQuUxF57VaZz3gU-RxjnhH5h3qPvGY-TdaC8O6lfPUXPhEGsmcxqMMBaBVDiJA6d5upJWlIqbk5yX2drNRbvkWXXHG-fcfXcJWeFPvijlMaWowA3_y2thhki9e2BE97KTGVC8tIkB5w7hMwx7-XW1XQVpcIsEAKoVuXwkUOZZloBlR03ceEsQQ8HxvR1pYm88PHE9QQfPmNTh6HhQRtePj65faZmYa0VQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

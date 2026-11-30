@@ -7,6 +7,38 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>چطور نتفلیکس با کمک دیتا تصمیم می‌گیره کدوم تصویر رو به کاربر نشون بده؟ تا حالا …</title>
+      <link>https://t.me/devtwitter/14129</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14129</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 GMT</pubDate>
+      <description>چطور نتفلیکس با کمک دیتا تصمیم می‌گیره کدوم تصویر رو به کاربر نشون بده؟ تا حالا به این فکر کردین که نتفلیکس چطور انتخاب می‌کنه برای هر فیلم یا سریال چه تصویری به شما نشون بده؟ شاید در نگاه اول انتخاب عکس برای یه فیلم کار ساده‌ای به نظر برسه، اما پشت همین انتخاب ساده، کلی تحلیل داده، آزمایش و بررسی رفتار کاربر وجود داره. نتفلیکس متوجه شده بود که کاربرها وقتی وارد صفحه اصلی می‌شن، قبل از خوندن توضیحات یا حتی توجه به اسم فیلم، اول به تصویرش نگاه می‌کنن. از طرفی، این پلتفرم فقط ۹۰ ثانیه فرصت داره تا توجه کاربر رو جلب کنه. پس طبیعیه که انتخاب تصویر مناسب می‌تونه تأثیر زیادی روی تصمیم کاربر برای تماشای یه محتوا داشته باشه. توی این بلاگ، نتفلیکس توضیح می‌ده که چطور با استفاده از A/B Testing تصاویر مختلف رو برای فیلم‌ها و سریال‌ها آزمایش کرده تا بفهمه کدوم تصویر عملکرد بهتری داره. برای این کار، فقط تعداد کلیک‌ها رو بررسی نکرده؛ بلکه معیارهایی مثل نرخ کلیک (CTR)، مدت‌زمان تماشا (Streaming Hours)، تعداد پخش‌های کوتاه و درصد محتوای تماشا‌شده رو هم در نظر گرفته. در واقع، هدف این بوده که بفهمه کدوم تصویر واقعاً باعث می‌شه کاربرها محتوای بیشتری تماشا کنن، نه اینکه فقط بازدید یه فیلم از فیلم دیگه گرفته بشه. یکی از بخش‌های جذاب مقاله، توضیح مراحل مختلف آزمایش‌هاست؛ از یه تست ساده روی یک فیلم شروع می‌کنه و به آزمایش‌های گسترده‌تر با رویکرد Explore-Exploit می‌رسه. نتفلیکس حتی سیستمی طراحی کرده که بتونه برای هر فیلم یا سریال، بهترین تصویر رو در زمان کوتاه‌تری شناسایی کنه. در این مسیر با چالش‌های جالبی هم روبه‌رو شده؛ مثلاً اینکه چطور میلیاردها Impression رو از دستگاه‌های مختلف ثبت و تحلیل کنه یا چطور تصاویر مختلفی رو که از یک تصویر اصلی ساخته شدن، شناسایی و دسته‌بندی کنه. اما چرا خوندن این مقاله برای یه دیتاآنالیست مهمه؟ چون با یه نمونه واقعی از کاربرد دیتا در تصمیم‌گیری‌های کسب‌وکار روبه‌رو می‌شین. یاد می‌گیرین چطور برای یک مسئله واقعی فرضیه تعریف کنین، آزمایش مناسب طراحی کنین، متریک‌های درست رو انتخاب کنین و نتایج رو به شکلی تحلیل کنین که بشه بر اساسش تصمیم گرفت. همچنین متوجه می‌شین چرا بالا رفتن CTR همیشه به معنی موفقیت نیست و چطور باید تأثیر یک تغییر رو روی شاخص‌های مهم‌تر کسب‌وکار هم بررسی کرد. از طرف دیگه، نتایج این آزمایش‌ها هم خیلی جالبه. مثلاً نتفلیکس متوجه شده تصاویری که احساسات واضح و پیچیده‌ای رو منتقل می‌کنن، شخصیت‌های شناخته‌شده یا حتی منفی دارن و تعداد کاراکترهای کمتری توشون دیده می‌شه، معمولاً عملکرد بهتری دارن. البته این نتایج در کشورهای مختلف می‌تونه متفاوت باشه و همین موضوع اهمیت تحلیل رفتار کاربران در بازارهای مختلف رو نشون می‌ده. در نهایت، چیزی که این مقاله به ما یاد می‌ده اینه که کار یه دیتاآنالیست فقط استخراج داده، ساخت داشبورد و گزارش‌گیری نیست. بخش مهمی از این کار اینه که بتونیم از داده‌ها برای شناخت بهتر رفتار کاربر، آزمایش ایده‌ها و پیدا کردن راه‌هایی برای بهبود عملکرد کسب‌وکار استفاده کنیم. پس اگه دوست دارین ببینین A/B Testing در دنیای واقعی و در مقیاس بزرگی مثل نتفلیکس چطور اجرا می‌شه و چطور داده می‌تونه حتی روی انتخاب یک تصویر تأثیر بذاره، پیشنهاد می‌کنم این مقاله رو بخونین. https://netflixtechblog.com/selecting-the-best-artwork-for-videos-through-a-b-testing-f6155c4595f6 @DevTwitter | &lt; Reza Jafari /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/tr7VjqR1u4dT8nRTGOzbbgdMMN3kx3kndQgPQVT1NtmMTQsnmJ4PH-Tx6vhfLLIwH-Vtc0k_2EsB5vHR9LhdGq5WLNAjbgCIyYrmzIH9dS81CyIaG4NKlOjVR12T8K8jPabOvuyRGLHWjBvDAlnDfwM0l81zBKjTAURPTs6ZAbTJRoC6n128FzO04RI4EAInL4c2xJZwhXrYGg3nwAC7fQNx1SJUEfQ5JhlBUtySjazxD_r9ZDP1-1IFIylm9MHtaiCnyc8C4Kz1eznU4RRUJ6XPiWZ9Ydpdn2DqPUTiEmyXhN1V847zbUc_IDBhzLY6U8BKXt9uTYVHs3WFDQUV3Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>بررسی خلاصه از چگونگی عملکرد Harness های بزرگ AI مثل Claude Code و Codex، اینکه …</title>
+      <link>https://t.me/devtwitter/14128</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14128</guid>
+      <pubDate>Sun, 29 Nov 2026 20:30:00 GMT</pubDate>
+      <description>بررسی خلاصه از چگونگی عملکرد Harness های بزرگ AI مثل Claude Code و Codex، اینکه اینها چطور کار میکنن، چطور به Context, Tools, Memory, Security Permission ها دسترسی دارن و چطور در یک Loop یک کار رو اینقدر بهبود میدن تا به نتیجه دلخواه برسن و کلی چیز دیگه. https://www.youtube.com/watch?v=CGhb-luAIIY @DevTwitter | &lt; Max Shahdoost /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/hTzVr9ffv6dZc_V2qE8RqJCody3xso5WejksyEtiqFlNEmMPd8_jn36mjhFYH4ZwknR9gbTL1NmPEruBWihuyW4Y0D5ruu5enWM8Cqv09qGfRjCjABvMSfh8jWZhxq2YgveJs2I2XuIWJZns6xrrYEbl5QLZnF9TNmpGva-5dZ8pygYph0r4CJzKQIBc52F3QctVilKiZQxC0x9e7-IiB6rMwZWxXJd-OXRf7Nve6UTjYdnH8RhGEimpgoOloN9E1qk8C7QarNlO08_ZyO9t69PeQrHF47MgwzD_lMeFbAvHO8AR_DhKBsQ6iXMjWi7dk0QLR9a9n-jfLG52jiWLuw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً…</title>
+      <link>https://t.me/devtwitter/14127</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14127</guid>
+      <pubDate>Sun, 29 Nov 2026 18:31:57 GMT</pubDate>
+      <description>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ &amp;rlm;اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ &amp;rlm;فقط ⁦۲٬۱۹۹٬۰۰۰⁩ تومان⁩ 🆙 ‌‌&amp;rlm;⁧ ✔️ «گارانتی کامل» در برابر مسدودی! &amp;rlm; ⏳ تحویل در حداکثر سی دقیقه! 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
+      <enclosure url="https://cdn4.telesco.pe/file/s7LW58MonYi1uB6QaOlJ_2r4-FV7eIapMP5LJNLjXdi9_iPRi6imzgWQu47EpZa0InzJZW-cRZhRQ0jMVJ5WMVnVWCJiCSBHSDqzq7_IQs-qGojDlDbRAPlBX8avIErYOa2fUm31He7uGgP3fHNqTzDr_OG-WdizSAGyFKOWox54ss3i2jp-cQHBEEl565vz9cx8XeOmVxkj7CvW0_uVPwSxHaJsxYjyeXoHA92py2YWm2rgZUItzsB2NGACnmTst-iJd_sdk5S3QLzOuRvlswk0xKsaRrnzMQh47Y6f1WG1D2OvLcNWdNqDqLHNb_y61ZMQgYmZBnjQbyuX_NBIqA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ممنونم از Deep ai همه مدل های پولی رو رایگان توش داری. حتی ایجنت دسکتاپم داره می…</title>
+      <link>https://t.me/devtwitter/14126</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14126</guid>
+      <pubDate>Sun, 29 Nov 2026 17:50:52 GMT</pubDate>
+      <description>ممنونم از Deep ai همه مدل های پولی رو رایگان توش داری. حتی ایجنت دسکتاپم داره میتونی حافظه کلاد و کودکس هم بهش کانکت کنی تو مصرف توکنت هم اگه اشتراک داری میتونه کمک کنه. https://deepai.org/chat اگه لیمیت شدی با یه اکانت دیگه وارد بشی دوباره میتونی ازش استفاده‌کنی. @DevTwitter | &lt; moghani /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/a3tIuBiOi1-tLn0rzyNsi4hClyoJm44PxhxzwCrZtWf_HIrhr_9Z5Zrao-k7u-9x0MNeGhMjRfZ5PJGXH2TqbIJ3B3k2sCrs8kYqIIElF0vdtjVW1j0Z5zNpKVPe4X8lRHujiT2fBzlQqifTa16QbySIbZgKUerIi2Ch9Cndljarnbx1HwPx7DAGt8eE0vtXlceikGbcIrmnDO0M3JpGfmIwOdTo6IDduPh2HURx0q3mCbuBttBDBc5YAtBOdmm5f6tc9Gkm6X80qQUcup2lMgcTMDxvzDDL0WQrbxgnS_CVkeJEx5ig7QpeiK18fd6AMsr7OTc5OeiR3wv5iUf1EA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>یکی از تجربه‌های جالبم در مصاحبه‌های کاری برای موقعیت Backend Developer : رزومه‌…</title>
       <link>https://t.me/devtwitter/14125</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14125</guid>
@@ -105,7 +137,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14113</guid>
       <pubDate>Sat, 28 Nov 2026 19:29:51 GMT</pubDate>
       <description>ددلاین پروژه نزدیکه و ChatGPT یا Claude نداری؟ 😩 نه کارت خارجی می‌خواد، نه اشتراک ماهانه. 🎓 تارس ، ساختهٔ بچه‌های دانشگاه شریف: 💸 تا ۹۰٪ تخفیف روی مدل‌های Claude و GPT 💳 پرداخت ریالی؛ با چند دلار شروع کن ⏱ بدون محدودیت ۵ ساعته و هفتگی 🛡 تضمین بن نشدن پروژه، پایان‌نامه و کدت رو همین امشب تموم کن 👇 👈 همین الان رایگان ثبت‌نام کن 🆔 : [ سایت | اینستاگرام | تلگرام ]</description>
-      <enclosure url="https://cdn4.telesco.pe/file/t2_IxdfDBwhG-CFL7um16fM8WB0NWY5kaH2QZnyhmw4cR2g38ZjW_cERSzvmJ0mHxT2QPpliqr9KQTaAxeS7vubdn4IzATZSvyK-1hU-rAb52oQzvyygLK5bby_Yhi-7KpGxtMNy1x62RGgk65takqdk-WMWTCngc-FJ-xPXVhqLTXPX5xRVJH45HKkvyR0caTKEOWJFPhllQbFbD7FibBTZ4MMHhc6M9-XI254E7bb487YnvGRavlPzcqMESTnz8AncGuH7vWNT8fYXiIXwtOZpJ-prulPrTdEm8K68FyKo-kkBeTW106Nan0xuEG_XTQoNYzh2ybiHIza9tkl-XA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/RmjHAaP6NZeOmwexRiguQx3rCeylVGutBpodYdowOZ8lE4JavMA-pt9NQ_wTMU30-TNQhJFDF52a3sxhUJgGVRqL8t2Td80DfdJzOndmYc5BCRO_6QlHCdy0zkZdhO9GiEuBlHJaxHYuOMgLfg4lLgjBTo0imbGg9W7DMX6Wnhk9G5ERzBJYNAHH1TIUP7dVkOe9YpibL2FJwl1Z8vqNccecKvrKsAq6H1_7TQf2siZxjMYyumRbThZ77ik_7Vq_KTiZ4aRLeusnOQ23IUMnPJpK6NWhNk-vAjy60q1GGFNeJlbyREnI5RUBX3U6fnYD3Eds9SvQk-R6wKTMWGcf7g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>یک مجموعه جذاب برای توسعه‌دهنده‌های Three.js منتشر شده که تکنیک‌های گرافیکی پیشر…</title>
@@ -113,7 +145,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14112</guid>
       <pubDate>Sat, 28 Nov 2026 19:05:16 GMT</pubDate>
       <description>یک مجموعه جذاب برای توسعه‌دهنده‌های Three.js منتشر شده که تکنیک‌های گرافیکی پیشرفته‌ای رو به‌صورت رایگان در اختیار توسعه‌دهنده‌ها قرار می‌ده. پروژه Three Advanced Techniques شامل تکنیک‌هایی برای بهبود جلوه‌های بصری و بهینه‌سازی رندر در پروژه‌های سه‌بعدیه که با استفاده از TSL پیاده‌سازی شدن و برای WebGPU بهینه‌سازی شدن. از جمله تکنیک‌های موجود در این مجموعه: - محاسبه سریع انسداد محیطی (Fast GTAO) - ایجاد سایه با نورهای سطحی (Area Light Shadows) - افکت درخشش سریع (Fast Bloom) - ایجاد محوشدگی حرکتی (Motion Blur) یکی از قابلیت‌های جالب این مجموعه، امکان ترکیب این تکنیک‌ها با یکدیگه برای رسیدن به خروجی‌های بصری متنوع‌تر و حرفه‌ای‌تره. مشاهده دموها: https://three-advanced-techniques.com/ سورس کد: https://github.com/marcofugaro/three-advanced-techniques @DevTwitter | &lt; Zeinab Anvari /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/W-rU5J9esQym6wr_w-IipA19DZvm6vq7Nja0rkTUycWydwcBBv2puBnvgtZE5dvVyXQl1wgRZFLXXMaTpKodRNyM-DvJeYN4BsND1qK97qp9bjJz6jKe1PkHNzeHn86Y4cjWkegZygXn-_8Yjp7zQ26G3rZdkvB4yeflmuSPHfJfJlscRhOL7Xnqna5bu-bcHSMfYAQgLQQpYuWCHirsLVsC9KbBFQBcFaEHNIQJgaVESahxZr4YXx7W_iI_tvvaEKjHNa7EmHnV1RWYFgHwmZfM3aARkaLRKz45Aei8gfR6nNKa6kPxFxVqT-61StAUeEnm4axEEwVYZSicl5fI3g" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/iYxHhcEk6M2rR8yuTEetUh40Y7b9Ac5idr8LqrHYD_VeT2HRjKWKsKUzEGZYR8W7Ui5Q3nAhkNoL-36ew32kCX2kOECZooXvG8CG5Kma0CtnMoUIg79Br0HGOp0E93FUexzv96bBhqM7_XTkPtiVH4YSPyYw3lgvrWiFpDLqhjdqmx0HZzly7lKxC5o5ds7Ytt3NUd7RrNptxTEfLRL9GS7ccFIzM6LN2_jXzy9BOvX5s1QVmLarlPq0-jDJwMCG1JVNUQQ19Aj_cz_0iOXrmKxSg6_5dYP8z_TZajaILnVQc910vE25G29VnieUxIL-Cg_aFBxdtSB--tvA5zsnNQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً…</title>
@@ -121,7 +153,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14111</guid>
       <pubDate>Sat, 28 Nov 2026 18:33:59 GMT</pubDate>
       <description>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ &amp;rlm;اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ &amp;rlm;فقط ⁦۲٬۱۹۹٬۰۰۰⁩ تومان⁩ 🆙 ‌‌&amp;rlm;⁧ ✔️ «گارانتی کامل» در برابر مسدودی! &amp;rlm; ⏳ تحویل در حداکثر سی دقیقه! 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Dd2ks3n4MmDVimSn7UwrPdkVZ1FQRBr1V-UrVUQwY5GW8Q_gLlEawvHQk62YbgWU73C65BBCiJLmtY0C1YLJmA0WydQVhspfRnQvzaTDQN9hOLPpFZagjRJw9hXsc0yzCh4L3foAvH2j8r1x6Ib50Z4l6iO6VYO6yq8Ay7SRUUGzGqHz7ghUEPLQJ7oF48hb00Frc8nFJZ4uX_ChhFXrSNh00mDhswJxWE9kWG9U_G8Apfy2PsMkHxbesFRkIc4cfUqCdEQcqH9DvMwAetP9J-0h5bSO57ofh6ub4l1ax6qLvgkhwRhsOg9TnIlnIhucH2j4kMsM5aVg1Q6WKg4RWw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/mTIlO6gOJwxxWv7IRN-gSfT1FHHc3nG3-iU90c1MvPgl_aaADZHPLFnExh4AFeQR4vygWf6Spm5Xvf91H9bnGDVW4cpDL09ikJblAQgajQJl8knektYA-i7MppjP2S_Fqgz7atwPn2kW2WFHkEUR-Cfr-IqVE9R5XOMs5gze0KtGyJ-YcSCM16Jg51ObemCkciUvx0ZEH_WqVyhV7AXOY3rZaPDu-Vw-hFlx-PMg_Rf1VeK37TEHRiv15z5R0j80t36jeq8yuFZ37TLbx0fOmPifoVnIqkj5YbglehZuJ8M-b2gUUaGkGHIxnqBRJ_G44IZwBGWQmgxYEAzgupplgQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>اجرای کامل لینوکس مستقیماً در یک تب مرورگر — یدونه کاربر به پروژه ساخته به اسم u…</title>
@@ -129,38 +161,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14110</guid>
       <pubDate>Sat, 28 Nov 2026 18:19:01 GMT</pubDate>
       <description>اجرای کامل لینوکس مستقیماً در یک تب مرورگر — یدونه کاربر به پروژه ساخته به اسم unkernel که ادعا داره لینوکس رو مستقیم رو مرورگر اجرا می‌کنه. نویسنده، هسته واقعی لینوکس رو به WebAssembly تبدیل کرده. میتونید بسته‌ها رو نصب کنید، پایتون، Node.js، برنامه‌های گرافیکی، عوامل هوش مصنوعی و حتی کروم رو داخل خود کروم اجرا کنید. همه چیز به صورت لوکال روی دستگاه شما کار میکنه و فایل‌ها و تغییرات مستقیماً توی مرورگر خودتون ذخیره میشن. https://unkernel.dev/ @DevTwitter | &lt; Erfan /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/A1HBG-YDYA0YFS4rDKuGvgOG2Xt8xIw9g_84uG8t-DtYeBEFwDFixcyFcZNAuV4OXb4oUXxN4bfKf-UEpVnZSqRpJP_CPSJZ5DnCmhP2hFnVlFCdjuxEuShTz1Qnba9bw5PYrjMnFsHEJ3mjtW0z6mW9wC8P-jEfJoC_o0ftfcSpjwGox4NEZdtZqlRIe_TXjdaP3a_QdIsLKyivEQqlc1yO_p8gLjt3PsOGYjYNOvJ0Rche9NXK2E83xD9hR-5TmDFhaorTYUU2YgUZH8lRLbd0h7JdkGGwetRGz8HPgXUiM1ydCHgy__C80-j6T3cIUIlhs6IpECG_eDMbGE10gA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>تا دیروز توی مصاحبه های کاری باید ثابت میکردی از بقیه بهتری، الان باید ثابت کنی …</title>
-      <link>https://t.me/devtwitter/14109</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14109</guid>
-      <pubDate>Sat, 28 Nov 2026 17:55:23 GMT</pubDate>
-      <description>تا دیروز توی مصاحبه های کاری باید ثابت میکردی از بقیه بهتری، الان باید ثابت کنی از یه اکانت 20 دلاری! @DevTwitter | &lt; Ali Nazarizadeh /&gt;</description>
-    </item>
-    <item>
-      <title>بهترین ریپو‌های انیمیشن برای AI Agents: 1. https://github.com/remotion-dev/skill…</title>
-      <link>https://t.me/devtwitter/14108</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14108</guid>
-      <pubDate>Sat, 28 Nov 2026 17:32:36 GMT</pubDate>
-      <description>بهترین ریپو‌های انیمیشن برای AI Agents: 1. https://github.com/remotion-dev/skills 2. https://github.com/motion-canvas/motion-canvas 3. https://github.com/motiondivision/motion 4. https://github.com/franciscop/ola 5. https://github.com/juliangarnier/anime 6. https://github.com/ManimCommunity/manim 7. https://github.com/jeremyckahn/shifty 8. https://github.com/jonobr1/two.js 9. https://github.com/airbnb/lottie-web 10. https://github.com/CreateJS/TweenJS 11. https://github.com/lume/lume 12. https://github.com/mattdesl/gifenc 13. https://github.com/konvajs/konva 14. https://github.com/blender/blender 15. https://github.com/mrdoob/three.js 16. https://github.com/godotengine/godot 17. https://github.com/BabylonJS/Babylon.js 18. https://github.com/drawcall/Proton @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/p8AyXbNRl6MWAU8cUh0PlxiHtPlvgSdfYokymdvPgS4XLpcN6QSumiY1NvD1mofnWTbbMBVkbjEB0JiqdzJ2omRQy_bipttC53NeQK4KmytZF78I0IPJSoRkWHTF3dlefa6ObsY9O92jb4L1H6xYxJtjlGfq2ogQhP6L3WxC4ETWCCm1eJyofPFtmD9pQz_X8Xy3jRflh6exfiQWUBhes-Q9Hr3sPHykRP5zwwJcE0ZxJVzg0GvKZ_GWb7JGA-OvpmuV9wTaG5MV3KLgl0UR9KGoWC_REb-tlvi2dP8Qt7I1zdO46V9luAmigFetmmFF93U3pup6LfrrdjXKujjqvg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>از صفر، توی ۲ ساعت، LLM خودتون رو با ۶۴ میلیون پارامتر آموزش بدید! ریپو MiniMind…</title>
-      <link>https://t.me/devtwitter/14107</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14107</guid>
-      <pubDate>Sat, 28 Nov 2026 16:35:10 GMT</pubDate>
-      <description>از صفر، توی ۲ ساعت، LLM خودتون رو با ۶۴ میلیون پارامتر آموزش بدید! ریپو MiniMind یه پروژه Open Sourceـه که امکان آموزش کامل یه مدل زبانی کوچیک رو از صفر و با استفاده از PyTorch فراهم می‌کنه. مدل MiniMind-3 حدود ۶۴ میلیون پارامتر داره و به‌اندازه‌ای سبکه که می‌تونید کل فرایند آموزش اون رو روی یه کارت گرافیک RTX 3090 انجام بدید. این پروژه از ساخت Tokenizer و Model Architecture شروع می‌شه و مراحل Pretraining و Supervised Fine-Tuning (SFT) رو پوشش می‌ده. علاوه بر این، قابلیت‌هایی مثل LoRA، DPO، PPO، GRPO، CISPO، Tool Use، Agentic RL، Model Distillation و معماری MoE هم در اختیارتون قرار می‌ده. نکته جذاب MiniMind اینه که بخش‌های اصلی مثل Model Architecture، Training Loop، LoRA و الگوریتم‌های Reinforcement Learning مستقیماً با PyTorch پیاده‌سازی شدن؛ بنابراین می‌تونید دقیقاً بفهمید پشت‌صحنه آموزش یه LLM چه اتفاقی می‌افته. طبق تخمین پروژه، با یه RTX 3090 می‌تونید در حدود ۲ ساعت، از مرحله Pretraining به یه مدل مکالمه‌ای ساده برسید. هدف MiniMind رقابت با مدل‌های بزرگ و پیشرفته نیست؛ بلکه اینه که خودتون به‌صورت عملی یاد بگیرید یه LLM چطور از Random Weights شروع می‌کنه و به مدلی می‌رسه که می‌تونه Instruction Following و Tool Use رو انجام بده. اگه می‌خواید LLM Training رو با تجربه عملی یاد بگیرید، MiniMind یکی از پروژه‌های جذابیه که می‌تونید سراغش برید. لینک @reza_jafari_ai</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AhqNIl-f__0dNcSfi0UXC1CUQ_J_fuHAaByD7aYz4CTsXhG6_kgwj4bg0CqD7Tyf5li_g7xh-6G4yNkDF5l6q8X9BThGPUfJld8u-Fz52TFIwRIz2tN5AURnJ9eKpzqm5VXIMz4-Q_kS1x94jzGz8yTD_pHNqm9vSTXoHDi_DzoZ9zGQlDADzd46Ap_0nX0yK3iDV15moQw26A_HbyelIXTSdLf3XbjNJxxda2zjSwAEzQ8DTYXjJJY7vcUm5AH3fbe_yH5IXuATpZDM6CMOvcbAyXaS2DNTTLP0wPpny1IskWMl-tgT4Ir4qolzUW9a7BeNj6pSdzQUn4zVchrQtw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>سه Skill رایگان برای ساخت ویدیوهای انیمیشنی با Claude و Codex؛ حتی اگر هیچ تجربه…</title>
-      <link>https://t.me/devtwitter/14106</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14106</guid>
-      <pubDate>Sat, 28 Nov 2026 15:49:01 GMT</pubDate>
-      <description>سه Skill رایگان برای ساخت ویدیوهای انیمیشنی با Claude و Codex؛ حتی اگر هیچ تجربه‌ای در تدوین و انیمیشن نداشته باشی! اگر دوست داری برای YouTube Shorts یا Instagram Reels ویدیوهای داستانی و انیمیشنی بسازی، این سه پروژه Open Source رو از دست نده. هر کدوم روش متفاوتی برای تبدیل یک ایده یا سناریو به ویدیوی آماده انتشار دارن. Stickman Video Director بیش از ۸ هزار ستاره در گیت هاب یک Skill برای تبدیل سناریو به انیمیشن‌های Stickman با سبک‌های بصری متنوع. امکانات: - بیش از ۲۰ سبک هنری - تولید تصاویر و انیمیشن شخصیت‌ها - ساخت Voiceover - زیرنویس و افکت‌های صوتی - خروجی ویدیوی کامل برای YouTube و TikTok دو روش تولید داره: استفاده از Video Model یا ساخت و رندر انیمیشن با کدنویسی، بدون مصرف اعتبار Video Generation. https://github.com/kaomei/stickman-video-director Stickman Skill پروژه‌ای سبک و رایگان این Skill داستان‌های Stickman رو مستقیماً با کدنویسی به ویدیوی MP4 تبدیل می‌کنه. ویژگی جالبش، سیستم Voiceover رایگان و داخلی با استفاده از مدل Open Source به نام Kokoro هست. - بدون نیاز به ElevenLabs - بدون نیاز به API Key برای صداگذاری - طراحی Storyboard و پیش‌نمایش صحنه‌ها - افکت‌های صوتی و موسیقی - پشتیبانی از انیمیشن‌های 2D و 3D برای ساخت ویدیوهای اولیه و آزمایش ایده‌ها گزینه جالبیه. https://github.com/krishnagoswami52/stickman-skill Claude Animated Shorts نزدیک به ۵ هزار ستاره در اگر به ساخت انیمیشن‌های داستانی سه‌بعدی علاقه داری، این یکی رو بررسی کن. با این Skill می‌تونی ویدیوهای عمودی ۵۵ تا ۷۰ ثانیه‌ای بسازی که شخصیت‌های دوبعدی در محیط‌های سه‌بعدی حرکت می‌کنن. - ساخت شخصیت و محیط سه‌بعدی - طراحی حرکات و انیمیشن‌ها - استفاده از Three.js - رندر ویدیو با Remotion - مناسب برای تولید محتوای داستانی Shorts https://github.com/mromidev/claude-animated-shorts چرا این سه پروژه ارزش بررسی دارن؟ چون برای ساخت ویدیوهای انیمیشنی دیگه لزوماً به تسلط روی After Effects یا نرم‌افزارهای پیچیده انیمیشن نیاز نداری. می‌تونی ایده و سناریو رو به Agent بدی و بخش زیادی از فرایند تولید رو به کمک Skillها انجام بدی. هر سه پروژه رایگان و Open Source هستن؛ البته برای اجرا به محیط و وابستگی‌های موردنیاز خودشون احتیاج دارن و رایگان بودن Skill به معنی رایگان بودن تمام سرویس‌های جانبی نیست. @DevTwitter | &lt; Yarad /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/uVrEcotTL4ETtfVej3vo8T6JepBeg-NrWFKWwbuqe7N7pPp1ASvQWUdeGUoyaZaMB_dCSRd5p2cMXhwaxh8xm9WbsECtJhL35Zd8XbAZXfPOHSOQnXRc3jL-coyRCOSI_9PmJur3drox6dSVB485eFqc3sKOxxzUiqnE4pIpPDwbiAaKaKRGXWz6yvkKETrcasHixTW7UIlfKK5bADTwRHSh25JTEPSOFL_YJDr9xHPpMXnwUYVW7DEwoh_8cpuiMUXOv7zI60sPGjy4nzUpcmIURmYTm2AqOeF4KyLd1AWq-XLasX4ib2oQsBHqDzHueQEq-Gtx74ERtk5emUx83g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/c7uTpHgBGvirFMtf0UICUWZrmwekGFgGXr2aMvTnNlfDhtcnExv79iArdSiW8r0NviQE5QNPgnJR0eHJasCze241mBJ7bHa2yN-2eOA3LX99kfOrp9kfKYTpB5AySSnf2gVqToESIzFsr2Co_DbRs4VUzgmWH8iuJzI3bImBlIdN1WecT2wS03Y5_tWvnhMWXhqwdUmBlp_gHpn7lsEthtVR_MPobaUkJB_9TkkyA_cWwWbDEyn4IiKzV6vIQNNKgx-K8Sh_XTCBPR3wvGHDbvYRVhwHRpq3Og-lN1z-ebm58G6ozcu-ezbQMrtr4zej1YBITR9mZz4qw1W_1Sli-w.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

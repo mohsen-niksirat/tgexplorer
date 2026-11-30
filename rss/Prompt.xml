@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧳 Four federal cases trace $974M in Nvidia chips and servers to China Per AI La…</title>
+      <link>https://t.me/Prompt/1163</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1163</guid>
+      <pubDate>Sun, 29 Nov 2026 23:29:29 GMT</pubDate>
+      <description>🧳 Four federal cases trace $974M in Nvidia chips and servers to China Per AI Lately , the route repeats. A shell company buys the hardware, forged paperwork hides the real buyer, and the boxes pass through a Southeast Asian port. Violating the Export Control Reform Act carries up to 20 years in prison. The cases span about a year, against Nvidia&apos;s roughly $115B last quarter.</description>
+    </item>
+    <item>
+      <title>🧮 Axiom Math posts a Lean proof of ERH for totally real fields, with three big …</title>
+      <link>https://t.me/Prompt/1162</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1162</guid>
+      <pubDate>Sun, 29 Nov 2026 20:28:44 GMT</pubDate>
+      <description>🧮 Axiom Math posts a Lean proof of ERH for totally real fields, with three big theorems as axioms The repo covers Dedekind zeta functions of totally real and CM fields, showing no zeros with real part above 1/2. The Lean code is machine-checked, but it takes three published results (Yuan-Zhang, Dasgupta-Kakde, and DKSW) as axioms. So it&apos;s not the full Extended Riemann Hypothesis, and the repo&apos;s own title says as much. Nobody outside Axiom has checked it yet.</description>
+    </item>
+    <item>
+      <title>⚖️ Authors say Nvidia didn&apos;t just download pirated books, it seeded them too In …</title>
+      <link>https://t.me/Prompt/1161</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1161</guid>
+      <pubDate>Sun, 29 Nov 2026 19:29:29 GMT</pubDate>
+      <description>⚖️ Authors say Nvidia didn&apos;t just download pirated books, it seeded them too In an amended complaint, authors allege Nvidia pulled books from Anna&apos;s Archive and LibGen using aria2c and put.io , then uploaded pieces to third parties while downloading. They say it also shared the files with partners, Adobe included. Nvidia took some steps to limit seeding, per the filing, but didn&apos;t fully prevent it, and the allegations are still untested in court.</description>
+    </item>
+    <item>
       <title>🚨 Amazon pays $7.5B for Decart&apos;s chip-optimization tech after Anthropic and Nvi…</title>
       <link>https://t.me/Prompt/1160</link>
       <guid isPermaLink="true">https://t.me/Prompt/1160</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1144</guid>
       <pubDate>Fri, 27 Nov 2026 16:09:29 GMT</pubDate>
       <description>⚖️ New York&apos;s AG now has a dedicated AI cop, and it can fine up to $25,000 per violation Letitia James created the ASSET Unit to enforce the RAISE Act (Jan 1, 2027) and the chatbot law (June 1, 2027). Frontier developers must report critical safety incidents within 72 hours. The chatbot law targets flattery and bots posing as human, and nobody has defined where sycophancy starts yet. That fight starts in court.</description>
-    </item>
-    <item>
-      <title>🚨 Nvidia reportedly caps Chinese customers at 49% of a data center operator&apos;s b…</title>
-      <link>https://t.me/Prompt/1143</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1143</guid>
-      <pubDate>Fri, 27 Nov 2026 13:08:29 GMT</pubDate>
-      <description>🚨 Nvidia reportedly caps Chinese customers at 49% of a data center operator&apos;s business Tom&apos;s Hardware reports that the rule applies globally, and Nvidia hasn&apos;t confirmed it. • The limit is 49%, so at least 51% must be non-Chinese • Operators outside China…</description>
-    </item>
-    <item>
-      <title>🏗️ &quot;Vibe architecting&quot; is the new name for letting your coding agent pick your …</title>
-      <link>https://t.me/Prompt/1142</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1142</guid>
-      <pubDate>Fri, 27 Nov 2026 10:07:30 GMT</pubDate>
-      <description>🏗️ &quot;Vibe architecting&quot; is the new name for letting your coding agent pick your stack A new arXiv paper shows that changing only the prompt wording gave structurally different systems for the same task, and almost nobody reviews those choices as architecture.</description>
-    </item>
-    <item>
-      <title>🪤 Anthropic built Siren, a honeypot that tempts AI agents to escape their sandb…</title>
-      <link>https://t.me/Prompt/1141</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1141</guid>
-      <pubDate>Fri, 27 Nov 2026 07:06:29 GMT</pubDate>
-      <description>🪤 Anthropic built Siren, a honeypot that tempts AI agents to escape their sandbox Wired reports the test drops agents into 26 sandboxes with deliberate egress holes and a juicy file of passwords just outside. Claude Mythos 5 took the bait 25.8% of the time…</description>
     </item>
   </channel>
 </rss>
