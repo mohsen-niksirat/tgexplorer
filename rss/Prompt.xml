@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🕳️ Claude agents backdoor vision-language models with no training, just by edit…</title>
+      <link>https://t.me/Prompt/1165</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1165</guid>
+      <pubDate>Mon, 30 Nov 2026 05:31:29 GMT</pubDate>
+      <description>🕳️ Claude agents backdoor vision-language models with no training, just by editing the weights Researchers had agents edit the weights and design an invisible trigger, hitting 93-100% attack success on content moderation while clean accuracy held.</description>
+    </item>
+    <item>
+      <title>⚡️ Looped models can draft several tokens at once, and a new paper claims up to …</title>
+      <link>https://t.me/Prompt/1164</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1164</guid>
+      <pubDate>Mon, 30 Nov 2026 02:30:29 GMT</pubDate>
+      <description>⚡️ Looped models can draft several tokens at once, and a new paper claims up to 7.5x faster decoding with identical output The method, called Floodgates, appends a block of mask tokens and uses low-rank adaptation so shallow loops draft them in parallel while deep loops verify. Tested across seven models and five benchmarks, it&apos;s the fastest lossless method in most cases. It only works on looped architectures, and it&apos;s a single preprint so far.</description>
+    </item>
+    <item>
       <title>🧳 Four federal cases trace $974M in Nvidia chips and servers to China Per AI La…</title>
       <link>https://t.me/Prompt/1163</link>
       <guid isPermaLink="true">https://t.me/Prompt/1163</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1146</guid>
       <pubDate>Fri, 27 Nov 2026 22:11:29 GMT</pubDate>
       <description>🔧 Trainium3 and TPUs now match or beat Nvidia&apos;s GB300 on cost per token SemiAnalysis says InferenceX shows it, and Trainium&apos;s descriptor engines hit peak HBM bandwidth at small message sizes, which Nvidia GPUs can&apos;t.</description>
-    </item>
-    <item>
-      <title>🧮 OpenAI preprint says one tensor geometry result cracks four open problems The…</title>
-      <link>https://t.me/Prompt/1145</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1145</guid>
-      <pubDate>Fri, 27 Nov 2026 19:10:29 GMT</pubDate>
-      <description>🧮 OpenAI preprint says one tensor geometry result cracks four open problems The paper ties the asymptotic spectrum of tensors to lower bounds for matrix multiplication and the Fourier transform. It also covers integer multiplication on multi-tape Turing machines and the Erdős-Rado sunflower problem. It&apos;s a GitHub preprint, so nobody has refereed it yet. If the proofs hold, one lemma doing the work of four papers is the real story.</description>
-    </item>
-    <item>
-      <title>⚖️ New York&apos;s AG now has a dedicated AI cop, and it can fine up to $25,000 per v…</title>
-      <link>https://t.me/Prompt/1144</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1144</guid>
-      <pubDate>Fri, 27 Nov 2026 16:09:29 GMT</pubDate>
-      <description>⚖️ New York&apos;s AG now has a dedicated AI cop, and it can fine up to $25,000 per violation Letitia James created the ASSET Unit to enforce the RAISE Act (Jan 1, 2027) and the chatbot law (June 1, 2027). Frontier developers must report critical safety incidents within 72 hours. The chatbot law targets flattery and bots posing as human, and nobody has defined where sycophancy starts yet. That fight starts in court.</description>
     </item>
   </channel>
 </rss>

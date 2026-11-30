@@ -7,6 +7,29 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>سیستم‌های سنتی توصیه‌گر با جدول ویژگی‌ها و مدل‌های مجزا برای هر بخش اپلیکیشن کار…</title>
+      <link>https://t.me/devtwitter/14132</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14132</guid>
+      <pubDate>Mon, 30 Nov 2026 07:29:50 GMT</pubDate>
+      <description>سیستم‌های سنتی توصیه‌گر با جدول ویژگی‌ها و مدل‌های مجزا برای هر بخش اپلیکیشن کار می‌کردند؛ رویکردی که هم بافت زنده تعامل کاربر را فشرده و ناقص می‌کرد و هم شناخت از کاربر را بین تیم‌ها تکه‌تکه نگه می‌داشت. در پست جدید خبرنامه‌ام، معماری مدل پایه‌ای (Foundation Model) نتفلیکس برای شخصی‌سازی را بررسی کرده‌ام؛ جایی که تعاملات کاربر مثل توکن‌های یک جمله پیوسته وارد یک ترنسفورمر آتوریگرسیو می‌شوند تا اقدام بعدی را پیش‌بینی کند. سه چالش فنی مهم و راه‌حل‌های نتفلیکس: • چرخش مختصات بردارها (Embedding Drift): با هر بار آموزش روزانه، جهت محورهای برداری می‌چرخد و مدل‌های رتبه‌بندی پایین‌دست را خراب می‌کند؛ نتفلیکس با لایه پایدارسازی پروکراستس بردارها را به فضای قبلی بازمی‌گرداند تا نیازی به بازآموزی مدل‌های downstream نباشد. • رعایت سقف تاخیر ۵۰ میلی‌ثانیه‌ای: با تفکیک گراف در سطح کاربر، ترنسفورمر سنگین فقط یک‌بار در هر درخواست اجرا می‌شود و خروجی آن برای ۵۰۰ عنوان کاندیدا پخش می‌شود. • مهار رشد حافظه و اکانت‌های مشترک: فشرده‌سازی تعاملات قدیمی و افزودن توکن‌های زمان و دستگاه برای تشخیص تغییر بیننده روی یک پروفایل خانوادگی. تحلیل کامل معماری، دیاگرام و نمونه کد پایتورچ را در ساب‌استک بخوانید: https://mlnotes.substack.com/p/integrating-foundation-models-into @DevTwitter | &lt; Mehdi Allahyari /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/lYMEb9Qc1Ez3tzJKbiA8EDUmikNBs7yL7BIfJQS2G31V3ANYLK7rK-mRqyMjO_z2IGi7qxSz8mdq2CUhSuBuR0R_CG2RFY-ldSFBJLQQOQoZE-1WLdHGX9iFk3HXbf8SWb591m5kgOSgBhPZWjyaOVyTJ2RbNxyB_YaHdJADIiGvsQN9E2ZCIwOS53DUxtT2NnT_8GaSl4dgAQ0qFrcDxiELNC5FG0J9X5_R2qOfpheOlSAp6zPkfivMqcUftYxbHQbpQY0CJ7DfPhyOV8BNEKtNAh01Vi1b2XJML1Q274WZ2tAAiYPzHYxX3ddeLdM9cjo2iU6U0YZcpR581fpFwA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>اگه به‌جای خوندن یک مقاله‌ی علمی، می‌تونستیم مستقیماً باهاش کار کنیم چی؟ پروژه‌ی…</title>
+      <link>https://t.me/devtwitter/14131</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14131</guid>
+      <pubDate>Mon, 30 Nov 2026 06:29:50 GMT</pubDate>
+      <description>اگه به‌جای خوندن یک مقاله‌ی علمی، می‌تونستیم مستقیماً باهاش کار کنیم چی؟ پروژه‌ی Paper2Agent دقیقاً دنبال تحقق همین ایده‌ست. در حالت معمول، برای استفاده از نتایج یک مقاله باید روش پیشنهادی رو بفهمیم، کدهاش رو بررسی کنیم، محیط اجرا رو آماده کنیم و مراحل آزمایش رو دوباره پیاده‌سازی کنیم. Paper2Agent تلاش می‌کنه این فاصله رو کمتر کنه. این فریم‌ورک با کمک چند Agent، محتوای مقاله، کدها و گردش‌کارهای پژوهشی رو بررسی می‌کنه و از اون‌ها یک MCP Server می‌سازه. بعد هم ابزارهای تولیدشده رو آزمایش می‌کنه تا عملکردشون قابل‌اعتمادتر بشه. در نهایت، می‌تونیم این MCP Server رو به یک Agent مثل Claude Code متصل کنیم و از طریق زبان طبیعی، تحلیل‌های علمی انجام بدیم؛ درحالی‌که Agent در پشت صحنه، ابزارها و گردش‌کارهای واقعی مقاله رو اجرا می‌کنه. نکته‌ی جالب اینه که Paper2Agent فقط در حد یک ایده باقی نمونده. در مطالعات موردی، ازش برای تحلیل واریانت‌های ژنومی و تحلیل داده‌های تک‌سلولی و فضایی استفاده شده. پژوهشگران همچنین گزارش کرده‌اند که Agentهای ساخته‌شده توانسته‌اند نتایج مطالعات اصلی رو بازتولید کنند و به پرسش‌های جدید پاسخ بدن. از دید مهندسی نرم‌افزار و AI، بخش جذاب پروژه برای من اینه که چطور می‌شه دانش پراکنده در مقاله، کد و داده رو به ابزارهایی تبدیل کرد که یک Agent واقعاً بتونه ازشون استفاده کنه. شاید در آینده، خروجی یک تحقیق فقط یک مقاله یا مخزن کد نباشه؛ بلکه یک ابزار تعاملی باشه که دیگران بتونن مستقیماً ازش استفاده کنن. https://github.com/jmiao24/Paper2Agent https://www.nature.com/articles/s41586-026-11044-y @DevTwitter | &lt; Mohammad Zahedipour /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/sgFoEcOZbAtJqYoKU1eayTjToZ_NPBNBwdAi1tyhN6XpSZzuKLgSLVaoa39b387X_DUuX0D8pUsk8w6zwpoK6qtuqHccbZ3VW2NBRgIw8Kq9rwoSPhivYTj4_frf31d7oopiHzEPf4fNrXR2IBsofBz3NJEXUMDiaXMj5cAd4uaJZLIuQs_NPzi5DveprHnfYD0rV2kVmPWmNR5D9e__XAr82flImOsguWrrMWzUgdezvOPFP35XhMURQeVr3_Rz0I7KIYKkhlsdIUb7PChf6i6nNnGjhVg310y5EaXdiA9U5VRi91vsnu3UM-r8-oiXerCk0RbnJ15jwr1ueOGo8Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ادعا شده که که رمزنگاری RSA-2048 شکسته شده اگه شایعه صحت داشته باشه، پشمامون میر…</title>
+      <link>https://t.me/devtwitter/14130</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14130</guid>
+      <pubDate>Mon, 30 Nov 2026 04:39:58 GMT</pubDate>
+      <description>ادعا شده که که رمزنگاری RSA-2048 شکسته شده اگه شایعه صحت داشته باشه، پشمامون میریزه حدود ۴۹٪ گواهی هایی TLSای که کلافلر صادر کرده RSA-2048عه یعنی انگاری نصف اینترنت بی دفاع میشه عالی شد! @DevTwitter | &lt; Saman Ismael /&gt;</description>
+    </item>
+    <item>
       <title>چطور نتفلیکس با کمک دیتا تصمیم می‌گیره کدوم تصویر رو به کاربر نشون بده؟ تا حالا …</title>
       <link>https://t.me/devtwitter/14129</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14129</guid>
@@ -106,7 +129,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14117</guid>
       <pubDate>Sun, 29 Nov 2026 08:02:52 GMT</pubDate>
       <description>دوستان اگه یوزر Antigravity هستید این اسکیل جدید و سبک که خود تیم جمنای داده رو حتما نصب کنین مقدار خیلی کمی از کانتکست میگیره ولی پرفرمنس رو خیلی بهتر میکنه: https://github.com/google-gemini/demolab یا مستقیم: npx skills add google-gemini/demolab --skill deep-research @DevTwitter | &lt; AmirSA /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/odNEXgSiYcBeNByoeqb97968u9ANMHNZs56xYPvqIyaVCs6BVjUFs9-GGh4IlIPvmTRdkP-rN8y6jTFa3JTUdyWyb6JuWgJSO_4gt50_GmH2A2wgB8CdWnEEw2S3EPSyerXVOVy9FMqmEG77uUvUuS-r7BQxayctfNuZu5N9nM7vL8mg1tCWF2tKmugYgWMEd50KYdO-cbUyNlddcScmalMe0E7ciSmh2j-d-UnRVI-szzJaqCCN6pIK6mowRPMzalLaxun8iKmx1TEtRn7_Z70yNSFpEy52txi9mW3b2cY6FBjGFd2arG6SZPS4gCs35rZo4vmJL-wXk5zgIk3law" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/AQ8bZUuQYyh0KtddkSSaNdKd3O7vqZv-mwqnKKMlc4J7-vobdLudrhjotPI8a2Z_eqsC2Pdo9A8ZpQQGxiavoJosR4c93HfgGn-M_ewp3-Q3mbmrP4amgdzdTeDIYFy3dz6EA668FsRDr3AsQMeasPj_bC6f7mygfxFVBXwIrvmLCjvsH39jmdcCYlalBkBArvQJUkjeDrBx1tiirK1ZGvITgs76QgvDaWNcl7hn7GjqxIP7Bjd0UfEhf8awyTLrY5bt5whsK4OFuYI3xpjaCrMj60EVJJ0V1K21ooMHXboFAdFcWsINSKSaCHyziWZVHPPJGvU9pZehOCE4MeyaQQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🔴 برنامه‌نویس های عزیز که در کسب‌وکارهای آنلاین، فروشگاه اینترنتی، طلا، ارز و ف…</title>
@@ -121,7 +144,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14115</guid>
       <pubDate>Sun, 29 Nov 2026 06:39:52 GMT</pubDate>
       <description>۱۰ ریپازیتوری GitHub برای ارتقای ویدیوهای موشن‌گرافیک با HyperFrames 01. ReelForge ساخت قطعه‌های موشن‌گرافیک و تست رندر https://github.com/gongnyang/reelforge 02. Tegaki ساخت انیمیشن دست‌نویس با فونت‌های واقعی https://github.com/gkurt/tegaki 03. Animated Diagrams Skill ساخت دیاگرام‌هایی که به‌صورت خودکار رسم می‌شن https://github.com/omkamal/animated-diagrams-skill 04. Design Engineering تولید افکت‌های صوتی بر اساس حرکت عناصر https://github.com/AgentsORG/design-engineering 05. Huashu Design سیستم کنترل دوربین با قابلیت حفظ موقعیت هنگام جابه‌جایی بین فریم‌ها https://github.com/alchaincyf/huashu-design 06. HyperFrames Student Kit قالب‌های Card و ابزارهای ویرایش و حذف سکوت https://github.com/cryomon/hyperframes-student-kit 07. HyperFrames Motion Library مجموعه ۲۳ قالب آماده برای نمودارها و ویدیوهای توضیحی https://github.com/nutllwhy/hyperframes-motion-library 08. SaaS Motion Kit شش سبک بصری و ابزار بررسی تنوع خروجی https://github.com/tugrawork-creator/saas-motion-kit 09. Product Launch Motion ابزار ساخت انیمیشن Cursor، افکت Film Grain و کنترل زمان‌بندی https://github.com/AbubakrChan/product-launch-motion 10. HeyGen HyperFrames Skills مجموعه Skillهای رسمی HyperFrames برای Coding Agentها از جمله Codex https://github.com/heygen-com/hyperframes @DevTwitter | &lt;Yarad/&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FDXS_mmctCu5NrUwfJ4m9kI_6h0ErA8Ypka84ObnOpFEym3fv-Lr4_BY1hXeYDK9bwKJfVRlCWLzBIWHppsZ5la2nHsly7yKNojJ5o7lz3b9EBDmN8aE-_WnQfq5iMdNsn6cX8SSzrUKeivU4xh_FMy5pCYk9jjhpTRNQeZnzGAIKf-zCJgEV-ZjTBHJKd3kNqgunbOGloT4-mCBVSao1noUlzymNTBfhFFw3y-56BRrbYXaK7MKw5HyxIvN9AjbK7eerpUfCxiiXyM98OarXPVTqio6U2gqEwWEks6xh9U5B-X5OJq0Ve7ytXkLLJqismRN9kTQNbBn0eNBLFwvQA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/dlwXpI7mpFuoreg1beCV4GwK0FjBew3VK__yAAz5O0kmMKAuFmPqL24HAOQZUS7egmqNMMU3ZYryIm9-hj44WcWpgOI9Z3x1LHz5yiCk_qPuOfBme00RlTCaiXLIEda3POy7GY8SuSvbYHTH7QD6TUarvwMeEzz7CDMKv_mlB7CgjMYgxHPGXIKwbMkwvP2Ca2uJkNCKBaLlLOT-3otFwWyLScR5Rlx71EPanfv_j-_lUw91YEkVo1gpsNDkQa1_wV9UoM9xU-xpnkqVR0ofVp-L6fNxGEgEi9GDDp-8nBzBmT6-IS-49fyxlUO2OroG14ayguc6J3_ceQIFv7kNJw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>استفاده رایگان از DeepSeek V4.1 Flash و MiniMax M3.1 Flash با https://Packet.ai …</title>
@@ -129,7 +152,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14114</guid>
       <pubDate>Sun, 29 Nov 2026 05:38:52 GMT</pubDate>
       <description>استفاده رایگان از DeepSeek V4.1 Flash و MiniMax M3.1 Flash با https://Packet.ai از طریق API و بدون نیاز به GPU شخصی ازشون استفاده کن! توکن ورودی و خروجی رایگان سازگار با OpenAI API مناسب Agentها و Coding رایگان تا ۱۶ دسامبر ۲۰۲۶ @DevTwitter | &lt; Miss AI /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/nmaf_CUM83-ARMgTAS1h2evY2s4P247qK139HopN-xpSzNlb6dLychuabBgxvvffg0ZCUzBxfzHLKxpsVLEVUk7-uVo08jk9zMGc1rHWWoRUkty8mumwaDEtMP_rXxUzjVFS6EOOLhEnBHLzEVRoFYnTl1fUCbRIOzMoC7YW_x0rN9vxKda9efBkgqIV-_Lo2RM6lEhvzPECpNbhzCDVi86KV81eFW8Pd8YVr2Y5WvsSFQHh3Uahkd9tb1-UNh-0Sfjo9TmW9H7UCZZXFRoIEwMfKLxNareqsCecrZUjfGILfzVLSB9ZHEm-cM6QFS8H0GftJTYicy-Z4480A6UH_Q.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ZnjKbIpCtYw4GyS46-wC1369_T_2ErstBKF6vQIm5siECeEbRsGsk1MKVfY1txvJcjFNYvjcjJQcxI-uszVxf-J9KZOFvTf8fDuPwwRRbJlirgdV9-VqawThjNl0IRLQDe0FM6QfDOpL_Mv5chz_L8LqbHq7koC2IuhHo38L4DmmfpfrouNOmgb8b45ii-909thkdgGidQu_xqNVLXXkduJf3JOokNh2P5zPCnIWH0Pcb65taQA_aOYooIsCWHh1tJ0WT8a8JG8_NWmXteMbe_9H3Rjh7I8uudzxSkNzxl4EKTl2Z-ekM80FyoL8cieLJZ56Qqm9frFE0Xm85JHOOg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>ددلاین پروژه نزدیکه و ChatGPT یا Claude نداری؟ 😩 نه کارت خارجی می‌خواد، نه اشتر…</title>
@@ -138,30 +161,6 @@
       <pubDate>Sat, 28 Nov 2026 19:29:51 GMT</pubDate>
       <description>ددلاین پروژه نزدیکه و ChatGPT یا Claude نداری؟ 😩 نه کارت خارجی می‌خواد، نه اشتراک ماهانه. 🎓 تارس ، ساختهٔ بچه‌های دانشگاه شریف: 💸 تا ۹۰٪ تخفیف روی مدل‌های Claude و GPT 💳 پرداخت ریالی؛ با چند دلار شروع کن ⏱ بدون محدودیت ۵ ساعته و هفتگی 🛡 تضمین بن نشدن پروژه، پایان‌نامه و کدت رو همین امشب تموم کن 👇 👈 همین الان رایگان ثبت‌نام کن 🆔 : [ سایت | اینستاگرام | تلگرام ]</description>
       <enclosure url="https://cdn4.telesco.pe/file/RmjHAaP6NZeOmwexRiguQx3rCeylVGutBpodYdowOZ8lE4JavMA-pt9NQ_wTMU30-TNQhJFDF52a3sxhUJgGVRqL8t2Td80DfdJzOndmYc5BCRO_6QlHCdy0zkZdhO9GiEuBlHJaxHYuOMgLfg4lLgjBTo0imbGg9W7DMX6Wnhk9G5ERzBJYNAHH1TIUP7dVkOe9YpibL2FJwl1Z8vqNccecKvrKsAq6H1_7TQf2siZxjMYyumRbThZ77ik_7Vq_KTiZ4aRLeusnOQ23IUMnPJpK6NWhNk-vAjy60q1GGFNeJlbyREnI5RUBX3U6fnYD3Eds9SvQk-R6wKTMWGcf7g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یک مجموعه جذاب برای توسعه‌دهنده‌های Three.js منتشر شده که تکنیک‌های گرافیکی پیشر…</title>
-      <link>https://t.me/devtwitter/14112</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14112</guid>
-      <pubDate>Sat, 28 Nov 2026 19:05:16 GMT</pubDate>
-      <description>یک مجموعه جذاب برای توسعه‌دهنده‌های Three.js منتشر شده که تکنیک‌های گرافیکی پیشرفته‌ای رو به‌صورت رایگان در اختیار توسعه‌دهنده‌ها قرار می‌ده. پروژه Three Advanced Techniques شامل تکنیک‌هایی برای بهبود جلوه‌های بصری و بهینه‌سازی رندر در پروژه‌های سه‌بعدیه که با استفاده از TSL پیاده‌سازی شدن و برای WebGPU بهینه‌سازی شدن. از جمله تکنیک‌های موجود در این مجموعه: - محاسبه سریع انسداد محیطی (Fast GTAO) - ایجاد سایه با نورهای سطحی (Area Light Shadows) - افکت درخشش سریع (Fast Bloom) - ایجاد محوشدگی حرکتی (Motion Blur) یکی از قابلیت‌های جالب این مجموعه، امکان ترکیب این تکنیک‌ها با یکدیگه برای رسیدن به خروجی‌های بصری متنوع‌تر و حرفه‌ای‌تره. مشاهده دموها: https://three-advanced-techniques.com/ سورس کد: https://github.com/marcofugaro/three-advanced-techniques @DevTwitter | &lt; Zeinab Anvari /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iYxHhcEk6M2rR8yuTEetUh40Y7b9Ac5idr8LqrHYD_VeT2HRjKWKsKUzEGZYR8W7Ui5Q3nAhkNoL-36ew32kCX2kOECZooXvG8CG5Kma0CtnMoUIg79Br0HGOp0E93FUexzv96bBhqM7_XTkPtiVH4YSPyYw3lgvrWiFpDLqhjdqmx0HZzly7lKxC5o5ds7Ytt3NUd7RrNptxTEfLRL9GS7ccFIzM6LN2_jXzy9BOvX5s1QVmLarlPq0-jDJwMCG1JVNUQQ19Aj_cz_0iOXrmKxSg6_5dYP8z_TZajaILnVQc910vE25G29VnieUxIL-Cg_aFBxdtSB--tvA5zsnNQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً…</title>
-      <link>https://t.me/devtwitter/14111</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14111</guid>
-      <pubDate>Sat, 28 Nov 2026 18:33:59 GMT</pubDate>
-      <description>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ &amp;rlm;اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ &amp;rlm;فقط ⁦۲٬۱۹۹٬۰۰۰⁩ تومان⁩ 🆙 ‌‌&amp;rlm;⁧ ✔️ «گارانتی کامل» در برابر مسدودی! &amp;rlm; ⏳ تحویل در حداکثر سی دقیقه! 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mTIlO6gOJwxxWv7IRN-gSfT1FHHc3nG3-iU90c1MvPgl_aaADZHPLFnExh4AFeQR4vygWf6Spm5Xvf91H9bnGDVW4cpDL09ikJblAQgajQJl8knektYA-i7MppjP2S_Fqgz7atwPn2kW2WFHkEUR-Cfr-IqVE9R5XOMs5gze0KtGyJ-YcSCM16Jg51ObemCkciUvx0ZEH_WqVyhV7AXOY3rZaPDu-Vw-hFlx-PMg_Rf1VeK37TEHRiv15z5R0j80t36jeq8yuFZ37TLbx0fOmPifoVnIqkj5YbglehZuJ8M-b2gUUaGkGHIxnqBRJ_G44IZwBGWQmgxYEAzgupplgQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اجرای کامل لینوکس مستقیماً در یک تب مرورگر — یدونه کاربر به پروژه ساخته به اسم u…</title>
-      <link>https://t.me/devtwitter/14110</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14110</guid>
-      <pubDate>Sat, 28 Nov 2026 18:19:01 GMT</pubDate>
-      <description>اجرای کامل لینوکس مستقیماً در یک تب مرورگر — یدونه کاربر به پروژه ساخته به اسم unkernel که ادعا داره لینوکس رو مستقیم رو مرورگر اجرا می‌کنه. نویسنده، هسته واقعی لینوکس رو به WebAssembly تبدیل کرده. میتونید بسته‌ها رو نصب کنید، پایتون، Node.js، برنامه‌های گرافیکی، عوامل هوش مصنوعی و حتی کروم رو داخل خود کروم اجرا کنید. همه چیز به صورت لوکال روی دستگاه شما کار میکنه و فایل‌ها و تغییرات مستقیماً توی مرورگر خودتون ذخیره میشن. https://unkernel.dev/ @DevTwitter | &lt; Erfan /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/c7uTpHgBGvirFMtf0UICUWZrmwekGFgGXr2aMvTnNlfDhtcnExv79iArdSiW8r0NviQE5QNPgnJR0eHJasCze241mBJ7bHa2yN-2eOA3LX99kfOrp9kfKYTpB5AySSnf2gVqToESIzFsr2Co_DbRs4VUzgmWH8iuJzI3bImBlIdN1WecT2wS03Y5_tWvnhMWXhqwdUmBlp_gHpn7lsEthtVR_MPobaUkJB_9TkkyA_cWwWbDEyn4IiKzV6vIQNNKgx-K8Sh_XTCBPR3wvGHDbvYRVhwHRpq3Og-lN1z-ebm58G6ozcu-ezbQMrtr4zej1YBITR9mZz4qw1W_1Sli-w.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
