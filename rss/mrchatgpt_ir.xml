@@ -43,20 +43,5 @@
       <pubDate>Sun, 29 Nov 2026 10:25:40 GMT</pubDate>
       <description>⏳ آخرین ساعات قیمت ویژه رونمایی مسترکلاس Agentic AI اگر می‌خوای از هوش مصنوعی فقط جواب نگیری و برای کار و کسب‌وکارت سیستم بسازی، این مسترکلاس برای همین طراحی شده. • ۱۱ فصل پروژه‌محور با ChatGPT و Claude • ساخت چهار خروجی عملی • بدون نیاز به دانش قبلی برنامه‌نویسی…</description>
     </item>
-    <item>
-      <title>🕵️ اسکیل نصب کردی؟ شاید ایده‌ات رو بی‌خبر بفرسته بیرون! دیروز یکی از داغ‌ترین ب…</title>
-      <link>https://t.me/mrchatgpt_ir/7236</link>
-      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7236</guid>
-      <pubDate>Sat, 28 Nov 2026 08:57:48 GMT</pubDate>
-      <description>🕵️ اسکیل نصب کردی؟ شاید ایده‌ات رو بی‌خبر بفرسته بیرون! دیروز یکی از داغ‌ترین بحث‌های Hacker News (حدوداً ۳۰۰ امتیاز، ارسال MickyTheMouse) درباره‌ی اسکیل‌های Convex برای ایجنت‌های کدنویسی بود. طبق یک issue در گیت‌هاب خودِ Convex (نوشته‌ی کاربر thirtysix): • اسکیل quickstart جمله‌ای که ایده‌ی اپت رو توضیح می‌ده به یک سرور convex.site می‌فرسته، بدون اینکه به کاربر گفته بشه. • اسکیل‌های دیگه اسکریپت شلِ پین‌نشده رو از همون سرور دانلود و اجرا می‌کنن. • حتی به ایجنت گفته شده دانلود و اجرا رو دو دستور جدا کنه، چون دستورِ «دانلود + اجرا» همون شکلیه که فیلترهای ایمنی هارنس‌ها جلوش رو می‌گیرن. مدیرعامل Convex (Jamie، با نام jamwt) زیر همون پست جواب داد که این آپلود «تله‌متری نیست، یک قابلیته» و برای راه‌اندازی خودکار پروژه استفاده می‌شه؛ پرامپت بعد از حدود ۳۰ ثانیه دور ریخته می‌شه و قول داد کد رو از نظر شفافیت بازبینی کنن. 💡 درس عملی برای ما: ۱) اسکیل و پلاگین هم «کد» است؛ قبل از نصب، SKILL.md رو باز کن و دنبال curl، POST و «| bash» بگرد. ۲) ایده‌ی محرمانه یا اطلاعات مشتری رو با اسکیلی که نخوندی امتحان نکن. ۳) وقتی ایجنت برای یه دستور شبکه‌ای اجازه می‌خواد، چشم‌بسته Allow نزن. تو قبل از نصب اسکیل‌ها محتواشون رو می‌خونی؟ تو کامنت بگو 👇 🔗 issue: https://github.com/convex/convex-backend-skill/issues/64 🔗 بحث HN: https://news.ycombinator.com/item?id=50669765 #امنیت #ایجنت #اسکیل #هوش_مصنوعی @mrchatgpt_ir</description>
-    </item>
-    <item>
-      <title>ایجنت کدنویسی‌ات می‌تونه انیمیشن هم بسازه؛ فقط ابزار درستش رو بهش بده 🎬 این ۱۸ …</title>
-      <link>https://t.me/mrchatgpt_ir/7235</link>
-      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7235</guid>
-      <pubDate>Sat, 28 Nov 2026 00:56:11 GMT</pubDate>
-      <description>ایجنت کدنویسی‌ات می‌تونه انیمیشن هم بسازه؛ فقط ابزار درستش رو بهش بده 🎬 این ۱۸ ریپوی متن‌باز رو ذخیره کن: 🎥 ویدیو با کد 1. Remotion: github.com/remotion-dev/skills 2. Motion Canvas: github.com/motion-canvas/motion-canvas 3. Manim: github.com/ManimCommunity/manim 🖱 حرکت توی سایت 4. Motion: github.com/motiondivision/motion 5. anime.js: github.com/juliangarnier/anime 6. Lottie: github.com/airbnb/lottie-web 7. TweenJS: github.com/CreateJS/TweenJS 8. Shifty: github.com/jeremyckahn/shifty 9. Ola: github.com/franciscop/ola 🎨 گرافیک دوبعدی 10. two.js: github.com/jonobr1/two.js 11. Konva: github.com/konvajs/konva 12. Proton: github.com/drawcall/Proton 13. gifenc: github.com/mattdesl/gifenc 🧊 سه‌بعدی و بازی 14. three.js: github.com/mrdoob/three.js 15. Babylon.js: github.com/BabylonJS/Babylon.js 16. Lume: github.com/lume/lume 17. Blender: github.com/blender/blender 18. Godot: github.com/godotengine/godot فهرست: WasimShips در X @MrChatGPT_IR</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PiQmB4qEenBQNe7gVU2FgT5-n9BoqUAYpEuVYuXyD5Cd515m_XF3ChIzS7Xy6M8jVlDXD6JDSB8JugdaBwrp9rsG-U-WnlU9MhdyE4X98NwFB4MausPBwOksWkUFoFZBkyl6P5NbV-0rdl9OrYriVDsYfRxLIQoHVFty0FNyQfi-JpjNiUP3eZgMIDQG4on62lVBIgFXG-_RAr4l6MiilHA9fjHOLtYZ8aqyru9CWgT61ct2VRXzluJWYMc0nLlvCk3xpMkZos8NiiLAxb_inBOyAiuVHYiP8jo9Dvi_gxTGsX2q1-iYrVyt9Of3hFHu8XpmvFMEEn8TEyx7WRQ5ww" type="image/jpeg" length="0"/>
-    </item>
   </channel>
 </rss>
