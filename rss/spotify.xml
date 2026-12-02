@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/spotify.xml" rel="self" type="application/rss+xml"/>
     <description>Music news from Spotify</description>
     <language>en</language>
-
+    <item>
+      <title>​ 🎉 SPOTIFY WRAPPED 2026 IS FINALLY HERE! 🎁 🎧 ​The wait is officially over! Y…</title>
+      <link>https://t.me/spotify/23</link>
+      <guid isPermaLink="true">https://t.me/spotify/23</guid>
+      <pubDate>Wed, 02 Dec 2026 14:30:01 GMT</pubDate>
+      <description>​ 🎉 SPOTIFY WRAPPED 2026 IS FINALLY HERE! 🎁 🎧 ​The wait is officially over! Your personalized 2026 Wrapped is now live on Spotify. ✨ ​It’s time to unlock your top artists, most-played tracks, total listening minutes, and your official musical personality of the year. 🔥 ​ 📲 Can&apos;t see it yet? 1️⃣ Update the Spotify app to the latest version. 2️⃣ Type &quot;Wrapped&quot; directly in the search bar if the banner isn&apos;t showing on your Home screen yet. ​Open the app, explore your year in music, and save your brand-new Your Top Songs 2026 playlist! 🚀 💚</description>
+    </item>
   </channel>
 </rss>

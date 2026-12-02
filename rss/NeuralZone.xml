@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/NeuralZone.xml" rel="self" type="application/rss+xml"/>
     <description>@NeuralZone – Curated, hand-picked AI tools and services that are actually useful. Buy ads: https://telega.io/c/NeuralZone contact us via @photofixer</description>
     <language>en</language>
-
+    <item>
+      <title>Morse: private, uncensored AI chat. Uncensored models next to the ones you alrea…</title>
+      <link>https://t.me/NeuralZone/440</link>
+      <guid isPermaLink="true">https://t.me/NeuralZone/440</guid>
+      <pubDate>Wed, 02 Dec 2026 10:20:41 GMT</pubDate>
+      <description>Morse: private, uncensored AI chat. Uncensored models next to the ones you already use, in one app. Your chats stay encrypted on your device, and Morse never logs any data. Works in your browser. Try Morse →</description>
+      <enclosure url="https://cdn4.telesco.pe/file/UEpELFa-BzKnGhHH9PwvKAv2DCDjjS5Emb1kuIEgNxt7UvmObc4KQXbjLKZ43EM11FErV6pgC9DE0oPIBT6QsA9iNoFaCWpVRqUS1OSWgrxrNfpG1Ozcgx3j7N0aJCHyS8puw5zTP1mCXEA5y9Ecc160J5dAxE_pVLLQXPX2s7pINy9wOAAZjZaLDej6n0nVejIh7z1v4aGpOktaczGw9NsQEWE9aUunW--EQ1Wn0_xB1jxqAl7iTjdrtlj9XzUEUct6UaM9MwCYg7rd38VsUKjNwJFnqGCApgLICM0rBo1VVX5keKI72hgsNCXKbEwgkw32nJZ_isVXXHm8P2R_Zg.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

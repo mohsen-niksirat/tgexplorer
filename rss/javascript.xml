@@ -7,6 +7,20 @@
     <description>JavaScript ecosystem news</description>
     <language>en</language>
     <item>
+      <title>JavaScript #3636</title>
+      <link>https://t.me/javascript/3636</link>
+      <guid isPermaLink="true">https://t.me/javascript/3636</guid>
+      <pubDate>Wed, 02 Dec 2026 06:31:18 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>CHALLENGE const a = 0.1 + 0.2; console.log( a.toFixed(2), Number.isInteger(5.0),…</title>
+      <link>https://t.me/javascript/3635</link>
+      <guid isPermaLink="true">https://t.me/javascript/3635</guid>
+      <pubDate>Wed, 02 Dec 2026 06:31:18 GMT</pubDate>
+      <description>CHALLENGE const a = 0.1 + 0.2; console.log( a.toFixed(2), Number.isInteger(5.0), Number.parseInt(&apos;08&apos;), (255).toString(16), Number.MAX_SAFE_INTEGER + 2 === Number.MAX_SAFE_INTEGER + 3 );</description>
+    </item>
+    <item>
       <title>JavaScript #3634</title>
       <link>https://t.me/javascript/3634</link>
       <guid isPermaLink="true">https://t.me/javascript/3634</guid>
@@ -33,20 +47,6 @@
       <guid isPermaLink="true">https://t.me/javascript/3631</guid>
       <pubDate>Mon, 30 Nov 2026 06:31:06 GMT</pubDate>
       <description>CHALLENGE const target = { a: 1, b: 2 }; const handler = { get(obj, prop, receiver) { if (prop in obj) return Reflect.get(obj, prop, receiver); return `missing:${String(prop)}`; }, has(obj, prop) { if (typeof prop === &apos;string&apos; &amp;&amp; prop.startsWith(&apos;a&apos;)) return true; return prop in obj; } }; const proxy = new Proxy(target, handler); console.log(proxy.a, proxy.c, &apos;a&apos; in proxy, &apos;z&apos; in proxy, &apos;abc&apos; in proxy);</description>
-    </item>
-    <item>
-      <title>JavaScript #3630</title>
-      <link>https://t.me/javascript/3630</link>
-      <guid isPermaLink="true">https://t.me/javascript/3630</guid>
-      <pubDate>Sun, 29 Nov 2026 06:32:54 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>CHALLENGE const original = { a: 1, nested: { b: 2 } }; const shallow = { ...orig…</title>
-      <link>https://t.me/javascript/3629</link>
-      <guid isPermaLink="true">https://t.me/javascript/3629</guid>
-      <pubDate>Sun, 29 Nov 2026 06:32:54 GMT</pubDate>
-      <description>CHALLENGE const original = { a: 1, nested: { b: 2 } }; const shallow = { ...original }; const deep = structuredClone(original); shallow.nested.b = 99; deep.nested.b = 100; console.log(original.nested.b, shallow.nested.b, deep.nested.b);</description>
     </item>
   </channel>
 </rss>
