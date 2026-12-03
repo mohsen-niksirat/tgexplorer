@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/spotifynews.xml" rel="self" type="application/rss+xml"/>
     <description>Spotify news and updates</description>
     <language>en</language>
-
+    <item>
+      <title>Spotify 2026 Wrapped https://www.spotify.com/us/wrapped</title>
+      <link>https://t.me/spotifynews/275</link>
+      <guid isPermaLink="true">https://t.me/spotifynews/275</guid>
+      <pubDate>Thu, 03 Dec 2026 06:08:24 GMT</pubDate>
+      <description>Spotify 2026 Wrapped https://www.spotify.com/us/wrapped</description>
+      <enclosure url="https://cdn5.telesco.pe/file/VHix0DtFNfbuCdPvZy0yeq2lkzEeI2ARoRDmHNH4yb1oIh2Qith9e0BkiQgK737e1pRm3cULFxWt1Ow_OiRxEWFrzTGlJvs36jGDabxlpR42uajbISKJUiirX9cJZmtOC2Eh_dDbRcaDb3m2qeLwRytb5yahO6cWj0WrCjcAQdKb5rC7ve4W-iCh8CM9hIWp0VN96xnHHRA5SxIa_KW9BaPD0ICPiyBjyU8g2L4bfxOIvCYeOVxKeiManpenffshxmLeEn7otxoWlfi-GGdOscaZk2hJhZgrWdS4NHyIVDC54aFCznp6xBRBooMfEazXKKx0q24Z0aqOUg942G97EQ" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

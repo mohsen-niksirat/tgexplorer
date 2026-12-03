@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/Ethio_Coders_channel.xml" rel="self" type="application/rss+xml"/>
     <description>✨ Welcome to Ethio Coders&amp;#33; ✨ 👨‍💻 Learn coding step by step ⚡️ Free Frontend &amp; Backend tips 🚀 Boost your skills, build real projects 👉 Ready to level up? Join us and start coding smarter, not harder&amp;#33; 🌐 &quot;Code smarter, grow faster — with Ethio Coders&amp;#33;</description>
     <language>en</language>
-    <item>
-      <title>Top 10 Web Development Technologies 🌐 1. 🟨 JavaScript — 98% usage 2. 🔵 TypeSc…</title>
-      <link>https://t.me/Ethio_Coders_channel/5843</link>
-      <guid isPermaLink="true">https://t.me/Ethio_Coders_channel/5843</guid>
-      <pubDate>Mon, 30 Nov 2026 10:58:40 GMT</pubDate>
-      <description>Top 10 Web Development Technologies 🌐 1. 🟨 JavaScript — 98% usage 2. 🔵 TypeScript — 78% adoption 3. 🟢 Node.js — 75% backend choice 4. ⚛️ React — 70% frontend framework 5. 🅰️ Angular — 55% enterprise use 6. 💚 Vue.js — 49% growing popularity 7. 🐍 Python — 48% for full-stack 8. 💎 Ruby on Rails — 45% rapid development 9. 🐘 PHP — 43% widespread use 10. ☕️ Java — 40% enterprise solutions</description>
-    </item>
+
   </channel>
 </rss>

@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/rockstargames.xml" rel="self" type="application/rss+xml"/>
     <description>Your #1 source for GTA &amp; Rockstar Games news</description>
     <language>en</language>
-
+    <item>
+      <title>All 37 GTA 6 loading screen artworks. @RockstarGames 😠</title>
+      <link>https://t.me/rockstargames/595</link>
+      <guid isPermaLink="true">https://t.me/rockstargames/595</guid>
+      <pubDate>Thu, 03 Dec 2026 04:08:15 GMT</pubDate>
+      <description>All 37 GTA 6 loading screen artworks. @RockstarGames 😠</description>
+      <enclosure url="https://cdn1.telesco.pe/file/FT92sXdTK1JlP4FBJ29E66Qyn-zF_4TMHZ-QyALLE6AVHnLC1r2pDQGlb-yngJHSL5VcLD_KIDC4PoW-v3nUFcRKCbzLImffDEPzSrwtUaePi36zOljY0qn_8EDpNsel7pK8sSoNIcIYXx7hN34nxEC3_gZxrUMr0BCgNy8oo2cY635778L3aNJZ5-M-ESSx4zEMLYs6dlOHnyYWVIj03ng7BtvzNYyhdz9xo-k6qIafbPcWjfO4fzHAGY1Tn1pJT9NaXEsmILOvaOY_DEncT4kXLomDnDjOu5cwqzpm55DClwj2Z6DHddiyGqcr17LxWrUyc-BJBRScazWHbsSmOg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

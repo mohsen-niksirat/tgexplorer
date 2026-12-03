@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/rocketlab.xml" rel="self" type="application/rss+xml"/>
     <description>We build rockets and spacecraft that open access to space</description>
     <language>en</language>
-    <item>
-      <title>&quot;Night Owls Never Sleep&quot; on its way to space with Electron for our 14th synspect…</title>
-      <link>https://t.me/rocketlab/533</link>
-      <guid isPermaLink="true">https://t.me/rocketlab/533</guid>
-      <pubDate>Sun, 29 Nov 2026 21:10:43 GMT</pubDate>
-      <description>&quot;Night Owls Never Sleep&quot; on its way to space with Electron for our 14th synspective mission.</description>
-    </item>
+
   </channel>
 </rss>

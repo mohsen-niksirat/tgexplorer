@@ -7,6 +7,138 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Вайб-кодинг #4536</title>
+      <link>https://t.me/vibecoding_tg/4536</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4536</guid>
+      <pubDate>Thu, 03 Dec 2026 15:26:58 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Apple, Google, OpenAI и ещё пять американских технологических компаний выступили…</title>
+      <link>https://t.me/vibecoding_tg/4535</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4535</guid>
+      <pubDate>Thu, 03 Dec 2026 14:26:58 GMT</pubDate>
+      <description>Apple, Google, OpenAI и ещё пять американских технологических компаний выступили с беспрецедентным совместным заявлением, призвав всех незамедлительно перейти на новые алгоритмы шифрования. Всю суть происходящего можно изложить в трёх пунктах. Ситуация действительно…</description>
+      <enclosure url="https://cdn4.telesco.pe/file/GY_mkyUyDPgBHSng-MhLnzD1N9PEnGoFDHCtfUCoug1YXOQORlvF-BmEPHw2SipClmhF2aCvBd00f33EhG73GepCbpKodtRMWxe7YiDfdWTkyA8sa_agOHjtSNacXH5BSCqNQcnTkRyvqTydBkGD3qNhJj4NP5euH2-GLPyyP62GI1VcKcy4VrDne9hmASmA58wZCRqccBDf3tB2ivbkfyhOkJ3yRWOeh-bW4RU4PCgSKdQ71CGR0_xXMqjDz8T68ZcPIMiT3_oR1ntn6xDUKqbhdQ8UweTLS7PBB2jm4_9N-s06hmvwSnD9H3nSjUMT53R7MwS1m_72eWbDAr-qdQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Пользователи Antigravity наконец-то могут перестать завидовать возможностям Code…</title>
+      <link>https://t.me/vibecoding_tg/4534</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4534</guid>
+      <pubDate>Thu, 03 Dec 2026 13:26:58 GMT</pubDate>
+      <description>Пользователи Antigravity наконец-то могут перестать завидовать возможностям Codex по управлению рабочим столом. В официальном руководстве Google AI Studio, подготовленном совместно с партнёрами, представлено решение Cua Driver, которое позволяет ИИ-агентам управлять графическим интерфейсом операционной системы. - Работа в фоновом режиме. Пока агент выполняет задачи, вы можете продолжать пользоваться компьютером, практически не деля с ним курсор мыши. - Поддержка macOS, Windows и Linux. Агент может взаимодействовать с нативными приложениями, Electron и браузерами. - Для поиска элементов интерфейса используется системное дерево специальных возможностей, а скриншоты служат для дополнительной проверки. Такой подход гораздо надёжнее управления исключительно на основе компьютерного зрения. Самое интересное, что для интеграции с Antigravity не потребуется писать код. Достаточно подключить Cua Driver в качестве локального MCP-сервера и можно приступать к работе. https://aistudio.google.com/learn/partner-cua-computer-use-gemini</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ZlKflWaTlwRkTpK6iVhCybtkgog_jUYbGg6L0Fgk_BI0vmp80Juo75ULovgyusWJoLKDMy1e1Ym8A47Tn802rFqTBbyKSzqzf3lJL6c1qpxQvy6L4AeZKUj-GQHruA6L5gUDOwzpBaPd7HjTfNlGAL_xmvBDFQ_gNWP7zzgLnIrcjMpimxaMURTei5-kNu6TAmQoSwbztKB49BcUlRs6L8OJRxBwQkbHR3f8HuNEhQxC1LpfSXDIyqL4FN4XKCC-aBBCkEvm4wDTOY4Tk6XKnf0G5ztp0DITEDoRPTjDfZnj0E-SxTo7ZYCP4UQC-ACE1DzsD3IwY5RJ2Sb2TaG0mw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>14-летний подросток из Сербии обучил собственную языковую модель с нуля. Для это…</title>
+      <link>https://t.me/vibecoding_tg/4533</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4533</guid>
+      <pubDate>Thu, 03 Dec 2026 12:26:58 GMT</pubDate>
+      <description>14-летний подросток из Сербии обучил собственную языковую модель с нуля. Для этого ему хватило видеокарты RTX 3060 Ti с 8 ГБ видеопамяти. В итоге он создал модель на 326 млн параметров и обучил её на 6,4 млрд токенов. Весь процесс он выложил на GitHub. От сбора данных и предварительного обучения до тонкой настройки инструкций и создания интерфейса для общения с моделью прямо в терминале. Проект набрал 188 голосов на Hacker News. Если у вас есть только обычная игровая видеокарта и давно хотелось разобраться, как именно обучают большие языковые модели, этот репозиторий может оказаться нагляднее многих научных статей. Особенно интересен список ошибок, который автор составил в процессе работы. Он признаётся, что при самостоятельной реализации всего процесса обучения на столь ограниченном оборудовании пришлось столкнуться практически со всеми возможными подводными камнями PyTorch. В итоге он описал девять серьёзных ошибок в документе с описанием архитектуры. Тем, кто собирается самостоятельно обучать небольшие модели, это поможет избежать многих проблем. А если обучать модель самостоятельно не хочется, автор также выложил готовые веса дообученной модели на Hugging Face. Их можно скачать и сразу начать общаться с ней через терминал. https://github.com/luka0x12/Lyra</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ieGldMUxDSQNqunGyDmf8Px2lry9NonXO0lO_IfY2-bbtocO9mlel_NIYsB4FREahk3xpqT8fw-jkH1qeDi-0uAIleqwL9gfstMzLWLrrTelyFirNF1LEZc28O8ttSwT9F76KzHVSH1ZB11D8K1mOa5d_KEbvTVTWi9kSYAkCkwvPDNUE8GoK81KZaD5uL-TD1KKd_8K_HbYbgUqBYeylpsh6fLMoHOrm_DxFOhvZjXyXB3fbATu-hAJ2nFtovR8MX0NMMf1VgzrRlKH55hpqlExQYC756Kki9J-K7smxplO9I-buIFMqJRmOvA9NNYmXF8SmbFAQFzln_sduN2BIw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Теперь приложения macOS можно запускать прямо в Windows. 😏 Кто-то с помощью Cla…</title>
+      <link>https://t.me/vibecoding_tg/4532</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4532</guid>
+      <pubDate>Thu, 03 Dec 2026 10:59:58 GMT</pubDate>
+      <description>Теперь приложения macOS можно запускать прямо в Windows. 😏 Кто-то с помощью Claude разработал WSM — аналог WSL, только для запуска приложений macOS в Windows. Что умеет: - Скачивать и импортировать приложения macOS. - Запускать их непосредственно из Windows. - Выполнять всё локально на компьютере. - Получать доступ к общим файлам. - Использовать аппаратное ускорение GPU. - Управлять приложениями через встроенную библиотеку. В фоновом режиме работает среда выполнения macOS, через которую и запускаются приложения. Проект пока находится на экспериментальной стадии. Поддерживаются далеко не все приложения для Mac. github.com/mxhm11cr/WSM</description>
+      <enclosure url="https://cdn4.telesco.pe/file/fEXevAkV3Li1ktLNUWZ0zn7ODXiZmFvw9WCn74sMl6311XQa0n2ZQOE23nQMfQmXnDg04AGv1X_m-7KbcE4jA1nzRhya5Ez447UZz4wH_KMkB2i8_PRfX8hDy98LAYOhp9m5LzKHN_jJLwC5c7YSRIZa6n-SuYGT-RdnQ5n8ZKXLfX1APLxchnYubER067AZb_k4J5O04YBxHtLIsMnBfYV2yJpY5xPo-Rt3vzKlu5xNU_qZkM3Le9jg4zd_2dyuuTOQg2oHdCtsQLIYa_ih9nBXoTJXeYEimvpAcWcjT3SeXx-uIOHXQPt-EgECYTWEX1xGBIiJwkdis3vpt9Yu7Q" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Неожиданный поворот событий. В Grok Build вновь стали доступны модели OpenAI, в …</title>
+      <link>https://t.me/vibecoding_tg/4531</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4531</guid>
+      <pubDate>Thu, 03 Dec 2026 10:12:58 GMT</pubDate>
+      <description>Неожиданный поворот событий. В Grok Build вновь стали доступны модели OpenAI, в том числе модели семейства GPT-6 (Astra и Sol 6.2). Правда, есть один нюанс. Использование моделей сторонних разработчиков по-прежнему не входит в лимиты новой подписки X. За них придётся платить отдельно. 😓</description>
+      <enclosure url="https://cdn4.telesco.pe/file/dFW02RK6h-bxTpvDdAuV-RFf7wLcLLZhF2AA52dU9eLY0dPbFFGwjkDNsGCW_90xFfWQAdDehxHKvKzUR6xK4biZaYtzrNVMtqYGn693C0UDukKSFL2MEQeZDdNMvIlwk1DxP6Ngo_bDry9-Th9u_EvO6WYT5BFuNBBuhYPz76HXl8Mfl9Bew2QpPC9JRqUm_z3LOkgGb1c-BvxVHLu9Dtaw1Sfa-aBdSdqOLpQAcikQdlaGOchvx2Ff6vblEo_5yQMILsEr64y1o_OUFjbR0JZIS6EZyXKQHXwmpNZtAvYiT9I3O4v5Th7k5Zy4HLgKphDCzn3_v_4vbM82itqluQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Теперь запускать полноразмерную, не подвергавшуюся квантованию модель MiniMax H3…</title>
+      <link>https://t.me/vibecoding_tg/4530</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4530</guid>
+      <pubDate>Thu, 03 Dec 2026 09:05:06 GMT</pubDate>
+      <description>Теперь запускать полноразмерную, не подвергавшуюся квантованию модель MiniMax H3 локально можно всего с 3 ГБ видеопамяти. Да, именно с 3 ГБ. Разработчик nihui, создатель фреймворка ncnn от Tencent, создал проект h3-ncnn-vulkan, который позволяет генерировать видео со стереозвуком без CUDA, Python, PyTorch и даже FFmpeg. Вместо квантования модели проект загружает её веса объёмом 128 ГБ напрямую с SSD по мере необходимости. Текстовый энкодер и DiT работают в BF16, а VAE — в FP32. Для генерации пятиминутного... Нет, пятсекундного видео разрешением 640 × 352 со стереозвуком требуется примерно 3 ГБ видеопамяти и 1,6 ГБ оперативной памяти. Проект поддерживает видеокарты NVIDIA, AMD, Intel и Apple Silicon при наличии поддержки Vulkan. На RTX 3060 один шаг DiT занимает 138,9 секунды против 375,6 секунды у stable-diffusion.cpp. Это делает реализацию в 2,7 раза быстрее. Правда, понадобится 128 ГБ свободного места на SSD и немало терпения. Но сама возможность локально генерировать видео с такой большой моделью, без квантования и всего на 3 ГБ видеопамяти, выглядит впечатляюще. https://github.com/nihui/h3-ncnn-vulkan</description>
+      <enclosure url="https://cdn4.telesco.pe/file/LhSNQMupaih-zqF70H4lU9SKRCGqkdyKon4Bx3EI1zQF47jbcqK6uxNPvW-U6casulTW4tEH27ebYRRIEuwQrDLxx8g-kwxhsrhcA3X4w5v-B6bAV_bEwE0D5dpFsJlhU-ZINPdQ3_qDgLZ8Bn91lQoHs3Rq8N7cyzdTsPjs2fSsrsw8lLQbpeGOCgF8aTTW7eU0fBw_7YEloRBln6BKYRQTlMq9m7C9uC06MZbneyY8Ez071VcAeo3o9TJqhlJeL74bMdI3Nh1K38v8QMdiYLAk4tTodehPZZkZbgvEu35jbSoe4wZLCnF48UrfMcrhLpWNa0fmTrih_cBweb8fIw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>В Telegram появился собственный харнесс для ИИ-агентов под названием Dictator. �…</title>
+      <link>https://t.me/vibecoding_tg/4529</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4529</guid>
+      <pubDate>Thu, 03 Dec 2026 07:59:58 GMT</pubDate>
+      <description>В Telegram появился собственный харнесс для ИИ-агентов под названием Dictator. 🤟 - Подключение собственных моделей, включая ChatGPT по подписке. - Изолированная виртуальная машина Linux и управление компьютером под macOS. - Постоянная память на базе Hindsight. - Поддержка MCP-плагинов и интеграция с Claude Code. - Фоновые задачи, автоматизация и оценка работы агентов. - Интеграция с Telegram и удалённое управление агентами прямо со смартфона. https://macos-beta.telegram.org/dictator/#fast</description>
+      <enclosure url="https://cdn4.telesco.pe/file/MSEboxr83rirmfGOMA9s5HZ-vhiSGpPqgH-VFDHigj4SBqSwF5pqbG6eOZ-UeY13HN9C51_njonpAMrHtRmUiaea2M1IAaZT6UBcz-TLSamVwOkWd22UhsWiBxouN64FClQjfV1D1ndhLJMm3ia29if63EkYprxHipIi3H-Pe25LEg4Wc7-fbL94wCUs2Mhilt028wHru1nQj8bz87NmhSW1A-Lv_tXV40NDhZTR3w_u8fPUXRG0tBujGhMFg1h0lPX_EpLMFiQ42fee0bZySLOiyiAgP0b8yvjC9QrfHFEDwByrWsGE3t01M2YUXlVh9yph88HCSmkdFtZ4ZA-RGw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Сколько реальной API-стоимости дают подписки на ИИ для программирования за ~$200…</title>
+      <link>https://t.me/vibecoding_tg/4528</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4528</guid>
+      <pubDate>Thu, 03 Dec 2026 06:59:58 GMT</pubDate>
+      <description>Сколько реальной API-стоимости дают подписки на ИИ для программирования за ~$200 в месяц? 💸 SemiAnalysis сравнили месячные тарифы популярных ИИ-сервисов, рассчитав стоимость использования моделей по ценам API при достижении полных недельных лимитов. Результаты: - Claude Ultra позволяет получить API-эквивалент на $11 726 в месяц. Это в 58,6 раза больше стоимости подписки. - Google AI Ultra — $10 436, или в 52,2 раза больше. - ChatGPT Pro 200 — $4 484, или в 22,4 раза больше. - Kimi Code Ultra — $1 284, или в 6,5 раза больше. В расчётах также учитывается Google AI Ultra за $199,99 в месяц. По оценке SemiAnalysis, Anthropic и Google значительно опережают конкурентов по объёму вычислений, который можно получить за стоимость подписки. https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x</description>
+      <enclosure url="https://cdn4.telesco.pe/file/KQMCpKY_ExQgBUlKgrhY025XKhJ1tbBnEvhtU_yjhXboOfVmL2NxrpEvyo0FWDetBIVpEsrZUjd4d_YAHuGZralSwudAOKhfy6D-7CNt_eejCTzJ5rPQUE1earLbloihFPysu4QLfU4tdlXGOiMhL0ZGE_4cKj82wqEMATDh15si-CugkZw-ZVGkdwWDqdyaAqVBSxNhB0PNIBvwfneBIwS9vxG8Sx1i4r1DLEIDh2I4OKw0Ljm9HmPf03u_OE-Ri7blnXKi9GwN7WrTMwA6ejsdqldCVkI2DpFA4wMm_KHpBS1-vlTu-Hf1MPTqO5b62NZo9tqpKaPAs6bXsyw5fg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Google выпустила Gemini 4 Live и Gemini 4 Live Translate. Gemini 4 Live работает…</title>
+      <link>https://t.me/vibecoding_tg/4527</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4527</guid>
+      <pubDate>Thu, 03 Dec 2026 06:02:21 GMT</pubDate>
+      <description>Google выпустила Gemini 4 Live и Gemini 4 Live Translate. Gemini 4 Live работает более чем в три раза быстрее предыдущей версии Gemini 3.8 Live. Время до первого аудиоответа составляет всего 0,39 секунды. В тесте Tau Voice v2 модель набрала 79,6% при включённом режиме глубокого мышления и выполнении многоэтапных задач. Также появилась функция Proactive Video. Можно включить демонстрацию экрана во время программирования и попросить Gemini наблюдать за происходящим. Если модель заметит проблему, она сама сообщит об этом голосом. Если ничего подозрительного не происходит, она просто молчит.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/NToKKjVGWEb8n_urRaHzITyiKlEDVwnEF_ddetUviKfIoNQ92gQJn6pSHB1ieJz2URj1jYUq9qhBbJFiYJYuIhslVHEna9TKZXesBQTBkq3XOZUcrpL14lOo22VYYQYClTCo6iO6WMC9j8hG-5g3DdnOzKJHKCxE4yvmCOUAvYixlyAINQU2OcEKygcOMOnsYM5i1uxV5AKkjqCe-PwhoBehRs2vsmWUG_2pKiw4v12smiml1UzZkkk-voEIyqrFeFp1s5YeugIflw6cvEUk4LvebPX_kSkmh4htLoKWB1hFMcwjsEgemvsfmCrmwSXOwjCxJDbYNiAmUY73oj6bYA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Сколько токенов расходуют популярные ИИ-харнессы для программирования ещё до тог…</title>
+      <link>https://t.me/vibecoding_tg/4526</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4526</guid>
+      <pubDate>Thu, 03 Dec 2026 05:05:06 GMT</pubDate>
+      <description>Сколько токенов расходуют популярные ИИ-харнессы для программирования ещё до того, как вы напишете первое слово? 🤔 Согласно исследованию Microsoft Research: - Codex CLI — ~15,1 тыс. токенов и 23 инструмента. - Gemini CLI — ~9,5 тыс. токенов и 16 инструментов. - Claude Code — ~8,5 тыс. токенов и 22 инструмента. - DeepSeek Harness — ~6,5 тыс. токенов и 34 инструмента. - Freehand — ~200 слов и один инструмент Bash. При этом речь идёт лишь о статическом контексте, который загружается ещё до начала работы с агентом. Самое интересное, что минималистичный Freehand обошёл всех перечисленных конкурентов во всех 11 экспериментальных конфигурациях с передовыми моделями, оказавшись при этом на 49% дешевле. https://arxiv.org/abs/2612.02442 https://github.com/microsoft/FreeHand</description>
+    </item>
+    <item>
+      <title>Добавьте всего одно поле в описание инструмента, и Claude перестанет вызывать ег…</title>
+      <link>https://t.me/vibecoding_tg/4525</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4525</guid>
+      <pubDate>Thu, 03 Dec 2026 04:01:01 GMT</pubDate>
+      <description>Добавьте всего одно поле в описание инструмента, и Claude перестанет вызывать его по одному разу за каждый цикл взаимодействия. Вместо этого он будет самостоятельно писать Python-код, который запускает инструмент в цикле, обрабатывает результаты в изолированной среде и передаёт в контекст модели только итоговый ответ. Для этого используется поле allowed_callers: [&quot;code_execution_20260120&quot;] . После этого инструмент становится доступен внутри контейнера Code Execution в виде асинхронной функции Python. Claude может вызывать её в циклах, использовать ветвления и asyncio.gather для параллельного выполнения запросов. Каждый вызов приостанавливает выполнение скрипта и передаёт вам обычный блок tool_use . Вы возвращаете результат работающему коду, а не непосредственно модели. Claude получает только то, что выводит скрипт. Важные нюансы: - При каждом продолжении необходимо передавать обратно идентификатор контейнера. - В описании инструмента нужно указывать структуру возвращаемых данных. https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling</description>
+      <enclosure url="https://cdn4.telesco.pe/file/pPc88dut7lS9QrxMXa9wKORYh5MAeRas_ocWDAhMFrVrGoMzXJguFPS35qBcCEuxaSOBsnSyu-mVZkfU9l3_bU1qE-bydPNSUhmUrMMHkPkShRusxTuk6S-JeyHPm_26apBjSPH_NV0xgXReGVT21r-7mjJY9YnHuIFztKRXFH7wp7gh0eqaqv1vnhydTpSbWWIGW7VxPBWHq1CPkdGMG7LfNJ2vIM8MekNvmmnLMBfYsdhSzKDVN_cXjMd4yQ2P_IoPyk8YA7E94TR9hRlSSeEnKmRSC-ut3ixyzDFb4PGgIF5R65w5nBA9yOI6-jIAK59y2E0HkzxcshsW_kYPAw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вайб-кодинг #4524</title>
+      <link>https://t.me/vibecoding_tg/4524</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4524</guid>
+      <pubDate>Wed, 02 Dec 2026 20:11:01 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Скилл Jane Street Socratic Tutor оказался отличным помощником в обучении. С его …</title>
+      <link>https://t.me/vibecoding_tg/4523</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4523</guid>
+      <pubDate>Wed, 02 Dec 2026 18:11:01 GMT</pubDate>
+      <description>Скилл Jane Street Socratic Tutor оказался отличным помощником в обучении. С его помощью автор наконец разобрался в критерии Келли и некоторых понятиях теории игр, которые, как ему неловко признаться, до сих пор не понимал. Ссылка для желающих попробовать: https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md</description>
+      <enclosure url="https://cdn4.telesco.pe/file/bnv7EDg1POShs3U5UW7WxrRkQKnVTeqnD85Sh77myFIPecjPB6gWQJSvyIDRFm-bcBYSRVlh6Msl0ZlWWZvpKx0uoXphmmo76bEjRL5c1k4d21peZahf9JHxSZcDHHNkqjLQijlDVhBkPelBTVgJBjKlNjB1ueMW2SIjxfC5NhiR1Vli--Wyetzq1EsIOPLOySv-A7lN5jmsaOGIO5h7DbfCqudvTn-IMDJd7NImWJDA02C2fH1GVwBWR9yEwFjLEHkgHkmKIzq4lm7XV4moY2RQq_YDNM9o5KhK5-Lp8cG9HFD4GuIzTYrjouacj3d_ANDcSRc6s60QIsM0K-yPZw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Anthropic выпустила Claude для Apple Watch 🎧 Теперь с часами можно взаимодейств…</title>
+      <link>https://t.me/vibecoding_tg/4522</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4522</guid>
+      <pubDate>Wed, 02 Dec 2026 17:20:21 GMT</pubDate>
+      <description>Anthropic выпустила Claude для Apple Watch 🎧 Теперь с часами можно взаимодействовать с Claude прямо с запястья: &gt; Общаться с моделью голосом. &gt; Возвращаться к недавним диалогам. &gt; Подтверждать или отклонять вызовы инструментов. &gt; Разрешать доступ к геолокации, календарю и напоминаниям. Причём iPhone необязательно должен быть рядом. Достаточно, чтобы сами часы были подключены к Wi-Fi или сотовой сети. https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch</description>
+      <enclosure url="https://cdn4.telesco.pe/file/BGzTXk373VuYnicLZmNOM9AhCOgjv63E6icfvcJX2Di1MNzgcBC18Thu7GCMDcR3OUO3RPHDYZ5Yy9px8jz_eZIxB6ELeLO2EEjhKnKU8WJFJjhEiBUkjhdYzdxAPnvCxTdS1w3UFAewo9L05o8xADdWQEb6uMrgGcp-GD9Po5-bVLZHFyodinNRpTO32nkTq2pKPZ3Vqf6U7II1iTPAzq0xpdb1guyBP3juOWLUbn2NjQGTFlOjhG57_rpFOfRqFLuloorVZldLoPC5KxYILTAz6BX-YocEQ1PNQHL9HTH0im_kJdV_1gJ3CY-A_0NXICTO9ZKlP6zDFgbMhTAdYQ" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Хорошие новости для пользователей ChatGPT Plus! 😍 OpenAI начинает открывать дос…</title>
+      <link>https://t.me/vibecoding_tg/4519</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4519</guid>
+      <pubDate>Wed, 02 Dec 2026 15:48:01 GMT</pubDate>
+      <description>Хорошие новости для пользователей ChatGPT Plus! 😍 OpenAI начинает открывать доступ к Dots для пользователей Plus уже сегодня. Это хороший шаг со стороны OpenAI. У Anthropic аналогичный инструмент Duets тоже доступен на тарифе за $20 в месяц. https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus</description>
+      <enclosure url="https://cdn4.telesco.pe/file/gnQlV51SoCfbCnmj_dBZIhHf4RgPu1L0WY-MqLXpQdlsW8_QR2sZjkf7ipjrXv0QCqnfernp8I5pVe8-scyvuDnxEwQKfSBzuV1ID066Hj6e5TwU6WmZpyA31e8telT_hzL2HnVJFmpbs6uKvtCaqs8uqRMAPZZxZu8Okf3XrCkArhZl8kUiJ9qDEu5VQOmyOx4Yahn0q5ogJrPELoFionRAEM_8yMI9YCkM19UM3G-duzbKwbgaUyPChupkplS_jV3bArwPnL0y1PQAgCJoNV2emt2zPmt6JhPcD3B1gkzYGU7blMocf1u4grEw3uSAitfbICuFn1UnTemWZE46Dg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Отличная статья о принципах работы агентных харнессов. ❤️ Автор подробно разбира…</title>
+      <link>https://t.me/vibecoding_tg/4518</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4518</guid>
+      <pubDate>Wed, 02 Dec 2026 15:18:01 GMT</pubDate>
+      <description>Отличная статья о принципах работы агентных харнессов. ❤️ Автор подробно разбирает и сравнивает архитектуру Pi, OpenCode, Hermes и OpenClaw. В статье много наглядных схем и иллюстраций, позволяющих разобраться во внутреннем устройстве этих инструментов. Особенно интересна архитектура Pi, которая служит прекрасным примером того, как простота может стать главным достоинством системы. https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</description>
+    </item>
+    <item>
       <title>Пользователи Claude Code, обратите внимание! 🐒 Использование Claude Opus 5.5 с …</title>
       <link>https://t.me/vibecoding_tg/4517</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4517</guid>
@@ -19,7 +151,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4516</guid>
       <pubDate>Wed, 02 Dec 2026 12:34:10 GMT</pubDate>
       <description>Главным препятствием при переходе с одного ИИ-агента для программирования на другой всегда была не сама модель, а накопленные за полгода настройки — файлы CLAUDE.md , MCP-серверы, пользовательские команды, субагенты и правила Cursor в формате .mdc. Теперь перейти на Google Antigravity со всеми своими MCP-серверами, скиллами, правилами и субагентами можно менее чем за минуту, не нарушая работу текущего окружения. Достаточно выполнить команду /migrate-agent-settings в Antigravity. Все настройки будут перенесены в отдельный плагин, который можно отключить в любой момент. https://antigravity.google/docs/migration/claude-code/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/j161vdZI-GnN90bTeVcCc1ImAmdZg9vIPhCSPky9my8tjd7qDC49r7STpcMuTnAV9obd55c4NoeA-ZG8tdlKP6FwGx8KgpWTz3PczXdC_3KmX_94KHutCaJxhgflPTCzFwo-UG6ZmcQ8Fze8UKMD1xTER1VOKARm18qsH0qT43T_wzH0bbP2VVD_HSSmzbOgXUZrQqmy7HNbbspjc-x9pXq0UiNoj4qmC3j8HEn1H5nd9DiiOSgG4OY3hXb_BBvBg2qkRYCP4ZlB-oy61uhmt4JBjfb29SODsXrZxTAQhKljtx6otyWmUK0o9ykRNpeQJLUb4Wi6ZRr-qDZDeCtssA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Gh8RzTHwePvHHqlnEcCGoklRnMTco4w5sDLFQyWMs0N5zFUAb8ExGWYpZ2BFd-4_5JaQ9-0Oup0RP8AgzcRI7OStdLRmz0cbbK6-LORQ2VwD6vmGNjZrKBquedJME3_grsHvdah2w8DURYzdQRwJlED9VDwbRoUCIObmKBCFbCLOZ6_PI9cKEAGll5yM9pd6ClriLBETqhIs1RhJrsERiGX_5riClhc-ot0w8Dy54U_6gnJubyrIPZKucZ26LyNl93rIhN41H25zpzXWZzPdg_FEBdi25Kr-_gsMQJpxWb2ApBE3KwYzMAve7ZiH0jpjvsYiQuAVBkeSyp2Yhrj3vA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4515</title>
@@ -27,139 +159,6 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4515</guid>
       <pubDate>Wed, 02 Dec 2026 11:53:04 GMT</pubDate>
       <description></description>
-    </item>
-    <item>
-      <title>ИИ ускоряет взлом, пока средства защиты застряли на уровне чат-ботов 💻 Positive…</title>
-      <link>https://t.me/vibecoding_tg/4514</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4514</guid>
-      <pubDate>Wed, 02 Dec 2026 10:53:16 GMT</pubDate>
-      <description>ИИ ускоряет взлом, пока средства защиты застряли на уровне чат-ботов 💻 Positive Technologies и AI Talent Hub ИТМО выпустили масштабное исследование «ИИ и кибербезопасность 2027». Из интересного: – Модели с открытыми весами догоняют закрытых лидеров в киберзадачах всего за 5–13 месяцев, а к концу 2027 года автономные агенты смогут выполнять задачи, на которые специалисту требуется от 24 до 80 часов. – Средства защиты отстают. Из 20 зарубежных SIEM-систем 17 оснащены ИИ-ассистентами, но только 7 поддерживают полноценные функции реагирования на базе ИИ. Пока нейронки преимущественно объясняют, что произошло, вместо того чтобы устранять угрозы. – Поиск уязвимостей дешевеет на порядок. Например, на DARPA AIxCC стоимость решения одной задачи с помощью ИИ составила $152 вместо тысяч долларов за работу пентестера. – Даркнет тоже захлестнул ИИ-хайп. Например, под капотом одной из платных «хакерских нейросетей» обнаружилась обычная Mistral с системными промптами и RAG по публичным статьям. Читаем исследование тут</description>
-      <enclosure url="https://cdn4.telesco.pe/file/oksTI3WG42zwl-3oXXkb2JZUpQi0CzTF8-DTQjmBSRQQr_hBKJqctsSevZGQbLtAzuUkv09ulX0t7f4mBhqzOIGClPd2kXsUmZ7hrTAnS5hsPuIDeBlQBoSiqWtFvPLOeZNZxdr8Xvn8BxKmbU5adwWNeKrgM3Uf12prniYey6GfoAMPgWoC56-6P4P9OrmDqpeyBAbCS2pP2qEdz3VucWBQceDbky9UIpMmSCbHRIfvEvs9mZ0JosGmvjXnFZeWKUKuSydYmJ0f4SqvpNgDfFneIqtfWjyNyeJQcUSX81skEPiGyZaCHKT4srq42es6jpaUtpsDZi-y9AC8z1x7ww.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Появился огромный датасет CounterStrike-1K, содержащий более 1000 часов игрового…</title>
-      <link>https://t.me/vibecoding_tg/4511</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4511</guid>
-      <pubDate>Wed, 02 Dec 2026 09:03:01 GMT</pubDate>
-      <description>Появился огромный датасет CounterStrike-1K, содержащий более 1000 часов игрового процесса профессиональных игроков CS2. https://arnieramesh.com/counterstrike/ В основу датасета легли общедоступные записи турнирных матчей Counter-Strike. Всего представлено восемь различных карт, на каждую из которых приходится около 150 часов игрового процесса. Датасет включает: &gt; Видео в разрешении 720p при 32 FPS со стереозвуком. &gt; Точные данные о действиях игроков, их состояниях и игровых событиях. &gt; Карты глубины, маски сегментации, параметры камер, позы игроков и ограничивающие рамки объектов. &gt; Синхронизированные записи игрового процесса от лица всех десяти игроков. Такая синхронизация позволяет использовать датасет для многоагентного имитационного обучения и построения общих моделей мира. В открытом доступе опубликованы ссылки на исходные данные, разбиение на обучающие выборки и шарды в формате WebDataset. Код для рендеринга доступен на GitHub и протестирован как на локальной RTX 3090, так и на облачном кластере. Работа принята на конференцию NeurIPS 2026. 🕺 🕺 🕺</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XMueBtPIWTwSNua1wJfQLHesSB4YpauByZdCjcoVMsaiGs_tyYZd8Wx0REtZRuvyjUUDWznHo_GJK2Z-eESPMMgJRL97GMXo5g-aWTPqzWejZu5nEU7wdGeCk5TYhA08zlX5z2WOiEOHRRXlqmegs7F64PEWC3jglVUJ3I_5iUdvAR7azeFQEvkcU6zzMckgYzVOde9cKw0STRlmuIJac0Hkr2zLFdC6dEsIx_7LcvB064ZgS5L187gNso9xTvMmDjntmBulMNGVsUxToVbDsTQzvBPbMt8OhOcVE_yC688I7RkN6-ZiLoOm0PLVopxGrHd92pQtnfdhIpwWHbkVHA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Сегодня ночью завершился глобальный сброс лимитов ChatGPT, а уже завтра до конца…</title>
-      <link>https://t.me/vibecoding_tg/4510</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4510</guid>
-      <pubDate>Wed, 02 Dec 2026 08:03:12 GMT</pubDate>
-      <description>Сегодня ночью завершился глобальный сброс лимитов ChatGPT, а уже завтра до конца дня ожидается ещё один. Два полных сброса подряд означают, что сегодня можно использовать GPT-6.2 Astra на полную мощность, не опасаясь исчерпать лимиты на оставшуюся неделю. 🚀 🚀 🚀</description>
-      <enclosure url="https://cdn4.telesco.pe/file/teO6TWgOcBXq-6B8nH1UD-z1_kgHfo_xqqgJC7kyhWflg7iZgSDb_LtTXpomKn-9kyFT1Gzui9-2VU7NTMpzxVEIsLJCi-7pyyxXD4wJJVwSPFvuJ8O6tdCeh4F5H5y_Y9ZPFoAYSPR6xpsVkOx9t-T0dPPTsv3sVvPmkWsE7vln_DMPjTbwdgPPVsYbXHUpyGewmdasCQ5JBGUqQCQD8T3Jt5T-zs9hp3x1uWGCeqXsPs7VMslMcvYRX2neKBStSdWplV6_s_9QxWMgYdNvcAlHyqcrh9w5F2i-vWJf1zRhYRB9RP0eP4WbnPTsnBjt0ZfHik4lC89uDywZJbWI9Q.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Простой SEO-совет для вашего сайта. 1. Найдите страницы, в заголовках которых ук…</title>
-      <link>https://t.me/vibecoding_tg/4509</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4509</guid>
-      <pubDate>Wed, 02 Dec 2026 06:41:01 GMT</pubDate>
-      <description>Простой SEO-совет для вашего сайта. 1. Найдите страницы, в заголовках которых указан устаревший год. 2. Замените его на 2027-й. 3. Обновите содержимое этих страниц. Обязательно сделайте это. Пользователи любят актуальный контент. 🤔</description>
-      <enclosure url="https://cdn4.telesco.pe/file/EYCK_FQYp5ipnflVt5iEGgDnCH9MnM_HLCYlxIvY_RVeEjqWRZrNMD_wsF_cfg_7KO6K3ovH2MP-AVdiSq1njsEanAOOOjQZwUNJCkSjk80Jf6LCX3nZtVdsrh-wiOPuVrcOdqN-9UTaWbSh2PBgqloR3KwsE9V2bmVs49nur6WbeDRF-_lQNcNlu7Mei7fMAMnECy0hEtxZsjiVfNzgXCO1q811Capz3R87kTY_nud0gdB1vVOD0aqmQt20xgEBXZ4ooci1eUHt6yhw_ZAWgOAzZPcMhC5GHbjHX_8SS2PGf_cnfi9Ruc1a40VpnkJmPlxFjtiaDYMkkblpM-_y0w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Вайб-кодинг #4508</title>
-      <link>https://t.me/vibecoding_tg/4508</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4508</guid>
-      <pubDate>Wed, 02 Dec 2026 06:01:01 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>2200 токенов в секунду на выходе у модели для программирования с открытыми весам…</title>
-      <link>https://t.me/vibecoding_tg/4507</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4507</guid>
-      <pubDate>Wed, 02 Dec 2026 05:41:01 GMT</pubDate>
-      <description>2200 токенов в секунду на выходе у модели для программирования с открытыми весами и 1,1 трлн параметров. 🤯 Amazon официально выпустила Ergo-1.0 на Hugging Face и представила режим Turbo Mode для ускорителей Trainium3SR. Модель построена на архитектуре MoE и насчитывает 1,1 трлн параметров, из которых 55 млрд активны. Размер контекстного окна составляет 1 млн токенов, а максимальная длина ответа достигает 128 тыс. токенов. В стандартном режиме на Amazon Bedrock модель выдаёт более 400 токенов в секунду, а благодаря новому режиму Turbo Mode на ускорителях Trainium3SR этот показатель достигает 2200 токенов в секунду. Стоимость миллиона входных токенов составляет $1, выходных — $3, а при чтении из кэша — всего $0,03. Веса модели уже доступны на Hugging Face в трёх форматах точности — MXFP4 (626 ГБ), MXFP8 (1,17 ТБ) и BF16 (2,22 ТБ). Поддержка vLLM и SGLang реализована с первого дня релиза. https://huggingface.co/Amazon-FMR/Ergo LET&apos;S GO!!!!</description>
-      <enclosure url="https://cdn4.telesco.pe/file/TEJYd9H7pIMGkn66dUUle8T0PQJozZEE2hOXsSzvC48MT4tOeCgx6yHzV9n6Y7UvXTN9gkrCZcUVM2NvdFcbF9Hqx1UBHRckT_xr8QwPk9rJeoYV5YBkezMw3rfdtP4DlJzXuagDAkMXfvIth2b3qh1UIIJfNJQ4IZQU7fhw4eFSwwnV4TACZ_u-LihPUO8kvKsB0Se8HDbYcS7vqsV7gx-Vyjmk3dw-UZljEudqx0SsrtaA5W_rl9MbwCFKZzrfFXB7nO_LWSpBjTwJ5a5KsnfEULVxyVv7GO7qb9Iu9FGMWsoKT1ApPTMnjaEFlYQlrQNAt2tEy-gkIpEIXa9F6w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>В сообществе SEO и AEO большие новости. Google объявила о масштабном обновлении …</title>
-      <link>https://t.me/vibecoding_tg/4506</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4506</guid>
-      <pubDate>Wed, 02 Dec 2026 05:01:01 GMT</pubDate>
-      <description>В сообществе SEO и AEO большие новости. Google объявила о масштабном обновлении Search Console. Теперь инструменты аналитики будут учитывать не только классическую поисковую выдачу, но и видимость сайтов в ответах ИИ. Что изменилось: 1. Доля упоминаний в ИИ-ответах Появилась новая метрика, показывающая, в каком проценте ответов ИИ по определённой тематике присутствует ссылка на ваш сайт. Google будет отображать её в пяти диапазонах: от 0–20% до 80–100%. 2. Клики и CTR из ИИ-поиска Теперь можно измерять реальный трафик, поступающий из генеративных поисковых сервисов Google, а не только количество показов. 3. Анализ запросов пользователей к ИИ Google начнёт показывать, что именно пользователи спрашивают у ИИ. Вместо отдельных промптов запросы будут объединяться в тематические группы с указанием растущих и снижающихся тенденций. 4. Аналитика социальных сетей В Search Console появится возможность отслеживать видимость контента в ИИ-поиске на YouTube, Instagram, TikTok и X. Reddit пока не поддерживается. 5. Аналитика видимости бренда Google планирует автоматически объединять подтверждённые сайты и аккаунты в социальных сетях, предоставляя единую статистику эффективности бренда. Некоторые функции будут доступны постепенно, поэтому обновление появится не у всех пользователей одновременно. https://developers.google.com/search/blog/2026/12/search-generative-ai-insights</description>
-      <enclosure url="https://cdn4.telesco.pe/file/o0CVA9RO0sFVmsZOuGvylJqZqVtucMHplPI7W9rJTHx3S8-0M6ZKD1AkXQ54aJFRu0TgNv5ZflixkuoSRP_5dLIGlM6nr4oE_JJVDE2F1UohPXq_4Wm33eisUFwL_ujG3ohH3IBkyW6uROhkqfQST2AHLTKjOmdDpoYE1JQejOBz727TQ6nN1CoFzzsmAgV5Lw1nVlqOfLvw5SO38Vjiq4IXGQicVyO6CYee2-y3k23un0jwVo9BSHzwkWUOlQuiGQtvvqNhTzG3T_V7nORKPkkoGzNcz4DUSW6_g5-WHtRF6RnFK5fYr_1ZgPeA84OWMVtYJiC6Kz5DQ6NyCowWIg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Обычно, когда агент перебирает 50 файлов или запускает десять субагентов, все пр…</title>
-      <link>https://t.me/vibecoding_tg/4505</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4505</guid>
-      <pubDate>Wed, 02 Dec 2026 04:01:01 GMT</pubDate>
-      <description>Обычно, когда агент перебирает 50 файлов или запускает десять субагентов, все промежуточные результаты попадают обратно в основной диалог. В результате контекстное окно заполняется, кэширование промптов перестаёт работать эффективно, а каждый следующий запрос обходится дороже. Dynamic Workflows переносит цикл оркестрации в отдельный скрипт. Claude самостоятельно пишет код, который запускает субагентов, собирает их результаты за пределами диалога и передаёт в основной чат только итоговый ответ. Преимущества: - Основной диалог остаётся компактным и не засоряется промежуточными результатами. - Работа каждого запущенного субагента по-прежнему расходует лимиты вашей подписки на 5-часовой период и неделю. Таким образом, Dynamic Workflows действительно помогает бороться с деградацией контекста при длительной работе с агентами. Главное — заранее указать Claude максимально допустимое количество запускаемых субагентов. https://code.claude.com/docs/en/workflows</description>
-      <enclosure url="https://cdn4.telesco.pe/file/D2nhYQBvqIQ_ipNTiHdpSqcBFUrUYuMpFkZAy_vlFDa9i-J6qepYWfbVgXP2jytUYrktSSpsE90hITpquRTPTyyPVJLfwmp5rT42TsgjMSEFRDjbEdqKuNrFpeiEwmR1fVTniSO6x4O-Ak5-UYsLFZ6ZE-QdUVBeHZ-IvUVc3BjO3-CgkAld59UZxdGXgVlgWjGKq-RVsyp9NQnJlM13HS2DwfYifi3aYTrkSTgIcqK4U0P-f-ji63kgmCGejDz3xIQCZsJXKdUDsKFMKXKL50UhgM5tClE1tBQJi98o7Zu7WxtPRvKcetsww3N3AtUu9HEMx57zhxnl-lw0r8iVzw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Бесплатная коллекция из более чем 50 профессиональных звуковых эффектов для кноп…</title>
-      <link>https://t.me/vibecoding_tg/4504</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4504</guid>
-      <pubDate>Tue, 01 Dec 2026 19:21:01 GMT</pubDate>
-      <description>Бесплатная коллекция из более чем 50 профессиональных звуковых эффектов для кнопок и элементов выбора в ваших приложениях и на сайтах. https://buttons.joshwcomeau.com/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/SkmpEa0MOLelzKHB_b9vDgOIXqEB_Ny9zkkPPbhQFyRf4Zf0Cc6ltXpAKGXYzX_XIasEsc909gKE5R4jugan8eGctr1erT5eAB0Rg9Cu_KVi0Hy08YdhHNPItVZ5igYVrGcpZSyYLqiiX7AoFA_vDRhbtzASc3ZI6GjMrZ3v1krlf__cIOJ7B48-E73nwJBZrvIy3H0gkupfpyhtJxTz8eogycivYXWVADzbhBGDgzqJCT07N8h_0z5HG5xkq3GAK8bbiREJ6G7srdiqP9SF2aB6S16AUqJDv12vzE68FGvnx6HFk2uWIkSy6qlpiehu9UVnZNcPBkeDzueqORldOQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>В Google Cloud можно бесплатно пользоваться виртуальной машиной e2-micro без огр…</title>
-      <link>https://t.me/vibecoding_tg/4503</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4503</guid>
-      <pubDate>Tue, 01 Dec 2026 16:59:04 GMT</pubDate>
-      <description>В Google Cloud можно бесплатно пользоваться виртуальной машиной e2-micro без ограничения срока действия 😳 В рамках бесплатного тарифа доступны: - Одна виртуальная машина e2-micro. - 30 ГБ дискового пространства. - 1 ГБ исходящего трафика в месяц. - Три региона размещения — us-west1, us-central1 и us-east1. Как получить: 1. Перейти на https://cloud.google.com/free/docs/free-cloud-features 2. Настроить платёжный аккаунт. 3. Создать виртуальную машину e2-micro. Для подключения потребуется банковская карта. Бесплатный тариф действует только в трёх указанных регионах. На самом деле, если переключиться на сетевой тариф Standard Tier, можно получить 200 ГБ бесплатного исходящего трафика в месяц. вот подборка из 21 сервиса, на которых можно совершенно бесплатно размещать ботов, сайты и серверы: https://freevps.surge.sh/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/DJoDUKMdgJ2hZCOKBy5S6TTf_DqkfNeApbEMXUKEYaCXDl2WADGQBcufWPEspkFEv_sHAYcOBTgyAI5d7ldFMPd8Bad1j1idSu2prVoCngY6SBvxJV1XpvRrmAyfXI7PmDfp1TorP6BRt8dui7FoJEismF96k7Z9FVvC-DJcyHu2TILRjzE51HLo4l7sEIi2zhUUk7fBUZ1lYzYlLsu76sGljIu4uRrHUe69FJJnRUQ7YepEv1to8So8rcI8VwOUHrlTDg_BtdXf-PZGR0BLuc-wynBMt1CdJYV7dtytiYFqlvE_OUlkLoZJ9Wz94JU5WM-vEjP1Tju42EGRX24Jxw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>На этой неделе среди продвинутых пользователей набирает популярность один хитрый…</title>
-      <link>https://t.me/vibecoding_tg/4502</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4502</guid>
-      <pubDate>Tue, 01 Dec 2026 15:59:04 GMT</pubDate>
-      <description>На этой неделе среди продвинутых пользователей набирает популярность один хитрый способ экономии лимитов. Суть проста — перестать скармливать облачным моделям за $200 в месяц шаблонный код. Те, кто много пишет код, переносят до 60% рутинных задач на локальные DeepSeek и GLM Flash, где расход токенов ничем не ограничен. А на Claude Opus High и Gemini для проверки качества кода расходуют не более 14% недельного лимита в сутки. В итоге к концу недели у вас ещё остаётся запас лимитов, вместо того чтобы упереться в потолок уже в среду.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/OrUioO9vu0IlreKOIHk0biK5eDStZGXmwIkh7vYbw7fY4L_TcOevCqrZ7SXzDmR_dANGuPL8F90IgRw7cSMr6RkYdJpX_lcwhNBHBnC0eQIqTbil7U0zRY6r8txNqF-RI6ZVZ12rK7NL8d8pYyf0MCSd7GTCm4GYhGrYiOnsoTTxc_YzXidDztJXNtLWRE72A0_NxbNpFpKeKJl2s--ltD4ZNyQkfLftVy8aT3tI8ds0rPafIqjq64gSz7zIEb0KG4z7BtIsGjfhUDOInHS_we34ps24HAGns-Wh9QCOkvk_GTkC0T-cyCYbnwiRzcBSbTTvsu1AlCBt8R9cCRV5VQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🤖 Эй, Клод, придумай приложение, запусти, продвинь и монетизируй! Автор канала …</title>
-      <link>https://t.me/vibecoding_tg/4501</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4501</guid>
-      <pubDate>Tue, 01 Dec 2026 14:59:26 GMT</pubDate>
-      <description>🤖 Эй, Клод, придумай приложение, запусти, продвинь и монетизируй! Автор канала Короче, капитан лично знает человек 20, которые пытались собрать такую систему. Пока не получилось ни у кого. Дело не в том, что модели слабые: с кодом они справляются лучше, чем год назад. С этим уже получается справляться на изи: 🔘 код — первая версия собирается за вечер 🔘 тексты, карточки в сторах, страницы под запросы 🔘 рутину в продвижении А всё, что иишка не забрала, укладывается в один вопрос: кто за это заплатит и сколько. Но выяснить это надо до того, как садиться писать код. Модель напишет что угодно. Но не скажет, нужно ли это кому-то кроме вас. ➡️ В @its_capitan разбирают запуски маленьких проектов по шагам: что сделали, сколько получили, где облажались. Без обещаний, что нейросеть всё сделает за вас. Подписывайтесь, если запускаете свои проекты и хотите тратить лимиты на то, что купят.</description>
-    </item>
-    <item>
-      <title>Вайб-кодинг #4500</title>
-      <link>https://t.me/vibecoding_tg/4500</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4500</guid>
-      <pubDate>Tue, 01 Dec 2026 14:11:01 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Anthropic прекратит поддержку Claude Dispatch 7 декабря. Эта функция позволяла п…</title>
-      <link>https://t.me/vibecoding_tg/4499</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4499</guid>
-      <pubDate>Tue, 01 Dec 2026 13:41:01 GMT</pubDate>
-      <description>Anthropic прекратит поддержку Claude Dispatch 7 декабря. Эта функция позволяла пользователям управлять десктопным приложением Claude со смартфона. Теперь её возможности будут доступны в обновлённой версии Claude Projects. &gt; Новая версия Projects, которая находится на стадии бета-тестирования и постепенно становится доступна пользователям Pro, Max и Ultra, позволяет отправлять сообщения Claude со смартфона и работать с файлами на компьютере, пока тот включён, не находится в спящем режиме и подключён к сети.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fm2Mg8-FeCft0msUVBwp0ytV18lTRFBzhzQzLfpFn3oQYfwJhJC1n7GEEk3-i5mY-QH8Y4dmoh03eX5CK55SC5H6aNijOn3mh8idx-6pekS3KR1K4AOowpCrR0J0intAG0jNwgpSrq4QyIkmFMiGMKEPbJYMp5UkqrstitjBHRUsHYjnYN4siQsnSIS3GfeufnIBx5DPFYq9TgakHCI9f6liyCc5Tdc9QsOHJyNVpJ_J2vJEV2Lh2TrjCzHEuPV2u2mzeFOmG3Hiv8GWdV_HSJ7laCbmsJAPOimi5spxE8BjnQOCFTjlNMS5Cagzl3HBO-0K4qjjkKgK4pH4lSsCFA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>При создании видео с помощью Claude одни ролики выглядят как анимационные фильмы…</title>
-      <link>https://t.me/vibecoding_tg/4498</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4498</guid>
-      <pubDate>Tue, 01 Dec 2026 13:02:18 GMT</pubDate>
-      <description>При создании видео с помощью Claude одни ролики выглядят как анимационные фильмы, а другие напоминают презентации в PowerPoint. :D Разница заключается не столько в промпте, сколько в выборе инструмента, с которым работает Claude. Автор попросил Claude воссоздать одну и ту же сцену с Галатской башней с помощью четырёх разных инструментов. Слева направо: 1. Python — плоские двумерные фигуры. Отлично подходит для анимации графиков и диаграмм. 2. Remotion — аккуратная векторная анимация. Подходит для массового создания роликов по одному шаблону. 3. Three.js — трёхмерная графика в реальном времени прямо в браузере. Подходит для игр и интерактивных сцен. 4. Blender — физически корректное освещение. Наиболее качественная картинка, но рендеринг одного кадра занимает около 20 секунд. Выбор подходящего инструмента не менее важен, чем сам промпт. 😋</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tS6-FeYhZ-C94Y17PK1LrRJjdsjsPJqDMRSegTZVnk5bfJFxBBKS0qhY76YCk6AjpjIs4waj5tVMCWdCt3FaLlHHgp3SNIUZJ_48boxI-1oTH-UTzIgDbxpruZZQafP3zK4xmlqnJP6jgX6Hn5G2nDYbBXAncetXHDrgEWhYU9d7idtUABMO9FTFSG9D-61tRvLO5OyYupWOBww13shL3t7a7Mj_Z3jNHnghOGDEwDtKfyh5RsNB0W61fRPAwWUDBfzS7aa3Dvu3x5GQLLDhVKzvmsyqZkxAaac7r78xOQq_xGsJknpWfDIV8qaHjrA-HISKs8g1oBU_IVNfXQK3Nw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Если вы пользуетесь T3 Code, Orca или Conductor, стоит обратить внимание на два …</title>
-      <link>https://t.me/vibecoding_tg/4496</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4496</guid>
-      <pubDate>Tue, 01 Dec 2026 12:15:16 GMT</pubDate>
-      <description>Если вы пользуетесь T3 Code, Orca или Conductor, стоит обратить внимание на два инструмента, которые заметно расширяют возможности агентов по управлению десктопными приложениями и браузером. 1. Cua — управление десктопными приложениями в фоновом режиме Cua считывает структуру нативных элементов интерфейса и позволяет агенту взаимодействовать с отдельным окном приложения в фоновом режиме, нажимать кнопки, вводить текст и менять настройки. При этом целую последовательность действий можно объединить и выполнить за один вызов. https://cua.ai/docs/cua-driver 2. ego lite — браузер, созданный специально для ИИ-агентов Браузер позволяет использовать существующие сессии авторизации из Chrome и других браузеров. Каждая задача агента выполняется в отдельном изолированном пространстве в фоновом режиме, не мешая работе других агентов. https://github.com/citrolabs/ego-lite</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CpDcdmbw5LLA29ItJuAFZkOXZlzgEot-MRkXIGl0nSDIXDoF1W651pOftMJey3N-cSnwC-Mm4fRlCHFfAT7tuJZ8EhPIx99SUOb2ZyUUfysxV8BScnEghiMwKMFn83GSEexw-M-JWXeOsDlT6LsPwafGbxUkS8pd-O4Z_OMFlnk8V_QX8SSkJ8z4RIfY_m98ub0AP2qJrIeSc5VnEtXfbo5cxRZyxP9R_bVs3iQ2NLhaUL9HoUqGX6pdREXPPbXyA9W00_gCVwa_5504cBln-i3Kw8GMXFuv1zmVdoTKH9GTOLddCwyiAhIaNcjXFXxVAMvrwEPCA9vUg3LpuDBLmQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Пользователи Antigravity, внимание! При включённом Orchestrator расход лимитов G…</title>
-      <link>https://t.me/vibecoding_tg/4495</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4495</guid>
-      <pubDate>Tue, 01 Dec 2026 11:14:01 GMT</pubDate>
-      <description>Пользователи Antigravity, внимание! При включённом Orchestrator расход лимитов Gemini 4 сокращается на 24%. Более 100 тысяч сотрудников Google уже ежедневно пишут код в Antigravity. Варун Мохан подробно рассказал в блоге Google об архитектуре Antigravity и Gemini 4. → Orchestrator переключается между Carbon и Hydrogen прямо в ходе выполнения задачи. В Terminal-Bench 4.0 это позволило выполнять задачи на 19% быстрее, расходуя на 24% меньше лимитов. → Пять недель внутренних миграций легли в основу команды /swarm , изолированных рабочих пространств, агентов для проверки результатов и интерфейса Swarm с отображением работы агентов в реальном времени. → Удалённые агенты работают асинхронно в облачных виртуальных машинах, а следить за ходом выполнения задач можно со смартфона. → В каталоге плагинов представлено более 50 инструментов для разработчиков и MCP-серверов. https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mv8WpCAXmjIj2nOhC41pGDeqjE3py7LVZb2RXNfM0b5CXeaRlicc_f1B_qiVhmUH_miPFvzjWWCIlbY3gbHdgIrH4tLUkHawWkh0Iyl5gQEUFrfhDUn18CuUdUwgB87V9NvRMsGl5FyU2HBa9dpya9lDn-YmxCmR6FruByz8jYxN_b8YUGosifZuxgaVL9eT-mNboGMzH4BmtnGIDosEAj4QMTsaRXGNXZlRHMvi3HHR22S5lvHAjpbEet2gcekaOI1p8dbjCqMimpE2vCWhzegtDSZ2MFEVUJvVPOShwkbH1da3xTq3q3Rn6RDD6gV5c3IT5MIE8fhAVpn7bZnOZQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

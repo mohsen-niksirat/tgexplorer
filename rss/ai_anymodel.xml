@@ -6,48 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/ai_anymodel.xml" rel="self" type="application/rss+xml"/>
     <description>Сайт – anymodel.org Общий чат – @vibecoding_anymodel • Собрали все нейронки в одном API, чтобы не платить за десять подписок. • Дешевле, чем напрямую, старт бесплатный. Тут – апдейты, находки и иногда промокоды. Коллабы – @anymodel_admin</description>
     <language>ru</language>
-    <item>
-      <title>AnyModel #186</title>
-      <link>https://t.me/ai_anymodel/186</link>
-      <guid isPermaLink="true">https://t.me/ai_anymodel/186</guid>
-      <pubDate>Mon, 30 Nov 2026 15:37:29 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>AnyModel #185</title>
-      <link>https://t.me/ai_anymodel/185</link>
-      <guid isPermaLink="true">https://t.me/ai_anymodel/185</guid>
-      <pubDate>Mon, 30 Nov 2026 11:31:38 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>AnyModel #184</title>
-      <link>https://t.me/ai_anymodel/184</link>
-      <guid isPermaLink="true">https://t.me/ai_anymodel/184</guid>
-      <pubDate>Mon, 30 Nov 2026 10:33:42 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>AnyModel #183</title>
-      <link>https://t.me/ai_anymodel/183</link>
-      <guid isPermaLink="true">https://t.me/ai_anymodel/183</guid>
-      <pubDate>Mon, 30 Nov 2026 07:53:03 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>потому что правильно ClaudeCode</title>
-      <link>https://t.me/ai_anymodel/182</link>
-      <guid isPermaLink="true">https://t.me/ai_anymodel/182</guid>
-      <pubDate>Sun, 29 Nov 2026 17:20:04 GMT</pubDate>
-      <description>потому что правильно ClaudeCode</description>
-      <enclosure url="https://cdn4.telesco.pe/file/VMDpi2TYMtLNvyNZ_8OkdlML2-Tt9AwJRO5gdwkD-MgmqXZKNBBz29HQaeBAzGtMpnCqPRN7sl4w118WqxprrISM5jbk_R1urGNqxfed7nLxaYwvxfm5J8nX6tESaLThiaqE0er5z-CtNhVw3hDGymPjQOl_GnmeBoErHK7fjZnLoRS0WowHb2x87lHGvVkbrKeQGYDrrJWIIGqEP2CUtzlC3TAeskfTuD9OYSZ0om9Lp2z2WLqrVev9fHSCBqnvq5vv_NNtNlI1mbfUyNBO5nI0C0LtxTDY47Hp_NZTwYKaVP4bi8z-h992haLATer1Q5WM_gJ5aZHzBVV30M34ow.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>AnyModel #181</title>
-      <link>https://t.me/ai_anymodel/181</link>
-      <guid isPermaLink="true">https://t.me/ai_anymodel/181</guid>
-      <pubDate>Sun, 29 Nov 2026 16:34:55 GMT</pubDate>
-      <description></description>
-    </item>
+
   </channel>
 </rss>
