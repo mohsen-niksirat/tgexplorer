@@ -7,6 +7,38 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Collaborator — это комплексная среда для разработки с использованием агентов. Те…</title>
+      <link>https://t.me/github/11929</link>
+      <guid isPermaLink="true">https://t.me/github/11929</guid>
+      <pubDate>Fri, 04 Dec 2026 19:30:33 GMT</pubDate>
+      <description>Collaborator — это комплексная среда для разработки с использованием агентов. Терминалы, контекстные файлы и исполняемый код — все это собрано на бесконечном холсте в одном месте. Никакого переключения между контекстами, никакой охоты за вкладками. Только ваши агенты и ваша работа — рядом друг с другом. Приложение находится на ранней стадии разработки и активно дорабатывается. Оно доступно для macOS, Windows и Linux. В Windows сеансы терминала могут быть нацелены как на PowerShell, так и на дистрибутивы WSL2. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/PHMGOOBkbxYGBLwBtOCE5kcOrCfXedniMfmxp1luuXpFXEy4MatNcsY1V8jbilH53AGllYV9hENQLtf4r-UU_U4bybkyfOLk3wE2xNs7kr0t9SnC6oCGa2Q3xreGDy5gdG6fy1WYZcrhgDpFFdW7qz15uCFL4ZkfXLvfQV58cziNM_Gout_7V68l2olDnqZT2tw5GIgZ4iN0F-5h3J2JnSAVSOg4B4jlCkMpq6KqYm8_aIAgOvFMnGXt25KknpAGHVLA4-UUhSgezNOsnVMVK-KwyeRhPBVTIp1_i07q0UDRoJgwSMMbogZ7wySr0P-jBTU3FSqzHozws9u-R4IZJg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Tennis — это небольшой интерфейс командной строки для вывода стильных CSV-таблиц…</title>
+      <link>https://t.me/github/11928</link>
+      <guid isPermaLink="true">https://t.me/github/11928</guid>
+      <pubDate>Fri, 04 Dec 2026 17:31:52 GMT</pubDate>
+      <description>Tennis — это небольшой интерфейс командной строки для вывода стильных CSV-таблиц в вашем терминале. Строки будут обрезаны по размеру, а программа автоматически подберет подходящие цвета в соответствии с вашим терминалом 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/dC_JIurMoci0Z6ZTGeGTLIz4uw8nybiMFrAO63qQMUB7ohSQnBvP8H4jwGqYGYv31fIxZfY-Mh8287l4BNlGox-9LgQJ32yEDpVCqx4Ol_piFOHl57WSkZ6-3vCtLoP_OKu8pu0ZzgakcD5IR1frBt_LrHQVE479r5iiGR1YcyGMicocOzw193mIlDUOT-67DBdz-bTPfBm0iuHyNs4FT9UR-WvdFf7ycUoBcrEI-YiZ1rXIPGBARcdkPK61YFLyGuQ-T3lNmAsZlhh7Z9_vWepFIPRVp76KIuxpjS1wZzPHmr_GEKo7L1eMG3K6uRtVdpbIA6obqvktXL4Z1KoJUQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>HyperAgent — это Playwright с искусственным интеллектом. Больше никаких хрупких …</title>
+      <link>https://t.me/github/11927</link>
+      <guid isPermaLink="true">https://t.me/github/11927</guid>
+      <pubDate>Fri, 04 Dec 2026 14:31:56 GMT</pubDate>
+      <description>HyperAgent — это Playwright с искусственным интеллектом. Больше никаких хрупких скриптов — только мощные команды на естественном языке. Вам нужны масштабируемые безголовые браузеры или инфраструктура для парсинга? Перейдите на Hyperbrowser, чтобы начать работу бесплатно! 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/nrqU0kPfVrU-9rAaMlMkVKod5U0QLWFRPf1EsbjuAMB4H9yeLZvKFVkmzm8UIVJEAvs_CaawG6DXjkONl5zTPwQo_TJ9GiFdevXXy-3U6zS2-19O32L-DiqPCgWkzN3ySKcd5hCsU_4dKzoT_fzuSd8OvJE3Ztnh9WmX_V8-dOOsrmRW1YZlRkqHzZt0lIOUKLsCnwnnScg7Lq97QxrWzROkfnuY1Adjrzw5KNJxf51taAfk22RUqMiP2czEZj8rhbwHATDG9usT3YqWXrmqo4BKcWoJx0_jrp3_QXYqD7qfx61wjfq0uGxLu1NB1I2ypQbiCwJXvvDtIaycrl4Iig" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Maestro — это фреймворк с открытым исходным кодом, который упрощает и ускоряет U…</title>
+      <link>https://t.me/github/11926</link>
+      <guid isPermaLink="true">https://t.me/github/11926</guid>
+      <pubDate>Fri, 04 Dec 2026 11:30:51 GMT</pubDate>
+      <description>Maestro — это фреймворк с открытым исходным кодом, который упрощает и ускоряет UI- и сквозное тестирование Android-, iOS- и веб-приложений. Напишите свой первый YAML-поток с помощью интерфейса командной строки менее чем за 5 минут, создавайте потоки визуально в Maestro Studio или добавьте Maestro MCP в свой агент для автоматизированного тестирования пользовательского интерфейса. Потоки выполняются на любом эмуляторе, симуляторе, в браузере или на физическом устройстве Android. Физические устройства iOS пока не поддерживаются. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Z2kbU9wdZKm4_R40gOf5c8whEDNRyxi9YaqotDBlth280EZC1rlsZH9Rl-XFWeJBL5S8G7mJS13c-zrWfY_N5CzkpKIroaBLhQafh9aFQXMJTLV6Piwe0AB6fADhea4M2vtmXTuuo98UWkMhPtFuMXKQOWuJ7tPPpTmWmVKmdO9bWDRMlLA2qR-9Ot37MmV73Y8RyYmA1YsAbHUV7hvfhw2VEviWBS_j5aUOSnOrF7LD9rHMbzlOn6tlHj-3SkvU2FQd6QyyBU2zIns-TGfFn6AQ6trLiR5jCgfLpXiHKolC7pWZMWjBjbX6WTqMIGU16Hp-pQjANsImy6rAS820JQ" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Job-ops — один поиск по всем доскам объявлений. Один клик, чтобы адаптировать св…</title>
       <link>https://t.me/github/11925</link>
       <guid isPermaLink="true">https://t.me/github/11925</guid>
@@ -36,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/11922</guid>
       <pubDate>Thu, 03 Dec 2026 19:31:44 GMT</pubDate>
       <description>Project Aura AQ — это станция контроля качества воздуха на базе ESP32-S3 с открытым исходным кодом, созданная для тех, кому нужно готовое устройство, а не временный прототип датчика. Вы распечатываете корпус, устанавливаете датчики высшего класса, прошиваете устройство через браузер и получаете монитор качества воздуха с сенсорным экраном, локальной веб-панелью, возможностью обновления по беспроводной сети, интеграцией с MQTT/Home Assistant, опциональным управлением вентиляцией 0–10 В и отсутствием зависимости от облачных сервисов. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/JswAUTUqyMwJmEVB3paW3wmzDfPkUnbFAHLrH_pkq2HtMUVpHOdqNOvV6VWV8FiUrbc5uWi0ipbXaO_mufKy4WdkdUUlR6Nd9yCYR9UCNtQvJQFlOLBMg4Jp5HybZQ84Wqb7t5hCWmvAE8WOJbKMBbgscLAiRRWoUuqtP9_3VNYOn6Fs5Ki8byrf-7rA8vYlqO-j3Asgi5T8EGcmtZQhDWSi9sidt01WyIBB1D3SJBW6V_O3nuzkHg5--MkKO2aFa3kOn5gWfmwFJ92uYR0N70gnGGT30Tw6ZQvjNpfTpWtSiK0fpqK5CNZ0gRThRUYmCTrKDDmSdouPr7IvRsLLCw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/hpN3cl_1YcAdDuq2_sfFq47UtWINRYXiuD3h2RMSTTfnhYMGBinHBKTHLzbhSu1PV44fiU84b22TfbtPsIG8j2HWg6Ms_t5zMtqCVMWdS-ecyMSwGzcjQ8HoYUV3OdkUqFe1dB_FwpOt9S_8x15e04hjOGo9iODUbOwcnDTO9uiO8vtePPiuNHz7oykctL4X3_3AhSRFRWy499Jlh74L4ljBpmQQinyJiiERF1cZGSYjx5ph92BWu6NasUmBGLv4q9noqmv-y0mwWgszFmnmOcHtTShYwFRfAX1VKmbYrdyPsw71fvqnXjm5uCEb9cz047L5h8SoayEgVubRqyPjpg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>SkillDeck — это первый графический интерфейс для управления навыками нескольких …</title>
@@ -44,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/11921</guid>
       <pubDate>Thu, 03 Dec 2026 17:32:44 GMT</pubDate>
       <description>SkillDeck — это первый графический интерфейс для управления навыками нескольких ИИ-агентов для написания кода — Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode, Antigravity, Cursor, Kiro, CodeBuddy, OpenClaw, Trae и Qoder. Больше не нужно вручную редактировать файлы, создавать символические ссылки или разбирать YAML. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/IHEi4Qa_me-LJx38wcQZZ-XcXV5l-aYbI_w0lSXRb0RPzKrKVYfLLfTmekF7fUyG6CuyzTZ_fCCHuiCI5x990Mz-cUZZD3W7L7eu2aaDT_JYTfthtSCPIZrdBrpsla0QsxNyFJYeACIRkp2kQWyOcIBktgH6kLR2J51sEEOa6xHx55CaRUbW24hPsEBnRcP5kvToh-8poxs_fneIw5c4ME5httiK19mO1-1hQ1sQgEQzsSjB6QCykc4l7S7Dh1WuIUlfoMlIjX2wd3qYhs1kJ_aIrQsqqM4kI9R6pgwqUIjvMMdUVlEIbILfVhreS0BwzXKOB8V44ptsmqsrGlinwQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/uOWmWKc-wYoR2accmElgehRC6KY5z7HO-a5yn1PFn6x51cAOn2J5CGr6rnGwJGxCDMFk1Fpbvh2f_z-yPnAT7V0xhhkEB_GMaeK0s5Y-GKFaFBzdw5GKCRbrEM6b-TVYjauq9h5ZGxX_S3alkVVdxAaWOdWm4yV-po3effFEalMRXPhxphYWAQ_1k_0nrgsn6UU7fmrKFYsDs1wWSFyPxAOAswF5HdiN6nj9UwxQKzSldKQjmlpShfndLfZWjwSmllq1BaDtvJuwRKbbkeg3W_I81jUl-5YvL7IW0EqSOWll3MxsiXMZZJ6sqAd5JJsqESZ-SLBnsT6GcOl9iTZMVQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Neko — самостоятельный виртуальный браузер, работающий в Docker и использующий W…</title>
@@ -52,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/11920</guid>
       <pubDate>Thu, 03 Dec 2026 14:33:53 GMT</pubDate>
       <description>Neko — самостоятельный виртуальный браузер, работающий в Docker и использующий WebRTC. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ewexJySBjwhOQRSEkrqDjgWVDCMBYSXJqAJrpxudGjDYJvH_uoe8q887VEMoVkW9lOwCxLBnXeKh4E6lyMSoZztrMd40PFwnply0lTJwjWx3zZDe_gYi_B7OKDHlY1XFpQLG9VCVPpWmJn3MgpMpJWBcKFR28QrMJUquoq5Wr_1n6sMV992i8kdRHyUOETTyXF0JjAT8zlptfnYyD-YB1bHKz9gufLxB2lT_J561DJDm6qM7EJ2r3Dx5dbVwpBxY2bawZzOfLeXGEZ2c255n_nuCctm1wB5PGEXP1tvHwCsal7CP4rPCMWMLnra640zdB3KOiLuvHLm87O_U-xL1Ow" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/F1mnjaTYaP-QXinfQu0Os51xMlxc3Ur7vXi68lgWhAxwtPnETULzBeCaXrknAa5K0-iviI3zKuJLmDyknpsUF7WNDXwaLH4DhWxbVRukNAL4lDbtPCMWUFsDjPQ8eO-jsdVhIQsI7L0w0_5400cBz36eZU_HvL74U8KoOUYBp6zl-TKqrdJbSGuPjOyqUYnknUy0R_WEQ82nAyJTIN0Pje-zh5R-rRFyvayuQ3JHTF4OXOP5rscvlNVEYu5Aq8qIvPgU383llzm1Duj6mAtiK3yq0bgxrLVDr3ZmT7gnzr2_7Pp9hfBLzAIr6eFR7UjkK2j3HMc4FFJ5LEXyV4KcKw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Maltrail — это система обнаружения вредоносного сетевого трафика, использующая п…</title>
@@ -60,7 +92,7 @@
       <guid isPermaLink="true">https://t.me/github/11919</guid>
       <pubDate>Thu, 03 Dec 2026 11:31:01 GMT</pubDate>
       <description>Maltrail — это система обнаружения вредоносного сетевого трафика, использующая публично доступные черные списки и пользовательские списки индикаторов компрометации для выявления подозрительных соединений и событий. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bZILJHwf93_4DjDiR5uR5gw9_qib-U6b2S8zB-JzDKWu4FLhfSy2danOP4kgmyXJjTkvtUJ7DucYftuH1G63T2UU8Y_B4WKObOaf_pwhzq8DGOZutD3CefiEl_Lt2VudusUbWUqUs60T3m2PiY7wZbbE7QibvmJ4uJYQpAvlZNmwXEBeo2gtKm19qElUZgz5U5Cl4lWh_S6x39peE6j4xgj6l10zT7RDozCn3eeysYXaf2jSjtcfDsbEgerkhvFkAeYfdyN3m9QHgc4gdCiSQBobba1CG1ADVMP00C7XHLZObMWVHThDuiHYrHWVZV5WPWF1bYK6Xk3QhuhbwuVyVw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ujSttMthVEhfPe4aWg_ncH9Lhcjw_9As7ijYvCp608HJ-opM7DZUgNrWqtK1sBSiauVQ2Ni5dhT5MorVPXKpEWAR5N4iJUDJqlQldEAXPkJ3VkA2iy5Iq4OlAtynbXeV7iTBh-4JbRuQifpKPeeS4tDbHjv6qY8-8Rsyhy_x0AvMqnRC3nLLeI4E8c_MfeXle3arnsa6X4FLyofjKE87ExBeV1hArvXT6cC6Jgmfq2kIc8cRlenv3HC1Y3m01H23ZTMmw-Xf76a9-cuRTpdnIm6kkCRoMa_eIXVYzPo63Lhxxfv6fJMvP-E_DE7GTrFax1ToVCM2R45EyymqLjMJgQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Сhartli — интерфейс командной строки, который преобразует обычные числа в график…</title>
@@ -92,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/11915</guid>
       <pubDate>Wed, 02 Dec 2026 19:16:01 GMT</pubDate>
       <description>Symphony превращает проектную работу в изолированные, автономные этапы реализации, позволяя командам управлять работой, а не контролировать агентов по программированию. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WS7Qzqu6Sfpw_6TFnuxQ7NUR2Pr-UBACW7OFFUo1M3nNauUnjQ5B_i2gTAlq1hjSZPrP1HDk_gIF-JAJxF2LUnNp5lfqIQFcHDpmfjH7p5LMbhcB-VTmeeSEJL0hSipkkYvObH2Bj1Ky8syv_5X10p-S29CdgN1UyqgPcmS6D6wo6VyfOLSKkVfxAM-okbCg9wNwsd0-mtnm3DJ8Xxl14TEUekivmG-EwTGxta1Ct8u034Vh_PnURHzpKHuPbeEMH3W_1zSt-XI3RAf6MSjee1zCmSwa50OdmdNBWI30HwPzGoRR4KPUcjazj7ATcodZE3lJp71JdQ2t78XYaWRUQw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tlmgA7XC2iF7LfZ5F4Aeq6QnMtCSv3I1kzYZG3GmyxQe2diSh7OM8Miv_DcM-22kra8zJFN-5UEuGzO3q083uMmjoMZPJ30L5IyFTjN58qnyUdqWnBJ_n2N30vNr2mLdnOoQAPD3Mws87vK4LGMQFsNO7G65LM4qUae4BwEV1Moz0cGgeXfJrnsgGQBTGgI2_ODy8_j8r0wHNpcmm0xTlhjBJx3cLTxyoIBv-LP91kxo2bWKYTbefOcEyLkBl8qJMrV4p5XyTzFedVnOMInp8OEv9nKG2H5QuAL8sJkBdkGHY4RysmcWsRSUFdYJks9YfgdkACZRJ2kJenJdym5MTg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MapToPoster JS — это клиентское веб-приложение, которое превращает любое местопо…</title>
@@ -100,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/github/11913</guid>
       <pubDate>Wed, 02 Dec 2026 17:31:01 GMT</pubDate>
       <description>MapToPoster JS — это клиентское веб-приложение, которое превращает любое местоположение в настраиваемый постер с картой высокого разрешения с различными темами, макетами и вариантами экспорта. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fuhS_jphmmW6lMUKUOwOC3CNWr7E-Juv8yLHiBdV6-BTpR1ORpC00czOjSap3_JFCbWObbVWmmoSGWrhB75k37pSS-Gh3M01GRnklizPe00c-K7ETXECj7TsIFG2kFXDIb3IBa4-8TcS344KMnRIhVhg9GNdgD3Goee-vWAR-v3a6bQzMMZTC0EMGgPgSIKqZqRgDr037WTTxFZQx8fW9dJ4609-wSzIfPvk1PAWBt6LY5M5Sf3NXloRElodhf2kdkqNYe9U371BucvmAvKx3qjYbYWYl97sSHPRSGMHvpGev66BBn6dRLMUAepNdL7XybUrS1ESToni9pMxCcqS5A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/dp7mi4tcQ8mi6ez0TGAvqxUab2K7QGUP24YtAGxn96IgmYSVT1noPRrk2VMD-VGd7KHL4ipOdVpyQ2b7UwFBWOD056uBVCCVEHwm9lskQ0Se9jzAOvK_yHFREJTnvRcwV9JTlBx8xxRXiuOTAXNWARLm9N6Msie2IStkV8KBWob7mhw0uI1FgY4pIm8EuR5rU2ilidAPc5Gqw97yL4xZKdKaZzVs3hUwDYyfrJe5O18LI9x-FvzXeziHte2wQtlUnBQiZ1NnRzLlKYYHZfIFh1Ak8vopTtE6OONrwCHvk6feUM8Tsqm2RItEsIwmEYQHo5_WtPOzg4FFNrkrJBaqvQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Claude-usage-bar — приложение в строке меню, которое отображает использование Cl…</title>
@@ -108,7 +140,7 @@
       <guid isPermaLink="true">https://t.me/github/11912</guid>
       <pubDate>Wed, 02 Dec 2026 14:32:25 GMT</pubDate>
       <description>Claude-usage-bar — приложение в строке меню, которое отображает использование Claude в режиме реального времени. Характеристики — Специально разработан для отслеживания использования Claude Pro и Max — Показывает процент использования текущего сеанса в строке меню — Отображает еженедельные ограничения использования (только для всех моделей и Sonnet) — Показывает дополнительные расходы на использование и остаток на счете — Значок с цветовой кодировкой: зеленый (&lt;80%), оранжевый (80-95%), красный (&gt; 95%) 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/odTqbkwVIAF5X3LDHyz3MPlCvqlxxTZ9zKqCXCmmzjdnIZgFNDtekvH-qj6SEqrRssDVNaRZwykBw3hO5CrittJqHpaF3BBQMDVu0XsonvbGFTmmm-u49l7Ud6K0-U29frz5Fz7QRdLK5rxjWiGfEvanvFG2gTDCOmdrzSif_vsR_Vd5St9uobp2Ue5u8pEDlAYsJyzfj80MdQk9kyyfCt4x0mbVxIStrNS9nb6wgG6yMfuLWrBBYVuBLK_hUoOPJuw-Q8pRM6DDitzdgdR3o1pAW9kEPkOdjZzQxVPZR4YpB6dB8hFfaufIo1ckmD6Z9pflluQs6j06AnSuZlL-Lg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/MTLBvar_NDh78jVOc8rbZcu5eFZ43p6aZ9ghcp-rbadKdKRZW0H0Rc5_yzmpwBDfffwJ5mBN_2SYN8hVSjZHnrz_i0SKRabC6dWHgs7oqgpmL9KZ7qnPpewkvAFfOrZFnBQms_91BZQAV6QKE-fA-t_HxTRzIx_UHK-Ciy9dUMb3XsQi096rVQWaWbR64mfDRQVIAKqcL0ysfbduxBCyoBTxhLKfMmEm0KTlH_TZq5OU1gtZgHrYEV7-rhSVbXnfQCaCPqd2MqyYjOAtw9cJEzZg6XwKCokjgoQzq5vmSJGY1yDoIx9cWepGcakCnC8jPtzvSn1Y0rRiBtEwixRQCg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Transcribee — программа для расшифровки видео на macOS с открытым исходным кодом…</title>
@@ -116,7 +148,7 @@
       <guid isPermaLink="true">https://t.me/github/11911</guid>
       <pubDate>Wed, 02 Dec 2026 11:33:41 GMT</pubDate>
       <description>Transcribee — программа для расшифровки видео на macOS с открытым исходным кодом, которая создает самоорганизующуюся базу знаний 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mXIkJhoMlxzQ2NCtQfr0-ROL8KFGhKoHNQiM-ruwlWwpDdDkg5Afr3hJVs64JMoWQZMnVqy1-0gIS9lx-mRnilDlYRdCZgmloEJSn25-bufZiAZLDKOAtMCNqp0lfh2stxdb_HQuzESqZqtMLoTYIIbiUUAYXTIhBVEEwgQvvABs3OijC1jF7gnZyh76EuEt3_hrV92sizk0zD1tTJU1bY16k1U_Bdtoy5DHPE7b6Zfwr2-0D-pfRic6ovtBXIpuAZtPMne_M5OLrFig6Kv-NlSJ1j4Vi0IeRTCmMz7VgdWI2p4Y-sdRtTL41RQmEK4qtBogx_pf-sILO6DfnfjaaQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/F3qkSXCJ86hfTUAQmDCQ-d7b9d1DwkE0IZsoFnEk06PD-2lnTX60h6Cd5VMqihvruGzIUQgYCABgaffD9Ys6Vp2_Nntt41E2iopxXcM6GEopmbC_fWkPupVHa45sZGjxQnvPg3noj0ZI9g_kLdwsO6973C65Qv5ckBO3W7Kj78u8PDzeiT1uAWbXsX3Djw_-eQm-kA9-u48nCGufeLT9DJEzCQ-DL0GAtOrbrlW680aY7e6gg1Yee8jA49EB5TUzxplWaXU8lEamdT7T54m25eX0sM1uJyGvyMTDkVLpRT03k7zutbpg59Q2QfTztaGme4bzkZ5ZxClQlsSR_YWqsg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Goose — расширяемый агент искусственного интеллекта с открытым исходным кодом, к…</title>
@@ -124,7 +156,7 @@
       <guid isPermaLink="true">https://t.me/github/11910</guid>
       <pubDate>Wed, 02 Dec 2026 08:31:12 GMT</pubDate>
       <description>Goose — расширяемый агент искусственного интеллекта с открытым исходным кодом, который выходит за рамки предложений по коду - устанавливайте, выполняйте, редактируйте и тестируйте с любым LLM 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Tn3uS-qIxOh0l8U2O4-KN4MccYFjvxGQKO7ubS5TmrjPbvfikUcD4oVFyNbjydsXPZCuoSdEg7kKwmvtAOr4OAFwSdry8ZUS-I2wV3gqjzyBXvkzfcqN6k4qTxLUEZHK85xEZJrly4XYvdq1z1d9zfd7GrnNEWkK6QXw8305vaZX4dkIB8-n-9WlHqIXdDjkeJ0uX4iiLH4fOPnLEZSN9ef1pBeiOD2-hX4HN1kLO81DGimVSQz-6F5WA_8G1CxCcwFHZt-yOrc2s2tPBvRz-gnzYW2r_KSNDBYbj-5yoGwtKTspAWapiYFfaVE98UkrHNKlcI__aQsme4Cp5cA4LA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/JDcdVQye8Qy3g0r-kstsG70n3zvZKyuFkr_HhD8O4uBcq7UU0IBWFupmgtBtGEX5vprdAXbOqD9fidFmWfvGu5DmFbrsbUsk7FVJiWcR0BeNcowk2OpAvDOkfsArXg37ExKJyOyosOZLQDGUhwM0uoyH0sqGv-Suscua2LIYL3JZT6UOE7LrjtT1GjC8HIJqvN7IFM3TLTqUjTVnFuXJIeUw86oaNBW2JjQmv-qMbM2ykpx2uIUneBVV79AZODyQS7K7LxscjwXIMS3aHakhPrmRokNB_m_hEREpiCGG9_8W79z6mLgeL6UJqdpdwplbw370b-i98axV-xzxUAZMHQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Prompts chat — делитесь, находите и собирайте подсказки от сообщества. Бесплатно…</title>
@@ -133,38 +165,6 @@
       <pubDate>Wed, 02 Dec 2026 05:33:28 GMT</pubDate>
       <description>Prompts chat — делитесь, находите и собирайте подсказки от сообщества. Бесплатно и с открытым исходным кодом — самостоятельный хостинг для вашей организации с полной конфиденциальностью. 🐱 GitHub</description>
       <enclosure url="https://cdn4.telesco.pe/file/FSVqpTvsK068rSEW7vRnCka-MNMg00iKVI62cMef6V2RSOdSxDL90HA1CF45dFcs4Sh19unQLPOTAFL2d8CELdIxqyQon4y8QjWTpSrnqKCoQOQufHBmYrqE_Gt-h6W3trDi_TG8bkWwAcIpUD31eFGn-Egdv_cabBZzL2mokqmPTstmmaHj3zqt1t2d6cqoHTv9dpEfX_j6w74tjtsw2niHW3rwRjSBUoyOgUAGza1b-Qr-lwQ8UI2wpQ4M-PLwldc2fsWycwlpDUsJPAbTzjPZvjinXhEPO5LU2l8ZYCKSHCUNARcm3Se_by656h_UT9xeI_2iEzMnQQhthc8ShQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Awesome-3d-printing — подборка лучших ресурсов, инструментов и программ для 3D-п…</title>
-      <link>https://t.me/github/11908</link>
-      <guid isPermaLink="true">https://t.me/github/11908</guid>
-      <pubDate>Tue, 01 Dec 2026 21:45:11 GMT</pubDate>
-      <description>Awesome-3d-printing — подборка лучших ресурсов, инструментов и программ для 3D-печати, собранных в одном репозитории. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/u_8drI7fL89ZU8HpeShf-W02hSJA3MGtAzUb9E9kcKsWBKDUVv5rAJiWNPkn2LoU3drF77mIwXeb5r61jzV28apar-Eee_Wbv5RZpZ2nF977_o8L6UwhqQuxa5UF3geZgqIGJ9SFuReCtdTJQ9i1qbLmhMwky065mC9E9l-GO9MVJ6GwxbFyb-j-IbIusJSebuhfO3kkQFGC7B7f4vSzqxAo7YVNCh2JJ2LMisApT6iWAiZGuxRtgeBqikcGKVFXowOFHIgIlz-zX1OI8wNpQMDTkSRS5FWNsuaipSnvuDAtPuk8C4JsXFzN22b8hnEWU_wqOnWf3jOuw4qXNVOnrQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Chat Downloader — это простой инструмент для получения сообщений из чатов прямых…</title>
-      <link>https://t.me/github/11907</link>
-      <guid isPermaLink="true">https://t.me/github/11907</guid>
-      <pubDate>Tue, 01 Dec 2026 19:34:53 GMT</pubDate>
-      <description>Chat Downloader — это простой инструмент для получения сообщений из чатов прямых трансляций, видео, клипов и прошлых эфиров. Не требует аутентификации! 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hHLYC001g-3plb6H09eUCQvr-lQT9-c1_YRyC2OYYPkMq9MRxhdSd0rkOYhXkaXyBW9dgcMiQwl4Ovu0KlRQRtWXA1AQ6AHBHgQ76vtkGOtJ_4nwQw176Bv9f9wfxUBN8IuvC-1u-K1_w4dFwFBeAIScNaMaHMd3CmfnDB_wB7EGg5HdOffIzx5CNEPfg4X7wupewGVhwh44hjTJ76xBFutBFcjP3BNSC0BQWcZEIglpJknN1KbN5lGdNQVm-MdSW2ZXRRMURp21sSw7w7MU2tRYeanTLQqjyWTrA1ZUDdNiiwC5MJ7q5IwaTtBz4pnjeq7jRhOGAfZaHJ00PPwypA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>QtScrcpy поддерживает отображение и управление устройствами Android через USB ил…</title>
-      <link>https://t.me/github/11906</link>
-      <guid isPermaLink="true">https://t.me/github/11906</guid>
-      <pubDate>Tue, 01 Dec 2026 17:32:50 GMT</pubDate>
-      <description>QtScrcpy поддерживает отображение и управление устройствами Android через USB или по сети. Для этого НЕ требуются права суперпользователя. Он поддерживает три основные платформы: GNU/Linux, Windows и macOS. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/R8E5JH3N-y44Ans9XO8lFDdd7HofHf7APkLWV-s99rJB0xcL0UYOpOspXn189m7lIST7-G_4Rmd6K6QcXcMV1vqxBGbG86zLAis3BIQ4gSWmyM1-0pHP7TPhDMIp1qNGEaZh3iJjopRc8_kV2GBRDAdAK3rpL1mQZ8sgVMrIEVBa0xGtalLslCSA1pnzlVAZh9jEpXJqY3WiAFKgDAKpqxP2S8luPHIyLdQqAWCAcsEDOph53YOsqRaOf2D-tF8P2xzhTiTJRMN7pXVUJAQs7ol-drL3m6PJhgZTi8on_-ebHO_qXRsz0zxM__BoX4J7Sl0Oz3SN6Kq5GuN9qSmoPg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>AetherViz Master — это интерактивный образовательный инструмент визуализации на …</title>
-      <link>https://t.me/github/11905</link>
-      <guid isPermaLink="true">https://t.me/github/11905</guid>
-      <pubDate>Tue, 01 Dec 2026 14:32:24 GMT</pubDate>
-      <description>AetherViz Master — это интерактивный образовательный инструмент визуализации на основе искусственного интеллекта, который фокусируется на преобразовании абстрактных учебных концепций в яркие и интуитивно понятные 3D-интерактивные веб-страницы. Являетесь ли вы преподавателем, студентом или создателем образовательного контента, вам нужно всего лишь ввести тему, и она сгенерирует для вас полную интерактивную страницу обучения. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dA-PwBBM2l0a8lcm4Fuib8aqOgVwvqF5nk7i3yIzJ3879yhbQ-zZHWNtr5DbYUIRzDB09JoxzRTUCEqU7afy-d9H8qdGcOgD3tU3eV3JSQe9_PtPJc2DKjhHf0ja8S9fuW4qnTq6-PZc210kSqAzfcxtAbDqGfvs7rm94s_5hqSAZFeQF_bKP9L3hARhhUoQ1xIm0Wqn1T1eF_TS5-ZhLOPAHqTDR7B_qT6H7YVSWYAWwiPExUpPctKf9n5Pezuln7hVeTYysPafrb6RnKyLKXfsf_lJSpXRymzibL-bQedbXWJVw8WXGHbBbo7rQdYr5Ae4JseALFzbUJXP3fyZTA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

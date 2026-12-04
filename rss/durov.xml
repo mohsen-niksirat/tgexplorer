@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/durov.xml" rel="self" type="application/rss+xml"/>
     <description>Founder of Telegram — official channel</description>
     <language>en</language>
-    <item>
-      <title>Speed gains across Telegram apps in the last 7 weeks : 💬 Chat updates — 5× fast…</title>
-      <link>https://t.me/durov/580</link>
-      <guid isPermaLink="true">https://t.me/durov/580</guid>
-      <pubDate>Tue, 01 Dec 2026 19:16:53 GMT</pubDate>
-      <description>Speed gains across Telegram apps in the last 7 weeks : 💬 Chat updates — 5× faster 🚀 Video downloads — 4× faster 👥 Opening groups — 8× faster 📞 Call connection — 3× faster ⚡️ File uploads — 3× faster The fastest messaging app got faster. Our loading spinner is job-hunting 🥲</description>
-    </item>
+
   </channel>
 </rss>

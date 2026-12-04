@@ -7,6 +7,60 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>В Claude Code появилась новая команда harness-audit для проверки инфраструктуры …</title>
+      <link>https://t.me/vibecoding_tg/4559</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4559</guid>
+      <pubDate>Fri, 04 Dec 2026 17:19:58 GMT</pubDate>
+      <description>В Claude Code появилась новая команда harness-audit для проверки инфраструктуры ИИ-агента. 🔪 Запустить её можно так: /claude-api harness-audit Команда проверяет настройки агента и помогает: - Находить код, рассчитанный на устаревшие модели. - Проверять ограничения циклов, субагентов и управление контекстом. - Выявлять ненужные обходные решения и дополнительные напоминания для модели. - Определять параметры, требующие повторной настройки. - Предлагать исправления в виде изменений кода (diff). - Формировать план проверки предложенных исправлений. Важно: проверка полностью выполняется в режиме только для чтения. Команда не запускает и не изменяет код вашего проекта.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/HGYrGMnu0Z4oaIjsVNBjHqJNbjYY75Dp-fhBfvD9L3mRfJxWio2rQrOTNANNgk-Qk8a2RBAUZbRPIN4A-ZWywN0b3NCohsr7zk0GU50kCYjkyShPrqo5l3jw3vFhyc2JHcjrIIdGIEXV8fAM-EK22RD4TyeolsGJkohFYrlrHr4uMVQ7M-FMg-GnqbVcAZvLpR0RP0AwaL-D2bzgYZPF-cgsQ0YQbh2URIJASKIoze-_3ZhW2nIo17EbU-1dGFYB99cAKS0YHcWvmpe0SZ-UL9HONKd_1tU-4lWlXLVD5yRWghlb4iVYhEEWHxymUKcM3RBKdpCKZg78kCYnUPqhHA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Навык для Claude Code, позволяющий провести аудит безопасности проекта и провери…</title>
+      <link>https://t.me/vibecoding_tg/4558</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4558</guid>
+      <pubDate>Fri, 04 Dec 2026 16:18:58 GMT</pubDate>
+      <description>Навык для Claude Code, позволяющий провести аудит безопасности проекта и проверить его готовность к переходу на постквантовую криптографию. 😎 Автор разработал его после тщательной проверки настроек безопасности собственного проекта, автоматизировав весь процесс. Что умеет: - Автоматически обнаруживает публичные домены, API и MCP-эндпоинты проекта. - Присваивает каждому хосту уровень безопасности от 0 до 4. - Проверяет возможность установления TLS-соединения с использованием постквантового алгоритма обмена ключами X25519MLKEM768. - Проверяет TLS, сертификаты, DNSSEC, HSTS, CSP и другие настройки безопасности. - Анализирует трафик Cloudflare и определяет, какие клиенты могут перестать работать при принудительном переходе на TLS 1.3 (опционально). - Обнаруживает прокси-серверы, перехватывающие TLS-трафик, чтобы избежать некорректных результатов проверки. - Даёт рекомендации по переходу на следующий уровень безопасности. Работает с любым хостинг-провайдером, не требует внешних зависимостей и не вносит никаких изменений в инфраструктуру. Все проверки выполняются в режиме чтения. Установка: npx claude-code-templates@latest --skill security/post-quantum-cryptography-check https://www.aitmpl.com/component/skills/security/post-quantum-cryptography-check</description>
+    </item>
+    <item>
+      <title>У Google Labs теперь сразу две платформы для создания игр с помощью ИИ — Playgro…</title>
+      <link>https://t.me/vibecoding_tg/4557</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4557</guid>
+      <pubDate>Fri, 04 Dec 2026 15:17:58 GMT</pubDate>
+      <description>У Google Labs теперь сразу две платформы для создания игр с помощью ИИ — Playground и Pillowfort. Pillowfort - новый эксперимент Google Labs, позволяющий создавать небольшие 2D- и 3D-игры с помощью ИИ. Пользователь может рисовать прямо на холсте и описывать текстом, что нужно изменить. ИИ вносит правки прямо в процессе работы. Готовыми играми также можно делиться, а другие пользователи могут создавать на их основе собственные версии. В планах компании добавить возможность публиковать игры из Pillowfort в Playground. 👏 https://labs.google.com/pillowfort/about</description>
+      <enclosure url="https://cdn4.telesco.pe/file/fiRxArdb_VZKKiMZpel2JIHTMkDcUdQwIaanJHKkeFd2dQ_MyJ-02AoYQpH88IViBtX2IxqNXUcNygURKg2mo9mOB-ipu9px2N03lRRm_IfGpvRsot1sBJOp6wAysQbLc4Ovo6cQaWZXQyJvzEqNuAh6kkIEQfRJu3IPg6mV5POCi821zR-XaGwTsW9-t3k40HWLsCVj5IO3vY6JJxgCaiEUy832iwJS30ayfyIk3CfgTAVl9S-POJasYOyiShoFfjBmlD4_gFDIXDGKOvkIdum-gTk0N4q35FeiyGJSLzmkjMVEWteir6sAJjxTsxphC9-CSY1IgEQ6wx1xsripAA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вайб-кодинг #4556</title>
+      <link>https://t.me/vibecoding_tg/4556</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4556</guid>
+      <pubDate>Fri, 04 Dec 2026 13:59:58 GMT</pubDate>
+      <description></description>
+      <enclosure url="https://cdn4.telesco.pe/file/SmI8x8Fky2Tz31frWkzhdin6ilmbC_YvncPzvTGaDfl31Q6BvUAImpszcSeWIMSN_ghpT82e_7mjZcULkgiW5hFxjFxDXzx5Wi1Yqx9e0fwOVHJxmgkoPB1MuJqfFiZeCUIKqLyV_nOUUyj4e1oKlfNsmjDkOTaY1fP2g4QZY8r_t1z2WP_zerloBN-DpvZdrcvvw3KNR81z8-HLFoV0Wsdn4kzkt0bIxJFrLNqgWXn36MDjlq77JMXgn7A4tJLsP5ZSLrJ_DNMDHm-yz2RwSUHdDXnWAt-L57FS-AIi1-qpQLDv-h43gz0coxjUddm48w2wwYzOZB3Ch10Dmm1TsA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вайб-кодинг #4555</title>
+      <link>https://t.me/vibecoding_tg/4555</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4555</guid>
+      <pubDate>Fri, 04 Dec 2026 12:59:58 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Blender переписали на Rust. 💪 Новая версия весит всего 1,1 МБ. По заявлению авт…</title>
+      <link>https://t.me/vibecoding_tg/4554</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4554</guid>
+      <pubDate>Fri, 04 Dec 2026 11:12:58 GMT</pubDate>
+      <description>Blender переписали на Rust. 💪 Новая версия весит всего 1,1 МБ. По заявлению автора, она работает в 77 раз быстрее оригинала, потребляет в 100 раз меньше оперативной памяти и позволяет сократить расход токенов до 15,5 раза. Проект создан агентами специально для агентов. Исходный код открыт, а в комплекте есть файл skill.md с инструкциями для использования. https://github.com/wrong-nebula/forma</description>
+      <enclosure url="https://cdn4.telesco.pe/file/fYxZDGzQxqwwW-O8M6TUZF7nPbLRyZFC7SJLJeTy9JC_HHOkIbMCyWMq8YF8F_zfQiZADQjtCwWVByn2Vd0kDruXaXf9-XxDms8InwrP5uo3iTp7sOYVK-R2-TJy2iqdugJbS2NxDD445NIH0SabC36fI4W0A_yIiT4dZ0C9LeBWrDXiSyTjVquefuaaUhzGIl1a46Goytax0ldHjHicJCWp6gjCzjlbE_nX1Du7H-g6zzYL9QDKridKIY1OFQ4RJNIFmnlVrLM7BVk2RwFxt37HV8Kw0HGnWFMAp5MT43QYRr3CRlRPSc4O_Kt-CPSpWPfks-TCtbR9UF6NexoRBw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>WordPress переписали на Rust за три недели. 🥵 Вышел WordPress Rust (WPRS) — пол…</title>
+      <link>https://t.me/vibecoding_tg/4553</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4553</guid>
+      <pubDate>Fri, 04 Dec 2026 10:12:58 GMT</pubDate>
+      <description>WordPress переписали на Rust за три недели. 🥵 Вышел WordPress Rust (WPRS) — полностью переписанная версия WordPress, созданная с помощью Opus 5.5 и Gemini Neon. Проект сохраняет возможности WordPress, но теперь работает на Rust и предлагает следующие преимущества: - Единый исполняемый файл на Rust без необходимости в PHP. - Динамические страницы работают в 9 раз быстрее. - Редактор страниц работает в 53 раза быстрее. - Потребляет в 10,7 раза меньше оперативной памяти. - Поддерживает SQLite, PostgreSQL и MySQL. - Развёртывание доступно на VPS, Vercel и Cloudflare. https://github.com/cullenwebber/wprs</description>
+      <enclosure url="https://cdn4.telesco.pe/file/EJbjhWkLXvZRxGTOU4tyQZrCruZdZ9AtgTh2AwsmUNcUaHimhVuOguxk1v-J6TvY1qcJO8b21mlBL5prxBJbSvfQ4vK22lCRx7BCyAN8pHtvhP9ZyogwQsfMzlEVZl5NBeCojB2eP6eEYPO8XefvJW2IT47VeR0LhZV81HEb-N3yypM9OKpr4Ox3vCKTrrCOcehulCTZkDmE8yeE4NYIyQEBUPrJNqn37UZTi1PQRk6ym2DvSW1fLYX8xB2MmG3UTBE7lmQ-YIU9pXaJjwdGLBdXFnHS1e9MsFdjiKvXOfiMa-PaAt0gDSCEXddMmo8-FCPFBdrKcoM9hcY-GEf0uw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Пользователям Antigravity стоит обратить внимание на новую настройку, появившуюс…</title>
       <link>https://t.me/vibecoding_tg/4552</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4552</guid>
@@ -74,7 +128,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4538</guid>
       <pubDate>Thu, 03 Dec 2026 19:01:52 GMT</pubDate>
       <description>Вышла MiniMax M4, и перед нами гигантская модель. - 2,74 трлн параметров, из которых 66 млрд активны. - Контекстное окно на 1 млн токенов с поддержкой изображений и видео. - По объёму весов в гигабайтах, вероятно, сопоставима с Kimi K3.1 Pro. Результаты тестирования: MiniMax M4 превзошла все модели с открытыми весами во всех шести бенчмарках, а в отдельных задачах обошла даже ведущие закрытые модели. В Agent Arena модель набрала 1 194 балла при медианной стоимости выполнения задачи $0,35, а в Vals Index достигла точности 61,65% при стоимости одного теста $2,35. В задачах по HTML-дизайну она превзошла Gemini 4 Neon, а в Finance Agent опередила GPT-6.2 Sol почти на 8 баллов. При этом стоимость использования модели через API составляет всего $0,80 за 1 млн входных токенов, $3,10 за выходные и $0,05 за чтение из кэша промптов. И всё это при том, что модель с 2,7 трлн параметров работает на ускорителях Huawei со скоростью NVIDIA GB300, имея вдвое меньшую пропускную способность памяти. Модель уже доступна через API, тарифный план M и MiniMax Code . Открытые веса также появятся позднее! 78 страниц чистого инженерного безумия: https://github.com/MiniMax-AI/MiniMax-M4</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eNYIFxU5rPp7ZwsT7sB3zOrXupFyVKX8pfLMTr81jONwXeIId_1Mxg78b5p1-obbAHL38zL5ZPL2ZiYQjDkE1jZaBZdmVCN-OKJYENZTVhQe2984uDhE-tqmbl0uof7wSu4-TdY2NZ3WUFrz7BR8m6WDUoRRPgWy_09AzN28ldNEC_8oFdSpxDKpRCTOSfMqm5ZXPEmHyHcx_vsBe_DOzQEB6FDmwe8EpVcOHujckLY43lyE7sTR8joP9Og-EB260O6_OqediOwf7ejp4EMkyEEm3j3vWiqMqzhTtWvpcs0xLxOMH7DI9FLQV6ddPL0-8-v8OhQKwOsDi0oR3AMiwg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/j84GbCZRjnTDcv8sM2ZgbE6b_8DpXzxhOa709kMCalaK5TF_keAm6VR3fVjhF1WuYmriS4hKw8-FwsV262eSHLPvNEsQUEBENoZWeW5s2yXETvRLh7Y6esW9vgxJdTZdvkKgjjoa0iX0AMlxUbNzeYx1SBuVavXxtFn1awnKFZn06zHT6itJdCR2cl4h4okx_nOKviSLwGbEfiDhjqZM95jzmlaF-9NWG_lH01lyHw1NtIcZIJTBhLsMeQMteYOyMkMpreFHZYwdSFjzfSldqgk5OySi5Hz6XGPxISpmQv4bgPNHjFO-D6WPIQAWrSVXhcRQTpVVMjzWYDC5cy9oGA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Там у Жеки Токенова новый альбом вышел. 🤟</title>
@@ -82,7 +136,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4537</guid>
       <pubDate>Thu, 03 Dec 2026 17:19:58 GMT</pubDate>
       <description>Там у Жеки Токенова новый альбом вышел. 🤟</description>
-      <enclosure url="https://cdn4.telesco.pe/file/deLVXVpAOCAdyljZSidB9X9XCxRchDdwOnamYF2LUTATOeDsYWBipngyv7LHgB66Hd6mHDFgcHa8ZlPELMlklAoddDYvhOw7CKrjBulC2KH4wtMJn2k-27m9QckhDGPH7sJg-jcCMVEshk93Zv94imE3ccILNkrW__Uty4_jStmChF6-rNIVYaPDPPljjRPtmDiyL4pnvrdXxUkvpgaOl6T8GVyKrqiOhxTuNlch0DHjgPS2nwo8VpsTAEckK7EWNOb0Bb6wvssAMUTvumadwoWzD7TQx6-598SskZi6fzxLJ1HGT8WyLe5ZdTPoXQVCxZmZBdYQQGIaebRM5sB65Q.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Ataku0af2Q8aipu5JJxsmmzSYzbi4rT-P7ZLAf1-z_bSku-wF2Se7j4rvJVgSde3Hbaa8V41S-RWgZrd09gnPDRloplUE_xrNIGdIh7nPntYiUyrcST4A94T2nKzW16_3iyu9oT94z9WINLMApaCnKgl0LFoBGRqZhdyabfZHrBLFnzU85mUOEN-eT5CpwsC6pOo-OVFKO9BzW3Nsi4GTorUwgvLHDhClG9hWcSvnGDG1oGE3yOXsU9PngjOuVQDIsNKuBLn6rXwUkAysAy1CnHAAmqiBiLCoALPmleXiA-MpAb-XqaNwGvVh0LmVsJnoSRYPxkuT7y1AaRKaeQK5g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4536</title>
@@ -97,7 +151,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4535</guid>
       <pubDate>Thu, 03 Dec 2026 14:26:58 GMT</pubDate>
       <description>Apple, Google, OpenAI и ещё пять американских технологических компаний выступили с беспрецедентным совместным заявлением, призвав всех незамедлительно перейти на новые алгоритмы шифрования. Всю суть происходящего можно изложить в трёх пунктах. Ситуация действительно…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GY_mkyUyDPgBHSng-MhLnzD1N9PEnGoFDHCtfUCoug1YXOQORlvF-BmEPHw2SipClmhF2aCvBd00f33EhG73GepCbpKodtRMWxe7YiDfdWTkyA8sa_agOHjtSNacXH5BSCqNQcnTkRyvqTydBkGD3qNhJj4NP5euH2-GLPyyP62GI1VcKcy4VrDne9hmASmA58wZCRqccBDf3tB2ivbkfyhOkJ3yRWOeh-bW4RU4PCgSKdQ71CGR0_xXMqjDz8T68ZcPIMiT3_oR1ntn6xDUKqbhdQ8UweTLS7PBB2jm4_9N-s06hmvwSnD9H3nSjUMT53R7MwS1m_72eWbDAr-qdQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/n3fvPrWgaxjI_ax-bjI_eQchfD5HGk_HmAK7Zgvxjz6MaG0R1IhAb0HSyPChoVKejsAtrndpMAXx_xSFm8KaVIhPEz91bujQyHmOliS5QPgTKK9GWEYE-J716IBhFKfvGHNlysitGJfZEkITzOYmWThfdiw4ZtfAmkbCJ3X7SPxyctBN6Y_KgeoXUrO7UcItwR7u0ZjMXJdTQSguKtmmMRYi0LDztXUnIPUFeiJf8x9vi1uAU1JRtFwo_us6mtSbDXLpuPPa8S0i98dfGys9aFw3yhT7Vrkr714JK12Qj8SHDr7Zq8DP9SUiKR6Bvo65c6dENPV8bPUwpaDADo9Nbw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Пользователи Antigravity наконец-то могут перестать завидовать возможностям Code…</title>
@@ -105,63 +159,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4534</guid>
       <pubDate>Thu, 03 Dec 2026 13:26:58 GMT</pubDate>
       <description>Пользователи Antigravity наконец-то могут перестать завидовать возможностям Codex по управлению рабочим столом. В официальном руководстве Google AI Studio, подготовленном совместно с партнёрами, представлено решение Cua Driver, которое позволяет ИИ-агентам управлять графическим интерфейсом операционной системы. - Работа в фоновом режиме. Пока агент выполняет задачи, вы можете продолжать пользоваться компьютером, практически не деля с ним курсор мыши. - Поддержка macOS, Windows и Linux. Агент может взаимодействовать с нативными приложениями, Electron и браузерами. - Для поиска элементов интерфейса используется системное дерево специальных возможностей, а скриншоты служат для дополнительной проверки. Такой подход гораздо надёжнее управления исключительно на основе компьютерного зрения. Самое интересное, что для интеграции с Antigravity не потребуется писать код. Достаточно подключить Cua Driver в качестве локального MCP-сервера и можно приступать к работе. https://aistudio.google.com/learn/partner-cua-computer-use-gemini</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZlKflWaTlwRkTpK6iVhCybtkgog_jUYbGg6L0Fgk_BI0vmp80Juo75ULovgyusWJoLKDMy1e1Ym8A47Tn802rFqTBbyKSzqzf3lJL6c1qpxQvy6L4AeZKUj-GQHruA6L5gUDOwzpBaPd7HjTfNlGAL_xmvBDFQ_gNWP7zzgLnIrcjMpimxaMURTei5-kNu6TAmQoSwbztKB49BcUlRs6L8OJRxBwQkbHR3f8HuNEhQxC1LpfSXDIyqL4FN4XKCC-aBBCkEvm4wDTOY4Tk6XKnf0G5ztp0DITEDoRPTjDfZnj0E-SxTo7ZYCP4UQC-ACE1DzsD3IwY5RJ2Sb2TaG0mw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>14-летний подросток из Сербии обучил собственную языковую модель с нуля. Для это…</title>
-      <link>https://t.me/vibecoding_tg/4533</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4533</guid>
-      <pubDate>Thu, 03 Dec 2026 12:26:58 GMT</pubDate>
-      <description>14-летний подросток из Сербии обучил собственную языковую модель с нуля. Для этого ему хватило видеокарты RTX 3060 Ti с 8 ГБ видеопамяти. В итоге он создал модель на 326 млн параметров и обучил её на 6,4 млрд токенов. Весь процесс он выложил на GitHub. От сбора данных и предварительного обучения до тонкой настройки инструкций и создания интерфейса для общения с моделью прямо в терминале. Проект набрал 188 голосов на Hacker News. Если у вас есть только обычная игровая видеокарта и давно хотелось разобраться, как именно обучают большие языковые модели, этот репозиторий может оказаться нагляднее многих научных статей. Особенно интересен список ошибок, который автор составил в процессе работы. Он признаётся, что при самостоятельной реализации всего процесса обучения на столь ограниченном оборудовании пришлось столкнуться практически со всеми возможными подводными камнями PyTorch. В итоге он описал девять серьёзных ошибок в документе с описанием архитектуры. Тем, кто собирается самостоятельно обучать небольшие модели, это поможет избежать многих проблем. А если обучать модель самостоятельно не хочется, автор также выложил готовые веса дообученной модели на Hugging Face. Их можно скачать и сразу начать общаться с ней через терминал. https://github.com/luka0x12/Lyra</description>
-      <enclosure url="https://cdn4.telesco.pe/file/q2mz2pLydp42L3OFB7l_JC5IlHmtid6DT8-dwSGZj6u4_YBCd0jzx26CRifi68coXQGRS8PPf9khFACe_ZRLfa0PoJnyKcXMNHKF_x4JsW13qKIYmO0e_6YXsUriQcHEfgAFGXS23UVa5lST3EJnpWJ5PRB9LndHwRLlCe3OHiJuqbVMfC5lVcbMypWcJ0ExTWzTGodU9a59jsHEOgnGp_1hNev4aGuZv0FwNdwwduMNH3kMU5JcYaR_C-DxKotgHPD9RUjdS6MdmoJ5jbII9cDoXs3gzjAKIJVFyIsY8iwIrm0xBjMNb1hUlD3nu5G20FNeo12pNVWk_lRpNeNwUQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Теперь приложения macOS можно запускать прямо в Windows. 😏 Кто-то с помощью Cla…</title>
-      <link>https://t.me/vibecoding_tg/4532</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4532</guid>
-      <pubDate>Thu, 03 Dec 2026 10:59:58 GMT</pubDate>
-      <description>Теперь приложения macOS можно запускать прямо в Windows. 😏 Кто-то с помощью Claude разработал WSM — аналог WSL, только для запуска приложений macOS в Windows. Что умеет: - Скачивать и импортировать приложения macOS. - Запускать их непосредственно из Windows. - Выполнять всё локально на компьютере. - Получать доступ к общим файлам. - Использовать аппаратное ускорение GPU. - Управлять приложениями через встроенную библиотеку. В фоновом режиме работает среда выполнения macOS, через которую и запускаются приложения. Проект пока находится на экспериментальной стадии. Поддерживаются далеко не все приложения для Mac. github.com/mxhm11cr/WSM</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fEXevAkV3Li1ktLNUWZ0zn7ODXiZmFvw9WCn74sMl6311XQa0n2ZQOE23nQMfQmXnDg04AGv1X_m-7KbcE4jA1nzRhya5Ez447UZz4wH_KMkB2i8_PRfX8hDy98LAYOhp9m5LzKHN_jJLwC5c7YSRIZa6n-SuYGT-RdnQ5n8ZKXLfX1APLxchnYubER067AZb_k4J5O04YBxHtLIsMnBfYV2yJpY5xPo-Rt3vzKlu5xNU_qZkM3Le9jg4zd_2dyuuTOQg2oHdCtsQLIYa_ih9nBXoTJXeYEimvpAcWcjT3SeXx-uIOHXQPt-EgECYTWEX1xGBIiJwkdis3vpt9Yu7Q" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Неожиданный поворот событий. В Grok Build вновь стали доступны модели OpenAI, в …</title>
-      <link>https://t.me/vibecoding_tg/4531</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4531</guid>
-      <pubDate>Thu, 03 Dec 2026 10:12:58 GMT</pubDate>
-      <description>Неожиданный поворот событий. В Grok Build вновь стали доступны модели OpenAI, в том числе модели семейства GPT-6 (Astra и Sol 6.2). Правда, есть один нюанс. Использование моделей сторонних разработчиков по-прежнему не входит в лимиты новой подписки X. За них придётся платить отдельно. 😓</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dFW02RK6h-bxTpvDdAuV-RFf7wLcLLZhF2AA52dU9eLY0dPbFFGwjkDNsGCW_90xFfWQAdDehxHKvKzUR6xK4biZaYtzrNVMtqYGn693C0UDukKSFL2MEQeZDdNMvIlwk1DxP6Ngo_bDry9-Th9u_EvO6WYT5BFuNBBuhYPz76HXl8Mfl9Bew2QpPC9JRqUm_z3LOkgGb1c-BvxVHLu9Dtaw1Sfa-aBdSdqOLpQAcikQdlaGOchvx2Ff6vblEo_5yQMILsEr64y1o_OUFjbR0JZIS6EZyXKQHXwmpNZtAvYiT9I3O4v5Th7k5Zy4HLgKphDCzn3_v_4vbM82itqluQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Теперь запускать полноразмерную, не подвергавшуюся квантованию модель MiniMax H3…</title>
-      <link>https://t.me/vibecoding_tg/4530</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4530</guid>
-      <pubDate>Thu, 03 Dec 2026 09:05:06 GMT</pubDate>
-      <description>Теперь запускать полноразмерную, не подвергавшуюся квантованию модель MiniMax H3 локально можно всего с 3 ГБ видеопамяти. Да, именно с 3 ГБ. Разработчик nihui, создатель фреймворка ncnn от Tencent, создал проект h3-ncnn-vulkan, который позволяет генерировать видео со стереозвуком без CUDA, Python, PyTorch и даже FFmpeg. Вместо квантования модели проект загружает её веса объёмом 128 ГБ напрямую с SSD по мере необходимости. Текстовый энкодер и DiT работают в BF16, а VAE — в FP32. Для генерации пятиминутного... Нет, пятсекундного видео разрешением 640 × 352 со стереозвуком требуется примерно 3 ГБ видеопамяти и 1,6 ГБ оперативной памяти. Проект поддерживает видеокарты NVIDIA, AMD, Intel и Apple Silicon при наличии поддержки Vulkan. На RTX 3060 один шаг DiT занимает 138,9 секунды против 375,6 секунды у stable-diffusion.cpp. Это делает реализацию в 2,7 раза быстрее. Правда, понадобится 128 ГБ свободного места на SSD и немало терпения. Но сама возможность локально генерировать видео с такой большой моделью, без квантования и всего на 3 ГБ видеопамяти, выглядит впечатляюще. https://github.com/nihui/h3-ncnn-vulkan</description>
-      <enclosure url="https://cdn4.telesco.pe/file/h78vWwjB1pwazf_uxMghFoifiv8zvB5z1_xGwjDfpJ717QKPp7GXwLbRtQj-wWxOpqAZ90dXKG41AOKnFdn4Ag3rkx27ilhykjduYH9X8yfNVQX0agi70_6Vfmqp6aCA3-C56-nolBKu7HC2UTRuB0EsX5xKwCOoiKivxezyecMWaIf_dYDVel907OquMoBztxiYagwqFE85bwHM_5V53Rr8sdHoQQWcgSg2UmVOHBesj0x5bFCeVogwmHuuMmEGWNGNP8BfZ8CiEZgslgU-s7EUl_t_5bbceLfullmYMUqx5qMB8pyy_6ZDB_zfw1-50qodn4FnWwXPEDH5C1skGQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>В Telegram появился собственный харнесс для ИИ-агентов под названием Dictator. �…</title>
-      <link>https://t.me/vibecoding_tg/4529</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4529</guid>
-      <pubDate>Thu, 03 Dec 2026 07:59:58 GMT</pubDate>
-      <description>В Telegram появился собственный харнесс для ИИ-агентов под названием Dictator. 🤟 - Подключение собственных моделей, включая ChatGPT по подписке. - Изолированная виртуальная машина Linux и управление компьютером под macOS. - Постоянная память на базе Hindsight. - Поддержка MCP-плагинов и интеграция с Claude Code. - Фоновые задачи, автоматизация и оценка работы агентов. - Интеграция с Telegram и удалённое управление агентами прямо со смартфона. https://macos-beta.telegram.org/dictator/#fast</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hHCNROJ9YRQmFu3kZGBGcaNAEmhCJT-R79H80jQjHt1nMRIlXsmLoNaQx_U2vLOhWNf1JIUASDP4UDQAiX8nKOqpMto15ezm3LMIEbQQbHdHlY25Fgd0SCXzk9UYYzE6GlEvL0grewiElcuRo-jTk1fax_YLPLpDy9yEXULcynrtYlhhQ-sadjxefPxzcjmRFC4jNf_vQLWnsbZAE9le-8QSaZ0o4Iv4fZdIuGIehBLP9l-JJAG59EaVppeg6E0SkOPXQ7oO9H78_zJVshlpeQGmDHK1cqUsuaQuYMWK_JM__hajYkspUAnyiK1cxgcWCCd8a1rWulnzHHK-johnyw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Сколько реальной API-стоимости дают подписки на ИИ для программирования за ~$200…</title>
-      <link>https://t.me/vibecoding_tg/4528</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4528</guid>
-      <pubDate>Thu, 03 Dec 2026 06:59:58 GMT</pubDate>
-      <description>Сколько реальной API-стоимости дают подписки на ИИ для программирования за ~$200 в месяц? 💸 SemiAnalysis сравнили месячные тарифы популярных ИИ-сервисов, рассчитав стоимость использования моделей по ценам API при достижении полных недельных лимитов. Результаты: - Claude Ultra позволяет получить API-эквивалент на $11 726 в месяц. Это в 58,6 раза больше стоимости подписки. - Google AI Ultra — $10 436, или в 52,2 раза больше. - ChatGPT Pro 200 — $4 484, или в 22,4 раза больше. - Kimi Code Ultra — $1 284, или в 6,5 раза больше. В расчётах также учитывается Google AI Ultra за $199,99 в месяц. По оценке SemiAnalysis, Anthropic и Google значительно опережают конкурентов по объёму вычислений, который можно получить за стоимость подписки. https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x</description>
-      <enclosure url="https://cdn4.telesco.pe/file/N88lTil-ifoeRrkdWsZBwTW-FobFafJ_5zgJGkNWo6VHeXqIEE5E26j3Jmd4eKO4gv4Ll22SPktH_guskfmZA6wC_qYGvJqkptPZRH1sxKVskpIHRsURzQ9uuGbcAdi5eJpIPkSqWSwEymzPr69aZCJsmYhbfCqsh6VY_kmKcBBP0B2-jqsb4yrNP1g4iWooF84adQGtMRCx6_PZzhLw4wlKIoNxwvm-ieITlB3Ip6pnqTakJRF1hAXFrYWYCMFFQkuBxc8exCkJZNqS81pnWFdlj3Hgph6Oho6SpJk6F3QeNaYbFNEPyD0GZCkLBeYIe2g0bhqr9etob4hmgYtpJQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Google выпустила Gemini 4 Live и Gemini 4 Live Translate. Gemini 4 Live работает…</title>
-      <link>https://t.me/vibecoding_tg/4527</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4527</guid>
-      <pubDate>Thu, 03 Dec 2026 06:02:21 GMT</pubDate>
-      <description>Google выпустила Gemini 4 Live и Gemini 4 Live Translate. Gemini 4 Live работает более чем в три раза быстрее предыдущей версии Gemini 3.8 Live. Время до первого аудиоответа составляет всего 0,39 секунды. В тесте Tau Voice v2 модель набрала 79,6% при включённом режиме глубокого мышления и выполнении многоэтапных задач. Также появилась функция Proactive Video. Можно включить демонстрацию экрана во время программирования и попросить Gemini наблюдать за происходящим. Если модель заметит проблему, она сама сообщит об этом голосом. Если ничего подозрительного не происходит, она просто молчит.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Qrxv11bbrBvUhntaE1KHwx_fLQ0YlUG6D4lfOwEVdbZodShRlIj4ICVznC47xqOXEjS32GwWan8Lj7SMBeWJOKGmjFudTOIMkki7vqTweHsyfLxNak3FkDde_Iq1uA0SNV_fTKxPn2IFe621r0PPSSq_ZmKpQu91PAu3oVROo_H-GKgOZywxOp74wrNZOvHQRl-D8eHPrdZaSjCebGvB9DMVjFuIO8B83KFAa9lcwqm-bY0bRnvMh-GMF5jAEtTwfybwIS7n89NAb8zKkfo9FqPZwqnVHzYlsaM8vO2-R43vM7aeq-sJG1GwjcVr8fBz2hsrC7iBtSzWEEgiKhCFvQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/W0TxPR5NwV-R1yRZSgU1xT-omm-R2eKh-oE6fg-pqBAbZbsUd3e0ib0oQs8HR5gcJGC4j8sjUyFlnzysUqERSeucxYBTL9Rm8ZqnzhcX6Gq_GlXLqop7xd2vTdWQuX5Ubq6ZJ0IjNB_VgYSDCHs6pE73-4-GF7DgGBbRDPrHLEtBg6iS-n0Lozv4kq-sJVJ_NIKYn3Yqdq9QSyRCImsfn0WaMuPfrthWaA6_QeUU4XXxEGapwzItqO-NaL3xcrdPQyKBkAfyVX2ws45e7YOcnusF4fTgfOajW991JyLfl3UEkZJZ7uKvx5zy2Ngv83k0Gxc_lcEcKryqJKDilHu1Bg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

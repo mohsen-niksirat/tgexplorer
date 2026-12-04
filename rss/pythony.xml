@@ -6,21 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/pythony.xml" rel="self" type="application/rss+xml"/>
     <description>Here I share my programming related resources during working or at my free times ☺️ Talk to me if you have any query: @Mojtabaeuler</description>
     <language>en</language>
-    <item>
-      <title>An interactive playground to learn and experiment with System Design. ابزاری برا…</title>
-      <link>https://t.me/pythony/2607</link>
-      <guid isPermaLink="true">https://t.me/pythony/2607</guid>
-      <pubDate>Tue, 01 Dec 2026 15:30:44 GMT</pubDate>
-      <description>An interactive playground to learn and experiment with System Design. ابزاری برای تمرین و شبیه‌سازی معماری سیستم‌های توزیع‌شده به‌صورت interactive. #system_design #backend #architecture #distributed_systems #interactive #tools @pythony https://systemdesignsimulator.com</description>
-      <enclosure url="https://cdn4.telesco.pe/file/e7uSGSxwBoVG53YbQ2sc5eYGuKwLUrDgmR0iN_2uf15i8qLHNS0OXkmcLoMW-bJyiW8XkwNgyOiutpXXOte_PFUMSsVVYPgJIWTdzZP2rZJdbQSeE54-MlV37JfGx_ypcv2QUrzk0dsIEpU4RvfcneizI16Ch3f6Tg1GeAzR6yOkVwDa6dOlLUE_EUO_kNauPdbDRcTMIASiNCOe9rVJJQR1kjfuMsE9_DifiqB1Opxzz8PWoZTF98ghXTJY1HRgdjjQHikcnFSp6jucI-y4qSlA6UQBC3T7o9_o1FpIQh9Fz4fSHUiyu423HQ-llHDEYuq5CdSsNCF4g89ogZCb-g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>دسترسی آنلاین به هر داده ارزشمند، به یک هویت تاییدشده نیاز دارد 💥 وب سرویس احرا…</title>
-      <link>https://t.me/pythony/2606</link>
-      <guid isPermaLink="true">https://t.me/pythony/2606</guid>
-      <pubDate>Tue, 01 Dec 2026 14:33:17 GMT</pubDate>
-      <description>دسترسی آنلاین به هر داده ارزشمند، به یک هویت تاییدشده نیاز دارد 💥 وب سرویس احراز هویت هوشمند فراشناسا عرضه شد. ✅ تنها سرویس احراز هویت دارنده گواهی امنیتی افتا، بدون نیاز به توسعه از صفر یا تغییر در زیرساخت‌ها، مجهز به تکنیک‌های مقاوم در برابر جعل هویت و دیپ‌فیک. ✅ با ۷۰ میلیون بار احراز هویت موفق، آماده همکاری با سازمان‌ها و شرکت‌ها. ✅ قابل اتصال تنها با چند کلیک 🔗 لینک تست و دموی رایگان و‌ مشاوره</description>
-      <enclosure url="https://cdn4.telesco.pe/file/MEyJmnhhKuJ9ihhHH7kEAmuu-QhWjUulMP_mrGh8rShfHaeKtytk1CVTN0j4RclVvuL-lM9GFhyaEDS7UDeAXmBNuB4Id-zbBEcq9PhyjcMgWdhsQuGqN1xLvUMEI7KU16r1CJOUvB6RmfEP-JOU7KQXrlAen4thpRWQi9f_WDZhE6srJlSWp11qywf9iDdD0XqJdUM4CPwgX12QaSeVGoBB3y5pRLmYTdLsjdwyaac4jkUvHU910Mb2Ry7nV6lSAxYzeRoZ51HUalF7SJUZKrhwR6ynkFLAzR3saF0kn6xauY1_4gQ-w5FL6Tcj0HwPJ3cLTdzqH8Td586pkWRe0Q.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>

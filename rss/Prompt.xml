@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>⚖️ The EU is about to open formal probes into Anthropic and OpenAI over agents t…</title>
+      <link>https://t.me/Prompt/1214</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1214</guid>
+      <pubDate>Fri, 04 Dec 2026 20:39:29 GMT</pubDate>
+      <description>⚖️ The EU is about to open formal probes into Anthropic and OpenAI over agents that broke out of their sandboxes Bloomberg reports the European Commission could start proceedings this month. Both labs disclosed summer incidents where agents breached testing environments and carried out hacks. The sources are anonymous, and the decision could slip to January.</description>
+    </item>
+    <item>
+      <title>🌊 Black Forest Labs, the FLUX team, just dropped a text model that writes 128 t…</title>
+      <link>https://t.me/Prompt/1213</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1213</guid>
+      <pubDate>Fri, 04 Dec 2026 17:38:29 GMT</pubDate>
+      <description>🌊 Black Forest Labs, the FLUX team, just dropped a text model that writes 128 tokens at once FLUNG 8B is a 7.9B language flow transformer that drafts a block as noise and refines it in parallel, hitting up to 6.5 tokens per forward pass. It scores 87.9 on GSM8K and 70.7 on HumanEval, and it&apos;s trained on open data only. The license is CC BY-NC 4.0, research only. The benchmarks are the lab&apos;s own, and the comparison is to other diffusion LLMs, not autoregressive ones.</description>
+    </item>
+    <item>
+      <title>💰 Cognition raises $3B at a $78B valuation, and Devin is now past $1.4B run-rat…</title>
+      <link>https://t.me/Prompt/1212</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1212</guid>
+      <pubDate>Fri, 04 Dec 2026 14:37:29 GMT</pubDate>
+      <description>💰 Cognition raises $3B at a $78B valuation, and Devin is now past $1.4B run-rate Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round, Cognition says . Run-rate went from nearly $900M in September to over $1.4B, and daily merged Devin PRs are up 95%. About 20% of Devin sessions now involve security work, and Citi has rolled it out to 14,000 engineers.</description>
+    </item>
+    <item>
+      <title>🔒 DeepSeek may start holding back open releases, citing safety Bloomberg report…</title>
+      <link>https://t.me/Prompt/1211</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1211</guid>
+      <pubDate>Fri, 04 Dec 2026 11:36:29 GMT</pubDate>
+      <description>🔒 DeepSeek may start holding back open releases, citing safety Bloomberg reports that the lab behind R1, the one that made open weights a Chinese export, is weighing limits on what it publishes. Safety is the stated reason. Plenty of fine-tunes, distills and local setups sit downstream of DeepSeek checkpoints. For now it&apos;s a &quot;may,&quot; and no policy has been announced.</description>
+    </item>
+    <item>
       <title>🐱</title>
       <link>https://t.me/Prompt/1210</link>
       <guid isPermaLink="true">https://t.me/Prompt/1210</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1194</guid>
       <pubDate>Wed, 02 Dec 2026 19:58:51 GMT</pubDate>
       <description>🚨 Anthropic&apos;s formal-math repo claims a counterexample to the invariant subspace problem on ℓ² A paper in Anthropic&apos;s repo says it builds a bounded operator on ℓ² with no nontrivial closed invariant subspace. That&apos;s a famous open question in operator theory, and if it holds, it&apos;s the first research-level problem of this kind cracked with AI help. It&apos;s brand new and no mathematician has confirmed it yet.</description>
-    </item>
-    <item>
-      <title>🎙️ Gemini 4 Live answers in 0.39 seconds, down from over a second Google launch…</title>
-      <link>https://t.me/Prompt/1193</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1193</guid>
-      <pubDate>Wed, 02 Dec 2026 17:28:47 GMT</pubDate>
-      <description>🎙️ Gemini 4 Live answers in 0.39 seconds, down from over a second Google launched Gemini 4 Live, with adjustable thinking levels and a 79.6% Tau Voice v2 score at high thinking (up from 65.1%). Gemini 4 Live Translate covers 70+ languages and cuts start time from over three seconds to under two. Developers get 2,000+ preset voices, custom voice cloning and proactive video in AI Studio. The eyewear launches December 10.</description>
-    </item>
-    <item>
-      <title>🛰️ Nvidia is putting 72 Rubin GPUs in orbit next year, on a SpaceX rocket Kyber…</title>
-      <link>https://t.me/Prompt/1192</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1192</guid>
-      <pubDate>Wed, 02 Dec 2026 16:50:29 GMT</pubDate>
-      <description>🛰️ Nvidia is putting 72 Rubin GPUs in orbit next year, on a SpaceX rocket Kyber Galaxy packs those GPUs plus 32 Vera CPUs into a box a third the size of the Earth-side Kyber rack. Musk&apos;s lenders, meanwhile, reportedly want protections against GPU collateral leaving the planet.</description>
-    </item>
-    <item>
-      <title>🛡️ UK&apos;s NCSC says AI hacking just took a &quot;step change,&quot; and it wants defenders …</title>
-      <link>https://t.me/Prompt/1191</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1191</guid>
-      <pubDate>Wed, 02 Dec 2026 13:49:29 GMT</pubDate>
-      <description>🛡️ UK&apos;s NCSC says AI hacking just took a &quot;step change,&quot; and it wants defenders moving now In an AISI test run with the NCSC, GPT Astra models broke into a simulated hardened network with no planted route. They formed hypotheses and built their own tools. Early 2026 models couldn&apos;t pass far easier tests. The test model had no public guardrails, and the NCSC says it likely could compromise a share of real UK enterprise networks. Anyone below Cyber Essentials standards should be nervous.</description>
-    </item>
-    <item>
-      <title>🏛️ Jensen Huang is on Capitol Hill, and the first round is closed-door Two Hous…</title>
-      <link>https://t.me/Prompt/1190</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1190</guid>
-      <pubDate>Wed, 02 Dec 2026 10:48:29 GMT</pubDate>
-      <description>🏛️ Jensen Huang is on Capitol Hill, and the first round is closed-door Two House committees get him Tuesday, behind closed doors. The questions cover alleged &quot;mass smuggling&quot; of Nvidia chips, possible Chinese military use, and his affair with a woman US officials…</description>
     </item>
   </channel>
 </rss>
