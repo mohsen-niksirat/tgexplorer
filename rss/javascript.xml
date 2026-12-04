@@ -7,6 +7,20 @@
     <description>JavaScript ecosystem news</description>
     <language>en</language>
     <item>
+      <title>JavaScript #3640</title>
+      <link>https://t.me/javascript/3640</link>
+      <guid isPermaLink="true">https://t.me/javascript/3640</guid>
+      <pubDate>Fri, 04 Dec 2026 06:32:11 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>CHALLENGE const obj = { _val: 1, get val() { return this._val++; } }; const spre…</title>
+      <link>https://t.me/javascript/3639</link>
+      <guid isPermaLink="true">https://t.me/javascript/3639</guid>
+      <pubDate>Fri, 04 Dec 2026 06:32:11 GMT</pubDate>
+      <description>CHALLENGE const obj = { _val: 1, get val() { return this._val++; } }; const spread1 = { ...obj }; const spread2 = { ...obj }; console.log(`${spread1.val} ${spread2.val} ${obj._val}`);</description>
+    </item>
+    <item>
       <title>JavaScript #3638</title>
       <link>https://t.me/javascript/3638</link>
       <guid isPermaLink="true">https://t.me/javascript/3638</guid>
@@ -33,20 +47,6 @@
       <guid isPermaLink="true">https://t.me/javascript/3635</guid>
       <pubDate>Wed, 02 Dec 2026 06:31:18 GMT</pubDate>
       <description>CHALLENGE const a = 0.1 + 0.2; console.log( a.toFixed(2), Number.isInteger(5.0), Number.parseInt(&apos;08&apos;), (255).toString(16), Number.MAX_SAFE_INTEGER + 2 === Number.MAX_SAFE_INTEGER + 3 );</description>
-    </item>
-    <item>
-      <title>JavaScript #3634</title>
-      <link>https://t.me/javascript/3634</link>
-      <guid isPermaLink="true">https://t.me/javascript/3634</guid>
-      <pubDate>Tue, 01 Dec 2026 06:31:29 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>CHALLENGE const org = { team: null, members: [1, 2, 3] }; const leadName = org.t…</title>
-      <link>https://t.me/javascript/3633</link>
-      <guid isPermaLink="true">https://t.me/javascript/3633</guid>
-      <pubDate>Tue, 01 Dec 2026 06:31:29 GMT</pubDate>
-      <description>CHALLENGE const org = { team: null, members: [1, 2, 3] }; const leadName = org.team?.lead.name ?? &apos;N/A&apos;; const firstCall = org.getTeam?.().lead ?? &apos;none&apos;; const score = org.members?.[10]?.toFixed(2) ?? &apos;NA&apos;; const count = org.members?.length ?? 0; console.log(leadName, firstCall, score, count);</description>
     </item>
   </channel>
 </rss>

@@ -6,13 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/elpais.xml" rel="self" type="application/rss+xml"/>
     <description>La mejor información en español</description>
     <language>es</language>
-    <item>
-      <title>🌗 Para leer antes de dormir 🌓 Una inteligencia artificial para anticipar la de…</title>
-      <link>https://t.me/elpais/10412</link>
-      <guid isPermaLink="true">https://t.me/elpais/10412</guid>
-      <pubDate>Mon, 30 Nov 2026 21:01:09 GMT</pubDate>
-      <description>🌗 Para leer antes de dormir 🌓 Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas La IA podrá ayudar a detectar antes el riesgo de demencia y facilitar el seguimiento, la intervención y el apoyo a las personas afectadas https://social.elpais.com/jbb_9</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mZY1vlteeTIOgvb_wVaP-LEPZDtEc61my8gpRpGfPmb4H34FnNHa1yZNMurLr6zHqqyrgeARP8kCAJtWo0mxn3Bubs3g7to4MgoNtUYEXq364MIXHRNCiIeY0dJ1b8f3hDr9LPChTBUhBc8oi5nyYwofSc3wkrJ6PERlSeMTOJuhuEfv9XEuqVvTPS7_i5vNfPisUhw12hOQ-SsBkxZENm1i8HJxRz2W3X_fnDJZNVwfWaQyeXZYgv_8N3VQQudYjRKSeMLnoRAm1WCZs3QdlicZ8gLuh5Uhm2kuhhr6UJBIcNEzS1JUdatNSL6HJYBvsmjzP6o5VOmgKyQw4jgulg.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>

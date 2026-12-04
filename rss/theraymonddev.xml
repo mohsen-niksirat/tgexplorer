@@ -7,6 +7,13 @@
     <description>کانال یک برنامه نویس تنبل 🔥لینوکس 🔥برنامه نویسی فرانت‌اند 🔥برنامه نویسی بک‌اند 🔥اخبار تکنولوژی و... برای سفارش تبلیغات کانال و اینستاگرام, ارتباط با مدیریت : @CoderNap اسپانسر هاست سایت راییوم توسط پوینا https://rayium.ir @poinair</description>
     <language>fa</language>
     <item>
+      <title>🔶 وردپرس Rust, غیر رسمی منتشر شد. 🚬 https://github.com/cullenwebber/wordpress-…</title>
+      <link>https://t.me/theraymonddev/6816</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/6816</guid>
+      <pubDate>Thu, 03 Dec 2026 21:48:06 GMT</pubDate>
+      <description>🔶 وردپرس Rust, غیر رسمی منتشر شد. 🚬 https://github.com/cullenwebber/wordpress-rust #خبر #rust @TheRaymondDev</description>
+    </item>
+    <item>
       <title>🔶 آمازون، آنتروپیک، اپل، کلودفلر، گوگل، مایکروسافت، اوپن‌ ای‌آی و اوراکل خواستا…</title>
       <link>https://t.me/theraymonddev/6815</link>
       <guid isPermaLink="true">https://t.me/theraymonddev/6815</guid>
@@ -20,7 +27,7 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6814</guid>
       <pubDate>Thu, 03 Dec 2026 00:14:43 GMT</pubDate>
       <description>🔶 نسخه ۱.۱.۰ نرم افزار گلوگاه منتشر شد. ویژگی های جدید : - افزودن پایگاه داده محلی SQLite با قابلیت مدیریت نسخه ‌ها - ذخیره ‌سازی جلسات و امکان خروجی گرفتن از تاریخچه - ذخیره ‌سازی موقت (Cache) اطلاعات مورد نیاز و نمایش میزان تازگی آنها - افزودن قابلیت مقایسه…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WX6kqWC1n6T67Tt_D36eRIWsIIXLkYdHc67Gh1yqkfxraFK16SBi1M3EG73INJsNrktbc9Xo0i8GhqCytkK5gTW4wGFWv-XbEKjq9UIz_9ZvPO2O1jW-f0UKv-sNbSHdnOjsANPdp_81R4IQWeTvCKotjtt_2XoN77-9A6NaUypHgRGDsVNlJYMVJ1lbb3qL0syE59K-Bd2LMq6fS9mVHyL_krCVD4PxDGbjxsT6bUUox7hxNUczfTYFV26W6qxUfB0jlvsEaWKJdqm2id9S7fRHy3tg_hzMEUOb-2LKzKCax_FhL5XEMai1NEUCDHIuyV4BqXf3GATYCO_Yf3nksg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Sy2VR4gp5zoa7NQuqnOtxXBySLvwSCOt9EgELXwVY7V1hm5YBHDS90giEhaE_IjLbYzDeXBQz24uOlGFJEPmxXy8TQj6O0up8lV8S6G5fJXmNFumW0T6wEUtkyMo3aBWMXG4Lrd0SEKd-qhwVJz5Ws4Pi8pUCC-joiJAaw0ZBqaAtV8iXWGYuT75hGzZgDdsfM62L_x-N3EFDgjNY1F28fasCWATvSur_v5Lzg-tnjes4Zm-rWKkW1jXOQplFhVsthzrhjWYZzE1wyXHAEhzFg4I50IWoCXrD7V71q1uHGofXpelvha4MJya5wEB0PF72JmKWsHV8glUMINxE5Yvsw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🔶 نسخه ۱.۱.۰ نرم افزار گلوگاه منتشر شد. ویژگی های جدید : - افزودن پایگاه داده م…</title>
@@ -28,7 +35,7 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6813</guid>
       <pubDate>Wed, 02 Dec 2026 23:36:21 GMT</pubDate>
       <description>🔶 نسخه ۱.۱.۰ نرم افزار گلوگاه منتشر شد. ویژگی های جدید : - افزودن پایگاه داده محلی SQLite با قابلیت مدیریت نسخه ‌ها - ذخیره ‌سازی جلسات و امکان خروجی گرفتن از تاریخچه - ذخیره ‌سازی موقت (Cache) اطلاعات مورد نیاز و نمایش میزان تازگی آنها - افزودن قابلیت مقایسه عملکرد پردازنده (CPU)، کارت گرافیک (GPU) و نرخ فریم بازی ‌ها (FPS) - افزودن پروفایل ‌های چندگانه برای کارت ‌های گرافیک و قابلیت پایش داده ‌های عملکردی آنها - افزودن فرایند ساخت و انتشار چند سکویی، تولید بسته نصبی دبیان و ویندوز و بررسی ‌های خودکار کیفیت کد - ایجاد سیستم به ‌روزرسانی نرم‌افزار از طریق GitHub - بهبود ساختار فایل build.yml برای منظم ‌تر و کارآمدتر شدن فرایند ساخت و انتشار نرم ‌افزار با مشارکت ارشیا عزیز @itarrshia دانلود نسخه ۱.۱.۰ گلوگاه برای لینوکس و ویندوز https://github.com/Rayiumir/gologah/releases/tag/v1.1.0 پیش نمایش های بیشتر در ادامه پست #لینوکس #راست #ویندوز #دسکتاپ @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PADq5vzjBPzry11aHbeWa3Rw6YQbUfviIVYqZluTec46bZs44J6Wi0oWIXYPCTh05MorlzWJWEYanrEhSx_S1yX1U29kEL25XpwHd-NJosJSde8AyDzeB-C4GkYBQ99CLKo7cmR2EaK3l2Bwu2Lauz6Ki-bNGhNBq0V7--HvsZL83Pw2_NyNCaLRtyhSLeAdO4MppiI2xQSiO7yixa6oT-xFaTGZmnayDVosv82T6ifO74hI8dDbPbgRneFiKJV9ULoGnx-wxC1fkiz5aP2H3HmJoEsccmIDPEglgfekCMJmANhB2s5dRiAg1jK65aqJeWrxzkBL9bKdcGP3lDKdmg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/djp7kkEqimxoIVHKUg1XO7RLTS4nYmlNSXsFu8HYMludtx9Ojji2hYfvcsW0OTKTNTpEKESdrlt7EuksuWnNAoDA3sgUzNd0jml8IvQMM17In2LpnHAlrE_BliH4P7ukjsFOkOzZ_uVN1j5XtHZ_RPAG1FKDeBQuM8jbxPUTusCHny6y1hN1Ktnoce__hw5diIkhYgW5JmoARyYo2aUCZSrkp7_Ai4jZu2seA0mVCZ8aOvHAovPEWpz98uh-w86bIZi2cFAp8dd4e6P4mJCOX2805FlL2HCuDVxopmIgN0g5YRB3QEW3PYVY4p6Viw9sBsZP6xlrs0hrb3MbIZRbnA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🔶 به نظرم، لاراول با انتشار نسخه ‌هایی از فریم‌ ورک خود با زبان‌ های Rust و Go،…</title>
@@ -93,7 +100,7 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6804</guid>
       <pubDate>Tue, 01 Dec 2026 19:56:16 GMT</pubDate>
       <description>🚀 لاراول وارد دنیای Rust شد! فریم‌ورک Laravel Rust رسماً معرفی شد؛ ترکیب سادگی لاراول با سرعت و قدرت راست! 🔗 https://laravel.com/rust</description>
-      <enclosure url="https://cdn4.telesco.pe/file/KVkwJPFt3RTcA7ILD9JxGEedxgX1y9OfY11n9KFOsxTq6irc_0_M2hyhyCoL_8AopDKNX8-jqkLb7p933sF4_lsBHJp-XbZI6xMT_ipY2T2ARWvHlD4wOxANRnZeDip9UdrZhrN34cxLHulrEja4NjxvG2ZZH9yp6Xhl4YUmNzRih2ohOfW5rYAisR_PL-oOKj74mjyS85Uwlei1L7MJ3nelFDWb6Fssr47vCS-d7eZ0qPzxoErlTPov6c7Z8Pd5BrbpWf718EWwsEKa7Iio39dLXabMDht8BSTxZGPeivCaGhflOEtiyFW1cfHEFUmQJ8-hfjx7V0-F0lcY1Uj4bQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/EJkkevem8sqGnuG2Ky9kIaUZ4Cfn__AyKvDSahRLLNwc89JBlXtGpMA1ud435xXqDUAJRVJHJC7aWqBCSFUnCWq_Bas-IyROjZem3EdXondAeFPBdQG2hBB5o_JIvUhEuMgjljfVg1sE8sB0BJDApCjiytxA4ltvj2oBoC-HVjPF9spzxwG389UeRkdYuGbeVvMIUHvLZKIrfLcXFGmJLm2on3hUUtsq3tKUspI84SdsCcNlcwAqUzRweqEDOHJQ3k3wgqc07An9IsFJd3fZNQSvxJO4swwKnkr9_VHkYxu1qkNi3raVXN1sLDHNQTVdiSPr7Br2a3OrVx7is3f56Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>یک برنامه نویس تنبل #6802</title>
@@ -141,21 +148,6 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6797</guid>
       <pubDate>Tue, 01 Dec 2026 12:36:24 GMT</pubDate>
       <description>🔶 می خواستم سیستم به روز رسانی در gologah پیاده کنم که کاربر با یک کلیک به روزرسانی دانلود و نصب کند. با استفاده از کتابخانه self_update زبان Rust می توان به api گیت هاب متصل شد و اما این مدل سیستم به روز رسانی مشکل امنیتی دارد. اکثرا نرم افزارهای بزرگی…</description>
-    </item>
-    <item>
-      <title>🔶 به نظر می ‌رسه گوگل هم داره در مسیر کلود قدم بر می‌داره و حساب ‌هایی رو که قو…</title>
-      <link>https://t.me/theraymonddev/6796</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6796</guid>
-      <pubDate>Tue, 01 Dec 2026 00:35:06 GMT</pubDate>
-      <description>🔶 به نظر می ‌رسه گوگل هم داره در مسیر کلود قدم بر می‌داره و حساب ‌هایی رو که قوانینش رو نقض می ‌کنن، مسدود می ‌کنه. 🚬 #هوش_مصنوعی @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 وقتی Claude کد های فرانت ‌اند را می‌نویسد. 🚬 @TheRaymondDev</title>
-      <link>https://t.me/theraymonddev/6795</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6795</guid>
-      <pubDate>Mon, 30 Nov 2026 22:04:58 GMT</pubDate>
-      <description>🔶 وقتی Claude کد های فرانت ‌اند را می‌نویسد. 🚬 @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QPKW_8pk3D9l7p0TbNllMTR88X_BDoDqd1h8tWN3BqWxy3spQySVjH_bBhCfdeeTrZgW6xoX0DtIZ7_XU60nLypv4l6QR_vR6GzsN0XvxnQENxX5c8zJVEgkp6jvcDlzRuPrbpf1hUCHivc6Y_2A4K110-pUUvkn7K-xdJhwNJlvolomMs13aoGyeVx69yzI4GIAZfJaEFKTzuuNMejBm-HvrQs_q1kWMyKrz-93Yz70--bHiB0XxDmH8ZDi7JuHjLVLBpLu-YbbtQzwIFjYWdGmtknwzWPwuJRL2U3wa2PUhLD3qpJ3B31gryujv5Uf2Cc3Bz4HVm3M0FOiWolnwQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

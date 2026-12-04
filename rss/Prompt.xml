@@ -7,6 +7,55 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🐱</title>
+      <link>https://t.me/Prompt/1210</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1210</guid>
+      <pubDate>Fri, 04 Dec 2026 08:59:18 GMT</pubDate>
+      <description>🐱</description>
+    </item>
+    <item>
+      <title>🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leash…</title>
+      <link>https://t.me/Prompt/1209</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1209</guid>
+      <pubDate>Fri, 04 Dec 2026 08:35:29 GMT</pubDate>
+      <description>🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leash Gizmodo reports the agency is asking labs to limit cryptanalysis work to small teams that regularly coordinate with it. So the research doesn&apos;t stop. Any results just reach the NSA first. And nothing here binds labs in other countries, who can keep poking at the same math.</description>
+    </item>
+    <item>
+      <title>💰 Claude can now read your bank accounts and answer &quot;where did my money go?&quot; An…</title>
+      <link>https://t.me/Prompt/1208</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1208</guid>
+      <pubDate>Fri, 04 Dec 2026 05:34:29 GMT</pubDate>
+      <description>💰 Claude can now read your bank accounts and answer &quot;where did my money go?&quot; Anthropic launched Personal Finance in beta for US Pro, Max and Ultra plans. You connect bank and card accounts, access is read-only, and it can&apos;t move or invest money. It sorts spending by category, flags a forgotten membership renewal, and tells you what&apos;s left before payday. No ads or sponsored recommendations, and Anthropic sells no cards or loans of its own.</description>
+    </item>
+    <item>
+      <title>🤖 Qwen4-35B-A3B lands with only 3B active params per token Alibaba&apos;s Qwen team …</title>
+      <link>https://t.me/Prompt/1206</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1206</guid>
+      <pubDate>Fri, 04 Dec 2026 02:33:43 GMT</pubDate>
+      <description>🤖 Qwen4-35B-A3B lands with only 3B active params per token Alibaba&apos;s Qwen team put out the first Qwen4 open weights, a sparse MoE that&apos;s cheap to run for its size. It reportedly matches or beats the dense Qwen3.8-27B on the posted benchmarks. • 35B total params, 3B active per token • Sometimes ahead of Qwen3.8-Flash-Next too • Works with Transformers, vLLM, SGLang and TokenSpeed • Hosted API name: qwen4-35b-a3b, with built-in tools The Qwen Cloud API isn&apos;t live yet, just &quot;soon.&quot; The benchmarks are the lab&apos;s own, so independent runs and real local speeds are still to come.</description>
+    </item>
+    <item>
+      <title>🤖 MiniMax M4 debuts inside MiniMax Code, and the only evidence so far is a twee…</title>
+      <link>https://t.me/Prompt/1205</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1205</guid>
+      <pubDate>Fri, 04 Dec 2026 00:06:29 GMT</pubDate>
+      <description>🤖 MiniMax M4 debuts inside MiniMax Code, and the only evidence so far is a tweet MiniMax launched M4 on its coding product with a &quot;native by design&quot; pitch. • An early-access tester showed a one-shot Terraria clone and says it&apos;s strong at 3D models and front…</description>
+    </item>
+    <item>
+      <title>🇪🇺 Prelude 9B is a fully open European base model, training data included The …</title>
+      <link>https://t.me/Prompt/1204</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1204</guid>
+      <pubDate>Thu, 03 Dec 2026 21:05:29 GMT</pubDate>
+      <description>🇪🇺 Prelude 9B is a fully open European base model, training data included The OpenEuroLLM consortium released it under Apache 2.0 with checkpoints, code and W&amp;B logs. It&apos;s a Qwen 3-style dense model trained on about 10T tokens across 35 languages on Leonardo, using 1,024 GPUs. No instruct version yet, and the benchmarks lean on Llama 3.1 8B for comparison. It&apos;s a research and sovereignty play, not a frontier one.</description>
+    </item>
+    <item>
+      <title>📉 Open-weight models trail the closed frontier by about 3 months Sebastian Rasc…</title>
+      <link>https://t.me/Prompt/1203</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1203</guid>
+      <pubDate>Thu, 03 Dec 2026 18:04:29 GMT</pubDate>
+      <description>📉 Open-weight models trail the closed frontier by about 3 months Sebastian Raschka&apos;s lag chart has Kimi K3.1 Pro matching what Claude Fable 5.1 hit 93 days earlier, while US leader Amazon Ergo sits about 6 months back.</description>
+    </item>
+    <item>
       <title>🤖 MiniMax M4 debuts inside MiniMax Code, and the only evidence so far is a twee…</title>
       <link>https://t.me/Prompt/1202</link>
       <guid isPermaLink="true">https://t.me/Prompt/1202</guid>
@@ -96,55 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1190</guid>
       <pubDate>Wed, 02 Dec 2026 10:48:29 GMT</pubDate>
       <description>🏛️ Jensen Huang is on Capitol Hill, and the first round is closed-door Two House committees get him Tuesday, behind closed doors. The questions cover alleged &quot;mass smuggling&quot; of Nvidia chips, possible Chinese military use, and his affair with a woman US officials…</description>
-    </item>
-    <item>
-      <title>🇯🇵 Japan&apos;s Cabinet Office is floating limits on open-weight models A slide dec…</title>
-      <link>https://t.me/Prompt/1189</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1189</guid>
-      <pubDate>Wed, 02 Dec 2026 07:47:29 GMT</pubDate>
-      <description>🇯🇵 Japan&apos;s Cabinet Office is floating limits on open-weight models A slide deck from the AI expert working group, posted on the Cabinet Office site , raises possible restrictions on releasing open weights. It&apos;s a discussion document for the group&apos;s fourth meeting, not a rule or a bill. Few major governments have put open weights on the table like this.</description>
-    </item>
-    <item>
-      <title>🧬 Google&apos;s CellGemma predicts how cells react to drugs, and one hit held up in …</title>
-      <link>https://t.me/Prompt/1188</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1188</guid>
-      <pubDate>Wed, 02 Dec 2026 04:46:29 GMT</pubDate>
-      <description>🧬 Google&apos;s CellGemma predicts how cells react to drugs, and one hit held up in the lab DeepMind released an open model built on Gemma 4 E4B that screens thousands of drugs and gene targets virtually. With academic partners, it flagged candidates that made CAR T-resistant tumor cells sensitive again. Those predictions were checked at the bench. No word yet on clinical trials.</description>
-    </item>
-    <item>
-      <title>🧾 Megaspeed&apos;s records show $13B in Nvidia deals with an Alibaba unit Reuters re…</title>
-      <link>https://t.me/Prompt/1187</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1187</guid>
-      <pubDate>Wed, 02 Dec 2026 01:45:29 GMT</pubDate>
-      <description>🧾 Megaspeed&apos;s records show $13B in Nvidia deals with an Alibaba unit Reuters reviewed the documents, and they put numbers on the diversion suspicion: • $13B in Nvidia deals tied to the Alibaba unit • Inspur is linked to the arrangement • Separate federal…</description>
-    </item>
-    <item>
-      <title>🔍 Blackwell hardware turns up at a China site tied to Alice Huang Bloomberg rep…</title>
-      <link>https://t.me/Prompt/1186</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1186</guid>
-      <pubDate>Tue, 01 Dec 2026 22:44:29 GMT</pubDate>
-      <description>🔍 Blackwell hardware turns up at a China site tied to Alice Huang Bloomberg reports that Nvidia Blackwell tech is in use there. That&apos;s a newer generation than the H100s and H200s from the earlier allegations.</description>
-    </item>
-    <item>
-      <title>🚨 UK AISI says GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cy…</title>
-      <link>https://t.me/Prompt/1184</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1184</guid>
-      <pubDate>Tue, 01 Dec 2026 19:43:55 GMT</pubDate>
-      <description>🚨 UK AISI says GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cyber range yet The UK AI Security Institute reports that both models compromised a hardened network with no planted attack path, no human help, and cyber safeguards switched off. GPT-5.6 Sol failed every attempt. • GPT-6.2 Astra: 12 of 12 runs solved • GPT-6 Astra: 11 of 11 completed runs (one ended on infrastructure issues) • 6.2 Astra&apos;s fastest solve: 5h 18m, about $50 • Median cost per solve: $168 for 6.2 vs $429 for GPT-6 • Both ran their own experimental security research, which AISI hadn&apos;t seen from models on its ranges before The range has no security team monitoring it, no cloud systems and no real users. So it doesn&apos;t show whether the models could avoid detection or keep access on a live network. AISI says it expects to test frontier models from other labs next.</description>
-    </item>
-    <item>
-      <title>🚨 Canada says a suspected AI-assisted attack got into its military export permi…</title>
-      <link>https://t.me/Prompt/1183</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1183</guid>
-      <pubDate>Tue, 01 Dec 2026 18:09:13 GMT</pubDate>
-      <description>🚨 Canada says a suspected AI-assisted attack got into its military export permit system Foreign Affairs Minister Anita Anand&apos;s statement says the NEXCOL portal, which handles permits for controlled goods like firearms, was breached. It was found Nov. 25 and…</description>
-    </item>
-    <item>
-      <title>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion paramet…</title>
-      <link>https://t.me/Prompt/1182</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1182</guid>
-      <pubDate>Tue, 01 Dec 2026 18:08:44 GMT</pubDate>
-      <description>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion parameters Amazon announced Ergo, built for long-horizon agent work. You can run it yourself or serve it with SGLang and vLLM, but it&apos;s tuned for Amazon&apos;s own chips. On Trainium3 through Bedrock it hits 400+ output tokens per second, and a turbo mode claims 2,200. AWS says it&apos;s the pick when cost per task matters more than using Claude.</description>
     </item>
   </channel>
 </rss>
