@@ -7,6 +7,14 @@
     <description>Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488</description>
     <language>zh</language>
     <item>
+      <title>MaoFan（猫点饭）: 面向 OpenWrt 的极简主题与家庭网络仪表盘 • 实时展示网络速率、连接数、流量趋势和 NAT 类型，支持查看设备连接明细 • 集…</title>
+      <link>https://t.me/zhetengsha/7698</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7698</guid>
+      <pubDate>Sat, 05 Dec 2026 09:48:02 GMT</pubDate>
+      <description>MaoFan（猫点饭）: 面向 OpenWrt 的极简主题与家庭网络仪表盘 • 实时展示网络速率、连接数、流量趋势和 NAT 类型，支持查看设备连接明细 • 集中管理终端，查看设备流量与 Wi-Fi 状态，支持分配静态 IP • 支持深浅色模式和移动端自适应，兼容 OpenWrt、ImmortalWrt 与 iStoreOS https://github.com/huladabang/luci-theme-maofan 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #OpenWrt #ImmortalWrt #家庭网络 #路由器 #网络监控</description>
+      <enclosure url="https://cdn5.telesco.pe/file/v_dmGphqDZL1dKqT4CRZv9mpBG3-PL4kniApX-4CFWc37x4bQO4YTVrsFuez6v-6li_UOxhLky7Z59scXwtsR9i6nxyaEjglEgSbcNU0HEjlGXaMNlnZIi2hdmibnCzSu3XZHDjRdhs7NE5Piy3pgwL44uYbMLdfszMkd4UhTya7XfSSVMSe0Iacn6jfEYVrxPp7ydnQ4t5rFDEA5qEvTyGEDClOqeonBEEF0H7T6utNukridVEo8d0ajna02TlJIJmudtnM2_-Ur3uBZAgfkA-50u5MutdxyC77pJXfUJNL7X6J7ske5rO2TB9wNCU6LeuKBH2gwglFNUiKXLyKNQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Typeflux: 开源免费的 macOS AI 效率工具 • 超级搜索支持查找应用、文件和浏览器标签页，还能通过关键词调用常用功能 • 支持语音输入、文字翻译…</title>
       <link>https://t.me/zhetengsha/7697</link>
       <guid isPermaLink="true">https://t.me/zhetengsha/7697</guid>
@@ -65,7 +73,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7690</guid>
       <pubDate>Fri, 04 Dec 2026 09:28:48 GMT</pubDate>
       <description>🔔 Opush：一行 curl，手机就响 给服务器、脚本、CI 用的推送和监控工具。注册拿到一个专属地址，curl 一下，几秒内推到手机： curl https://opu.sh/你的KEY/备份完成 ✅ 网站 / 端口 / DNS 监控，连续失败才报，还会换个地区再确认一次，减少误报 ✅ 心跳监控：cron、备份脚本到点没回报就推 ✅ 域名、证书到期提醒 ✅ 真挂了可以升级成来电式告警，半夜也叫得醒 ✅ 公开状态页、Telegram / Discord / Slack 通知渠道 ✅ 推送可以端到端加密，服务端只看到密文 📱 iPhone / Apple Watch / Mac（TestFlight 公测，名额 1000） https://testflight.apple.com/join/adPMXe9N 🤖 Android（Google Play 已上架，没有 Google 服务也能用） https://play.google.com/store/apps/details?id=dev.allright.opush 🌐 网页控制台： https://app.opu.sh/?from=tg-zts 💬 交流群： https://t.me/opush_group 免费方案：5 个网站监控、10 个心跳、每天 1000 条推送。 需要 iOS 18.6 / macOS 15.6 以上。国区 iPhone 用不了来电告警，其他功能正常。 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #推送 #监控</description>
-      <enclosure url="https://cdn4.telesco.pe/file/SQkcDHjlDTMJZmYLqqpkWAUH2DqQSlccqh1vjIeqRGXiAPmb4KpkxU_pshRKtXjll_LwzU7B5ehigyHe9xUI3Jq2Gt2LB3785LdQ_NsPmFEyvRdftbz1jDe-t1sihMJLlNGtW6toDE8woXtwUmm7KBE_PPBxcFmtswAhQSL09MUrcNkWTVe8_RaTF7Ix0Pw8bVis7keSGT7OcLdSzK6CQnhxrowAMmcA0pMJXsBc8Zmn-g3gt-uVY0cw3g5u_9li4NxwMArYjt-AeTWrBSlZffVwFlwaAkXI_Zxi9a_xKOVN5JMcKhuQIb-F65VQrzfwGYN94UOCE68yrJ3-QH2f5g" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/K1W4yQojcm28G0TzDTlE4x4o_WLJ5mmv_FbBh2VgZrhAeTGmm-UZC34Zx0PU-Zk4HMvOQabtwB1YF6vfbko3LdpgVy3ojXRRokTSNKZhZ-cBPs9HptdkyQtLpPbjGhMASyFykqJHxH-3s1iGobzkK1aQ8U6QDKjwnWy3q8x2tHpDVtpEBo4X56l6nKqNnlDWSN8EHdv4G5JUbY8GwveauyKIrUnjt34ZzUCmRG3TIY5n7SR50kRIf3XCbs65xzlCjt0Jf42_pSA_LjlFVzEc2QYtPVu2h9WoVpjwb4bIeLO4w3w_0jtLRmmL97SXKnO5VJIsSR30tck8Nlg4hiRF4Q" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Arbor: 为 macOS 带来 Windows 11 文件资源管理器体验 • 基于 Swift 和 AppKit 原生开发，支持标签页、双栏视图和路径直接输…</title>
@@ -96,7 +104,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7684</guid>
       <pubDate>Thu, 03 Dec 2026 10:02:22 GMT</pubDate>
       <description>magpie-hy-translate: 接入腾讯混元翻译的 Magpie 插件 • 通过匿名登录直连腾讯 Hy 翻译接口，自动管理和续期凭据 • 支持网页、划词、单词和侧边栏翻译场景，以及学术、商务等多种文风 • 支持多语言与分段翻译，通过 Chat Completions 接口接入客户端 项目为非官方实现，使用前请核实平台条款与文本隐私要求 https://github.com/cdredfox/magpie-hy-translate 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Magpie #腾讯混元 #AI翻译 #开源插件</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GOp1ypHU2J7BJ7aNNmwJP_2Q5ibC6v2jb-iKNtyXNLG34ta-5EvUAYFwA-E-gv-3UVOUPBe2-ZuMPUaAfXkRHqK1ZhDqAf_aseldkG3qT-JmATjHMN01VKMkWswvUPLgfdU6UDHIXwWbUZx1RgUNtXdzxjN9fxHlFvRQ4Lo3D9FmsTNHIymIeOtE0QAfl0IOvYew8nYCUqqYHMWJCxBkmpVN6djyKrhCIJCBSV7b_E53XnO33KkvFzhIU2AXqTM8iDGo1CHqadjkN_cgO51HNr49gJ70ctc9M7C8gxmClVGMQ8AyLOCmJVepcXmIzaSaDUFSgqnI76OovQbJbiLC-A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Gmt46rTT-shuy2JHU2oh1iIXboC9EKdhwZR17NL9EQfM67rxzBG63rjgD5divXJlMYxLwlIbro4exYbIUM-cCu-8KoNioJw2IUTcmGudKwQ0w1-Oeir7Xk89TzV9HYUu37BQIuOt8Khn3p4fIlLdYZ52fM93IGiCcCSNFuRNTqFSY4w9P4t46QQWxex00UlBt00qkmI2gwZ_-EG3weL11eBh6vNO08fY2h1-QNN9S63w3T_yrOyCsprGOsrX4vVVdk2uS9U9NFFlxx34xDNiRDBgNJ1izBNpMY_6A1c4NV0_TouA6CvoRBlYbsDYVvRfMiwDGkfvDdLuI5dufzgkeA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>M4AC 不错的 操作也简单 就是没有风扇 超级烫 二百买个水弹充电器？超简单的M4AC #战术韭菜 #wargame ▎ Source 🧐 合集 😄 恰饭…</title>
@@ -111,7 +119,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7682</guid>
       <pubDate>Thu, 03 Dec 2026 04:01:17 GMT</pubDate>
       <description>Codex 真好用: 无五金 MOLLE 腰带夹 狠狠调教 AI 这个包是 PDD 买的 本来是适合一个长电弹匣一个电手弹匣 但是现在感觉挺适合长条锂电池和多胞胎 18650 电池的 https://makerworld.com.cn/zh/models/3384403-mian-gong-ju-mollegua-pei-qi-yu-yao-dai-jia 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #3D #打印 #水弹 #腰带夹 #MOLLE</description>
-      <enclosure url="https://cdn5.telesco.pe/file/vzp7PQbPldF3YwQinIBuNmHHSImfsL8EQ_avjLaG7TQXWu1l7HTLj62G5fLxYT9uZqj2zr-BAGoe3HQ1gwmK2185ZF11ECPVFugiGWdfsequC_YOkMzc46fm4YgUmnze-owYkYyzOrlaVy3pHaSrvfZZj-Mof_KsIY4UxtP_npOsHCmFyyTPhbTjOOjcLwxwjs4BnzTzh9FiDrJsQhszrrrm0zKry4wjBZ3VqiXbmR7TO-4A7uyi1E6-7DVu3cx4Y6le0M6fa8QhgGfP-eZnhD_y2nSFBSjYU63drsseZaiW8lkS6mRDpoVL2x8rNYKGpJjxNv4v1QWimhtCDJhQag.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/pCS4muKbC-5ImST8OBvrhqf0pphQ6p8PCqFs4izhKBPITMX8A1N9OETGfliojy-Rm7bVqykFVhWlUe4yeXxEWbMLEY-uCD5zZKdKWLawWjfEwlfuLlealGOS5SkkBdqbrsBQUVjVMWAB4iet2ndhyTZXoMPOb01YJARKls1esVbr_5PqRmWqWInR_IthU40G_7r8S9vNzFeRaBVPtvC1rvHzl538bSsU-b2risHFGWe63idWoUFejZ68yCYkSb05IbaSJ6JkQTSFuzzNGs-bM6uAVTOVbPTYgep7Y8UCa5asJLSA-wWZwvVZ2bGI6MbyEuaPSKspY0UzbHxU3hwxFQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.38 🌐 前端: 2.34.6 Egern 的 XHTTP 还没更 等鼠爸 PR ▎支持更多的 🚀 …</title>
@@ -127,21 +135,6 @@
       <pubDate>Wed, 02 Dec 2026 13:04:49 GMT</pubDate>
       <description>QuickCover（秒遮）: 面向 iOS 26+ 的本地隐私打码工具 • 自动识别人脸、手机号、二维码等信息，并支持 Apple Intelligence 补充识别姓名和地址 • 提供马赛克、纯色、魔术消除等六种遮挡样式，支持手动补遮和添加水印 • 图片识别与处理均在手机本地完成，导出前可逐项检查并剥离位置等元数据 https://fixupx.com/st7evechou/status/2126515724013486356 https://github.com/zxfccmm4/QuickCover 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #iOS #隐私保护 #图片打码 #AppleIntelligence</description>
       <enclosure url="https://cdn4.telesco.pe/file/RgIUvlxarTPg-ju05LR4vTvRL8mB-G9b1mombGB1cpO1DI12GscN2Ce0OBtCVe6STTBMzOF2EgRf2RXFO-DDG4j5lyaMGxqrV-yTZ8rXLhY0c05rkpdjEfb3Wyq2WQsmQixajF1YsEAS0ovEqxRywUN-H-v1Fcuy0vPDEm70wKJWS_qnpySurSNLjwexniTYy0m9Uty18DfV9zMwTw7MQ2ZWNAEHL-_IWm9_9gl-F4TaFZjpQW9FWCz9UcAwvADrxxfNIaJ8myisqi_KvgAtuK0QdrnJaWJfiwe0Gf2kUlWlqhamo6puE1uzkHKGmnkeUNdTsOP6Eek7_T_miuos-Q" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>NinebotDash: 九号电动车全彩仪表开源投屏工具 • 支持 iOS、Android 和 macOS，主力适配九号 5 寸仪表，实验性支持其他尺寸及极核仪…</title>
-      <link>https://t.me/zhetengsha/7677</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7677</guid>
-      <pubDate>Wed, 02 Dec 2026 10:04:03 GMT</pubDate>
-      <description>NinebotDash: 九号电动车全彩仪表开源投屏工具 • 支持 iOS、Android 和 macOS，主力适配九号 5 寸仪表，实验性支持其他尺寸及极核仪表 • 内置 10 套仪表主题，可接入高德骑行导航，支持路线规划和转向提示 • 支持手机 GPS 测速，导入蓝牙凭证后可读取实车车速、功率、电量和胎压等数据 https://github.com/zyfzsi/NinebotDash 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #九号电动车 #仪表投屏 #骑行导航 #开源 #iOS #Android</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WuX__rfXf1I6DbXxIQJlXohT1Pwf_XwVJohUffrTSiDrMcDer5ZWRMoeXghyVvl4AFW2p24Q4VQ8i3d8yjrI1EVB9xQEg8p9-bCCdbhV_gp9N2jROSvT4nfn4VO03dYmfy_fdFaW44amduIOmZGF6foyn_zIJ1ra0-l6E9-6Jly8eR5CEmSX4v_nW8egHbdm1Xa-Y7tvA2ThbV8LtDZi_li8VK0E-CR5LHF4sIRyxeD6F9HP5dp48v0_J1P944AnZFIbmUMS7ZzveNjRBjrh2vAs9A_x3qFoPg8PYacvWptUo6EmGZzwtbkgpfYgd_ZvwNRsDLGMReX_PEeMQFejkw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Sub-Store 脚本：Surge-Host-Sync.js 解决奶昔、花云、TAG 等机场在 Surge 订阅中通过 [Host] 映射节点入口，导入 Su…</title>
-      <link>https://t.me/zhetengsha/7676</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7676</guid>
-      <pubDate>Wed, 02 Dec 2026 05:00:59 GMT</pubDate>
-      <description>Sub-Store 脚本：Surge-Host-Sync.js 解决奶昔、花云、TAG 等机场在 Surge 订阅中通过 [Host] 映射节点入口，导入 Sub-Store 后 [Host] 丢失、机场轮换域名后需手动改映射表的问题。 特性 - 刷新订阅时自动拉取原文 [Host] 替换节点 `server`（支持通配符与链式映射） - 未显式配置 sni 的 TLS 节点自动保留原域名作 sni - 兼容单订阅与组合订阅（按子订阅隔离） - 机场拉取失败或关闭后台订阅开关时，自动回退缓存的 [Host] 或上次替换后的节点列表 - 零参数，直接可用 配置方式 Sub-Store 对应订阅（需使用含 [Host] 的 Surge 订阅链接）→ 添加「脚本操作」（建议放在节点筛选之后）→ 远程脚本 → 填入链接： https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Conf/Spec/Script/Surge-Host-Sync.js 欢迎关注我的频道 @RabbitSpec</description>
     </item>
   </channel>
 </rss>

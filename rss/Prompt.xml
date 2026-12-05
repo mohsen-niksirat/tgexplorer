@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧬 Multi-LLM systems collapse into the same ideas, and 13 fixes didn&apos;t reliably …</title>
+      <link>https://t.me/Prompt/1220</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1220</guid>
+      <pubDate>Sat, 05 Dec 2026 10:31:29 GMT</pubDate>
+      <description>🧬 Multi-LLM systems collapse into the same ideas, and 13 fixes didn&apos;t reliably stop it A Nature Machine Intelligence paper ran model loops for 200 to 1,000 rounds. The wording kept varying while the meaning converged, with no retraining involved.</description>
+    </item>
+    <item>
+      <title>🔓 Anthropic and OpenAI&apos;s models are still wide open to Chinese state hackers, F…</title>
+      <link>https://t.me/Prompt/1219</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1219</guid>
+      <pubDate>Sat, 05 Dec 2026 07:30:29 GMT</pubDate>
+      <description>🔓 Anthropic and OpenAI&apos;s models are still wide open to Chinese state hackers, FT reports The FT cites security reviews and two people familiar. Both labs sit at or just below level 3 on a five-level RAND security scale. Level 3 is meant to stop ordinary attackers, not nation-states. The people the labs say they fear most are the ones they&apos;re set up to lose to.</description>
+    </item>
+    <item>
+      <title>🚨 Four independent researchers just rewrote OpenAI&apos;s 9/4 matrix proof, and the …</title>
+      <link>https://t.me/Prompt/1218</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1218</guid>
+      <pubDate>Sat, 05 Dec 2026 04:29:29 GMT</pubDate>
+      <description>🚨 Four independent researchers just rewrote OpenAI&apos;s 9/4 matrix proof, and the bound holds up A new arXiv exposition from Dogan, Lysikov, Sakabe and Walter reproves OpenAI&apos;s result using a fractional variant of Coppersmith-Winograd&apos;s tensor value. It reads…</description>
+    </item>
+    <item>
       <title>🚨 OpenAI claims it disproved the smooth 4D Poincaré conjecture with exotic four…</title>
       <link>https://t.me/Prompt/1217</link>
       <guid isPermaLink="true">https://t.me/Prompt/1217</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1200</guid>
       <pubDate>Thu, 03 Dec 2026 11:34:06 GMT</pubDate>
       <description>🚨 OpenAI, Anthropic, Microsoft and Google just told everyone to upgrade their encryption &quot;as soon as possible&quot; Eight firms, including Apple, Amazon, Oracle and Cloudflare, signed on after the NSA flagged undisclosed AI findings as a &quot;significant threat&quot; to encryption. Cloudflare&apos;s CEO says they were briefed and it&apos;s a big deal, but nobody&apos;s sharing details, and the NSA says the threat isn&apos;t immediate or widespread.</description>
-    </item>
-    <item>
-      <title>🔓 One click on a link can hand an attacker your MCP account Salt Labs found OAu…</title>
-      <link>https://t.me/Prompt/1199</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1199</guid>
-      <pubDate>Thu, 03 Dec 2026 11:03:29 GMT</pubDate>
-      <description>🔓 One click on a link can hand an attacker your MCP account Salt Labs found OAuth flaws in MCP servers at a major social network, a payment service and a collaboration platform. Together they serve hundreds of millions of users.</description>
-    </item>
-    <item>
-      <title>💰 Jeff Dean&apos;s new startup just closed a $1.2B &quot;seed&quot; round Discovery Loop, foun…</title>
-      <link>https://t.me/Prompt/1198</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1198</guid>
-      <pubDate>Thu, 03 Dec 2026 08:02:29 GMT</pubDate>
-      <description>💰 Jeff Dean&apos;s new startup just closed a $1.2B &quot;seed&quot; round Discovery Loop, founded in August with Sanjay Ghemawat, Oriol Vinyals and Quoc Le, raised the money from Radical and Khosla, plus Alphabet. More than 200 angels also wrote checks, including Hinton, LeCun, Doudna and Fei-Fei Li. The pitch is automated experiment loops for ML, science and engineering, built on frontier models. The team is 43 people.</description>
-    </item>
-    <item>
-      <title>🧮 DeepMind&apos;s Gemini agents cut fusion-simulation quantum costs 11.8x, and Lean …</title>
-      <link>https://t.me/Prompt/1197</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1197</guid>
-      <pubDate>Thu, 03 Dec 2026 05:01:29 GMT</pubDate>
-      <description>🧮 DeepMind&apos;s Gemini agents cut fusion-simulation quantum costs 11.8x, and Lean checked every proof DeepMind used teams of Gemini 4 agents to rework known quantum algorithms, and each result is verified in Lean since nobody can run these circuits yet. The inertial confinement fusion circuit drops required memory from 5,650 to 4,338 error-corrected qubits, and the Lean library and verified solutions are open-sourced on GitHub.</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,43 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>#کدبوک راهنمایی کاربردی برای ترکیب یادگیری ماشین و رباتیک و ساخت ربات‌های هوشمند…</title>
+      <link>https://t.me/devtwitter/14218</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14218</guid>
+      <pubDate>Sat, 05 Dec 2026 11:44:59 GMT</pubDate>
+      <description>#کدبوک راهنمایی کاربردی برای ترکیب یادگیری ماشین و رباتیک و ساخت ربات‌های هوشمند با استفاده از روش‌های مدرن Deep Learning: - آشنایی با کاربردهای Machine Learning و Deep Learning در رباتیک - آموزش استفاده از شبکه‌های عصبی برای بینایی ماشین و درک محیط - پیاده‌سازی الگوریتم‌های هوشمند برای کنترل، مسیریابی و تصمیم‌گیری ربات‌ها - مناسب برای توسعه‌دهنده‌ها و علاقه‌مندانی که می‌خوان وارد دنیای رباتیک هوشمند و هوش مصنوعی بشن * فایل PDF این کتاب رو میتونید از کانال DevBooks که لینکش این زیر هست دانلود کنید. DevBooks: https://t.me/+kUnIvAQ3HWgwYjk8 @DevTwitter</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ujVBdowc4sSgQQKvdKG9-uOAodpC9-ETcTP7NKzNeCynYDLgCv93iCPM4aG-CvqiP3zsgQWQPJfYwbEIJ2V2dmaGrmtP90cJEvUM55AiJNYDTAB15FgzLkS8jsKMw_OXrpzgH0rK7JkgjSu05v40DLsdxr9wiV1v0QG6TSY2WNLGos2PnTMKauhSEOE-kM2GHxK1H87CaWfrZBJdj4Jn-9rpPSBin6P0yB3-TYNn5sv_qI5DLdqK3d8Q5VJNRpccnbO5yf-j1sPWRRTYWDVQnyXts1sO7mr-pne2Rn5LcdOHILLKaz9NNodMfOhp5wwn1Xoo5vMhypcszAFDikONHA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>اگر میخواید لوکال کار کنید بااااید ی نگاهی ب مدل Qwen4-35B-A3B بندازید! داریم ب …</title>
+      <link>https://t.me/devtwitter/14217</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14217</guid>
+      <pubDate>Sat, 05 Dec 2026 09:42:59 GMT</pubDate>
+      <description>اگر میخواید لوکال کار کنید بااااید ی نگاهی ب مدل Qwen4-35B-A3B بندازید! داریم ب لحظه موعود نزدیک میشیم دوستان. خود تیم گفته از ۳۵ میلیارد پارامتر فقط ۳ میلیاردش در هر توکن فعاله، کانتکستش از اول ۱ میلیون توکنه، و وقتی کوانتایز بشه روی ی GPU جا میشه. متن و عکس و ویدیو هم میگیره. لایسنسش هم Apache 2.0 هست. انگار رستم دستان، یل شیرکشان، با تمام هیبتش اومده تو ی خونه کوچیک جا شده و برای هر نبرد فقط همون قدر زور میذاره ک لازمه. حالا سوال اصلی اینه ک روی چ کارتی جا میشه؟ نسخه اصلیش حدود ۷۲ گیگ وزن داره، پس بدون کوانتایز فکرشم نکنید. ولی نسخه های GGUF ک Unsloth منتشر کرده ماجرا رو عوض کرده: کارت ۲۴ گیگ مثل ۳۰۹۰ و ۴۰۹۰: نسخه IQ4_XS با حدود ۲۰.۵ گیگ کامل روی کارت جا میشه. نقطه طلایی همینه. کارت ۱۲ تا ۱۶ گیگ: نسخه Q4_K_XL، ب شرطی ک ۳۲ گیگ رم کنارش باشه. کار میکنه ولی یخورده نفسش میگیره. کارت ۳۲ گیگ یعنی ۵۰۹۰: نسخه Q5_K_XL با حدود ۲۸ گیگ، با کیفیت بهتر. مک با ۲۴ گیگ حافظه هم با نسخه IQ3_XXS حدود ۱۷ گیگ راه میفته. حالا قیمت ها جالبه تو بازار ۴۰۹۰ نو حدود ۱.۵ میلیارد تومنه، ۳۰۹۰ نو حدود ۸۵۰ میلیون، و ۳۰۹۰ کارکرده از حدود ۳۶۰ میلیون تومن شروع میشه. دربدر دنبال کارت باید باشیم با این قیمت های نجومی. ولی داریم نزدیک میشیم. وزن ها اینجان با توضیحات دقیق: https://huggingface.co/Qwen/Qwen4-35B-A3B @DevTwitter | &lt; Kaveh /&gt;</description>
+    </item>
+    <item>
+      <title>سیستم‌عاملی که توی ۴ روز با کلاد و Rust از صفر ساخته شده! پروژۀ vibeOS: - کرنل: …</title>
+      <link>https://t.me/devtwitter/14216</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14216</guid>
+      <pubDate>Sat, 05 Dec 2026 07:40:59 GMT</pubDate>
+      <description>سیستم‌عاملی که توی ۴ روز با کلاد و Rust از صفر ساخته شده! پروژۀ vibeOS: - کرنل: 739 کیلوبایت - 42 برنامه همراه فونت: 10.8 مگابایت - زمان بوت: 10 میلی‌ثانیه با رم 11 مگابایت شامل دسکتاپ، فایل‌سیستم، شبکه IPv4، پروتکل‌های TLS و SSH و حتی AI Agent داخلیه! https://github.com/DimitriFourny/vibeOS @DevTwitter | &lt; Elsiom /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/CVN-FzwzoJBihk9KeVnR33IeCuXKWTRWXtFWC7ksQS9mEfeH_NbZsqOb6r4dFQzujIdbhS1Gw8Gc2UUb0QSbigO4Rc84rqrfDxWkgFncuBHHIPm2sczv0yYUCnxoTGO2-NQuYZXm1EkwSl9xI0jwjuXGuK72c-bXbORvnEvadxG9ZGchqF8OaQzMNAiq2io6kE-oq6h6253JP7L6Amd0XqHEflAkQ8mwqJHDZI0yXG9y0XW4jOS3t9Vih3mAw6caaROMij_uiZ06Jwb4u9ktAQ_JWIpuSX3_O_sh_RQOIi8AzVSSUvCDYWFZ0584B3qKlaJZkfr2nS_3IHoGlxGUqA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>#بپا_نره_درت از این به بعد دوره‌های مختلف با کلیدواژه‌ی کوانتومی شروع میشه @DevT…</title>
+      <link>https://t.me/devtwitter/14215</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14215</guid>
+      <pubDate>Sat, 05 Dec 2026 05:40:40 GMT</pubDate>
+      <description>#بپا_نره_درت از این به بعد دوره‌های مختلف با کلیدواژه‌ی کوانتومی شروع میشه @DevTwitter</description>
+    </item>
+    <item>
+      <title>دوستان این سیستم مانیتورینگ وضعیت سرور و سایت‌های وردپرسی رو مثل عقاب چک میکنه ه…</title>
+      <link>https://t.me/devtwitter/14214</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14214</guid>
+      <pubDate>Sat, 05 Dec 2026 05:29:59 GMT</pubDate>
+      <description>دوستان این سیستم مانیتورینگ وضعیت سرور و سایت‌های وردپرسی رو مثل عقاب چک میکنه هاست اشتراکی هم بود برات راه‌حل داره! لایه ورکر: از بیرون وضعیت سایت و ارورهای وردپرس رو چک می‌کنه لایه سرور: منابع و سرویس ها رو چک میکنه و با تلگرام و پیامک خبرت میکنه https://github.com/HamxaBoustani/wandtech-monitor @DevTwitter | &lt; Hamxa /&gt;</description>
+    </item>
+    <item>
       <title>فقط تا آخر امشب ۹۹ درصد تخفیف روی مینی دوره فرندز! 🎁 تا آخر امشب به مناسبت بلک …</title>
       <link>https://t.me/devtwitter/14213</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14213</guid>
@@ -95,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14201</guid>
       <pubDate>Fri, 04 Dec 2026 11:33:15 GMT</pubDate>
       <description>🚀️ شروع مسیر حرفه‌ای در بزرگ‌ترین خانواده اقتصاد دیجیتال کشور 📢 ثبت‌نام هفدهمین دوره «کارآموزی همراه اول» آغاز شد! 🎯 کارآموزی همراه اول یک دوره ۴ ماهه، با هدف افزایش #تجربه و #مهارت #دانشجویان و #فارغ‌التحصیلان جویای کار است. 💎 مزایای دوره کارآموزی: 💼 فرصت #استخدام در گروه همراه اول 💰 پرداخت #حقوق + #بیمه در طول دوره کارآموزی 🏅 کسب تجربه در معتبرترین شرکت‌های حوزه ICT ✅ انتخاب از بین ۱۰۰+ موقعیت شغلی متنوع (امکان ارسال درخواست در۳ موقعیت شغلی) 🗓️ مهلت ثبت‌نام: تا ۱۶ آذر ماه ۱۴۰۵ ⚠️ ظرفیت محدود (پیش از تکمیل موقعیت‌ها ثبت‌نام کنید!) 🌐 برای «ثبت‌نام رایگان» و مشاهده موقعیت‌های کارآموزی روی لینک زیر بزنید: 🔗 https://l.hamrah.academy/o7l ⭐ @hamrah_academy | آکادمی همراه اول</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZiEkjyhmJz9I7QRsfJtxdRSBdOowUXWwJc2dHHX6qXbNpfBEDl2zLQlGe0cFhEHSt7fzsXmNQ1h81b12nxQt0d_F0aokXgzIOOAcmEIF9cbGVvrgidmShuv5U3ZrUtepz02nRs3uQfRGlqmPv4vdkBEzWPAiGdvuMp5n9hvW2UYvALWHord3TeVX2P132-i9z2z5slwamdNO521dRWSpW9txs_TMwG62XqCEoYmfo0e3t4yovsTH4tqf2OcEYNo6P6ueQu3vhaZUQGh0CDCBCtMc55PPny9CBwpCMMrrJgNFrUBxccqo6RMh4Cio94mIsIxrFOH8kwUDqAwRi4yfjw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/q0AyE_M008HBFCKsAY1XJ33UsVbNnZr_u_NkG4nj2Rkyx9NEdaWPddcU04B1dgg41PIB_Tda_x8r2D427TzzN8N9dLlFL469VurMhgc2xY7XL3Gu5VIShC3xrV6pprOkW2g5ILIn1pkjnU4xfAihvFEHew2H_R-_9e-ruHDCx8jd8ua7IXasgH8n-WCE74zKw_LgDFwnoOoH4Yy-YI1WAJrgg32fhryUE8xRtJ0C2Yxjs28IvLO5pO4G4Z-T4JbaOUBV7TvwkZ3yuuWYvVlmNFqLal6Ie_6wDtQ0Y0tDpP8veFjUqgR19c9BOldBxGSfyxFgGrtxwqIMOOfY7HNyaA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>هر روز ده‌ها پیامک تبلیغاتی، و بینشون یه کد تأیید یا پیام بانکی که نباید از دست …</title>
@@ -103,7 +140,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14200</guid>
       <pubDate>Fri, 04 Dec 2026 11:21:01 GMT</pubDate>
       <description>هر روز ده‌ها پیامک تبلیغاتی، و بینشون یه کد تأیید یا پیام بانکی که نباید از دست بره. هما یه اپ متن‌باز برای همین کاره: - پیامک‌های تبلیغاتی و مزاحم رو جدا می‌کنه، بدون اینکه چیزی از گوشی شما خارج بشه. چطور کار می‌کنه؟ - روی اندروید جایگزین کامل اپ پیامک پیش‌فرض می‌شه: صندوق ورودی و اسپم ، دو تب جدا. - روی iOS به‌شکل افزونهٔ فیلتر پیامک کار می‌کنه و پیام فرستنده‌های ناشناس رو می‌فرسته به Junk. - هستهٔ فیلتر یه کریت Rust مشترکه (از طریق UniFFI به Kotlin و Swift وصل شده) و کاملاً روی گوشی اجرا می‌شه. کد کامل، قوانین پیش‌فرض فارسی و فایل نصب: github.com/amirashouri/homa دانلود مستقیم APK (اندروید ۸ به بالا): github.com/amirashouri/homa/releases/latest/download/homa.apk بعد از نصب، هما رو به‌عنوان برنامهٔ پیامک پیش‌فرض انتخاب کنید تا فیلتر فعال بشه. @DevTwitter | &lt;Amirreza/&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GOV69WXNv-B1Nze4poOJ35rRoyJ2DGujomQuiL0YdH-FDs7USxgGTHx2K93yVKELpuuXpQDX4mHf_cw6XdyXFMVIbjTjgura3Bt5cyLww6sOTlfoaE2vAYinUx-MAHxjiEzQRv-8ou-FKKviEx0Y8rTxN21O81HRYVG9X7k18bOOVmAjcsVafGvsyM534c6i__bDCkAwJ_fAGrmJ3XMTkVr4iWWFwl_hJoqRx7i3ye_5p0vZBM6tfx0rBVFuOG0I1Vxpi2-seN93DW7vkZp5U3i6PvfjeaO7M9FHT3t5dV1UB5iXi5EOR8LuQNjsujt30ESD-oR1I_hU9EF0R9O6PA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Oyv62VVakKwkrUafMMhh377HMjPyTryaTRY8b9-VhEbOXV32EqsqZO_kFk6Hg8TSr8jExnai4AhQsRAtmj9p7x0_24B1h3Iyw1VDH0N7ZQYYNwZKmEk_idAuLM4pdJlrQnNfoJpZhUeCKaNUZ-u5orLJIdDNSMA2x_uBj8yL_YNk-cd4eDewDhSALQpMwdLtfc4Qh-0EMonmmwwimmRPhQcQZgv7PyLP1ftCh-MR1Jbj9gvbPb2tVS8UXfPKEm-EaTsAU__V6bvTgx_vqOCTUUk1J_AnDENpxuIdQSMNtWdd9c1HEdpkBdeaQYhg4srw_JStcfm8rSYO9Cux_4M-yQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>اگه قراره توی پروژه‌تون به APIهای نسخه‌نویسی الکترونیک تأمین اجتماعی وصل بشید، ی…</title>
@@ -118,46 +155,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14198</guid>
       <pubDate>Fri, 04 Dec 2026 10:21:59 GMT</pubDate>
       <description>🔥 ۷۰٪ تخفیف بلک‌فرایدی گیت | بزرگ‌ترین تخفیف سال با یک اشتراک در گیت، به کل دوره‌های یودمی، کورسرا، مسترکلاس، لینکدین لرنینگ، پلورالسایت و ده‌ها پلتفرم معتبر دیگه با ترجمه فارسی دسترسی نامحدود داری! فرقی نمی‌کنه دنبال برنامه‌نویسی و هوش مصنوعی باشی یا آموزش زبان، گرافیک، ارز دیجیتال و توسعه فردی؛ همه‌چیز یک‌جا برات آماده‌ست: 🔹 دسترسی نامحدود به ۸۵,۰۰۰ دوره بین‌المللی 🔹 تماشا و دانلود ۲ میلیون ساعت آموزش ویدیویی حرفه‌ای 🔹 ۱ میلیون کتاب دیجیتال، پادکست و خلاصه کتاب ⏳ فرصت استفاده از ۷۰٪ تخفیف محدود است: https://git.ir/start/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/X6WAbOiKSjBf71pC4XSQnBSSpPCE-tXTCoCsZcrvlXfNe5ryKoViur7x5R1UHLhj6V88ykoOJ8PDBj_u9yK8XRf0EVX3dSKG-EbU6Rpv4CAuDPLWmAGwAZJmrgTtx0h6ZnmvkAIIckUhIX4aY9fiWcnsLgIyIlLP1FIH3EjqwgOOrtcN1Y67ZJbMPex3tl83Cha8lCLBuv4ywJApDu58iqJhHO6T5066Clm34JYb91xpHMkZCTE20jvJHzByxEcU5IVWUfbFmWpXD5hBK5Cf75MB5w0iJ5T7wgL_hEYrOZm7XhxGZb3Rxoig8Ke7tnpW0zimboxoaClnAo-2jTowmw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>فقط همین کم بود! USB2Shell هم رونمایی شد! نفوذ به لینوکس فقط با اتصال یک USB، بد…</title>
-      <link>https://t.me/devtwitter/14197</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14197</guid>
-      <pubDate>Fri, 04 Dec 2026 09:43:00 GMT</pubDate>
-      <description>فقط همین کم بود! USB2Shell هم رونمایی شد! نفوذ به لینوکس فقط با اتصال یک USB، بدون نیاز به Login! محققان امنیتی شرکت Drivesec ساعاتی پیش جزئیات حمله‌ای تحت عنوان USB2Shell را منتشر کردند که با شناسه CVE-2026-98232 ثبت شده است. در این حمله، مهاجم تنها با اتصال یک دستگاه USB دستکاری‌شده به سیستم لینوکسی آسیب‌پذیر، می‌تواند به بالاترین سطح دسترسی سیستم‌عامل (Root) دست پیدا کند!!! برای انجام این حمله: - نیازی به ورود به سیستم‌عامل نیست! - نیازی به اجرای فایل آلوده نیست! -نیازی به Mount شدن حافظه USB نیست! - نیازی به تعامل کاربر نیست! - حتی Lock بودن صفحه سیستم مانع حمله نمی‌شود!! آسیب‌پذیری در فرایند شناسایی خودکار تجهیزات ذخیره‌سازی توسط Linux Kernel و در بخش SCSI رخ می‌دهد. نسخه‌های آسیب‌پذیر عمدتاً از شاخه Kernel 6.5 به بعد هستند؛ البته وضعیت دقیق آسیب‌پذیری باید بر اساس نسخه، تنظیمات و وصله‌های اختصاصی سازنده بررسی شود. وصله اولیه در سپتامبر ۲۰۲۶ منتشر شده است. منابع: گزارش Hacker News مستند رسمی آسیب‌پذیری Red Hat اطلاعیه رسمی تیم امنیت Linux Kernel @DevTwitter | &lt; 𝗔𝗹𝗶 𝗠𝗮𝗹𝗲𝗸𝗹𝗶 /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/UEKaOtrsiz1Cb7K-4-OdqDhmWaooBLOJuPU06Ie_6zHRpCc5hAsWs1wQAKDqkV0wY-dFPf6izXbvMeLBzVo_Cab1zrWKzTQvgs3C-BX0ctVTaZj_Sk03Rh629uKuVtcKk1Hk3Vg2pAZXvUByEiWv3uo9xIdtjnjond6vGeBr7RMse-bJEP2gMe9xXeZX8gTaKXCxIlSLLIY3FIx2-7ViQlnpg-JxK0Xbv79uagdsEPvr-aFvNL8mM6yuKlmkwh3iNas0hy6JctuEqLS9V82UUgeQ-z5hCFNt7nY1OLjjnV_sTepMqUJt1WOpwpRi3L7lLxPwC89NxVdjpJIMXuYWqg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اجرای برنامه‌های macOS روی ویندوز، چیزی شبیه WSL و بدون نیاز به ماشین مجازی! پرو…</title>
-      <link>https://t.me/devtwitter/14196</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14196</guid>
-      <pubDate>Fri, 04 Dec 2026 07:40:59 GMT</pubDate>
-      <description>اجرای برنامه‌های macOS روی ویندوز، چیزی شبیه WSL و بدون نیاز به ماشین مجازی! پروژه متن‌باز WSM که با کلود ساخته شده، امکان اجرای برنامه‌های مک رو در پنجره‌های مستقل روی دسکتاپ ویندوز فراهم می‌کنه! https://github.com/mxhm11cr/WSM/ @DevTwitter | &lt; Elsiom /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/nSFHIVxYo0pST50muYVxqZ6aArT8TqxKW-X1dQh2KtaDiZIQgb7P3OmLcVaOxm3QnpwljXiPaEpJCjvm3GMqzIpF4G_gdLduE9F6H71GticuNBsTmtPR7oBH-ikGi3KL4Onyi-PaPWRdaQ98mB1mU5CrT7tEKD_q2tPMh1As1EhvEfd-haYVLxkcIL3AGFCkGhYeoWuboLNmCHEF4IMF-7YEt15oNk67uA9RrwB6CZcGlSgaDUCXe2ZTb39vViBix7_XltNNwW5Z6R9GzFuj5e72ouXS28A99Z0KZ_0Qf-CKbiXOn99qzE9MAkX-PDC8UN6ADq15ZQ6yfC7bH_IerQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>درباره احتمال شکسته شدن رمزنگاری‌ها توسط Ai، فعلاً بخش عمده نگرانیها درباره RSA-…</title>
-      <link>https://t.me/devtwitter/14195</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14195</guid>
-      <pubDate>Fri, 04 Dec 2026 06:40:00 GMT</pubDate>
-      <description>درباره احتمال شکسته شدن رمزنگاری‌ها توسط Ai، فعلاً بخش عمده نگرانیها درباره RSA-2048 هست که عموم فضای اینترنت رو شامل میشه، از جمله سرور ها و سرویس‌های ابری و سیستم بانکی و... بیت‌کوین و اکثر بلاکچین‌ها مستقیماً به RSA وابسته نیستن و فعلاً هم شواهدی از شکسته شدن عملی ECC یا AES-256 منتشر نشده. با این حال در کریپتو هم چند پروژه از بقیه جلوتر هستن، مثل QRL، ALGO، CELL و STRK که از قبل برای چنین تهدیدی آماده ترن. @DevTwitter | &lt; M.H. Kovich /&gt;</description>
-    </item>
-    <item>
-      <title>ترسناکتر اینه که GPT Dot رو وصل میکنی به سرور با Tailscale و بعد شروع میکنی به ک…</title>
-      <link>https://t.me/devtwitter/14194</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14194</guid>
-      <pubDate>Fri, 04 Dec 2026 05:39:00 GMT</pubDate>
-      <description>ترسناکتر اینه که GPT Dot رو وصل میکنی به سرور با Tailscale و بعد شروع میکنی به کانفیگ سرور به بهترین شکل ممکن! میفهمی چقدر اضافه کاری قبلا کردی... من برای task های ایجنتها ازین استفاده میکنم بنظرم جوابه : https://github.com/multica-ai/multica @DevTwitter | &lt; Sam /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/M1YEsSV5knG0DwQi7-6x9M4Fj7yHrm46P7wHs9B023CXu5_9EDhm5fKCwo8_v7rNdFHeURGv_rBfefuAeMfc7Uqt__tCd-SSrL-7H47j6Js2dWtydx9inuDlmT2QDrw3o2L7bKHl89IhVr7dCJQCLh_VQAGnSzAYdZvEyMYwD2sCCB1bwQChWw8LJaMa_ARvddpcD7-sbwgkr-pfu9279ltxD5msvEzpiPRYRR11tkqFKKciAep_Ly-9yjGKkxjAtah3QTNQJwB_mZBWVGufexTDZ227Ovce3Vrv2bIheKDU-Xd3tmSu-MQ4znLodatYB5UW3OwlMYcpBetvs-cDWw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🚀 دنیای هوش مصنوعی فقط با یک کلیک در دسترسته! 💜 🤖 ChatGPT | Gemini | Claude |…</title>
-      <link>https://t.me/devtwitter/14193</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14193</guid>
-      <pubDate>Thu, 03 Dec 2026 19:29:59 GMT</pubDate>
-      <description>🚀 دنیای هوش مصنوعی فقط با یک کلیک در دسترسته! 💜 🤖 ChatGPT | Gemini | Claude | Midjourney | Grok و کلی ابزار جذاب دیگه! ✨ اکانت پرمیوم ⚡ تحویل سریع 🛍️ سفارش آسان و مطمئن 🍦 وانیلا؛ طعم متفاوتی از هوش مصنوعی! 🔥 همین الان سفارش بده: 👉 @VanillaChatGPTBot 🍦 عضویت در کانال وانیلا 👉 @VanillaChatGpt</description>
-      <enclosure url="https://cdn4.telesco.pe/file/aJ-bcmQo4W5by9788JDk-gWQha6ta3rLZvttCreSVgoABaUJzp3TxNUUzsNUSp3tY1vaXU5459Dg5PQd4KG1BKuqydhpfvrW1WJV1olJMhc0MRG6K4Q8nNmSrvr9GB1PU1EbIPRkM1W2IzlGdeufJDpfhsApvAGhZtlIHXdj5OrRzbwGWZ86c_qmUWuMSM30ac0muf_xQ9ITFV1SDV4DrgNtzBBvoAohMISlCVqgyx1C22lpXop00IRGfg4N_4BHaHQBTqSKQddVNf2QmKIaMtIjl6m5zxQKfu3tWJM1lNIDioNkG0FgvRjSF6V59FFxXyNi9-sJNX_TxLYIiQyPzg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/gq2521VL8Vav8dGnt0xhTjmguuU3MlFIumSn07_CeQQ6DEBYcPaDh8R-9ZWOqre7P1_ElvV7_Zyz3uaBlKITLuq1MNQZfVWgg0nqqE2ZR4p41eU8EnbXbtkQzXDiQBwwY20NG2oICyGXOhJkB5_nvBO4t2VY3FYLRWqnXqPxhvdjCh2m30K2JaqdStPZLzTKQkXa2F0DlD5WR5TRJKH6M61m_G2AlE8VAg6yCtaN3SfpAcsAWtNeVCMs-PsE3CrdbbqwhGYJyr3VJKUCIKeSRAyUljmns155lvOqiHUaORmobRv-MttnBZDP7kSQ7ATgHfB2YTvJtdGs-lsdVR_G4w.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
