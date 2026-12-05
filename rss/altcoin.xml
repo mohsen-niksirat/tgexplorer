@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/altcoin.xml" rel="self" type="application/rss+xml"/>
     <description>Altcoin news and analysis</description>
     <language>en</language>
-    <item>
-      <title>Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch ht…</title>
-      <link>https://t.me/altcoin/111192</link>
-      <guid isPermaLink="true">https://t.me/altcoin/111192</guid>
-      <pubDate>Tue, 01 Dec 2026 21:10:29 GMT</pubDate>
-      <description>Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/ Ripple and other validators withdrew their votes on Tuesday after a final formal verification round found issues, cancelling the Dec. 9 and Dec. 11 activation dates. The post Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch ( https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/ ) appeared first on Cryptonews ( https://cryptonews.com/ ).</description>
-    </item>
+
   </channel>
 </rss>

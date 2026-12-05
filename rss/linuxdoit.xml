@@ -7,6 +7,59 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
+      <title>自家Agent智能体iExA(自带破甲/主动涩涩/反编译/写外挂) via LINUX DO - 热门话题 (author: xxxzxcx)</title>
+      <link>https://t.me/linuxdoit/418932</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418932</guid>
+      <pubDate>Sat, 05 Dec 2026 01:22:05 GMT</pubDate>
+      <description>自家Agent智能体iExA(自带破甲/主动涩涩/反编译/写外挂) via LINUX DO - 热门话题 (author: xxxzxcx)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/NADPxM--NyZwdxICddQ2Luo1lL8D0TPH-Br9geBj1PYiLO4wugFQU8B4yFx81rJNRrX6zN89DOOmUICISjl8JJS18rnT4lKrB1mtURZZpnqV_kXEpHaBAk2pel4yZRsA4JGzDj3JSgbpx2K8SYUNAppn3fjD1b0l2PCxCh31l_ySY3cEC6XIB-nHb6wLDNpGh6OFnlqMpqOZPhsMTq8sdK1UAuvO37TgX8GgjeZ1IM7aM4JC7w-4UtQtoItnNmG4yjIg1jm0WdF2cwurLmBmqIxxoD92q6fTRNxIxiNif8cQIuEGrGiNKVlsF-YovR6nXUKMREB4Kd-LV-jRW_OyPw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>用多了AI的后遗症 用多了AI之后，发现自己出现了一些当领导才能拥有的美德，包括但不限于： 1.从容，随便打几个字，但希望它100%get到我的意思。 2.干练…</title>
+      <link>https://t.me/linuxdoit/418931</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418931</guid>
+      <pubDate>Sat, 05 Dec 2026 01:22:04 GMT</pubDate>
+      <description>用多了AI的后遗症 用多了AI之后，发现自己出现了一些当领导才能拥有的美德，包括但不限于： 1.从容，随便打几个字，但希望它100%get到我的意思。 2.干练，不管是啥活，都期待它两分钟搞定。 3.负责，没事就去盯着它干得怎么样，点开推理过程，若有所思但看不懂。 4.认真，只要它出一点错，就忍不住生气，并骂它是笨蛋。 5.自信，如果它干得好，那一定是自己真厉害，调教能力max。 17 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: fu31119)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/DyxSbm21XiZsI9KUVze2lSX38v5Tr2h5VNxFBniIA3z51-9eDIbGktCheQbQO6y8MfkEA2e6XCjI3fbEC4gkHGBHtl2UsNgwfDDDmI0lBkBHzrmEQqNDb6dFOFfxQyJDT88cEFmt9CjbwJTmi9BSB1_h7-bq4njSBLHk5OcD86ZOCev0IX0wyx7x5r2eiTZmtwJrGllh_ISBUoCSnEePCsmnzxXkfmVlNVkkq8_g25FgE6eeK0ValWNRRYaSag1qkgs220Ws8xhbFc1VVEe0T8PbF_F1yKJLs_q7bzm11_-UikHipx_aGYmMlnFxjzNwXugTIxahQ2Yq0djz2eTMQQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>人生第一次收到律师函，B 站一早上连发三封。 BettaFish（微舆）核心其实是一个多 Agent 舆情分析框架，并不是专门针对某个平台写的爬虫，底层数据采集…</title>
+      <link>https://t.me/linuxdoit/418929</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418929</guid>
+      <pubDate>Sat, 05 Dec 2026 01:22:03 GMT</pubDate>
+      <description>人生第一次收到律师函，B 站一早上连发三封。 BettaFish（微舆）核心其实是一个多 Agent 舆情分析框架，并不是专门针对某个平台写的爬虫，底层数据采集只是通过子模块接入了开源社区的现有工具。虽然觉得有点误伤，但既然收到了函，相关模块和历史版本我都会认真核查、妥善处理，把合规边界理清楚。 这三封函反倒一下子把我拉回了大三那段有点迷茫的日子。这是我第一个真正意义上的开源项目，从课程作业一路折腾到被社区看见，也正是从它开始，我正式一头扎进了 AI 应用。 https://linux.do/t/topic/1090589/104 其实这个仓库已经好几个月没更新了，真没偷懒，主要是过去一年 AI 变化太快。BettaFish 是一年前弄的，当初 Agent 还没咋火起来，本质是个 Workflow，提前把一整套庞大又固定的流程写死在代码里。后面虽然一直在维护，但也只是在原来的框架上小修小补，很难做到现在类似 Skill 级别的灵活性，但根据大家用这个项目的各种需求，它最需要的恰恰就是这种灵活性。 从那时候到现在一年了，像 Codex、Claude Code 这些桌面端 Agent 发展得越来越好，本身也支持了各种各样的编排能力，包括现在各种 Personal Agent。以前搭一个像 BettaFish 这样的多 Agent 框架得花不少功夫，现在真就是一句话的事。连字节扣子这些 Workflow 都在被淘汰，继续守着老框架往下堆功能确实没什么意思了。 既然今天被这三封函叫醒了，干脆趁着清理历史模块，给 BettaFish 来一次彻底的大重构。把之前那套笨重的旧结构推倒重来，照着后 Agent 时代的思路重写一遍，往更轻量、更有灵活性的方向改，做成大家现在能轻松用起来的东西。 15 个帖子 - 13 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: BaiFu)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/cZEZwdpRl7I0wP9_BMCXBcgTHoOPTPhdmks-H2zPc3i_NLEMT_fJ3feKfGpHzs6ZvToJIAuZHTRRJ_zxQlyFDvemRbZ_O8yizLq2DhchpD8CG3ikGCL0_3UkrdGS0QD8C_EquBK98VxY0I1CLwUd-_uGDLS995ZEWFcZYeBVlKOaUhwWmt8OdnCuQBfbRXtHl30K_kPe9kBTNimZWM_zpIVFh6RDPxvU-bo5EbyD1gUprJ8L74dMq9UYiXU7WeItbLP2fJ13LmH4nor6IISrXHlHTE6dUXN3cVpqNW3EyJdlpC0wnus3hXjBDqghsAn3wBbhXEOM8BlsBGEZWSXOyQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>BTC暴跌使我损失惨重 24小时内蒸发了整整 7.5U，相当于损失一个疯狂星期四 😭 52 个帖子 - 42 位参与者 阅读完整话题 via LINUX DO…</title>
+      <link>https://t.me/linuxdoit/418928</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418928</guid>
+      <pubDate>Sat, 05 Dec 2026 01:22:03 GMT</pubDate>
+      <description>BTC暴跌使我损失惨重 24小时内蒸发了整整 7.5U，相当于损失一个疯狂星期四 😭 52 个帖子 - 42 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 重度粉毛厨)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/M6yieNsIZg98_zMTXBdfo4kdiyRqER5TcFm28nfqFun7XK8a3yyAVIl2pjAmLBEAiVtbu0Y2TrX-I_sLC3MWtVH8fcK5hBlLvlzoDuI759OlShZHKk7YE8g1DXzyRx_0_sMouN0k8iy7ZpGa5TpT0mJ8I4X6CXeEKWfLoymF04z5JmM8lAoGJPi_H2307HiFZjzEU6K2hzIDoQZa2rdTkdvz8SCpBuxVdX73Z790kc3Slj1ZgBlXhYIVNEvpJAWSIViH7cZXelvFG8EQWF9dh0RUWwzS9WfMsnFE7zO9Dm8tDFH26xVT3_auz-9odtFGN3N5xmdbrkWuDnqVDWCIEQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月5日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
+      <link>https://t.me/linuxdoit/418927</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418927</guid>
+      <pubDate>Sat, 05 Dec 2026 01:04:02 GMT</pubDate>
+      <description>最新话题 - 2026年12月5日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
+      <title>周五公益测试最好使用6.2sol和opus5.5，部分是正版20x订阅账号，部分是devin反代（17：35已添加额度） 本帖使用社区公益推广，符合推广要求。我…</title>
+      <link>https://t.me/linuxdoit/418926</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418926</guid>
+      <pubDate>Fri, 04 Dec 2026 22:21:01 GMT</pubDate>
+      <description>周五公益测试最好使用6.2sol和opus5.5，部分是正版20x订阅账号，部分是devin反代（17：35已添加额度） 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： ● 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 ● 我的帖子已经打上 公益推广 标签： 是 / 否 ● 我的项目属于个人项目，与公司或商业机构无关： 是 ● 我的项目不存在QQ、TG等群组引流： 是 ● 我的项目不存在非运营必要的网站引流： 是 ● 我的项目不存在为他人推广、AFF： 是 ● 我的项目无关联的商业项目： 是 ● 我的站点存在登录，并已接入 LINUX DO Connect： 是 ● 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 ● 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 ---------------------- htt删除p://154.12.24.100/v1 sk-3s2mDQnoByhcYQeVJFOopFQKEFyYcjniFWQAfNVMJN19QxY删除7 记得反馈下 最好用6.2sol 49 个帖子 - 28 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: jik)</description>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月5日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要…</title>
+      <link>https://t.me/linuxdoit/418925</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418925</guid>
+      <pubDate>Fri, 04 Dec 2026 22:12:02 GMT</pubDate>
+      <description>最新话题 - 2026年12月5日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
       <title>$2.89的Ultra再复活 L站的各位大佬，上一个比我预想的gg的快 各位大佬拿到代码后将原理提取优化比我的速度还快 但昨天我说过了惊喜不断 所以我还留了一手…</title>
       <link>https://t.me/linuxdoit/418924</link>
       <guid isPermaLink="true">https://t.me/linuxdoit/418924</guid>
@@ -100,58 +153,6 @@
       <guid isPermaLink="true">https://t.me/linuxdoit/418904</guid>
       <pubDate>Fri, 04 Dec 2026 16:01:05 GMT</pubDate>
       <description>最新话题 - 2026年12月5日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>我无语了，我爸爸把我手机扳了 我真的无语，就在昨天，我终于找回了我爸爸藏的手机（之前的帖子都是用我外公手机发的）结果我一拿出来才玩了一个小时，46分钟，我爸爸就…</title>
-      <link>https://t.me/linuxdoit/418903</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418903</guid>
-      <pubDate>Fri, 04 Dec 2026 13:25:10 GMT</pubDate>
-      <description>我无语了，我爸爸把我手机扳了 我真的无语，就在昨天，我终于找回了我爸爸藏的手机（之前的帖子都是用我外公手机发的）结果我一拿出来才玩了一个小时，46分钟，我爸爸就回来看见我在玩手机 问都不问原因，就开始直接骂我，我觉得现在的家长真的不好，天天都说为我们好，结果一个为我们好的都没有！现在我手机出现了两条条纹， 背壳也碎了，我打算直接去花钱修一下！希望不要再出什么幺蛾子了 😭 😭 😭 唉，假如你们找到手机，你们不会很激动，然后赶紧多玩一会嘛？ 126 个帖子 - 76 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 我的眼泪比雪轻.)</description>
-    </item>
-    <item>
-      <title>关于昨天老婆说我不专业，本人忍辱负重，今天做出成品老婆直夸牛牛牛！！！ 老婆让我帮她做个软件，和她沟通需求的过程气死了，说我不专业！！佬友们来评评理，你们能懂她…</title>
-      <link>https://t.me/linuxdoit/418900</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418900</guid>
-      <pubDate>Fri, 04 Dec 2026 13:25:07 GMT</pubDate>
-      <description>关于昨天老婆说我不专业，本人忍辱负重，今天做出成品老婆直夸牛牛牛！！！ 老婆让我帮她做个软件，和她沟通需求的过程气死了，说我不专业！！佬友们来评评理，你们能懂她要做的东西是啥不？微信长图。 补充后续，老婆认输，说确实不简单，我直接笑死！ - 搞七捻三 - LINUX DO 昨天在佬友们的建议下，忍辱负重，我还是先做了一个版本，没想到老婆直夸牛！！终究还是我赢了！！ 才做了一天不到，优化的空间还很大，还是好好帮老婆把这个系统打磨精细吧。 32 个帖子 - 30 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 纲手)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QgRa1MYSYDKLM2eeic0QjcTDkzvUtSU8-p65znuRSbqmkbVfKQTGMdvkSyGrIur54mfCxPsqxzTDnDdSzNsKNs4rXo_YzBh5bZB_eMYLMnOKFEQFQC9topw5HOBWuKv3VaENRAqtykSJmP5tvYcaVl99FvBf6tGVuK7oDJor8ta5VkoczyvcWFsKjuT2C9oszjtIRSfYFEyyhneGujiykvm6Jmba3HykJ79t8Rd1Iuau6Ybd_RU70YbhX2rwQT57d7dt3qwfRO1VczbkglU5xG__UCmOhQ6DXnAQhXmXf1ZZ4JEvvn-Bi8xv79fdp3d6YOBYoegXsUKafkbFN5VWWw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>【开源推广】咕咕 (gugu) - 1T token 打造的多人多 agent 协作产品，跨平台支持和设备管理，十几种 harness，自定义联机扩展 via …</title>
-      <link>https://t.me/linuxdoit/418899</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418899</guid>
-      <pubDate>Fri, 04 Dec 2026 13:25:06 GMT</pubDate>
-      <description>【开源推广】咕咕 (gugu) - 1T token 打造的多人多 agent 协作产品，跨平台支持和设备管理，十几种 harness，自定义联机扩展 via LINUX DO - 热门话题 (author: Jeffry)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cxrrjj2OJvY7-dixh6lQLtxywDc4O-McsM86tCOMigrOtW1hkod1vzQX-6shlc6a03tPXCBSh1qVBKfrWyRZgCWEL0XcbcWHcJCPQZ4daw9Ow0Tazbg_5dN8n2vbwPDe-1O6k8O8t52KiNL4wWYQt6JavhCZ_ZhadmrtRoSocyC3cmyL1o6CVnoz3jxnMu6TUMV7FkdT01J5OUF3oz7nwKtTL-3FNrn3kiO3k3vtCHXtqjXXSTyneO12NKdInm-j9eHd0TBFdjxYPf--jhYHCujITWfG_aIq-41vBk9Neyd7rJGl4vYvNy7YtuZQO71xjxpkIZxApRhn-k4o0DtGOg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>震惊瘫坐，全程只打字，Agent 8分钟完成1688抓取 via LINUX DO - 热门话题 (author: claudecc)</title>
-      <link>https://t.me/linuxdoit/418898</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418898</guid>
-      <pubDate>Fri, 04 Dec 2026 13:25:04 GMT</pubDate>
-      <description>震惊瘫坐，全程只打字，Agent 8分钟完成1688抓取 via LINUX DO - 热门话题 (author: claudecc)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iAsxql6oNYbyvEAkhhmk94UG6jbuorlOpabTV5zqP7a5x5FSfzlxcsp9JgVp8zDIm_R56_3a_hxxkV2I-7VqkJJyG79Tv7uRuEK8-HQtnGQzi-kikATS3gZFbEYUZrl5a46ZymjFUWLatiOYNqmcDQkXNy1HYg2m4g2tYbHqa_7iPq2WCKpb5Okqom34GVPXJnCKKOi1LSaoBqygA8DUTI-cKBGPMsnpIEqtNf0x2BI2MJSFlybpzF7X1LJDmzQPajG1Ezt4pzWq11DoYr3rN9MAI6BE0xbDAVPsWDIRO2t082ZRrJvbvDw1eON2mN6uUsjhZYVLBfWhnSF_xHn8eA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>最新话题 - 2026年12月4日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
-      <link>https://t.me/linuxdoit/418897</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418897</guid>
-      <pubDate>Fri, 04 Dec 2026 13:03:01 GMT</pubDate>
-      <description>最新话题 - 2026年12月4日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>muyuan[.]do 试运营，发一点免费gpt测试一下 https://muyuan.do 服务可用性状态页面 https://muyuan.do/statu…</title>
-      <link>https://t.me/linuxdoit/418896</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418896</guid>
-      <pubDate>Fri, 04 Dec 2026 10:22:07 GMT</pubDate>
-      <description>muyuan[.]do 试运营，发一点免费gpt测试一下 https://muyuan.do 服务可用性状态页面 https://muyuan.do/status 邮箱验证码问题已经修复（收不到验证码看一眼垃圾箱） 登陆之后，在钱包点击使用兑换就行，应该是一个免费套餐，每天三十刀，仅限codexcli使用 如果只使用免费套餐，生成密钥时，请仅选择公益gpt分组，选择其他分组会报错 兑换码一次只能生成一百个，领完了再补 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 383 个帖子 - 278 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 慕鸢) Invalid media: image</description>
-    </item>
-    <item>
-      <title>妈妈说，你再找个在家办公的工作吧，回家来，我可以天天做饭给你吃了 前段时间因为妈妈生病，结肠癌中晚期，在家照看了八九月，做完了手术+8次化疗。期间在前司远程上班…</title>
-      <link>https://t.me/linuxdoit/418895</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418895</guid>
-      <pubDate>Fri, 04 Dec 2026 10:22:07 GMT</pubDate>
-      <description>妈妈说，你再找个在家办公的工作吧，回家来，我可以天天做饭给你吃了 前段时间因为妈妈生病，结肠癌中晚期，在家照看了八九月，做完了手术+8次化疗。期间在前司远程上班，由全职改为兼职。妈妈结疗后，我又继续回来深圳上班。觉得好累。妈妈说，你再找份在家办公的工作吧，回家来，我可以天天做饭给你吃了。 我最喜欢吃妈妈做的饭，她生病的那段时间，基本都是我做，有时候状态比较好了，也能吃到妈妈的饭。好想回家啊。 49 个帖子 - 40 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Stella233)</description>
     </item>
   </channel>
 </rss>
