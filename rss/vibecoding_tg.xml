@@ -7,6 +7,29 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Вайб-кодинг #4571</title>
+      <link>https://t.me/vibecoding_tg/4571</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4571</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:58 GMT</pubDate>
+      <description></description>
+      <enclosure url="https://cdn4.telesco.pe/file/odUwtnYTFfPLXLMCu2g9WMSFp6dGNiCCIbPBm_Y-7Se3_ZIX_pKETBWA56hNEjjZcnR5v9jU6l-tmGY1zJGaKb_5JGk-EnehqvW5Y1BsC4msD46cDHhov3UDT6-XIKsytjC9v8v0omhTXVZBiZ3MTeGdfSKgJDkOcVThEYLf1_Zv1zOlOU6ToARYqAntjEc8H4Ta7j4NRhxF-WBDwUpbzBKR-x4KVAXjLtMcW9INhGn-rMyO1GDkBriWTWLWmuE6n3mtMHzbvMWplcuO-ENljjpgcjvDeFh4NgPCeWeudhcRd64HQsh33i_9C36cFDz5P3uANOy3Ctaa83t9D_o70w" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>OpenAI выпустила mcpfs — открытый проект, который превращает MCP-серверы в файло…</title>
+      <link>https://t.me/vibecoding_tg/4570</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4570</guid>
+      <pubDate>Sat, 05 Dec 2026 14:16:58 GMT</pubDate>
+      <description>OpenAI выпустила mcpfs — открытый проект, который превращает MCP-серверы в файловую систему. 👍 Теперь ИИ-агенты могут использовать инструменты MCP так же, как команды терминала. - Находить MCP-инструменты по мере необходимости. - Читать ресурсы как обычные файлы. - Получать доступ к файлам Agent Skills. - Объединять несколько MCP-серверов в одну файловую систему. Вместо загрузки описаний всех инструментов в контекст агент может находить только те инструменты, которые ему нужны. Это также позволяет существенно сократить расход токенов. Проект написан на Rust и полностью открыт. https://github.com/openai/mcpfs</description>
+    </item>
+    <item>
+      <title>Grok раздаёт разработчикам подписку Ultra стоимостью $200 в месяц бесплатно. При…</title>
+      <link>https://t.me/vibecoding_tg/4567</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4567</guid>
+      <pubDate>Sat, 05 Dec 2026 11:59:58 GMT</pubDate>
+      <description>Grok раздаёт разработчикам подписку Ultra стоимостью $200 в месяц бесплатно. Приём заявок уже открыт. 🍿 Участники программы получат доступ к Grok Build, API, Imagine и Grok Bot, а также ранний доступ к новым моделям и функциям. Кроме того, разработчикам предоставят прямой канал связи с командой Grok. Подать заявку могут разработчики, создатели проектов с открытым исходным кодом, авторы контента и команды. Если вы работаете над собственным продуктом, при подаче заявки выбирайте категорию Builder или Creator. Заявка занимает около минуты. Потребуются имя, электронная почта, аккаунт X, GitHub и ссылки на ваши проекты. Заявки рассматриваются по мере поступления. Если ваша кандидатура подойдёт, команда свяжется с вами по электронной почте. Подать заявку можно на https://grok.com/builders</description>
+      <enclosure url="https://cdn4.telesco.pe/file/PBHN2dgZYlLi9oaTe7Djuj6xIN83U70223NqrFh0qj9PZOo0d1gVPilRgPVJhofscfiueolVEVqoJ0z5vJClXK1S6_v9-rxSCZ-B-nm0k3pEiuAWL3VuIAA4NeBmYrKEC7Cj_XhZw1XjMwgd71T-mlxQu72nno_rb_3xUH-t5S29me5C8wbmmFXi6KsEbrm2yLH4EUP2BIVGyvHkfjG8QpKmcjZbF0qncAgZQxGTG2tk6aO9lOB24F6ed43zOODBWW7SLVFbBZ2sFEV9sgNYapmz50ZbJ7lLrHnMfjlyh-b1AoxwcSVrVky0d4L_nWun0nPGRFlTgD7Zq5_yp2e6fQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Microsoft представила SICO — нового мультимодального ИИ-агента для управления An…</title>
       <link>https://t.me/vibecoding_tg/4566</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4566</guid>
@@ -66,7 +89,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4559</guid>
       <pubDate>Fri, 04 Dec 2026 17:19:58 GMT</pubDate>
       <description>В Claude Code появилась новая команда harness-audit для проверки инфраструктуры ИИ-агента. 🔪 Запустить её можно так: /claude-api harness-audit Команда проверяет настройки агента и помогает: - Находить код, рассчитанный на устаревшие модели. - Проверять ограничения циклов, субагентов и управление контекстом. - Выявлять ненужные обходные решения и дополнительные напоминания для модели. - Определять параметры, требующие повторной настройки. - Предлагать исправления в виде изменений кода (diff). - Формировать план проверки предложенных исправлений. Важно: проверка полностью выполняется в режиме только для чтения. Команда не запускает и не изменяет код вашего проекта.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/HGYrGMnu0Z4oaIjsVNBjHqJNbjYY75Dp-fhBfvD9L3mRfJxWio2rQrOTNANNgk-Qk8a2RBAUZbRPIN4A-ZWywN0b3NCohsr7zk0GU50kCYjkyShPrqo5l3jw3vFhyc2JHcjrIIdGIEXV8fAM-EK22RD4TyeolsGJkohFYrlrHr4uMVQ7M-FMg-GnqbVcAZvLpR0RP0AwaL-D2bzgYZPF-cgsQ0YQbh2URIJASKIoze-_3ZhW2nIo17EbU-1dGFYB99cAKS0YHcWvmpe0SZ-UL9HONKd_1tU-4lWlXLVD5yRWghlb4iVYhEEWHxymUKcM3RBKdpCKZg78kCYnUPqhHA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/hIDWW4cNyYG33vq_B1R7_b37ku7_1LtALWUUmienHudgEsIB-c1wbJ4BbFDULMQxlQcLF4AMZXL9dXKDC_g5mzbuY6YgQ7Kcn7KfyUQFfZaDoFp26_IoMCvx2EAZl8gDfefQQTRm72XPY3fq_FRglxiWWevt_788dIf1HCRhpH0UHOMYIBdngOz6VuCfMENErA8po9oc1tqZR3IFTBUiYToi84FdHhXo2gLfLrh-gSnOhEsxznHjPU8lcH7XyUhm4QXSMxK0dR5rZPsNB3uzGlGjAiqs6IkR3lwEHeRI0mLGk-3jsUTBfm1wGXcJ230-WqTPufsqA547u1IIBrpcWg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Навык для Claude Code, позволяющий провести аудит безопасности проекта и провери…</title>
@@ -81,7 +104,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4557</guid>
       <pubDate>Fri, 04 Dec 2026 15:17:58 GMT</pubDate>
       <description>У Google Labs теперь сразу две платформы для создания игр с помощью ИИ — Playground и Pillowfort. Pillowfort - новый эксперимент Google Labs, позволяющий создавать небольшие 2D- и 3D-игры с помощью ИИ. Пользователь может рисовать прямо на холсте и описывать текстом, что нужно изменить. ИИ вносит правки прямо в процессе работы. Готовыми играми также можно делиться, а другие пользователи могут создавать на их основе собственные версии. В планах компании добавить возможность публиковать игры из Pillowfort в Playground. 👏 https://labs.google.com/pillowfort/about</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fiRxArdb_VZKKiMZpel2JIHTMkDcUdQwIaanJHKkeFd2dQ_MyJ-02AoYQpH88IViBtX2IxqNXUcNygURKg2mo9mOB-ipu9px2N03lRRm_IfGpvRsot1sBJOp6wAysQbLc4Ovo6cQaWZXQyJvzEqNuAh6kkIEQfRJu3IPg6mV5POCi821zR-XaGwTsW9-t3k40HWLsCVj5IO3vY6JJxgCaiEUy832iwJS30ayfyIk3CfgTAVl9S-POJasYOyiShoFfjBmlD4_gFDIXDGKOvkIdum-gTk0N4q35FeiyGJSLzmkjMVEWteir6sAJjxTsxphC9-CSY1IgEQ6wx1xsripAA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Pl-jhstZ_tnMI06ZyaL2Gr_Z42V8FT5vbDoYkaM9FeMNBnc58ZsyiZcY3VuIZOh9JMWjkhMbf-7SW1pAoapj3bE_jfCUpoyAPEy3LF5ciPxb_gOp7bJzYWVvjJ6F6DlHapa4wDVFMPRnWC6vV9zojyvJqE1Ct6m1QxMxSlPjrigTiuke1NnYRzyT-UrgcuKNkto4L_chfY04E5F7iRysEbliLspEUogPDPwncKwUaj4R87tiobN6TYDyGllwMnUjJm2xr-PDCRw1FIpjz_aNSY_1O3sIkt_T3ZD48PBGMem36mpVLCIDaFNvZ8PXckFMUj7M8FPfxnWzgNoBwwQ8yw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4556</title>
@@ -89,7 +112,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4556</guid>
       <pubDate>Fri, 04 Dec 2026 13:59:58 GMT</pubDate>
       <description></description>
-      <enclosure url="https://cdn4.telesco.pe/file/SmI8x8Fky2Tz31frWkzhdin6ilmbC_YvncPzvTGaDfl31Q6BvUAImpszcSeWIMSN_ghpT82e_7mjZcULkgiW5hFxjFxDXzx5Wi1Yqx9e0fwOVHJxmgkoPB1MuJqfFiZeCUIKqLyV_nOUUyj4e1oKlfNsmjDkOTaY1fP2g4QZY8r_t1z2WP_zerloBN-DpvZdrcvvw3KNR81z8-HLFoV0Wsdn4kzkt0bIxJFrLNqgWXn36MDjlq77JMXgn7A4tJLsP5ZSLrJ_DNMDHm-yz2RwSUHdDXnWAt-L57FS-AIi1-qpQLDv-h43gz0coxjUddm48w2wwYzOZB3Ch10Dmm1TsA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tG4Fm5I0L0lgufhkuHMZS4AxBVnY1ecTxvYzAF9kHJCpLY0IDPJmDFTxcanRQyqfonsGnaq7xsoOGj4NW975Rr6vp4N1jl7JsYdtqsuJcOCx2SGkF8wNxyHA299vPvFnTMC6rZsJ4-CVNJC0PkhahL5mN8UD470cAVs7ueVREna3mxPBcG8FZ3YAZcYFDyo59ZjPNjL9AEExZxPlqC_QUhTDNgTbpPnYRQxXrOsHM7LRuDT2z_k-upHt3R0Bd0Rhr6oJUlvFYOaQNMjMWVlyzWcaQ_sq8QDXkyFVvfe8cQkHxfAz3vLtknUXjUUMEP7nTrzuYn0rB8Z8Xe-yz8E4Jg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4555</title>
@@ -136,29 +159,6 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4550</guid>
       <pubDate>Fri, 04 Dec 2026 07:20:58 GMT</pubDate>
       <description>Мультимодальный медицинский ИИ-агент, который работает полностью автономно на смартфоне и требует всего 4–5 ГБ памяти! 😮 MedGemma 2 E4B позволяет использовать возможности Gemma 4 по вызову инструментов прямо на Pixel 11 Pro или Galaxy S26 благодаря LiteRT-LM. Модель способна самостоятельно писать и выполнять Python-код в изолированной среде для расчёта показателей по клиническим шкалам. И всё это без подключения к интернету и обращений к облачным API. https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</description>
-    </item>
-    <item>
-      <title>Пользователи DeepSeek, выход новых флагманских моделей с открытыми весами больше…</title>
-      <link>https://t.me/vibecoding_tg/4548</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4548</guid>
-      <pubDate>Fri, 04 Dec 2026 06:40:58 GMT</pubDate>
-      <description>Пользователи DeepSeek, выход новых флагманских моделей с открытыми весами больше не гарантирован. 🌧 Согласно 14-страничной политике безопасности, опубликованной 3 декабря, DeepSeek оставляет за собой право не раскрывать веса моделей, достигших уровня ведущих закрытых моделей в областях повышенного риска. Ранее скачанные веса, распространяемые по лицензии MIT, останутся у вас, однако следующая флагманская модель может оказаться доступна только через API. https://startupfortune.com/deepseek-says-it-may-withhold-its-most-capable-models-from-open-release-over-safety-risks/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FbW4gH4F_F1F5svznkodnzz80LuXX4RXTJzndnwzZct5zzhLLaEQjTsg6eJdPfvPVK_72R4l1Yrn5oX8Z-V7JxPz64-Db8-nhVbljVfdZtp957XcPn3Hpo6CQJwvqPIWHx3MS1SLeKdSI7SxvRGvGk9lX5DnwfuEsEz4RZbabxNFqAwLCab21wGEd1XIMY4xpSh_xuswvKn7d34gaE9cQs7ocJ9bQf48r4C3m3KX7oQgSVFPyrX6s7_uHDa7PPzaMvoeFdPVIVwkuvZo1HTA-eUrUwkpYbt-v4YV7pQmbzu-FygpbdLk60II4Xed6MXIw-WLr3QxRYec6LaPXyaJNA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Пользователи Google AI Pro, похоже, Google без предупреждения сократила недельны…</title>
-      <link>https://t.me/vibecoding_tg/4547</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4547</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:59 GMT</pubDate>
-      <description>Пользователи Google AI Pro, похоже, Google без предупреждения сократила недельные лимиты Antigravity примерно на 40%. 🌧 Один из пользователей Pro проанализировал локальные логи за 52 часа после 1 декабря и выяснил, что 28% недельного лимита соответствуют $17,17 по тарифам API. Таким образом, в пересчёте на стоимость API весь недельный лимит теперь составляет около $61,3 против $105 на прошлой неделе, при практически неизменной доле попаданий в кэш (около 86%). https://discuss.ai.google.dev/t/did-antigravity-pro-weekly-quota-shrink-40-after-the-dec-1-reset/209085</description>
-    </item>
-    <item>
-      <title>Китайцы нашли новый способ получить Google AI Pro бесплатно на целый год по студ…</title>
-      <link>https://t.me/vibecoding_tg/4543</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4543</guid>
-      <pubDate>Fri, 04 Dec 2026 05:20:58 GMT</pubDate>
-      <description>Китайцы нашли новый способ получить Google AI Pro бесплатно на целый год по студенческой программе. https://one.google.com/ai-student Если при оформлении студенческой подписки Google появляется сообщение «Вы не можете воспользоваться этим предложением», откройте следующую ссылку: https://t.co/uhcB8j7csT Далее выполните следующие действия: 1. Перейдите в раздел IAM (рис. 1). 2. Нажмите в правом верхнем углу кнопку активации Cloud Shell, затем выберите «Авторизовать» (рис. 2). 3. Когда появится QR-код для подтверждения, не сканируйте его напрямую (рис. 3). 4. Вместо этого откройте на телефоне в браузере ссылку, указанную мелким шрифтом под QR-кодом. Перейдите по ней, чтобы завершить проверку Google. После этого снова откройте первую ссылку. Предложение должно стать доступным! 🏀</description>
-      <enclosure url="https://cdn4.telesco.pe/file/f5gHVGfVMMvzn4hZxFQXvCM_wjN7Bw8voriCBW_n0mpx5t0U_IA_KrE68I2Izs7iuCetPXeTXxS7fSj9jPofj8f43_K6y3e_F1Q7MhxqkhMRP_Ru3HMH93QQ7JicczY77YWsunGh_T9SLjLTdzOF3H3LxF-k01NiuFQ0-uCnKeCqFDO_peXlXE1T67U1-Wq_gZxc3K9T8-w0N0hdsKgEYlSF4XlQH4cHQU-DsS8BHHFyrhCEUB6cbSJ3QzdWxlG8x0tJS1grCpsD8kOHsoIWNM0yETog94xGEQJ0M3k5aiJ2WWsxo2hQd4czXJzZrcTS-kXTssd-7ArdVFflUmpDhA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

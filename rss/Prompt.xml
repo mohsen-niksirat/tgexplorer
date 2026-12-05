@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>Gemini Neon finally got its revenge 😭 🥀 @prompt 🤖</title>
+      <link>https://t.me/Prompt/1224</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1224</guid>
+      <pubDate>Sat, 05 Dec 2026 19:01:11 GMT</pubDate>
+      <description>Gemini Neon finally got its revenge 😭 🥀 @prompt 🤖</description>
+    </item>
+    <item>
+      <title>🔍 Apollo says OpenAI is narrowing what its &quot;independent&quot; safety evaluators can …</title>
+      <link>https://t.me/Prompt/1223</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1223</guid>
+      <pubDate>Sat, 05 Dec 2026 18:54:29 GMT</pubDate>
+      <description>🔍 Apollo says OpenAI is narrowing what its &quot;independent&quot; safety evaluators can see Apollo&apos;s research head Alex Meinke says OpenAI treats the full scope of the assessment as one part of one model&apos;s training. • OpenAI&apos;s Mark Chen says Apollo got the highest-compute RL run to date, plus transcripts and monitors • Nightingale says the access falls short of what OpenAI promised • OpenAI can redact &quot;confidential&quot; material from Apollo&apos;s final report</description>
+    </item>
+    <item>
+      <title>🚨 Ottawa says the AI-assisted hacking reaches beyond NEXCOL, and some federal s…</title>
+      <link>https://t.me/Prompt/1222</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1222</guid>
+      <pubDate>Sat, 05 Dec 2026 15:53:49 GMT</pubDate>
+      <description>🚨 Ottawa says the AI-assisted hacking reaches beyond NEXCOL, and some federal sites may go dark The Office of the Chief Information Officer says the unauthorized activity on federal networks has run for several weeks, and some public-facing web pages may…</description>
+    </item>
+    <item>
+      <title>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion paramet…</title>
+      <link>https://t.me/Prompt/1221</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1221</guid>
+      <pubDate>Sat, 05 Dec 2026 13:32:29 GMT</pubDate>
+      <description>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion parameters Amazon announced Ergo, built for long-horizon agent work. You can run it yourself or serve it with SGLang and vLLM, but it&apos;s tuned for Amazon&apos;s own chips. On Trainium3 through…</description>
+    </item>
+    <item>
       <title>🧬 Multi-LLM systems collapse into the same ideas, and 13 fixes didn&apos;t reliably …</title>
       <link>https://t.me/Prompt/1220</link>
       <guid isPermaLink="true">https://t.me/Prompt/1220</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1204</guid>
       <pubDate>Thu, 03 Dec 2026 21:05:29 GMT</pubDate>
       <description>🇪🇺 Prelude 9B is a fully open European base model, training data included The OpenEuroLLM consortium released it under Apache 2.0 with checkpoints, code and W&amp;B logs. It&apos;s a Qwen 3-style dense model trained on about 10T tokens across 35 languages on Leonardo, using 1,024 GPUs. No instruct version yet, and the benchmarks lean on Llama 3.1 8B for comparison. It&apos;s a research and sovereignty play, not a frontier one.</description>
-    </item>
-    <item>
-      <title>📉 Open-weight models trail the closed frontier by about 3 months Sebastian Rasc…</title>
-      <link>https://t.me/Prompt/1203</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1203</guid>
-      <pubDate>Thu, 03 Dec 2026 18:04:29 GMT</pubDate>
-      <description>📉 Open-weight models trail the closed frontier by about 3 months Sebastian Raschka&apos;s lag chart has Kimi K3.1 Pro matching what Claude Fable 5.1 hit 93 days earlier, while US leader Amazon Ergo sits about 6 months back.</description>
-    </item>
-    <item>
-      <title>🤖 MiniMax M4 debuts inside MiniMax Code, and the only evidence so far is a twee…</title>
-      <link>https://t.me/Prompt/1202</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1202</guid>
-      <pubDate>Thu, 03 Dec 2026 15:03:49 GMT</pubDate>
-      <description>🤖 MiniMax M4 debuts inside MiniMax Code, and the only evidence so far is a tweet MiniMax launched M4 on its coding product with a &quot;native by design&quot; pitch. • An early-access tester showed a one-shot Terraria clone and says it&apos;s strong at 3D models and front end • Their claim: sometimes better than Opus 5.5 and GPT Astra 6.2 • No independent benchmarks, no pricing, no speed numbers yet • Past MiniMax models have drawn complaints about running slower than comparable ones</description>
-    </item>
-    <item>
-      <title>🕵️ Claude helped a Danish startup&apos;s CTO try to copy the company&apos;s codebase Bloo…</title>
-      <link>https://t.me/Prompt/1201</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1201</guid>
-      <pubDate>Thu, 03 Dec 2026 14:34:29 GMT</pubDate>
-      <description>🕵️ Claude helped a Danish startup&apos;s CTO try to copy the company&apos;s codebase Bloomberg reports the insider plot burned through the company&apos;s Claude budget and still failed.</description>
-    </item>
-    <item>
-      <title>🚨 OpenAI, Anthropic, Microsoft and Google just told everyone to upgrade their e…</title>
-      <link>https://t.me/Prompt/1200</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1200</guid>
-      <pubDate>Thu, 03 Dec 2026 11:34:06 GMT</pubDate>
-      <description>🚨 OpenAI, Anthropic, Microsoft and Google just told everyone to upgrade their encryption &quot;as soon as possible&quot; Eight firms, including Apple, Amazon, Oracle and Cloudflare, signed on after the NSA flagged undisclosed AI findings as a &quot;significant threat&quot; to encryption. Cloudflare&apos;s CEO says they were briefed and it&apos;s a big deal, but nobody&apos;s sharing details, and the NSA says the threat isn&apos;t immediate or widespread.</description>
     </item>
   </channel>
 </rss>
