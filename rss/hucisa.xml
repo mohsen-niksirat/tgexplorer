@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/hucisa.xml" rel="self" type="application/rss+xml"/>
     <description>HUCISA is dedicated to equipping students with tech skills, fostering innovation, and empowering communities to excel in their careers and embrace the digital future. https://hucisa.site https://linkedin.com/company/hucisa https://tiktok.com/@hucisa_</description>
     <language>en</language>
-
+    <item>
+      <title>HUCISA - Haramaya University Computing and Informatics Students&apos; Association #925</title>
+      <link>https://t.me/hucisa/925</link>
+      <guid isPermaLink="true">https://t.me/hucisa/925</guid>
+      <pubDate>Sun, 06 Dec 2026 08:23:04 GMT</pubDate>
+      <description></description>
+      <enclosure url="https://cdn4.telesco.pe/file/FLCio7q0k_w1d7pvWObcZ6yTUAxyuMSauQqWk5TAFUZKRmwQQQDnBttD7QKNUFxVHK5xbjRRGt6OtWdiImi2TMIraUHT0zQeeLyLtRijJbGRlUlFc0oxj5M9H4D5sHUABBTFyuXMdtpsrMdFITV0Zj0Ddh8mv-4Q6Bm9xsW-o0rDhzWah_Z8p0GKZFbujgqjqkOEJj8fBNlN-qk43dozSOe-Lgsl-NP_ppqdqTQO_HNq2-EOdo9kz1Zz87ZInrfmgjmMtGGhL7xzgK6KPccL42biN-hUZXlio7eAON6pBKsR61GJahWEzEeCO4GKqragzo6Acf6YJq7EIjuVfoGvnw.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

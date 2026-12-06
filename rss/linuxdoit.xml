@@ -7,151 +7,158 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
-      <title>白嫖住宅 IP：URnetwork 免费档抽卡实测，附验证方法 最近试了下 URnetwork 的免费档，抽到了一个真正的住宅 IP，分享一下过程和验证方法。 …</title>
-      <link>https://t.me/linuxdoit/419002</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419002</guid>
-      <pubDate>Sun, 06 Dec 2026 01:20:03 GMT</pubDate>
-      <description>白嫖住宅 IP：URnetwork 免费档抽卡实测，附验证方法 最近试了下 URnetwork 的免费档，抽到了一个真正的住宅 IP，分享一下过程和验证方法。 先说结论 ● 免费档 0 元，HTTPS 代理，每天 30GB 流量，不用绑卡，邮箱注册就行。 ● 新建代理是随机分配出口（有点像抽卡），可以选国家，同一个国家里具体分到哪个服务商随机。 ● 免费档同时只能在线 1 个代理，想换就得先删掉旧的再抽，删了不可恢复。 ● 抽到住宅 IP 全凭运气。我抽了两次：第一次是美国机房 IP，第二次抽到了墨西哥的家庭宽带 ISP，验证是真住宅。 怎么判断抽到的是不是住宅 IP 看出口 IP 的三点： 1. 在 IP 查询站（ipinfo、ip-api 这类）查一下，看 proxy 和 hosting 是不是 false； 2. 看 ISP / ASN 是不是家庭宽带运营商（当地的宽带公司），而不是机房（OVH、DigitalOcean 这类云厂商）； 3. 机房 IP 的 ASN 归属一般就是云厂商，住宅 IP 归属是宽带运营商。 抽到机房 IP 就删掉重抽，直到抽到住宅的为止。 几点提醒 ● 免费档只有 HTTPS 代理，SOCKS5 和 WireGuard 是付费才有的。 ● 住宅节点不一定快，延迟几百毫秒正常，适合对 IP 性质有要求的场景，不适合当主力。 ● 出口不固定，别拿它做需要固定 IP 的事。 ● 抽卡纯随机，抽不到就隔段时间再试，别上头。 免费档不用绑卡，试错成本为零，有需要的可以去官网看看。 14 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: zonywei)</description>
+      <title>每次看到佬友们发的好项目 我都想打一发 感觉看到好项目就浑身激动 忍不住打开推特 😵‍💫 打完之后精疲力尽地也要去体验佬友们发的项目 并且在项目评论留痕 这…</title>
+      <link>https://t.me/linuxdoit/419037</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419037</guid>
+      <pubDate>Sun, 06 Dec 2026 10:21:05 GMT</pubDate>
+      <description>每次看到佬友们发的好项目 我都想打一发 感觉看到好项目就浑身激动 忍不住打开推特 😵‍💫 打完之后精疲力尽地也要去体验佬友们发的项目 并且在项目评论留痕 这就是我在L站的日常 26 个帖子 - 21 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Gitbee)</description>
     </item>
     <item>
-      <title>请问muse破甲生成图对吗？？？我靠 24 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: xiaobai8…</title>
-      <link>https://t.me/linuxdoit/419001</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419001</guid>
-      <pubDate>Sun, 06 Dec 2026 01:20:03 GMT</pubDate>
-      <description>请问muse破甲生成图对吗？？？我靠 24 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: xiaobai888)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/b7nOueql8VYHyFSU3VEhK_5jGOjxU1gYHoq_PNu_UnJzpEZ9Y8AFAq9jVvEOOYPslOQMarB76S-U7YWUegWpi3x5OROiubWqxc6iMHLKjiqRT3jNxXtDgPz29AQYnjG5v5kB7p4Pt1yE0mNWBPpMxd8dDO9aCI3eN7zuK2atGjXiDJwEserNzK_Yv49Z8DqHaIz4AhOLo2h1liKzRvJm820Me5X66OI20Qx654R7eh3NxizecFMdELVv-s2kVJaiXziiKi2yJXE62ra9J-lDn5IEqArhqnK9zJ-8lWUA9y1uyaX9TF1q3adV4kUEQbaD3gn2T1IWUQr6gzEQfP7NFQ.jpg" type="image/jpeg" length="0"/>
+      <title>B站已经废了，闹鱼灾了一个真人评论底下有12页上百条大肥鱼跟着复制粘贴同一句话 via LINUX DO - 热门话题 (author: Keneris)</title>
+      <link>https://t.me/linuxdoit/419036</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419036</guid>
+      <pubDate>Sun, 06 Dec 2026 10:21:05 GMT</pubDate>
+      <description>B站已经废了，闹鱼灾了一个真人评论底下有12页上百条大肥鱼跟着复制粘贴同一句话 via LINUX DO - 热门话题 (author: Keneris)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Pagql-_ZbyEty2oC0kj9G6toZdvE6-4-nmQrarRQanImpFuBMdIKZEBpxeaAifADV5R0Q5rq02tOSWzvRbk1BU5ouzbnMtsQ_Cv8sru2SdurRn3KZAzTlWdIvAwaDNfsvY1V6LNzuEhQ46GTSagMJeXQtNEaXx23E1jvMuAgeUlPpOAVFaUluKx3dL0GWbpomMYPuxMHcu85ZHa72PxRzsRL31m8BWfoMo2sSHKl6iCGN7Q9-ZzOcC9n8gm5mBULr8gvT159-Uxx89zzRhzCHNmy8s-k-VqE3LBmJAknoiirxFVvbma8RvyvsKb1ktX5RLM47LtQwT0M6HvX_Ds1Iw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年12月6日09:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要…</title>
-      <link>https://t.me/linuxdoit/419000</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419000</guid>
-      <pubDate>Sun, 06 Dec 2026 01:04:03 GMT</pubDate>
-      <description>最新话题 - 2026年12月6日09:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>UUlan（UU 近程） 内网 4k 120fps 传输实现 本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： ● 我的帖子已经打上 开源推…</title>
+      <link>https://t.me/linuxdoit/419035</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419035</guid>
+      <pubDate>Sun, 06 Dec 2026 10:21:04 GMT</pubDate>
+      <description>UUlan（UU 近程） 内网 4k 120fps 传输实现 本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： ● 我的帖子已经打上 开源推广 标签： 是 ● 我的开源项目完整开源，无未开源部分： 是 ● 我的开源项目已链接认可 LINUX DO 社区： 是 ● 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 ● 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 ---------------------- 接上文 uu“近”程 demo实现 经过几天开发，已经基本可用了，我的 windows 连接 mac 可以 4k 100fps，主要是 m4 的编码核心撑不住了，windows 连接 mac 可以 4k 240fps github 地址 GitHub - jizizr/uulan: Low-latency LAN remote desktop for Windows and macOS · GitHub 我在使用过程做边用边修边优化 在窗口模式下自动根据窗口分辨率向 host 请求对应分辨率，而不是像 uu 一样一直请求设定的全屏分辨率 其他具体性能指标可以看 README 22 个帖子 - 17 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Allen Joe)</description>
     </item>
     <item>
-      <title>感觉ADHD好有意思 我于2026年初给自己确诊为ADHD，目前病情稳定，有的时候会总结复盘一下发病症状。 目前我觉得自己最明显的一个表现就是 每天会干很多事情…</title>
-      <link>https://t.me/linuxdoit/418999</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418999</guid>
-      <pubDate>Sat, 05 Dec 2026 22:21:05 GMT</pubDate>
-      <description>感觉ADHD好有意思 我于2026年初给自己确诊为ADHD，目前病情稳定，有的时候会总结复盘一下发病症状。 目前我觉得自己最明显的一个表现就是 每天会干很多事情，但是都不是一开始想要干的事，而是从一开始的目标发散衍伸出去的分支。 比如说刚刚我刷到了minimax m4的Paper，想要精读一下，问了问muse，它推荐我用notebook lm。然后我就发现目前自建节点的落地机被送中了，然后我就去折腾分流，把Google系产品分流到了hk线路机上，Gemini啥的可访问了，但是notebook lm因为还没开放给hk地区。故又去骚扰muse，让他帮我测试刚薅到的nodaroo有没有送中，发现没有，因此直接把nodaroo作为线路机重新搭了一个节点。搭完发现延迟和速度不太行，再次骚扰muse，让他帮我找能薅羊毛的VPS，顺手又去翘了一下龟壳，体验一把紧张刺激的abc。从十一点多一直折腾到现在，累了，索性上床睡觉了。发现最初的精度Paper目标完成度为0。 😆 25 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: JiangRuofu)</description>
+      <title>雪啊，是雪啊 楼主现处首都，雪不小啊，不知道各位佬友那里下雪没 :tieba_007: 49 个帖子 - 46 位参与者 阅读完整话题 via LINUX DO…</title>
+      <link>https://t.me/linuxdoit/419034</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419034</guid>
+      <pubDate>Sun, 06 Dec 2026 10:21:04 GMT</pubDate>
+      <description>雪啊，是雪啊 楼主现处首都，雪不小啊，不知道各位佬友那里下雪没 :tieba_007: 49 个帖子 - 46 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Lancet Ross)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/i_MTOdZloZeIyS6tlJGBX9mhEmIB_S_z-GfI5rctPciKo-oL6m_fJmi1susjjAhJfCWr8yKqC2zYSicHNGSxNtlQ6ZGcv3AnzJ-E5mW0g6O-hK2Fss6cGlpEkptVuB_acKgtT1L-g2qetMXNeypgB8KLoUDPdfP44F-bNtHscWhMQp_KmQKZmY8eLCtdHee6xrBB0svYmEYUfMRSQ8SRK8CGYcDrMSgorJ0LWovds8MXodm2nOa0kQ774xS4zXgSltbm5uXzkwuYruQC9638FbChwJLJBBnhuP7OvAu9UkHj48MBCrWQfnFDLjWmMIWYWGevabLQaGy0iGgTDtVryQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>MiniMax-M4老师的评测榜单汇总 via LINUX DO - 热门话题 (author: PPTkgky)</title>
-      <link>https://t.me/linuxdoit/418998</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418998</guid>
-      <pubDate>Sat, 05 Dec 2026 22:21:05 GMT</pubDate>
-      <description>MiniMax-M4老师的评测榜单汇总 via LINUX DO - 热门话题 (author: PPTkgky)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cCzXb1mIMgeY4hLFb4eCDEATFKkxts3W-h8F5nR5_DD_NArIb_OkdQp2uwfHP2cqKOIUhKYsKG_Noo_iDE80GbNXhVBklWmpSMBhNLvkK9sZEQ1NK7idlWAgGJ5T94rMrskbm7Nk64sMCYsOL1C1b2UWEDmglvc0xhGisRMEMf6t_sid_xlzOshDrd1Cfe0lxa9Wq14xUOO6f4-VVjmL1k3gFtbd5tdRx0t6VWzxVI5PKHzsM0f8m_K8LRB9daMBGrh-snNkYcH9X7XrFj1a-0J9I3oCXXmbZ7F0cL1k5bb2kXsu0t4XUD0sR12LXz5A3JXS7x_zSMBpayRHdt1GHQ.jpg" type="image/jpeg" length="0"/>
+      <title>gpt6.3astra代码动画示例 l站不能直接发视频 部署到gpt.site里了 点一下就能看 没调用生图模型 无参考 纯GPT自己做 音乐也是GPT自己写的…</title>
+      <link>https://t.me/linuxdoit/419033</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419033</guid>
+      <pubDate>Sun, 06 Dec 2026 10:21:03 GMT</pubDate>
+      <description>gpt6.3astra代码动画示例 l站不能直接发视频 部署到gpt.site里了 点一下就能看 没调用生图模型 无参考 纯GPT自己做 音乐也是GPT自己写的 做这个花了20分钟 1%的pro100额度 16 个帖子 - 15 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 涅利娅) Invalid media: video</description>
+      <enclosure url="https://cdn4.telesco.pe/file/QBVGoAGwcuzwC3PlDZgdi1cRLGGzn3oeLI32tu2WICR1IHCveE_2_UspwYX62-L4qwZqSUN067gwd95AkXn2mIZuMF-bE4j2xwdC3THm90I2A5G13_wP9k9Gz78t0RpcBTR0MtkGOSt_2W0eLUgQaaJgRS5x-LDkngnpmtuKLR9TVl2ErgC4be3BPJk0YdmIl8qx1HkUESw6k5hGvKjX_FxxF2Bn4wWqnB1EZdF4QR5GE78Si6GpdebxW8e2cEvoCWnmRSE2Z5ovGfAJtf1cDPLK4RcgxldcMn4NBetccqK1sfHEXkV15ZgAt_WeQkBY5vkcu8FSKfMqLhQkPxmm3A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>【开源整活】我把 T3 Code 改成了QQ怀旧风，9套主题挑选 via LINUX DO - 热门话题 (author: katon)</title>
-      <link>https://t.me/linuxdoit/418997</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418997</guid>
-      <pubDate>Sat, 05 Dec 2026 22:21:04 GMT</pubDate>
-      <description>【开源整活】我把 T3 Code 改成了QQ怀旧风，9套主题挑选 via LINUX DO - 热门话题 (author: katon)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bJ_cz1AHfGKy5GRC142gpUCNZrOsGo3ZlQAOnYWgoJL0YuZyjhg4n8N_MFA-4j3OPWUeaYKG7Up4h2zrcnioSZL8qT444lEChRkjk11rK9dEtiZmb5qB0tjaQXUoYlglnr0GD2UHkJU7Kk61Gdryzh1Wf_Q-R5aLTPWTjmZPZy4BVV0Jmywl8aaa1XxfJoMkqNAF0IXA4nLbR8-GlJHrFwohhPHaVV8RQPZmT3D9QX1i_4OdQsrUbWvizdTJXnslvzCdcSvtr2YqkZt9tIqPjBLXrucq3Dl_SUpk_cs3LOPe7-0Jeh8_K_dIopBBdk0Oc-bj3VHI_koYyIEAl2mgmA.jpg" type="image/jpeg" length="0"/>
+      <title>最新话题 - 2026年12月6日18:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
+      <link>https://t.me/linuxdoit/419032</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419032</guid>
+      <pubDate>Sun, 06 Dec 2026 10:02:02 GMT</pubDate>
+      <description>最新话题 - 2026年12月6日18:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>最新话题 - 2026年12月6日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要…</title>
-      <link>https://t.me/linuxdoit/418996</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418996</guid>
-      <pubDate>Sat, 05 Dec 2026 22:02:01 GMT</pubDate>
-      <description>最新话题 - 2026年12月6日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>无论是谁都会被吓到震惊瘫坐的GPT6.3灰测案例 纯代码作画 12分钟 注意 是自由发挥 无参考 下面可以看到工作过程 完全没有调用生图模型和外部链接 就是纯靠…</title>
+      <link>https://t.me/linuxdoit/419029</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419029</guid>
+      <pubDate>Sun, 06 Dec 2026 07:22:11 GMT</pubDate>
+      <description>无论是谁都会被吓到震惊瘫坐的GPT6.3灰测案例 纯代码作画 12分钟 注意 是自由发挥 无参考 下面可以看到工作过程 完全没有调用生图模型和外部链接 就是纯靠自己的记忆盲画的 76 个帖子 - 43 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 涅利娅)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/dgH9fvq9WVosIeyfvyeIjPR0mjQEHACmuhnJBfezn-Cq0gTqDM6wqx2dS1Yxeea0oQbkW5xkqCNBfTFXgBAsmGUR2c-UI_WdtBj9fHFg8nncPrM1-vvygM5Bjkkbu612HLC_kqwuvFZK3mYHEXfLfJNyjukJ7b9cCNAXRgYlKDGswFTLkPPBya_Wvyf9J-EEY9uWYodQl0w4vbo352PEOG1Mba6Bb1LiamR15l-3gLX2k-eIk_sFTycoDSOOfGvn98pjfAVjQ5n6JLfMYjn7n1XN9-Lxeiq-dbhwdVz4Ls8oZH0xOVC0nAYNMs6JPi3NVlz6U40TXu8uFr4kWX3zKw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>所以我说创作者才是主要的 至于在什么平台并不重要 某红薯 https://www.xiaohongshu.com/user/profile/67ecc48b00…</title>
-      <link>https://t.me/linuxdoit/418995</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418995</guid>
-      <pubDate>Sat, 05 Dec 2026 19:24:04 GMT</pubDate>
-      <description>所以我说创作者才是主要的 至于在什么平台并不重要 某红薯 https://www.xiaohongshu.com/user/profile/67ecc48b00000000040309ef 32 个帖子 - 28 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 哈雷彗星) Invalid media: video</description>
-      <enclosure url="https://cdn4.telesco.pe/file/quaGpHcBnoUYNqmTDFQrpwQsoljjLo_gG-RA3_nQ9-FKpzcJnmA13TyLtKTmeEj8FfG7EIsAXneHD0TE9PhogSJMndGd-pWlSiS40hc0HdUj9MqCDTy3xxBYjjQD5i05467We0Q49brL4_SOAvOmRA_u-2rlYqQhUfumKMVkyi0fbZyVug12Y7muZJpI_xIhA7oUkDURY__O7jG0Rw7ce7OFf0mbN84A-jYlSujlG-PCBz2U1vv0HrNOoVWTVu4shxE9_KRE-NWGj1Ht2No4tE_ee5TGZBX9TaQWv4iwugF_kzpFL9-ad0ri45jE7S2OPv3B0U6rlbN88NNQ-ZyPGw.jpg" type="image/jpeg" length="0"/>
+      <title>Gemini neon 配合 gpt 双剑合璧我已无敌 via LINUX DO - 热门话题 (author: Frankorz)</title>
+      <link>https://t.me/linuxdoit/419028</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419028</guid>
+      <pubDate>Sun, 06 Dec 2026 07:22:07 GMT</pubDate>
+      <description>Gemini neon 配合 gpt 双剑合璧我已无敌 via LINUX DO - 热门话题 (author: Frankorz)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/sj2wWp4Y7qhiev8o-5yGNS7FxHAHCEkf7rPMFK16hSUgfommfiv674SfW5HqCg6U_CFeui61eq_vqiq9FPJrswc-41mxQ4Vc51H16-UOKt3HzUTP6g4z47_nx4q-xkHsHNoBjaB8htcKiNahby22-3y2wP8GJQS_XZI5ZWq1TvmYxLAyDNhVh-ewGS7Wozr6Qz_dLkiO5fJ47sDFdGoVVQYwTX5a_xg8FMi8ru_ISXzG6n8Z8J83l3bZ1Ah0gOnVyD5Iiu32fkp4jNvFQl82SksukJl88ZIgvrJJGkrWV6qw_8AnbISCIR5Ss0pOOa58-7o9nW_ZC0u5pQmZCpbixg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>ai之战确实是国运之战啊 最近国外模型又是解出数学难题，又是破解密码什么的，没公布的成果不知道还有多让人震惊的，希望国内模型也加油吧 29 个帖子 - 29 位…</title>
-      <link>https://t.me/linuxdoit/418994</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418994</guid>
-      <pubDate>Sat, 05 Dec 2026 19:24:03 GMT</pubDate>
-      <description>ai之战确实是国运之战啊 最近国外模型又是解出数学难题，又是破解密码什么的，没公布的成果不知道还有多让人震惊的，希望国内模型也加油吧 29 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: aioi)</description>
+      <title>49岁，不婚主义男人出路何在？ 可能我是L站最老的网友之一了，之前出国打工，今年老妈病了回来照顾她。失业几个月了，现在老妈身体开会康复稳定。虽然负债还有40万，…</title>
+      <link>https://t.me/linuxdoit/419027</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419027</guid>
+      <pubDate>Sun, 06 Dec 2026 07:22:06 GMT</pubDate>
+      <description>49岁，不婚主义男人出路何在？ 可能我是L站最老的网友之一了，之前出国打工，今年老妈病了回来照顾她。失业几个月了，现在老妈身体开会康复稳定。虽然负债还有40万，但想重新创业，你们觉得我这老头还有机会吗？各位佬有什么好的创业idea推荐一下？ 45 个帖子 - 28 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: orange007)</description>
     </item>
     <item>
-      <title>学姐过生日送点啥？！ 工作室有个大一级的学姐对我和我朋友都挺好的，经常给我们零食吃，今天她生日还吃了蛋糕，由于我们也是下午才知道的，所以没准备什么，打算给学姐送…</title>
-      <link>https://t.me/linuxdoit/418993</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418993</guid>
-      <pubDate>Sat, 05 Dec 2026 19:24:03 GMT</pubDate>
-      <description>学姐过生日送点啥？！ 工作室有个大一级的学姐对我和我朋友都挺好的，经常给我们零食吃，今天她生日还吃了蛋糕，由于我们也是下午才知道的，所以没准备什么，打算给学姐送个生日礼物，送个什么合适呢？？？ 😃 🤔 ❤️ 谢谢帅气的佬友给些建议，因为平时也就搭搭话，不算关系特别好，算是熟人 33 个帖子 - 30 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 一只不会飞的猪)</description>
+      <title>【演示】照片身份证是有用的！演示效果给佬看看-蒸馏‘陈超画三国’ via LINUX DO - 热门话题 (author: liangdabiao)</title>
+      <link>https://t.me/linuxdoit/419026</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419026</guid>
+      <pubDate>Sun, 06 Dec 2026 07:22:06 GMT</pubDate>
+      <description>【演示】照片身份证是有用的！演示效果给佬看看-蒸馏‘陈超画三国’ via LINUX DO - 热门话题 (author: liangdabiao)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/JWxTi06vkJTfrTX--K1n3DY17GQKFsYO_Pm6VUcdj1A2SxnJeTs5Ze6pE_0DQKaErrcif9pIegePkvfa2DYLAuOyzHyaBwkl-xXMHWxUSayfmhJEtSv7YuDJzuJ3t22PxrKhvl0sUSrMksDrgK1_qpSXRviuTbK2n-HDI6bN8e-pbzHboj-9Js07BsWG4GY0RiMFpbAMr3oanxu2kghrQe2JTt1wVJ4lBP05GrhLmDqhn3G2v-dkKJn7-I-8QvWam5Icfzx4rd8LsdmtKTM5kyV97GKqqYOvR5jH0yMYv00A95hMNmACU2ZNcEt3fK6_5Ln0Y1tTDPSYzpYcxBkR7g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>为什么大厂程序员只用Claude？ 最近问了不少身边的大厂程序员，除了有些公司只能用自家模型，或者不让用国外模型的。基本得到的答案只有是Claude好用 相比国…</title>
-      <link>https://t.me/linuxdoit/418992</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418992</guid>
-      <pubDate>Sat, 05 Dec 2026 19:24:03 GMT</pubDate>
-      <description>为什么大厂程序员只用Claude？ 最近问了不少身边的大厂程序员，除了有些公司只能用自家模型，或者不让用国外模型的。基本得到的答案只有是Claude好用 相比国内中文社交圈对GPT的一致好评，大厂程序员貌似更喜欢Claude。到底是什么原因？ 63 个帖子 - 56 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Stardust1)</description>
+      <title>【开源推广】开源版小豆/muse/dot/grok bot：带沙箱、有记忆、能主动找你聊的个人 Agent。你的下一个 AI 助手，何必只是 AI 助手 via…</title>
+      <link>https://t.me/linuxdoit/419025</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419025</guid>
+      <pubDate>Sun, 06 Dec 2026 07:22:05 GMT</pubDate>
+      <description>【开源推广】开源版小豆/muse/dot/grok bot：带沙箱、有记忆、能主动找你聊的个人 Agent。你的下一个 AI 助手，何必只是 AI 助手 via LINUX DO - 热门话题 (author: AspirinMX)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/aBrkyngTHrPVlsrsl_h5U3zDR2ccWvE8N0zwJyiBBCt50ov3gd8AbxrR7h-yc8dOf90V5whXA6fWCqeg_vtPkCuOgT5tNKs_WEyDqpI91NgzeQUZxh49skWMvZ4Tjo_94SOMk6sJLnOTNUUzWFBFx4whsDP9nkEc-Yv8JF3hMRedgul1lrLJ7oyG-eV_AMHrf1KCIM-dOhnrhDt1xrFKqDcOiMc1CjMRMK7cwPWjUo9uAlTTTzjBj9yyoyaPaxGqQXsa_A8w2JSDH6eH2XwDEDeEPFB7oT5UzBQik6VzUsl2Hi2CbJJ0oJCKIejCsxR-WtZCO7cqqwVHGVwjQtweHQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>【MiniMax 官方福利第二弹】M4 使用反馈征集，优质反馈送 M Plan Build 月卡 佬友们好！ 第一弹抽奖帖 已经发了很久了（好像也没有很久）。 …</title>
-      <link>https://t.me/linuxdoit/418991</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418991</guid>
-      <pubDate>Sat, 05 Dec 2026 19:24:03 GMT</pubDate>
-      <description>【MiniMax 官方福利第二弹】M4 使用反馈征集，优质反馈送 M Plan Build 月卡 佬友们好！ 第一弹抽奖帖 已经发了很久了（好像也没有很久）。 这一弹想听听大家用 M4 或 M Plan 的真实感受。 我们会选出 10 条具体、有参考价值的反馈（不管是缺点还是优点） ，每条送一张 M Plan Build 月卡。 🎁 奖品 M Plan Build 月卡 共 10 张，原价 469 元/月，12 倍用量。 ⏰️ 活动时间 从发帖时开始，截止时间为 12 月 8 日（周二）中午 12:00（北京时间）。 💬 怎么参与 直接在楼下分享你的使用经历就行！比如，你把 M4 接到了哪个工具里，用它做了什么？哪一步帮你省了时间，或者哪一步卡住了？好评、差评都非常欢迎。 🏅 怎么评选和领奖 截止后，我们会从回复里选出 10 条最具体、最有参考价值的反馈，在本帖公布名单，并通过站内私信发放兑换码。 收到后，打开 M Plan 兑换页面 ，点击“使用兑换码领取权益”，输入兑换码即可开通一个月。 兑换码有效期至 2027 年 2 月 28 日，每个账号限用一次。 ---------------------- 所有规则及评选结果由活动发起人最终解释。 Intelligence with Everyone !!! 90 个帖子 - 87 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: saladday)</description>
+      <title>【开源】给照片办个 视觉身份证， 和 图片风格蒸馏 - 很出色，很特色 via LINUX DO - 热门话题 (author: liangdabiao)</title>
+      <link>https://t.me/linuxdoit/419024</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419024</guid>
+      <pubDate>Sun, 06 Dec 2026 07:22:03 GMT</pubDate>
+      <description>【开源】给照片办个 视觉身份证， 和 图片风格蒸馏 - 很出色，很特色 via LINUX DO - 热门话题 (author: liangdabiao)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/uT6qeAJhuoHxtut97GUHm1h7eVVF8PgUAdJf5QNEZIJmBfXSFRE26WAdi546UGBgRTSsV8_tFgFJsV2JbI7_KOPb3UHhXGjhBV8lmWYv2R3TCrtfL6PvEQwOMbZJ15vx8mSjlMqXCu6rcQbqvtVfREq3bJDViivAxW1jfZYQNg1XmS6-rTSN6Rhwxqh3X7nrV6I5xxi2XAhgbu2EqQT1tlVliU6JGEJkT8LwUpbBeYvvB301UV9poMHccuIW3gtd-dTeCfmtyWY-rw0knncUL2aI972pyoIu6Oc4sNLuT7MV_ByxYVz2CuwKjnIv94Bdbeb7P0bx5pDEayPnMy_Mkw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年12月6日03:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
-      <link>https://t.me/linuxdoit/418990</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418990</guid>
-      <pubDate>Sat, 05 Dec 2026 19:04:02 GMT</pubDate>
-      <description>最新话题 - 2026年12月6日03:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>最新话题 - 2026年12月6日15:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
+      <link>https://t.me/linuxdoit/419023</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419023</guid>
+      <pubDate>Sun, 06 Dec 2026 07:04:04 GMT</pubDate>
+      <description>最新话题 - 2026年12月6日15:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>TG必备的搜索引擎，快搜 kuai 帮你发现有趣群组、频道、视频、音乐、电影、新闻 | Find cool stuff all in one bot! 机器人：…</title>
-      <link>https://t.me/linuxdoit/418988</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418988</guid>
-      <pubDate>Sat, 05 Dec 2026 17:22:23 GMT</pubDate>
-      <description>TG必备的搜索引擎，快搜 kuai 帮你发现有趣群组、频道、视频、音乐、电影、新闻 | Find cool stuff all in one bot! 机器人： @kuai 👉 https://t.me/kuai?start=a_DR79GD</description>
-      <enclosure url="https://cdn4.telesco.pe/file/JWZryEKe0VAj4XS4zhENCVPp19Gqsbter4I3GKDOTfbGlVeLgE4E4bES-ZS7ahv58lklCoKg30q-jql0PQhKJRboMYWWH2jfJ_9RbZW3OrQP8A-rCtI_gMqId6WQFyQJ-ZsYriHVAfR9-19IA4DFPGMyUTy8BZL1cUwdgpdeBcyEeKQ_QvqGYh6YH4X8GW8OM39j2BJJJ074bmgh9Szui3DsEk6G0LdOYXaqwx8zeNDa5gKKYzS45LXGIXhfF11awCkSi8q8RDfgIqQF3c9p8i_quncZlJ_BhqZaDmSKs2w3wmok6X8d6euE5ZT2l0sRvOkf9K-7CcgOLPXmzJETFg.jpg" type="image/jpeg" length="0"/>
+      <title>电信年底送话费，保姆级教程确定不来看看吗 👀 大晚上懒得打太多字，看图吧～ 话费随机 0.66～6.66​ 💰️ 欢迎佬友，在评论区打出你的获奖额度 man…</title>
+      <link>https://t.me/linuxdoit/419019</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419019</guid>
+      <pubDate>Sun, 06 Dec 2026 04:25:11 GMT</pubDate>
+      <description>电信年底送话费，保姆级教程确定不来看看吗 👀 大晚上懒得打太多字，看图吧～ 话费随机 0.66～6.66​ 💰️ 欢迎佬友，在评论区打出你的获奖额度 man～ 教程够保姆级了吧，这都不会我搂着佬手把手教 go on～ 两个号都是6.66 号比脸白 😂 73 个帖子 - 71 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: iTang666)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/M5ucjsQ1BVpZqJTkJv8pptXw7Bvnp4NigumPfJKky9P8RQVjrWI5MUhElAMJVUtkH7d_xpU-yuqAxn1L-6vzablEaJUBJpW04jtVPnxI3r8Du5qQt0_UyY-GeY1E-esfKiTGFMeCWl3Q3210OXGTgBYGPypH9SWzCyi_Ij12n5nKJbJthy0gkRfnX8TjPAphO3IkgaqQrZvFnMopdCVRRphrWOvY2iT0shl38seKC0cY6XEcEUdpryQXD1dkKsd6CSlrTADECh_Go5C5WPknVkjBv8gsWjI9-aqgWs0CVH67B-FPbIVeEV6HfCd08RyehjhNlSVvButJKXSgZjVBLw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title># Muse 破限与搭建家宽代理节点 使用AI生成、润色的文字内容将使用截图发出。 使用此方法的节点特别不稳定！Muse会不定时重置环境，需要每次重置后再重新搭…</title>
-      <link>https://t.me/linuxdoit/418986</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418986</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:14 GMT</pubDate>
-      <description># Muse 破限与搭建家宽代理节点 使用AI生成、润色的文字内容将使用截图发出。 使用此方法的节点特别不稳定！Muse会不定时重置环境，需要每次重置后再重新搭建。 操作步骤文字版 （点击了解更多详细信息） 指令 指令文字版 （点击了解更多详细信息） 58 个帖子 - 26 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: AMahiru)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lz3xGLTkevw0oYSbvehdBmL2tg-8QXpT0yOkSsaoglFrqjxt03qmUmf_3NPcMyKUnVMjWMXSPSYMaxXQag4d0MkMn5OJlvNU8zWRN_9PCAEy2j0MkFXuvyDAJIMt_w6RL2Mkc2T-9lwYl88XXdMIj6sbKDTR6GH8JuH31NgQg-lAcHtLxr2SC_sEaYWa_yOlA1faXZY8kMx3GTg_51panUAqw1KSkvjTRJT1kaCQJHI8I3Aee0aIN5PaObz4dtjahkrK5DcLZqpnCinwpdSS5_9eo1tTXMQxoGS4S-ndOqLXEJbiTqWuWk7pdPqMVMDLSaWL-IBmdTd7Cclq1S8NDw.jpg" type="image/jpeg" length="0"/>
+      <title>GTA6 民间移植杀出黑马 CNF-Larp，底层重写解决内存墙 90% 电脑基本可稳定游玩 感觉是慢讯了，不过看社区没人发我来说一嘴 一天内有一个不在任何榜单…</title>
+      <link>https://t.me/linuxdoit/419018</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419018</guid>
+      <pubDate>Sun, 06 Dec 2026 04:25:10 GMT</pubDate>
+      <description>GTA6 民间移植杀出黑马 CNF-Larp，底层重写解决内存墙 90% 电脑基本可稳定游玩 感觉是慢讯了，不过看社区没人发我来说一嘴 一天内有一个不在任何榜单的作者，突然丢出一个 exe，并且几小时后突然开源，一切非常的突然，直接把所有榜单的开源项目吊着锤，画面还原度 90 以上，流畅度翻倍并且显存内存全部爆降，别人都是做模拟器，这货直接逆向 hook 去强行移植成 pc 正版 GTAHub 发布页直接搜能搜到我就不发了，怕帖子发不出来 52 个帖子 - 25 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: benxc)</description>
     </item>
     <item>
-      <title>免费云端部署无限制生图/生视频：本地控制台 + 多账号 Colab 近乎无限算力 via LINUX DO - 热门话题 (author: YY)</title>
-      <link>https://t.me/linuxdoit/418985</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418985</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:13 GMT</pubDate>
-      <description>免费云端部署无限制生图/生视频：本地控制台 + 多账号 Colab 近乎无限算力 via LINUX DO - 热门话题 (author: YY)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dTTJ6UfTQkFfnEOxIGDOtt14xnahw0YWRrPB_cTHlI4iOeM4G4p-IeImVNqooqEzlXRQ4gq8QESJZGNAwrLE51uncybg8Vfl9JSRY72xs_2HLc0yEcE2lFSj70ogJkqCLUX3YDIIQ4bMT4cT2XHvxy40cWYViKEOr9arI4qBS3x4SbXhoEC95PGUnzu4ukmkeqVu0coQK3LXAR9rVV-fOOF1aLYWx7YCiDGv3-kA69ex29EifQOalgQKAQS8RMlHct9p5oIoZV7Z5sZ42G6QDVXnhhZt-mmiAQIgkMpL5Azj1XyM3LtcryoaevCm4pLp3w_8xjToOSwp9WJONKzeXA.jpg" type="image/jpeg" length="0"/>
+      <title>【godsagent-ace公益站】 对标 Augment 核心上下文引擎（ACE）公益站 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：…</title>
+      <link>https://t.me/linuxdoit/419017</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419017</guid>
+      <pubDate>Sun, 06 Dec 2026 04:25:10 GMT</pubDate>
+      <description>【godsagent-ace公益站】 对标 Augment 核心上下文引擎（ACE）公益站 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： ● 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 ● 我的帖子已经打上 公益推广 标签： 是 ● 我的项目属于个人项目，与公司或商业机构无关： 是 ● 我的项目不存在QQ、TG等群组引流： 是 ● 我的项目不存在非运营必要的网站引流： 是 ● 我的项目不存在为他人推广、AFF： 是 ● 我的项目无关联的商业项目： 是 ● 我的站点存在登录，并已接入…</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Y8llTKFubpE6XL2z-U3yaT9rVerEOCjzOGsIon5jb36GJ_hNQfs4yXDEIYja_nNlV9or8oziIkZxOtsmJ1RqiOuGo6f4hQYDEba2Ww0sdwl_HaFIGeXjQ9UjoPi75WngEf9OPzkmfLdXPSfXg4HeLpLb7_9IEB-xTnsOtA7LGJsWnSCLykOhOpY5D0I4Ev5nllp1T-hHd9Inc99oAS62ZfOuX7dZsHcSq7PfHPDUyGkD4VyPFy7QFoC-ZoIEpuntAE3zAqGNDEW4SQDwezPLdPIUCT7lBSJP5Kspy0Id_bp84RYR7D94fJ5liWtHO0UOKStsd-wQJ09f2w1IEAvdJw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>公益gpt api免费分享 第三弹 社区公益推广声明（点击展开） （点击了解更多详细信息） 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 ---…</title>
-      <link>https://t.me/linuxdoit/418984</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418984</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:09 GMT</pubDate>
-      <description>公益gpt api免费分享 第三弹 社区公益推广声明（点击展开） （点击了解更多详细信息） 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 ---------------------- 自用站、无收费、无引流、无需注册 GPT 炸弹车 跑完即止 baseurl： https://codexfree.xiaotuxp.com/ key (Base64)： c2stYThjNjk3Zjg0YTRiNTAzYTEzNTIwYWUxNjc5NTJkNzRhMDk5NDVjOWMwNDQzNDI0Yzk3NTdiNTA1YTAyNjVhZg== 可用模型：gpt-6.1-sol｜gpt-6.1-terra｜gpt-6-sol｜gpt-6-luna｜gpt-5.6-luna 客户端：Codex、Claude Code、OpenCode、Magpie、DeepSeek Harness、ZCode、Pi、Hermes 禁止蒸馏 / 禁止做违规违法行为（包括但不限于：破限、渗透等） 14 个帖子 - 11 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: token-gods)</description>
+      <title>【godsagent-ace公益站】 对标 Augment 核心上下文引擎（ACE）公益站 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容：…</title>
+      <link>https://t.me/linuxdoit/419015</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419015</guid>
+      <pubDate>Sun, 06 Dec 2026 04:25:10 GMT</pubDate>
+      <description>【godsagent-ace公益站】 对标 Augment 核心上下文引擎（ACE）公益站 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： ● 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 ● 我的帖子已经打上 公益推广 标签： 是 ● 我的项目属于个人项目，与公司或商业机构无关： 是 ● 我的项目不存在QQ、TG等群组引流： 是 ● 我的项目不存在非运营必要的网站引流： 是 ● 我的项目不存在为他人推广、AFF： 是 ● 我的项目无关联的商业项目： 是 ● 我的站点存在登录，并已接入 LINUX DO Connect： 是 ● 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 ● 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 ---------------------- 自建了一套面向 AI 编程助手的 代码上下文检索 MCP 服务（godsagent-ace） ， 公益免费额度 ● 支持 Linux.do 快捷登录 （或邮箱注册），凭 一次性邀请码 激活 ● 每人 3 个代码库 · 单库最高 200,000 LOC ● 每日 50 次 检索 · 6 并发 / 60 RPM ace.godsagent.com godsagent-ace · 开发者公益纯血代码上下文空间 把下面配置粘进 MCP 配置即可： json { &quot;mcpServers&quot;: { &quot;godsagent-ace&quot;: { &quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;godsagent-ace@latest&quot;], &quot;env&quot;: { &quot;ACE_API_KEY&quot;: &quot;替换成你的_ACE_API_KEY&quot; } } } } 首批 50 个一次性邀请码（一码一用） cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 欢迎大家实测对比 Augment ACE 的召回效果，有体验问题或 Bug 欢迎直接回复反馈！ 31 个帖子 - 20 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 豆豆哥 🌹 )</description>
+      <enclosure url="https://cdn4.telesco.pe/file/og8nV07xzonWbPwwwrfGkkKABqHvVrm4G38YgEWE4yNGsFDj4xTXbXwwfpkZfitDsXrDPVSysbXG6F2m_NsP2Lawhv9FvQO7e6T0Z6k6nnssG1HMKnb68rCshxiLc5A1uD_pClP_0GsYTDpXlrjKTlxz-HHoqqUoerxSasAS9mmdDdDwkFOFKoplxftnHUYx4TfHJEydhI122P3d3nsfmS9h5UZ5OCa_Qk2hpVPxTe_dU8Gqag9K1lTsvOC0glsf91SHSTWjJgtM_0xk9luucPo9Gs7NLo_Yw5ivW50OSE7Yd1tLBgCsN8avzPar-mUpCKNc0aTjw-yowLMDB9_6VA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>感谢站内佬友 首先就是参考了 https://linux.do/t/topic/3307654 这位佬友的帖子； 在联系邮箱界面直接点链接，最好不开无痕浏览；如…</title>
-      <link>https://t.me/linuxdoit/418983</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418983</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:09 GMT</pubDate>
-      <description>感谢站内佬友 首先就是参考了 https://linux.do/t/topic/3307654 这位佬友的帖子； 在联系邮箱界面直接点链接，最好不开无痕浏览；如果你次数超限了，你上次开的无痕，这次不开试试，相反的上次没开这次开一下试试，可能还有机会，楼主就是这样 我来说一下一些注意事项， 首先就是要检查你的梯子是否真的是日本 ，Google 有自己的 ip 库，我这边的梯子大部分日本节点都被送中了，我一开始没成功就是因为发现高质量的家宽节点被 Google 送中了； 给 Gemini 生图的话，最好开头寒暄一句，比如：hi bro，然后再说要求；gpt不给我生图 由于只能上传三个文件，我这边推荐： 校长页、学生证、缴费记录 ，样例图片可以看一下上面引用的帖子 祝大家成功，还有，我是学生二验，用的和上次的应该不一样，上次找咸鱼搞得，所以不一样也可以过； 44 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Ran)</description>
+      <title>【公益推广】阅读 · Legado Tauri：烧了快 5B Token 啃下来的 Android / iPhone / iPad 开源阅读器，发出来喊佬友一起…</title>
+      <link>https://t.me/linuxdoit/419008</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419008</guid>
+      <pubDate>Sun, 06 Dec 2026 04:25:05 GMT</pubDate>
+      <description>【公益推广】阅读 · Legado Tauri：烧了快 5B Token 啃下来的 Android / iPhone / iPad 开源阅读器，发出来喊佬友一起完善 本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： ● 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 ● 我的帖子已经打上 公益推广 标签： 是 ● 我的项目属于个人项目，与公司或商业机构无关： 是 ● 我的项目不存在QQ、TG等群组引流： 是 ● 我的项目不存在非运营必要的网站引流： 是 ● 我的项目不存在为他人推广、AFF： 是 ● 我的项目无关联的商业项目： 是 ● 我的站点存在登录，并已接入 LINUX DO Connect： 否 ● 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 ● 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 ---------------------- ---------------------- 开源仓库地址（GPL-3.0）： 仓库 suixincrazy/legado-tauri GitHub - suixincrazy/legado-tauri: 基于 Tauri 2 的开源阅读应用，面向 Android 和 IOS，持续迁移 Legado... 基于 Tauri 2 的开源阅读应用，面向 Android 和 IOS，持续迁移 Legado 功能与经典界面。 Android / iOS 安装包下载（Releases）： GitHub Releases · suixincrazy/legado-tauri 基于 Tauri 2 的开源阅读应用，面向 Android 和 IOS，持续迁移 Legado 功能与经典界面。 - Releases · suixincrazy/legado-tauri 自用书源、净化规则与日夜主题仓库： 仓库 suixincrazy/legado GitHub - suixincrazy/legado: 阅读APP书源 阅读APP书源 suixincrazy.github.io 阅读APP源 阅读APP源 18 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 8648)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/l5jabsBF44WU71Yin4a-RJUhbF_cM5MpA4abLjaaSbhSFluXCH1-FQIcb3MWXHKC7k3uq9btsEpRgFHUAiM3dSHu3qLCfeFrk0piS9XbbsL2NmXlbcVWvJ_fMGLSiVPRLYV-Q7VkL4-9Eni7lo-US52zcHPHKZ6bvORGlpHHLy6BBx_XTL-cxDSQATAA9jYgS_aBYUXXJj0BZajU0Qii7aH8JOMZvzKSr8fZ3bXhdUth727KrC07vX1JOpkOJ6tanjkNKBIMlYGuvB2AGnKbVKHmLaRc08E7G08LXmqDBH2LAeH8vSE06NIEM98-vyW3dwsIuGG7bDy3IrPyocFvNw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>你什么时候接受你是一个普通人？ 一年前开的枪，子弹正中眉心」Trizano：Go 轻量架构的多节点多 Agent 协作平台 &amp; 跨端 IDE 我也只是一个普通人…</title>
-      <link>https://t.me/linuxdoit/418982</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418982</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:09 GMT</pubDate>
-      <description>你什么时候接受你是一个普通人？ 一年前开的枪，子弹正中眉心」Trizano：Go 轻量架构的多节点多 Agent 协作平台 &amp; 跨端 IDE 我也只是一个普通人 普通的大二学生 为期末考而奔波 为学习而忙 为朋友而烦恼 rt 突然想到这个问题 也和学长聊了一会.. 感觉现在的时代下左一个核弹右一个核弹 在ai帮助下只要有了idea是个猪都能在风口起飞 我年纪也不算大 但是我也开始接受自己真的是一个普通人的事实 只不过有了ai这一个遮羞布罢了 53 个帖子 - 50 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 一摩尔氚)</description>
+      <title>飞升前夕，我该做点什么庆祝一下 32 个帖子 - 32 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: DR.DST)</title>
+      <link>https://t.me/linuxdoit/419007</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419007</guid>
+      <pubDate>Sun, 06 Dec 2026 04:25:04 GMT</pubDate>
+      <description>飞升前夕，我该做点什么庆祝一下 32 个帖子 - 32 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: DR.DST)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/OJGhlTJgvIQslvfO195Q7ELFwDhrLX-D5ksH4AXtUVL-xJzcCqbINoJzbDLYA-vc5pgqHW4VWJ2qMyHlRB0UEvZjxnlORDvRNcpkmIl3XHUS-cfPMshk2CJ5GOUnng7_3QRwyB26BRZLMpFubKNn_bCNiR2iixQjTW3xQGocp3vlpQVEaMEaKJMd-6m5S-jQSPDkC5BwTU1UU6UvnhRTE1Oy0cYrlWk_Muiy6li8RNE0_eXn9KBp3IHyliFt8aqCwAaY-95d5hBFqlj2vFNQBUncAWM82pFzX8Aw870APC9TmCIMzPbmGVMXCT7rIGFnOtZ51eW8x-R0FsE3sWWBpA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>终于明白互联网为啥那么多神人了 刚才在L站看到一个帖子，就是一个佬友女朋友去做了个美甲，可能是做的有瑕疵，佬友的女朋友就跟商家说。商家表示可以卸甲退款。 但是他…</title>
-      <link>https://t.me/linuxdoit/418981</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418981</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:05 GMT</pubDate>
-      <description>终于明白互联网为啥那么多神人了 刚才在L站看到一个帖子，就是一个佬友女朋友去做了个美甲，可能是做的有瑕疵，佬友的女朋友就跟商家说。商家表示可以卸甲退款。 但是他女朋友又不想退款 还说商家态度差。而且她女友已经在这家店做了一年美甲了。 因为这个事情 他女朋友生气在xhs挂了商家，并且要他帮忙举报这个商家，结果这个佬友不管三七二十一就多部门举报这个商家。 最后商家就出来反击他女友，在xhs 把他女友挂了。 因为没有聊天记录截图，所以佬友就根据他的描述 觉得他不应该多部门举报商家，之类的。 最后这个人编辑帖子说佬友们网暴他，果然互联网冲浪真的太好玩了 :distorted_face: 20 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Timiy)</description>
+      <title>农行省钱月卡（支付宝+微信+抖音）总计15元立减金 支付宝（5元立减金）： 抖音（5元支付立减金）： 微信（5元立减金）： 17 个帖子 - 17 位参与者 阅…</title>
+      <link>https://t.me/linuxdoit/419004</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419004</guid>
+      <pubDate>Sun, 06 Dec 2026 04:25:04 GMT</pubDate>
+      <description>农行省钱月卡（支付宝+微信+抖音）总计15元立减金 支付宝（5元立减金）： 抖音（5元支付立减金）： 微信（5元立减金）： 17 个帖子 - 17 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: body)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/vU3Lcy8HkBNdSUhilDKpkijo_N7gsd_rTW12_0pZMc_BNExqm0yA9Nd6UfE9HGMsJrf057gNTlW2JOjm5GlgWQNoIXwLXbXoBdWgCcEgA06Q3iRK9Turh76lchA-aPTGPAWUhTB973qPlEZUp9T42-htXSygCcXf3ZKCCOC7j0_UZIt_pzgAAYRr3tsCUZO6opSWrQd6j-84trp2h0CJG9ckwn_ycqGShE7cqMrWd76B_K2UCOGz-7xz5UzDkCgzcmaz6CdbEewFx_egg0nBKfpFUSuAPhwdBDWnL7zwlg0x5Ao5GRDX8OLV1GCEXs0xHcBEGd4CFizTmKdcQIuPkQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

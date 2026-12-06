@@ -20,19 +20,5 @@
       <pubDate>Fri, 04 Dec 2026 06:32:11 GMT</pubDate>
       <description>CHALLENGE const obj = { _val: 1, get val() { return this._val++; } }; const spread1 = { ...obj }; const spread2 = { ...obj }; console.log(`${spread1.val} ${spread2.val} ${obj._val}`);</description>
     </item>
-    <item>
-      <title>JavaScript #3638</title>
-      <link>https://t.me/javascript/3638</link>
-      <guid isPermaLink="true">https://t.me/javascript/3638</guid>
-      <pubDate>Thu, 03 Dec 2026 06:33:29 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>CHALLENGE function* inner() { yield 1; const x = yield 2; yield x + 10; return 1…</title>
-      <link>https://t.me/javascript/3637</link>
-      <guid isPermaLink="true">https://t.me/javascript/3637</guid>
-      <pubDate>Thu, 03 Dec 2026 06:33:29 GMT</pubDate>
-      <description>CHALLENGE function* inner() { yield 1; const x = yield 2; yield x + 10; return 100; } function* outer() { const result = yield* inner(); yield result; } const gen = outer(); console.log(gen.next().value, gen.next(5).value, gen.next().value, gen.next().value);</description>
-    </item>
   </channel>
 </rss>
