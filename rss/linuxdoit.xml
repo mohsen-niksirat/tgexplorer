@@ -7,6 +7,58 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
+      <title>白嫖住宅 IP：URnetwork 免费档抽卡实测，附验证方法 最近试了下 URnetwork 的免费档，抽到了一个真正的住宅 IP，分享一下过程和验证方法。 …</title>
+      <link>https://t.me/linuxdoit/419002</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419002</guid>
+      <pubDate>Sun, 06 Dec 2026 01:20:03 GMT</pubDate>
+      <description>白嫖住宅 IP：URnetwork 免费档抽卡实测，附验证方法 最近试了下 URnetwork 的免费档，抽到了一个真正的住宅 IP，分享一下过程和验证方法。 先说结论 ● 免费档 0 元，HTTPS 代理，每天 30GB 流量，不用绑卡，邮箱注册就行。 ● 新建代理是随机分配出口（有点像抽卡），可以选国家，同一个国家里具体分到哪个服务商随机。 ● 免费档同时只能在线 1 个代理，想换就得先删掉旧的再抽，删了不可恢复。 ● 抽到住宅 IP 全凭运气。我抽了两次：第一次是美国机房 IP，第二次抽到了墨西哥的家庭宽带 ISP，验证是真住宅。 怎么判断抽到的是不是住宅 IP 看出口 IP 的三点： 1. 在 IP 查询站（ipinfo、ip-api 这类）查一下，看 proxy 和 hosting 是不是 false； 2. 看 ISP / ASN 是不是家庭宽带运营商（当地的宽带公司），而不是机房（OVH、DigitalOcean 这类云厂商）； 3. 机房 IP 的 ASN 归属一般就是云厂商，住宅 IP 归属是宽带运营商。 抽到机房 IP 就删掉重抽，直到抽到住宅的为止。 几点提醒 ● 免费档只有 HTTPS 代理，SOCKS5 和 WireGuard 是付费才有的。 ● 住宅节点不一定快，延迟几百毫秒正常，适合对 IP 性质有要求的场景，不适合当主力。 ● 出口不固定，别拿它做需要固定 IP 的事。 ● 抽卡纯随机，抽不到就隔段时间再试，别上头。 免费档不用绑卡，试错成本为零，有需要的可以去官网看看。 14 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: zonywei)</description>
+    </item>
+    <item>
+      <title>请问muse破甲生成图对吗？？？我靠 24 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: xiaobai8…</title>
+      <link>https://t.me/linuxdoit/419001</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419001</guid>
+      <pubDate>Sun, 06 Dec 2026 01:20:03 GMT</pubDate>
+      <description>请问muse破甲生成图对吗？？？我靠 24 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: xiaobai888)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/b7nOueql8VYHyFSU3VEhK_5jGOjxU1gYHoq_PNu_UnJzpEZ9Y8AFAq9jVvEOOYPslOQMarB76S-U7YWUegWpi3x5OROiubWqxc6iMHLKjiqRT3jNxXtDgPz29AQYnjG5v5kB7p4Pt1yE0mNWBPpMxd8dDO9aCI3eN7zuK2atGjXiDJwEserNzK_Yv49Z8DqHaIz4AhOLo2h1liKzRvJm820Me5X66OI20Qx654R7eh3NxizecFMdELVv-s2kVJaiXziiKi2yJXE62ra9J-lDn5IEqArhqnK9zJ-8lWUA9y1uyaX9TF1q3adV4kUEQbaD3gn2T1IWUQr6gzEQfP7NFQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月6日09:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要…</title>
+      <link>https://t.me/linuxdoit/419000</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419000</guid>
+      <pubDate>Sun, 06 Dec 2026 01:04:03 GMT</pubDate>
+      <description>最新话题 - 2026年12月6日09:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
+      <title>感觉ADHD好有意思 我于2026年初给自己确诊为ADHD，目前病情稳定，有的时候会总结复盘一下发病症状。 目前我觉得自己最明显的一个表现就是 每天会干很多事情…</title>
+      <link>https://t.me/linuxdoit/418999</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418999</guid>
+      <pubDate>Sat, 05 Dec 2026 22:21:05 GMT</pubDate>
+      <description>感觉ADHD好有意思 我于2026年初给自己确诊为ADHD，目前病情稳定，有的时候会总结复盘一下发病症状。 目前我觉得自己最明显的一个表现就是 每天会干很多事情，但是都不是一开始想要干的事，而是从一开始的目标发散衍伸出去的分支。 比如说刚刚我刷到了minimax m4的Paper，想要精读一下，问了问muse，它推荐我用notebook lm。然后我就发现目前自建节点的落地机被送中了，然后我就去折腾分流，把Google系产品分流到了hk线路机上，Gemini啥的可访问了，但是notebook lm因为还没开放给hk地区。故又去骚扰muse，让他帮我测试刚薅到的nodaroo有没有送中，发现没有，因此直接把nodaroo作为线路机重新搭了一个节点。搭完发现延迟和速度不太行，再次骚扰muse，让他帮我找能薅羊毛的VPS，顺手又去翘了一下龟壳，体验一把紧张刺激的abc。从十一点多一直折腾到现在，累了，索性上床睡觉了。发现最初的精度Paper目标完成度为0。 😆 25 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: JiangRuofu)</description>
+    </item>
+    <item>
+      <title>MiniMax-M4老师的评测榜单汇总 via LINUX DO - 热门话题 (author: PPTkgky)</title>
+      <link>https://t.me/linuxdoit/418998</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418998</guid>
+      <pubDate>Sat, 05 Dec 2026 22:21:05 GMT</pubDate>
+      <description>MiniMax-M4老师的评测榜单汇总 via LINUX DO - 热门话题 (author: PPTkgky)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/cCzXb1mIMgeY4hLFb4eCDEATFKkxts3W-h8F5nR5_DD_NArIb_OkdQp2uwfHP2cqKOIUhKYsKG_Noo_iDE80GbNXhVBklWmpSMBhNLvkK9sZEQ1NK7idlWAgGJ5T94rMrskbm7Nk64sMCYsOL1C1b2UWEDmglvc0xhGisRMEMf6t_sid_xlzOshDrd1Cfe0lxa9Wq14xUOO6f4-VVjmL1k3gFtbd5tdRx0t6VWzxVI5PKHzsM0f8m_K8LRB9daMBGrh-snNkYcH9X7XrFj1a-0J9I3oCXXmbZ7F0cL1k5bb2kXsu0t4XUD0sR12LXz5A3JXS7x_zSMBpayRHdt1GHQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>【开源整活】我把 T3 Code 改成了QQ怀旧风，9套主题挑选 via LINUX DO - 热门话题 (author: katon)</title>
+      <link>https://t.me/linuxdoit/418997</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418997</guid>
+      <pubDate>Sat, 05 Dec 2026 22:21:04 GMT</pubDate>
+      <description>【开源整活】我把 T3 Code 改成了QQ怀旧风，9套主题挑选 via LINUX DO - 热门话题 (author: katon)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/bJ_cz1AHfGKy5GRC142gpUCNZrOsGo3ZlQAOnYWgoJL0YuZyjhg4n8N_MFA-4j3OPWUeaYKG7Up4h2zrcnioSZL8qT444lEChRkjk11rK9dEtiZmb5qB0tjaQXUoYlglnr0GD2UHkJU7Kk61Gdryzh1Wf_Q-R5aLTPWTjmZPZy4BVV0Jmywl8aaa1XxfJoMkqNAF0IXA4nLbR8-GlJHrFwohhPHaVV8RQPZmT3D9QX1i_4OdQsrUbWvizdTJXnslvzCdcSvtr2YqkZt9tIqPjBLXrucq3Dl_SUpk_cs3LOPe7-0Jeh8_K_dIopBBdk0Oc-bj3VHI_koYyIEAl2mgmA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月6日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要…</title>
+      <link>https://t.me/linuxdoit/418996</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/418996</guid>
+      <pubDate>Sat, 05 Dec 2026 22:02:01 GMT</pubDate>
+      <description>最新话题 - 2026年12月6日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
       <title>所以我说创作者才是主要的 至于在什么平台并不重要 某红薯 https://www.xiaohongshu.com/user/profile/67ecc48b00…</title>
       <link>https://t.me/linuxdoit/418995</link>
       <guid isPermaLink="true">https://t.me/linuxdoit/418995</guid>
@@ -100,56 +152,6 @@
       <guid isPermaLink="true">https://t.me/linuxdoit/418981</guid>
       <pubDate>Sat, 05 Dec 2026 16:20:05 GMT</pubDate>
       <description>终于明白互联网为啥那么多神人了 刚才在L站看到一个帖子，就是一个佬友女朋友去做了个美甲，可能是做的有瑕疵，佬友的女朋友就跟商家说。商家表示可以卸甲退款。 但是他女朋友又不想退款 还说商家态度差。而且她女友已经在这家店做了一年美甲了。 因为这个事情 他女朋友生气在xhs挂了商家，并且要他帮忙举报这个商家，结果这个佬友不管三七二十一就多部门举报这个商家。 最后商家就出来反击他女友，在xhs 把他女友挂了。 因为没有聊天记录截图，所以佬友就根据他的描述 觉得他不应该多部门举报商家，之类的。 最后这个人编辑帖子说佬友们网暴他，果然互联网冲浪真的太好玩了 :distorted_face: 20 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Timiy)</description>
-    </item>
-    <item>
-      <title>尝遍御三家，最终还是选择了……Google AI Ultra 5x！ ChatGPT Plus：额度太少， GPT-6.1 Sol 不好用， GPT-6 Ast…</title>
-      <link>https://t.me/linuxdoit/418980</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418980</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:04 GMT</pubDate>
-      <description>尝遍御三家，最终还是选择了……Google AI Ultra 5x！ ChatGPT Plus：额度太少， GPT-6.1 Sol 不好用， GPT-6 Astra 不够用 Claude Pro： Claude Opus 5.5 挺好用，虽然判断力和一步到位不如 GPT-6 Astra ，但是配额多，且前端审美没话说 Claude Max 5x：请输入文本 ChatGPT Pro 100：被封了 2 个 Claude Pro，2 个 Pro + Max 5x，还是 Sam 好兄弟最好！正好 GPT-6.2 Astra 发布了，原来我之前只是没用够 Astra！ Google AI Ultra 5x：听群友说 Gemini 4 Neon 很不错，测评也经常夸，在 Pro 的反重力上试了一下让它指挥一直不肯大规模重构只原地补丁的 GPT-6.2 Astra (high) ，效果非常好，甚至后续审查发现 GPT-6.2 Astra (high) 并没有提出太多实际有效的问题，大部分都是纯纯的找茬…… 今天决定把 ChatGPT Pro 100 退了开 Google AI Ultra 5x，感觉 Gemini 4 Neon (high) 的周配额可用量和 ChatGPT Pro 100 的 GPT-6.2 Astra (medium) 差不多，甚至可能多一点，至于 5h 配额，几乎用不完。 就实际体验来说，让 Gemini 4 Neon (high) 自己独立完成长程的重构（它的重构能力真的有点说法，没试过的可以试试！）、新功能实现任务，并用自己的子 Agent 审查问题，再让主 Agent 自己修复，循环往复，体验还是很不错的，个人感觉只有很少的地方需要我去指导或者质疑，并且也非常说人话。 不过，有时候基米会过度配合你的话，你指出来某些地方说不用改得太复杂，基米可能会直接说： 确实，现在的就很好了。 我：。。？ 后面还是乖乖听话好好重新思考了。 需要注意的是，我这里说的任务主要以后端为主，即便是前端，我目前让它做的也基本上是一些纯逻辑的任务，UI/UX 方面还是 Claude Opus 5.5 最好，这个没得喷。好在 Google AI Ultra 5x 也有一点 Claude 配额，基本够偶尔小修一下前端了。 至于判断力，个人感觉和 GPT-6.2 Astra (medium) 比， Gemini 4 Neon (high) 还是差了点，但是基米在大部分任务上都可以以更少的修改轮数、更快的速度完成任务，个人感觉效果不逊色于 GPT-6.2 Astra (medium) 。 最后，任何模型都不可能真的被当成灯神许愿而无需任何你个人的判断以及经验，但是好的模型确实可以显著减少你干预的次数以及你脸上的色彩饱和度，虽然楼主本人可以面无表情地看完 GPT-6.2 Astra 的回复（甚至觉得还挺可读的），但是还是 Gemini 4 Neon 更舒服。 如无意外的话，要是额度不够，我会继续升到 Google AI Ultra 20x，静候新的元素大爆发。 37 个帖子 - 26 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Cook_Sleep)</description>
-    </item>
-    <item>
-      <title>最近vibe的一些东西 站内原项目（ @95jun ）： 【开源自荐】完全原版 grokbot 自托管，比官方还好用 - 开发调优 - LINUX DO 之前试…</title>
-      <link>https://t.me/linuxdoit/418979</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418979</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:04 GMT</pubDate>
-      <description>最近vibe的一些东西 站内原项目（ @95jun ）： 【开源自荐】完全原版 grokbot 自托管，比官方还好用 - 开发调优 - LINUX DO 之前试用的grokbot过期后一直在找替代品，muse的旁聊设计不怎么习惯，类似开源项目又比较简陋，直到看到站内的这个项目，不过现在手头上用的是华为手机，虽然用卓易通也能使用，但反正月底token多，就vibe了一个原生鸿蒙版本的客户端。 效果图： 8 个帖子 - 7 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: qq124415)</description>
-    </item>
-    <item>
-      <title>国模良心，但是有些渠道是真恶心 且听我说 之前 一直是用的deepseek官+ grok utral 去跑低级代码，claude fabe5.2派任务； 奈何d…</title>
-      <link>https://t.me/linuxdoit/418978</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418978</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:04 GMT</pubDate>
-      <description>国模良心，但是有些渠道是真恶心 且听我说 之前 一直是用的deepseek官+ grok utral 去跑低级代码，claude fabe5.2派任务； 奈何deepseek官的高峰期 ，一天70+80 实在是用不起，而grok utral 本月封了我一个号（渠道号）损失800+ ，很不舒服； 所以 ，我找了个阿里百炼渠道的 做云服务的商家，用它家的deepseek 1017 （3.7折）； 专门去测试 ，相同的效果，官方花费0.98元，阿里百炼的花费（3.7折）花费0.47元，将近一半，效果差不多 ---- 于是 我就放心这几天 用它家的阿里百炼渠道，去写代码了； 用了3-4天以后，一直平衡在70元左右 （一天的token输出），我还是能接受的 – 毕竟 项目有点多； 昨天晚上 继续常规布置任务，睡觉去了， 一大早醒来，打了130 ； 我心想，会不会是代码加了？ ---- 没当回事，继续用！ 一天跑下来，已经到了220 （这时候 我还在怀疑 是不是fabe5.2乱派任务？ 因为 fabe 一直在说对不起 是他错了 之类的话）；然后 我去找商家，他跟我说，跟官方一样的高峰期 （好吧，会不会是我白天用多了？我如是的想） ---- 晚上21:00 到现在 ，这总不是高峰期了吧， 又打了170块钱！ 问题是 ，任务都没完成~ 这很奇怪了呀； 于是 ，我就跑去看了一下分组， 气死我了 原来的阿里百炼渠道 他悄悄换成了火山， 和腾讯； 都是1017，那是真不干人事呀~ 钱是哗哗往外流，事是一件都不干； 我都整哭了 … 一直就知道 平台猫腻~ 好不容易 让我信了你一次 ，同样的deepseek 1017，不同的渠道完全不一样，我可以直接下定论： 火山 + 腾讯的 deepseek1017 他就是干不了事~ 算了 算了 ，我怕了； 虽然 阿里也不太是dx ，好歹人家也出了qwen35b 了， 算是给了点活路； 买号， 买渠道， 真不是长久之计 ，还是需要自部署 哎 52 个帖子 - 21 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 晦涩男董)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cnkVyhkxbQd5KtwemaEQXHbDnGhrcIfoDvhP5p9nQw2OHjZfmeTD1KIb43Sr6QsH9XdG4cSURF-bocMpxH1el5qCpCZdqPZIwXWT77WWILMXe0OFt5SQ4WEqEwLhc0fMUOb2hmLMu4VOnWGq46d7EiZq9PprSskuKzXnpNzuuYd64NPYWaTO0j0FmpfrVJC9hCoV4eWC54-p5lsOwGsXCw3bWyoRnW3QssiM0qYsVQXpkuGlqo9vRSs2EQFcATl186_5ubeJnTjSgVSNUaE2Y7mvcXwGai4lQcvsX4zw18PepxqbdNP9DpdMnYCtrLCjekFCQrfunQ015L5L9VZaTw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>24岁了堂妹还是母单，该怎么给她介绍对象？ 我有一个堂妹，比我小几岁，00后，但是性格十分内敛，就是人看着点是大大咧咧的，说话也从来不说假话，只是对于情感上是小…</title>
-      <link>https://t.me/linuxdoit/418977</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418977</guid>
-      <pubDate>Sat, 05 Dec 2026 16:20:04 GMT</pubDate>
-      <description>24岁了堂妹还是母单，该怎么给她介绍对象？ 我有一个堂妹，比我小几岁，00后，但是性格十分内敛，就是人看着点是大大咧咧的，说话也从来不说假话，只是对于情感上是小白一样，她也想找个好一点的对象，但是她说就是找不到，平时就是宅着打打王者或者和室友出去玩一玩，就很少能有机会接触到适龄的男生，她问我怎么才能找到对象？ 有人问我堂妹好看吗，我只能说 自家妹妹，怎么都好看，哈哈哈，但是客观的说，就是都是普通人，没有太惊艳，不过情人眼里出西施 54 个帖子 - 36 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: zlf0203)</description>
-    </item>
-    <item>
-      <title>热门话题 - 2026年12月6日00:00摘要 (近24小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘…</title>
-      <link>https://t.me/linuxdoit/418976</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418976</guid>
-      <pubDate>Sat, 05 Dec 2026 16:15:03 GMT</pubDate>
-      <description>热门话题 - 2026年12月6日00:00摘要 (近24小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 热门话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>最新话题 - 2026年12月6日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
-      <link>https://t.me/linuxdoit/418975</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418975</guid>
-      <pubDate>Sat, 05 Dec 2026 16:05:03 GMT</pubDate>
-      <description>最新话题 - 2026年12月6日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>福利羊毛 - 2026年12月6日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/418974</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/418974</guid>
-      <pubDate>Sat, 05 Dec 2026 16:02:03 GMT</pubDate>
-      <description>福利羊毛 - 2026年12月6日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 福利羊毛 (author: AI bot)</description>
     </item>
   </channel>
 </rss>
