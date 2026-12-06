@@ -7,6 +7,14 @@
     <description>Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488</description>
     <language>zh</language>
     <item>
+      <title>xnulinux: 在 arm64 Linux 上运行 macOS 内核与桌面 • 将 XNU 编译为 Linux 可加载内核模块，让 macOS 与 Linu…</title>
+      <link>https://t.me/zhetengsha/7706</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7706</guid>
+      <pubDate>Sun, 06 Dec 2026 13:03:12 GMT</pubDate>
+      <description>xnulinux: 在 arm64 Linux 上运行 macOS 内核与桌面 • 将 XNU 编译为 Linux 可加载内核模块，让 macOS 与 Linux 进程共享 CPU • 支持启动 macOS 桌面及 Safari 等应用，通过桥接使用 Linux 的网络、存储和 GPU • 已在 Apple Silicon 的 Linux 虚拟机和 NVIDIA DGX Spark 上测试，需自行准备 macOS 安装镜像 https://github.com/AFK-surf/xnulinux 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Linux #macOS #XNU #ARM64 #操作系统 #内核开发</description>
+      <enclosure url="https://cdn5.telesco.pe/file/pROjov-tqcIGwNI1EddZ3EmuS4cuXMj04A_oPRT-c-EUrwSfX-Bod5_L_WkmvgK1I5id5ZhR3gmGLbGeRIFUFItmxnLQdJQ-pxkbdUEvX0M0nZrO5Nu-_ZMqr4RdIRhR4QrRFO1TqrikjcdSTjSqmCTgKrSl5cMXtKWquSHdKqgHhqGMv2enNAcVmczCoKTKRXG7I5TEg--ZBGAKDTEB-HuoJrg9wCOgf2Vb0NqcIxkGdywm19dm4NOelG9NXaNXkbIUJgI1vjhj1g4inYN7DCtxntU5npumEmDxVBuzqjnuGv4MxyhbojCduNDpy-gzjc3g2qpKoUR8rXfvPSi9kg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.41 🌐 前端: 2.34.6 Egern 的 XHTTP 和 ENC 还没更 等鼠爸 PR ▎修复 …</title>
       <link>https://t.me/zhetengsha/7705</link>
       <guid isPermaLink="true">https://t.me/zhetengsha/7705</guid>
@@ -51,7 +59,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7699</guid>
       <pubDate>Sat, 05 Dec 2026 13:05:05 GMT</pubDate>
       <description>charlcd_gfx: 为字符液晶屏提供图形与动画显示的跨平台库 • 基于纯 C99，支持 ESP8266、ESP32、STM32、RP2040 和 Linux 等平台 • 支持最多 8 块 HD44780 屏幕拼接，通过 I2C 突发写入和差分刷新提升显示效率 • 内置视频、3D 灰度动画、频谱分析和类 LVGL 动效菜单演示 https://fixupx.com/eastwoodnet/status/2129138941584719910 https://github.com/eastwoodnet/charlcd_gfx 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #嵌入式 #字符液晶屏 #C99 #ESP32 #图形界面</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jv_Rm7OtvtMJSme97zbfZbF9KPe5i0CtQ2hB2JF12ErNtJnSxinuqvzoVbmkqNpq4CTsqaWYXIO_kBL3jZT5-qbd0gWJbr0lh8OQGBe-4uFdzb_X05CXYUdGnLzh3kRw-AMAv0y9mPt-7ozSfcGJk8Zb0_LHwHkG4YNeZcRaj0PH83fcTnBSbmD15nWmvJ5V-bOtEpygAsS9tMAPN34tvbUMqbFsyi0qPwmjccsN-gSVzPG2zyElKViFbB2ENsXBnf8UTIQurd5TnF0FarP_QH-HuJWC34J--aqgjkdK41YtIu9infQbNLxAUZS06oxIGZV1xHAKrUVHquD8aE0BaA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GxQ81hhloPThTDxgAIl9nTfCwuwfDg7oCDldm8hcqNyhZJ9pdjViSuktM-YKMqezB1881O_1-YIe5U15_XkH-1LTts4pWxEODsusBsECw_FHLVU40WuEHJ2GZmnyRpnSU_QbI9toGPtM0m3rAFgGJo0LvjTzlSC_gCO6ppwaIOV3GYtIGnwFHZDxsrLu5l86TxqI7GHaimDpn68WM_k3eDo6X4R-GHs1X-Zy7D1KN9aBm5B5g069Y7DIhz3vMGzyCXuO9gqxIUdqNCa6xTCuAV86JQE-iJPxa6KkSe6A3cW_nrsTCuk2cFk1eF6ABCstREaG2Jb_IoAgJIydW6eAfQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MaoFan（猫点饭）: 面向 OpenWrt 的极简主题与家庭网络仪表盘 • 实时展示网络速率、连接数、流量趋势和 NAT 类型，支持查看设备连接明细 • 集…</title>
@@ -89,7 +97,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7692</guid>
       <pubDate>Fri, 04 Dec 2026 13:00:56 GMT</pubDate>
       <description>X–Minimal: 让 X 界面回归简洁的 Chrome 扩展 • 采用单栏布局和文字导航，统一帖子、聊天及设置页面的视觉风格 • 支持深浅主题、字体和间距调整，可隐藏推广帖并折叠特定回复 • 提供快捷命令面板，支持搜索用户、发布帖子和调整设置 https://github.com/os6/x-minimal 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Chrome #浏览器扩展 #X #界面美化 #开源</description>
-      <enclosure url="https://cdn5.telesco.pe/file/WiKXKF6ncolefQk7IkDeK3OBnlfdgfKrtoBke07grofDt0wsTNwF5mQLxZEeZ1TFR9sf2IrMKcxUlS0yBntWqfmqj1mflT1ItqM822UTOf-Vjlx4rJY19X0jB4xGNcyBzoLQKLzPB0FWGZBgwKmTANZgO9JzLs-x6rkPRDPlvEFmv2aC5VNJE1hmjr-qSawiy__6WoTy3OYQ6dx8BDWE-HWPGUvE3MaLcePjmYUX4hZeQRHXluby1ZQjVlAhgF-k7n-nTekzl9NtRFF7QbN40XXvrONfGOPjuMQjZHvYWlSv6bEeS1dMDrEX3Kp8YRgByygma6Sx5r-jITWLfUiyag.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/DImxbY165AHadPmsxWiNyPpUT9HdXQ7lm91JtNji3dV8FIBGMIrvYzb0lDzXHrx_55iDiflJ08JaMbMATwMODmfYlRkurtQHSsadGERjgddn7E86LaBr7GCVb_b3A3u6fjL_UhXGxrFHrXKdUsgs2TsYyKRdmN_pzXmkiHnvCXuCxrEn2tmxQHtnLzO-eQl3-edO7-jfWz__iyKj0oCxlfqE4Vt8CVW7lQA-5lUez6A1-gG9fUOYKWHa1ka_KFh0LXfdWO6_swuaWFAf773Kp1Hi3WIuxGXtvW6pqUgTpq6OJNbJlTqC-Yqpg8xm-odO2FrWLaS-ruVIR8J31uHtZQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>#互推 【影视分享】 夸克网盘资源俱乐部 【小说分享】 日更100 刺猬猫菠萝包起点飞卢小说有声书txt分享 【炒币资讯】 币圈快讯 【科技分享】 折腾啥 【资…</title>
@@ -113,21 +121,6 @@
       <pubDate>Fri, 04 Dec 2026 02:02:38 GMT</pubDate>
       <description>Arbor: 为 macOS 带来 Windows 11 文件资源管理器体验 • 基于 Swift 和 AppKit 原生开发，支持标签页、双栏视图和路径直接输入 • 支持文件剪切粘贴、批量重命名、Finder 标签及 Windows 常用快捷键 • 内置 7z、ZIP 和 TAR 压缩包浏览与管理，支持简体中文等 20 种语言 https://github.com/iebb/arbor 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #macOS #Windows #文件管理 #开源 #Swift</description>
       <enclosure url="https://cdn5.telesco.pe/file/YYuqDi3pov6hl3CQFXIHd1xOUZ0WPmF2Tr3b4z1F3pLbjWUJFyDyS0Go0KKsOa5VNwe_7hRaVJ9wW1G_pWKWjiZ9xtIa72zI6uBi5JA9DAJfS4pUtUSFcgXYsLPyF1yMcd5pE6ly0Pfr1arsv_mmEvdGPRptzQMGqHtpWG66WrAMaW_ltQVKlmlrxyYtBxTJhRnk09a54e0nVJTDFZPk0rv2mbLdJVRUEK7Nm4VKN-mDq2b8ktnvODpXM6p_yh_Jv9QxbzU3aEpzqP6W66j7AK_DkIR653p3gTAJCnTO-8iJtFfgqMSNoFtA0QDAGZO2lWfKQ72c4hrdiOHfJSK5DA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.39 🌐 前端: 2.34.6 Egern 的 XHTTP 还没更 等鼠爸 PR ▎ 🎈 Loon …</title>
-      <link>https://t.me/zhetengsha/7686</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7686</guid>
-      <pubDate>Thu, 03 Dec 2026 13:35:30 GMT</pubDate>
-      <description>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.39 🌐 前端: 2.34.6 Egern 的 XHTTP 还没更 等鼠爸 PR ▎ 🎈 Loon XHTTP alpn 逻辑优化 文档 https://nsloon.app/docs/Node/#alpn-%E4%B8%8E-http-%E7%89%88%E6%9C%AC 承接频道/群广告 有需要的老板可以私聊联系 🙏 🤭 Sub-Store 合集 🧐 合集 😄 恰饭推荐 💬 群组 🥰 联系推广 🥰 #SubStore #更新记录 #changlog #updates</description>
-    </item>
-    <item>
-      <title>Answer me with HTML: 将 AI 回答转成可视化网页的 Agent Skill • 自动生成流程图、时序图、表格等组件，适合技术讲解与方案对比…</title>
-      <link>https://t.me/zhetengsha/7685</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7685</guid>
-      <pubDate>Thu, 03 Dec 2026 13:01:58 GMT</pubDate>
-      <description>Answer me with HTML: 将 AI 回答转成可视化网页的 Agent Skill • 自动生成流程图、时序图、表格等组件，适合技术讲解与方案对比 • 通过 Markdown 稿件生成单文件 HTML，支持离线查看、主题切换和页面评论 • 支持生成带旁白的解释视频，兼容 Claude Code、Codex、Cursor 等工具 https://github.com/QingYunA/answer-me-with-html 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #AI #Agent #HTML #可视化 #技术文档</description>
-      <enclosure url="https://cdn5.telesco.pe/file/MHkDEEdWrD_DErU02MT9OAcxMugU5Q1pECCtg8Jr9hYVnxVTp4R4-Dj4n_rpRZF0dSPBiA-8kFei2mbWWtvb9ifvCq7B7TWegYxrwso_z-WpCOUi9fPVej10pw5mvOvnfTWZmQLCIbnl1q6_LPwUTKYs7NGlPbC2SJv7XzImvCUnVpdOMVIkgLe0YV199sgsCqUyKwWC3WYLlVxDpIMyLaZyhkftaIzyOibXUjiif5YC87YalP4ucqii9LqFKIXyThK61uarQ4VY2JWooRwGm4XfLXYe7HwGei_Qidr6dIesik37IYL6ZkL3vKz1EfnSAuB16K1k3P9Lpgji_76tAA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

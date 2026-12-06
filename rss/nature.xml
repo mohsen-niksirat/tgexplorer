@@ -7,6 +7,34 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>This is my cat and I will tease him!</title>
+      <link>https://t.me/nature/20877</link>
+      <guid isPermaLink="true">https://t.me/nature/20877</guid>
+      <pubDate>Sun, 06 Dec 2026 19:28:07 GMT</pubDate>
+      <description>This is my cat and I will tease him!</description>
+    </item>
+    <item>
+      <title>Switzerland is a mountainous federal republic in Western Europe.</title>
+      <link>https://t.me/nature/20876</link>
+      <guid isPermaLink="true">https://t.me/nature/20876</guid>
+      <pubDate>Sun, 06 Dec 2026 17:24:06 GMT</pubDate>
+      <description>Switzerland is a mountainous federal republic in Western Europe.</description>
+    </item>
+    <item>
+      <title>Ambulance.</title>
+      <link>https://t.me/nature/20875</link>
+      <guid isPermaLink="true">https://t.me/nature/20875</guid>
+      <pubDate>Sun, 06 Dec 2026 15:29:00 GMT</pubDate>
+      <description>Ambulance.</description>
+    </item>
+    <item>
+      <title>Troll&apos;s Staircase Is a famous serpentine mountain road in Norway.</title>
+      <link>https://t.me/nature/20874</link>
+      <guid isPermaLink="true">https://t.me/nature/20874</guid>
+      <pubDate>Sun, 06 Dec 2026 13:25:14 GMT</pubDate>
+      <description>Troll&apos;s Staircase Is a famous serpentine mountain road in Norway.</description>
+    </item>
+    <item>
       <title>Bears typically catch fish in shallow water with a precise strike of their paw.</title>
       <link>https://t.me/nature/20873</link>
       <guid isPermaLink="true">https://t.me/nature/20873</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/20858</guid>
       <pubDate>Fri, 04 Dec 2026 08:27:05 GMT</pubDate>
       <description>The northernmost desert in the world is the Chara Sands.</description>
-    </item>
-    <item>
-      <title>Niagara Falls, located on the border between Canada and the United States, is on…</title>
-      <link>https://t.me/nature/20857</link>
-      <guid isPermaLink="true">https://t.me/nature/20857</guid>
-      <pubDate>Fri, 04 Dec 2026 05:28:06 GMT</pubDate>
-      <description>Niagara Falls, located on the border between Canada and the United States, is one of the world&apos;s most famous natural wonders.</description>
-    </item>
-    <item>
-      <title>Magical land.</title>
-      <link>https://t.me/nature/20856</link>
-      <guid isPermaLink="true">https://t.me/nature/20856</guid>
-      <pubDate>Thu, 03 Dec 2026 19:36:03 GMT</pubDate>
-      <description>Magical land.</description>
-    </item>
-    <item>
-      <title>Harbor seal.</title>
-      <link>https://t.me/nature/20855</link>
-      <guid isPermaLink="true">https://t.me/nature/20855</guid>
-      <pubDate>Thu, 03 Dec 2026 17:30:02 GMT</pubDate>
-      <description>Harbor seal.</description>
-    </item>
-    <item>
-      <title>A bit cramped.</title>
-      <link>https://t.me/nature/20854</link>
-      <guid isPermaLink="true">https://t.me/nature/20854</guid>
-      <pubDate>Thu, 03 Dec 2026 14:35:10 GMT</pubDate>
-      <description>A bit cramped.</description>
     </item>
   </channel>
 </rss>
