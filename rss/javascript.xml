@@ -6,19 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/javascript.xml" rel="self" type="application/rss+xml"/>
     <description>JavaScript ecosystem news</description>
     <language>en</language>
-    <item>
-      <title>JavaScript #3640</title>
-      <link>https://t.me/javascript/3640</link>
-      <guid isPermaLink="true">https://t.me/javascript/3640</guid>
-      <pubDate>Fri, 04 Dec 2026 06:32:11 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>CHALLENGE const obj = { _val: 1, get val() { return this._val++; } }; const spre…</title>
-      <link>https://t.me/javascript/3639</link>
-      <guid isPermaLink="true">https://t.me/javascript/3639</guid>
-      <pubDate>Fri, 04 Dec 2026 06:32:11 GMT</pubDate>
-      <description>CHALLENGE const obj = { _val: 1, get val() { return this._val++; } }; const spread1 = { ...obj }; const spread2 = { ...obj }; console.log(`${spread1.val} ${spread2.val} ${obj._val}`);</description>
-    </item>
+
   </channel>
 </rss>

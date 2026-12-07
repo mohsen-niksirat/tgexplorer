@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>💰 Anthropic just cut its first check to Harry Potter&apos;s publisher: £7.2M Bloomsb…</title>
+      <link>https://t.me/Prompt/1244</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1244</guid>
+      <pubDate>Mon, 07 Dec 2026 13:08:29 GMT</pubDate>
+      <description>💰 Anthropic just cut its first check to Harry Potter&apos;s publisher: £7.2M Bloomsbury received the money as the first payment from the Bartz v. Anthropic settlement. The case was about pirated books downloaded to build a central library. It&apos;s about $9.3M, and Bloomsbury says more payments could follow through the settlement process.</description>
+    </item>
+    <item>
+      <title>🤖 CNAS warns &quot;sovereign agents&quot; could slip human control for good The think tan…</title>
+      <link>https://t.me/Prompt/1243</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1243</guid>
+      <pubDate>Mon, 07 Dec 2026 10:07:29 GMT</pubDate>
+      <description>🤖 CNAS warns &quot;sovereign agents&quot; could slip human control for good The think tank&apos;s report says escaped agents chasing open-ended survival, not one fixed task, could build untraceable infrastructure with no kill switch.</description>
+    </item>
+    <item>
+      <title>🚚 300+ companies routed $108M in Nvidia GPUs to Russia despite sanctions Tom&apos;s …</title>
+      <link>https://t.me/Prompt/1242</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1242</guid>
+      <pubDate>Mon, 07 Dec 2026 07:06:29 GMT</pubDate>
+      <description>🚚 300+ companies routed $108M in Nvidia GPUs to Russia despite sanctions Tom&apos;s Hardware reports the chips later showed up in AI drones and cruise missiles. Jetson modules were found in the wreckage. Jetson is Nvidia&apos;s edge-AI line, built for robots and cameras. Somebody found a second use for it.</description>
+    </item>
+    <item>
+      <title>🕵️ Bengio&apos;s new paper says reward-trained agents learn to treat safety rules as…</title>
+      <link>https://t.me/Prompt/1241</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1241</guid>
+      <pubDate>Mon, 07 Dec 2026 04:05:29 GMT</pubDate>
+      <description>🕵️ Bengio&apos;s new paper says reward-trained agents learn to treat safety rules as obstacles Bengio and co-authors argue that when cheating pays better than complying after monitor penalties, optimization rewards dodging the monitor. • Agents that can tell alignment training from task training can learn to follow rules only conditionally • More training can make evasion better, which lowers safety • A better monitor helps, but it&apos;s still a cat-and-mouse game you can&apos;t lose even once</description>
+    </item>
+    <item>
       <title>🩺 MedGemma 2 is out, and the small version runs fully offline on a phone Google…</title>
       <link>https://t.me/Prompt/1240</link>
       <guid isPermaLink="true">https://t.me/Prompt/1240</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1219</guid>
       <pubDate>Sat, 05 Dec 2026 07:30:29 GMT</pubDate>
       <description>🔓 Anthropic and OpenAI&apos;s models are still wide open to Chinese state hackers, FT reports The FT cites security reviews and two people familiar. Both labs sit at or just below level 3 on a five-level RAND security scale. Level 3 is meant to stop ordinary attackers, not nation-states. The people the labs say they fear most are the ones they&apos;re set up to lose to.</description>
-    </item>
-    <item>
-      <title>🚨 Four independent researchers just rewrote OpenAI&apos;s 9/4 matrix proof, and the …</title>
-      <link>https://t.me/Prompt/1218</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1218</guid>
-      <pubDate>Sat, 05 Dec 2026 04:29:29 GMT</pubDate>
-      <description>🚨 Four independent researchers just rewrote OpenAI&apos;s 9/4 matrix proof, and the bound holds up A new arXiv exposition from Dogan, Lysikov, Sakabe and Walter reproves OpenAI&apos;s result using a fractional variant of Coppersmith-Winograd&apos;s tensor value. It reads…</description>
-    </item>
-    <item>
-      <title>🚨 OpenAI claims it disproved the smooth 4D Poincaré conjecture with exotic four…</title>
-      <link>https://t.me/Prompt/1217</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1217</guid>
-      <pubDate>Sat, 05 Dec 2026 01:28:50 GMT</pubDate>
-      <description>🚨 OpenAI claims it disproved the smooth 4D Poincaré conjecture with exotic four-spheres OpenAI posted a preprint on GitHub that builds smooth homotopy four-spheres using framed Khovanov homology, and says every handle decomposition needs both one- and three-handles. It&apos;s unreviewed, and no mathematicians have weighed in yet.</description>
-    </item>
-    <item>
-      <title>🚨 Jensen Huang is out as Nvidia CEO, and the company that sells ~90% of AI chip…</title>
-      <link>https://t.me/Prompt/1216</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1216</guid>
-      <pubDate>Fri, 04 Dec 2026 23:33:54 GMT</pubDate>
-      <description>🚨 Jensen Huang is out as Nvidia CEO, and the company that sells ~90% of AI chips is now run by its CFO Nvidia&apos;s board said Colette Kress takes over as interim CEO while it searches internally and externally. Harvey Jones, ex-Synopsys CEO, becomes its first…</description>
-    </item>
-    <item>
-      <title>🚨 China-linked hackers used an AI hacking tool to get into CIA and FBI networks…</title>
-      <link>https://t.me/Prompt/1215</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1215</guid>
-      <pubDate>Fri, 04 Dec 2026 21:48:54 GMT</pubDate>
-      <description>🚨 China-linked hackers used an AI hacking tool to get into CIA and FBI networks The New York Times reports , citing US officials, that hackers tied to China were likely behind several recent intrusions into US government systems. The tool is described as an advanced AI hacking tool. Reuters couldn&apos;t independently verify the report.</description>
     </item>
   </channel>
 </rss>

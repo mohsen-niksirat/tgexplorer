@@ -7,6 +7,61 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Исследователь кибербезопасности открыл исходный код Zword — альтернативы Ghidra,…</title>
+      <link>https://t.me/vibecoding_tg/4590</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4590</guid>
+      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
+      <description>Исследователь кибербезопасности открыл исходный код Zword — альтернативы Ghidra, созданной специально для ИИ-агентов. 🔪 Инструмент на Rust декомпилирует каждую функцию бинарного файла в 39 раз быстрее Ghidra, используя в 41 раз меньше оперативной памяти. Поставляется в виде MCP-сервера. Но Zword не просто быстрее Ghidra, он ещё и точнее. Разработчики повторно скомпилировали декомпилированные функции и сравнили их работу с оригинальным машинным кодом на одинаковых входных данных. В результате 1 203 из 1 600 функций работали в точности так же, как оригинал. У Ghidra этот показатель составил всего 974 функции. https://github.com/sai2fast/zword</description>
+      <enclosure url="https://cdn4.telesco.pe/file/SdOmZKVnQnblwo42Z-jZR78-yHDk2EFp7fXVAM3Es-xyTmH-uGxD19p-zVAIgjLYO52T1IQiyFlsDEHfE7BJ_KBiRL8GDH5jSAF8SYxVPEPhsT2jRknP1w2fz_b-XjFuqxEVlEd4FGXK24M4amyCMi-gN5aMDDrhYRSgFYvCNmGncBZe3DaQm4NFQS7eORMdmiQi6NDOtllgPX32ns3nBTMRi12_N3KwsF4QNdnN1caF9B-3pEhRNqOuqWaedLydHFpX31Py3C7_cpdBouMNLs7N7Lvpnyt46hRxFXLjuQOnIpnKPv5vG4wn4sz7RNyX7BeoqRhK2o1LcEG65qKD-g.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>У ChatGPT появился собственный аналог Google Search Console. И он бесплатный. Чт…</title>
+      <link>https://t.me/vibecoding_tg/4589</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4589</guid>
+      <pubDate>Mon, 07 Dec 2026 10:13:01 GMT</pubDate>
+      <description>У ChatGPT появился собственный аналог Google Search Console. И он бесплатный. Чтобы узнать, как часто ChatGPT ссылается на ваш сайт: 1. Перейдите на https://chatgpt.com/business-hub 2. Добавьте свою компанию. 3. Подтвердите право собственности. 4. Отслеживайте, как часто ChatGPT цитирует ваш сайт в ответах. Полезный инструмент для владельцев сайтов и специалистов по SEO.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/MySsYm5BrVm3VwTo_HlFfhyJM8A5afSDz5JnhovkY3bXisZlTNIC4IvVkTjRlvktvllVIQpxi76jQiJUHGKCq3AXxxBQ7_s2TGM7XbXCVEWP60d-e6nGvxtmgL7o9snNFn8xuKZSRURw5U1fS39bThWG5JfXFk4oWfHs7YBP0s06yxxofwuqJRiQk5If7hhr618JkTS6uL9TrKic0YPkdU48KXbwoRIyatNfT8D1oYWUAysg4voMHl405hM20MOlssrFRU6HP6n-asLe3UqhwQG7C3N35yJLfgGErMGEatnLn8X--Jw34yMCEJgnmhT-KwuBV3pflJaQtC5G231Mrw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>NVIDIA выпустила компактную модель размером 2 ГБ для локальных ИИ-агентов. ✍️ Ne…</title>
+      <link>https://t.me/vibecoding_tg/4588</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4588</guid>
+      <pubDate>Mon, 07 Dec 2026 09:18:01 GMT</pubDate>
+      <description>NVIDIA выпустила компактную модель размером 2 ГБ для локальных ИИ-агентов. ✍️ Nemotron 3.5 Bolt E2B построена на базе Gemma 4 и оптимизирована для ассистентов, взаимодействующих с внешними инструментами. Основные возможности: - Размер загрузки модели — около 2 ГБ. - Многошаговый вызов инструментов. - Предназначена для локальных ИИ-ассистентов. - Оптимизирована для автономного выполнения задач с помощью агентов. НО: размер загрузки в 2 ГБ не означает, что для работы модели потребуется столько же оперативной памяти. https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB</description>
+    </item>
+    <item>
+      <title>Разработчик создал собственного автономного медицинского помощника для всей семь…</title>
+      <link>https://t.me/vibecoding_tg/4587</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4587</guid>
+      <pubDate>Mon, 07 Dec 2026 07:10:14 GMT</pubDate>
+      <description>Разработчик создал собственного автономного медицинского помощника для всей семьи на базе MedGemma 2 и Ollama. Весь процесс занял около двух часов. Для разработки использовались Antigravity и Gemini 4 Neon. В результате получился локальный медицинский ИИ-помощник, работающий без подключения к интернету. Полное описание архитектуры, готовые промпты и инструкция по локальной установке доступны здесь, если хотите создать собственного медицинского ИИ-помощника: https://ashutoshai.com/showcase/guides/local-family-medical-companion</description>
+      <enclosure url="https://cdn4.telesco.pe/file/uBtEM4Gqw-YmpyEPEEvCMARf5Hn_y_ITCrqbtKrANmo7EcHQMKYSwsR4-UqK5MnqBOu2cLG-9VwLyQX_OpJEnc3360QY0Uy3NAt_NcPfb-QDg9nWIx7Uh4iaXjQQs5RdI4NIPIYeUOUuYq_WSVO2EEcudlW8LwFMeKo--7oaf8KCZ-RnZoXUXX4kZ5Q0qtSfx6AJ-CxofYPvNTYAz2uFGo4EdzdJJytdfUMKK8wIFFXP8tldHLfiQ15dg6wRMLOM9qqH6eeIqAGWXke4ybtlrjhnQw0q8DsSz3QSqpPkH9LJytbwE2zsTA9E9eY-O58ycorklcthQzzsRKLMspn3Tg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>SubQ Savant теперь бесплатно доступна в OpenCode. 👍 Модель предлагает контекстн…</title>
+      <link>https://t.me/vibecoding_tg/4586</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4586</guid>
+      <pubDate>Mon, 07 Dec 2026 05:41:01 GMT</pubDate>
+      <description>SubQ Savant теперь бесплатно доступна в OpenCode. 👍 Модель предлагает контекстное окно на 4 млн токенов и скорость рассуждений от 300 до 1 000 токенов в секунду. Да, вы всё правильно прочитали. Отличное начало недели!</description>
+      <enclosure url="https://cdn4.telesco.pe/file/XBZgtOLcuV7P6LLFRA8A0eBpyUmrvsoL1KPPh40h91ElQTKFfe2idhlrSNHRVs3Sjo0x3PButIhCqjPRU4eQofkxOUy0RtjS6H2hNBlvn0V80-8-0eHDlzqhi5Ctzf6lTFwtJ_mrHAp7X2wZAV0gqMlDAvLjnq_aChjAe8rdUhCasljqb_FpqQjMFhG3JyQUx2yLIpoTd1T9NlFaRyF2kYRC4ovfDwVeCxyfUrsyQj0ahkCUS1G1akLdG-DcqBgR0Zqe6AMBXPpvWjGdEeTCa0beO3_dWM4lGSipE0sbiZxsqN1zTK1qjLvFEq3y9AJ6wbe0UE8b1qNzhbO4iLzSYg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Появился огромный датасет CounterStrike-1K, содержащий более 1000 часов игрового…</title>
+      <link>https://t.me/vibecoding_tg/4585</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4585</guid>
+      <pubDate>Mon, 07 Dec 2026 05:01:02 GMT</pubDate>
+      <description>Появился огромный датасет CounterStrike-1K, содержащий более 1000 часов игрового процесса профессиональных игроков CS2. https://arnieramesh.com/counterstrike/ В основу датасета легли общедоступные записи турнирных матчей Counter-Strike. Всего представлено…</description>
+      <enclosure url="https://cdn4.telesco.pe/file/nmQs70iVGETA_4LvkpZ8L4UOK7czo5eiKVcsxYAjCK7d5DTo4nvSlFyYZbX8-3zNdl5_DCPvmQveRLFSiPFFH_jXU-HfmS6SLr7OIRh6QIEtf8mlK8Sdss9_S94CB3cTSfLZQdb_7o73ezP1caNVxWmV9l4Ft9X4dWQkFcqwZQ69tVyYKTYTT0Cxa34vECKYBHK3HIq_UaB4MTXgiwFvfAgBc21Gdr8jr5IQvco_YTrei0xaB0aTCw_WmjzRcnWW2TQyPkHaFpevKDvicM65NHSMPFiUkk88n2maZRVO5kFQ85IXd5U-sdfj5w5kYwNTwokvsgYPoH6H0vooWJK-9g" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>MiniMax открыла исходный код MFlashKV под лицензией MIT. Технология позволяет хр…</title>
+      <link>https://t.me/vibecoding_tg/4584</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4584</guid>
+      <pubDate>Mon, 07 Dec 2026 04:01:01 GMT</pubDate>
+      <description>MiniMax открыла исходный код MFlashKV под лицензией MIT. Технология позволяет хранить KV-кэш на SSD стоимостью $1,25 за ГБ, обеспечивая скорость на уровне HBM. Результаты тестирования: - Стоимость 1 ГБ: $1,25 для SSD против $220 для HBM. - 768 одновременных сессий MiniMax-M4: медианная задержка 14,2 мс на токен, на уровне конфигурации с использованием исключительно HBM. - Пиковая скорость генерации: 53 800 токенов/с против 38 800 токенов/с у системы с одной HBM. Полный движок на C++ и научная статья объёмом 35 страниц уже доступны на GitHub. https://github.com/MiniMax-AI/MFlashKV</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Tn4U8DYJ4Y8IDEsEzBMQwny9SqN_cgTbDhPOn-gKBWVRoEhPJJ6fh1Kz0ioIEYFZ1BALvse2MPKvC4MhC8GXDqXzBuRPM72N4l6Yhrf86zz9pe8jwayq0z05ScrUwsJlTy8k8WoCP9UIS1Mb3JPaezA-rxyI_Zep3cvdteArOw-eJ5KZde1H_zM1ZxsCa_cJ_u2uy2WE52mi5JR7Dbj-RyySzJ_PR4ETX1lnS9AsjEcpfs3Ciqs_v1-SHebAbelLiZVWQsT5nbXQHq3cA55VNJxWiqDJ1Qb5-TcXNvIWonFB4T4fcrdcTAtgqfsyxy3YS3g0AKAL44iUFi9xIdy0sg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>🚬 🚬 🚬</title>
       <link>https://t.me/vibecoding_tg/4583</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4583</guid>
@@ -27,7 +82,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4581</guid>
       <pubDate>Sun, 06 Dec 2026 12:14:58 GMT</pubDate>
       <description>Локальный сбор данных из интернета — быстро, бесплатно и без облака с Firecrawl Local. Инструмент позволяет извлекать содержимое сразу 100 веб-страниц всего за 0,5 секунды прямо на вашем компьютере. Firecrawl Local преобразует содержимое страниц в Markdown, поддерживает работу с ИИ-агентами и интеграцию через MCP. Для запуска достаточно выполнить команду: firecrawl-local scrape &lt;url&gt; --markdown Проект с открытым исходным кодом: https://github.com/firecrawl/firecrawl</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FivXk3uJ1h2m5yYsucgLMLb94dwLh56lFx8b4Og-eB9lMec-bwgNEj_zfPZhrop29efHm1Az_Ukdp6yikYDbO90Wt311yoyLcRb4u1ClID5JxZUl8NFJLFKpm369m-vwtLsBVQ3TybGd-tZSOSd6nU3JVV6l_koAFdK_kVU3vS6vqMIjwXIeE0o6pFrd7Zqdk_HAxnMMq8jh40KDAft05oRNHeEdPxdBr0MsC_aHmDfoqVUyIgOOdlGh8H3pOoVE4w3sA_9geST8jv03kQdcH6l0w9nbgAcNxmkjhZY_oq-6-leu10qqQvpzzjff5i4qpFogi3xChKdpyfkegr7tkQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/HYfxgVk4H4CxstfUVlQdEjG4uCNnYGx9FhVbIGD7Ih0erAnGhqpREGeGKf4UQtp4LveB-29J5VmxLPPVWvLqyW4aOSFX-C9kbKbTu43GjiFO0-b8KyHLkAgyYusmeRTTMExZzbiG0q0_1P9Et6yTQHqkDXj8GV8JGlWCRX9dxrxZcghRyfHtWOuLIGeRASD8TOxfLZEJycuyZX95GXy3mBEUgCBsUiTzklaZxI-_1mtPyuOwES6z0QnfEM47wdRgxXq76q5wTe21HDpRS9j5EyizY1vlfMGSAWU0H65V99O-a8P6O80aKXRAjVGDhu8lAaAypWf7xbXizcsJkwKGZw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Не усложняйте свои агентные обвязки без необходимости. Новое исследование показы…</title>
@@ -35,7 +90,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4580</guid>
       <pubDate>Sun, 06 Dec 2026 09:41:58 GMT</pubDate>
       <description>Не усложняйте свои агентные обвязки без необходимости. Новое исследование показывает, что сократить расходы на работу ИИ-агентов можно, не меняя саму модель, а лишь выбрав более экономичную обвязку для её запуска. Команда протестировала восемь моделей в Claude Code, Codex и Pi на бенчмарках SWE-bench Lite и Terminal-Bench. Для одной и той же модели показатели успешности почти не менялись при переходе между разными обвязками. А вот стоимость выполнения задач могла существенно отличаться. Например, при использовании Claude Fable 5 на Terminal-Bench 4.0 Claude Code обходился в 2,1 раза дороже Pi, хотя статистически значимой разницы в успешности выполнения задач обнаружено не было. Основная часть дополнительных расходов связана с системным промптом, описаниями инструментов и контекстом, которые повторно передаются модели при каждом запросе. Причём оплачиваются даже описания инструментов, которые модель в итоге не использует. Для сравнения, Pi располагает всего четырьмя инструментами и оказался на границе Парето по соотношению стоимости и успешности на всех проверенных бенчмарках. Исследователи также обнаружили, что включение субагентов в Codex увеличило стоимость выполнения задач на Terminal-Bench 2.0 втрое, но не принесло никакого прироста успешности. Вывод: иногда гораздо выгоднее упростить агентную инфраструктуру, чем менять модель или увеличивать количество агентов. https://arxiv.org/abs/2612.05657</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BF_Rew5qrdgNWk9UuJblbmDSQRMQTnMuK2igUnCbsJVYRN-AGAQP38VUYNxQTh3x_MPSP0GgAVrJfv0QAWzobqgf4Q_EJCsVf2EQirzJMNnXqQsxwdGfZ8b_ZaZWylaiOpO4g4l-4o-L6yTMpJDH87sWe3if5GnrTMk1I0M-nm6qgsZVwI3T2fEUbfzW5-odoFdgQ1P47gybNx1ChO91TB-8dCkJcPQe4ahTOGZ7NPK7xZUOMJFT3qBNeGYjePEXSbWhlgyLPk63pjGwdrF1uHfvbj4kSQE9khGKWs5DOkOmn1td4U15_UJDFkhmmb-Q8zgjSvbqqW8pRNesULEUZA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/u8DxPsgtpnqSB7etaMf735BTYvojtfMsJQnBnJyK6PmUIcFZvFboKOvKRXe0tb4cxmJ70xVHbsOVW2wvqVTpsOgHanRIBzEmMFOtPiodnsr7n6pPhxMDHOL4hO2IQkB3sa9SrZVTiP8JO8NfIRAtSP84polT8SoLpvOynitcFmGUjmwHKJOuMRQg35ID6sGCtrcH6LVa49UmlrCqLEkoYDmlEzensOh94JeeZHBD96_7yF4ORr9av_CfidW3KUFxuiHd3T8hcLKOsgcneSMCkkW3tmtwn1ajEpiI_4CwG-wLiCjqlTw8a5Ql_YaYf50i3dJLw3gbtNwAX-WETNxGRg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4579</title>
@@ -50,7 +105,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4578</guid>
       <pubDate>Sun, 06 Dec 2026 06:59:58 GMT</pubDate>
       <description>Теперь даже обычный игровой ноутбук с 6 ГБ видеопамяти способен запускать Qwen4-35B-A3B. Команда Strata выпустила специальную сборку модели с послойным квантованием. За первые сутки её скачали более 24 тысяч раз. Главная задача разработки — сделать запуск разрежённых моделей со смесью экспертов доступным даже для домашних компьютеров с ограниченным объёмом видеопамяти. В основе решения лежит необычный подход к распределению нагрузки. Модель содержит 10 240 небольших экспертов, но держать их все в видеопамяти не требуется. Вместо этого разработчики добавили предсказательный модуль размером 0,16 ГиБ, который определяет, какие эксперты понадобятся в ближайшее время. На видеокарте остаются наиболее востребованные эксперты, а остальные хранятся в оперативной памяти или на диске и предварительно загружаются по мере необходимости. Кроме того, в оперативную память помещается общий файл таблиц поиска размером 11,52 ГБ. Чтобы сохранить точность, разработчики отказались от обычного округления при квантовании и использовали обучение с учётом квантования. Для наиболее востребованных экспертов, а также первых и последних слоёв модели сохранили более высокую разрядность. Доступны три варианта сборки: &gt; Compact — 11,49 ГБ. Совпадение следующего предсказанного токена с оригинальной моделью составляет 89,3%. &gt; Balanced — 22,64 ГБ. Совпадение достигает 96,8%. &gt; Ultra — 28,08 ГБ. Совпадение достигает 97,6%. Таким образом, Strata предлагает несколько вариантов запуска Qwen4-35B-A3B, позволяя выбирать между требованиями к памяти и точностью воспроизведения ответов оригинальной модели. https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ixrVC3PIhmzg89uHqTjP7fK4VlrkfV4ctFIlm2VDObdyFDwpz8DrTKW6AHjod1IAKPAaacW3PKZoShJcGNOJiir06o_b_TeT5ifsPdIKp89M4hFG1L_OIEWU6NJRqGcmNe4kG48Rigq1kNzxUCXik3wa6XQaJ_pL-8mdbdRjy_ShcjR8iamBq6etZalYvq0Y-LpR2lUuuPwf4J0pq1clWT3hISYbLq_dZpSNpk17oLK5USD1oYihrsS0dciVqMURuu111w8goeFuo9riQKu2ZxGg0PXHcdHjTcFS_yDorq3LXUc5yo535NN7A6eVnd5dBDissb_yit2-Nl4f4Lj4wg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/v2neDvMRnWFRqXPmgEAOCNLmBu-FCDsHfbYqr9E_IbOUgzyvWK7qbBvA84GguTB3VSTXRk7wwO1NYiygk1ChKRo7Po4V00lId1Z1nMr80kPCpOBH6mE2ndL5CYEMCQLsZd194JVUryumYw72VENGST9KcWjvBpyZZvMtaC53cvSnlZPnav0PTdBKdNy_qY46pcoZ14BVERk0pGONOLvn0rOpe2EdHVoPThzjwLvlK-dDaoiipP2HoWqM2Iujh3PQipIX9H-X8zrq0GQ_esy8_iwpnVwwXlc3HN7kAjuxIIMeu1MBQkqR4PGUXKm8ao7KpNcFkkT4zTNESmlgvQ0g4Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Кто-то навайбкодил модифицированный десктопный клиент Instagram на Rust. 🍿 Он н…</title>
@@ -58,7 +113,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4577</guid>
       <pubDate>Sun, 06 Dec 2026 06:10:58 GMT</pubDate>
       <description>Кто-то навайбкодил модифицированный десктопный клиент Instagram на Rust. 🍿 Он называется InstaFast Plus и предлагает целый набор дополнительных возможностей для тех, кому стандартного Instagram оказалось недостаточно: - Читать личные сообщения без отметки о прочтении. - Анонимно просматривать Stories. - Отслеживать пользователей, которые отписались от вас. - Скачивать Reels, Stories и публикации. - Сохранять локальные копии несостоявшихся к отправке сообщений. - Захватывать медиафайлы с однократным просмотром, если это поддерживается. - Скрывать рекламу. - Защищать отдельные чаты паролем. Получился Instagram с расширенными настройками приватности и дополнительными фичами для опытных пользователей. НО : это неофициальный сторонний клиент. Он не связан с Meta или Instagram и не одобрен ими. Использование осуществляется на собственный риск. github.com/lucasapolinarioo/instafast-plus</description>
-      <enclosure url="https://cdn4.telesco.pe/file/H44FoicDPbz68S7XrdlOKLWrlf9GGnG4JGAvGguJTX8Y8-QUE9RObA-D_PZpvMLPIIEV8t3gtIcGY3hAN3aK9W4S9PZuhk4CV4DZznaXKCqm11odxNZlvspheFM08XY1PICt7x8AD6iIWVsTcspLyJV3t4E7BXu3guZ5di91H3twAjNrhhVHVXyxOeIKTgXT_YDx0LNp8niXBZbXS2hsASmTBqkkEphqL216ibobHZoRRPUvOp1XQuTyaso-u39TMEIC38fPC7y9NNY6tr44jwPum7B-fITyMW4Gr_X9dWEmEXjQo0pFKqL9-p5dLFVMgp_UJiBEFr92pt7xMfS8gA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/juj32kL84RB2cjagLaX893dzV28HsXC0R1uyLvxdkHvL7QI5dzYHP_7vi712KF4TeNb5ROCy3ugGdvIq-RqNjXPGHlfB8OByLOMX_pwtXu8UbPl8uhyGNQC44k_-BraNbGgvsBs8KYMPp_ZajQD368EYXAUxlNdNphiJjgOqaird7UNx5MKgNK-qRs957zmMPCl8xJuSWKPhd8PMNDLvKqtrvLSZzuhhPPLnYTdvvOmGdEZCna4ck2H-qEhkkwKoWuuHxjbXnOyPO50RftsN8CbHvi8rxSKhuDCGgm1aEVnumnQA1fkDuukdxL_qK3argIchKEd-CXHA_pXhRa6yRw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Встречайте Looped Qwen4-35B-A3B! 🔪 Разработчики нашли способ заставить Qwen4-35…</title>
@@ -66,7 +121,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4573</guid>
       <pubDate>Sun, 06 Dec 2026 05:02:58 GMT</pubDate>
       <description>Встречайте Looped Qwen4-35B-A3B! 🔪 Разработчики нашли способ заставить Qwen4-35B-A3B рассуждать глубже и показывать более высокие результаты, не меняя при этом ни одного веса исходной модели. Для этого им понадобился лишь небольшой дополнительный модуль размером 35 МБ, который трижды проводит данные через промежуточные слои модели. Каждый следующий проход позволяет ей развивать уже полученные результаты. В итоге удалось добиться прироста до 7,1% в сложных задачах по математике и естественным наукам, одновременно сократив расход токенов на рассуждения до 26%. Все веса и инструменты запуска уже доступны под лицензией Apache 2.0. Разработчики также подготовили несколько вариантов сборок для разных видеокарт. Полная коллекция моделей доступна на Hugging Face: https://huggingface.co/collections/0xBakeer/loop4-hc-v30-qwen4-35b-a3b</description>
-      <enclosure url="https://cdn4.telesco.pe/file/EODwh8r-kue8Y2MVK6ARMMV2h2CGsy-Cr8aZ-m3ttPcvmsa5L76m-rcphKpMCyair0Z3TahLkcj7kAbV4nfE6Bn2eueHqbtqKzWZWP-6GBhFqrJZyQgwss1UxGiOFItuja8bL1Q8ojTJEUil4ls2VUvasMWYWFDq59165mBNKQaw6zVXHLn3vOFPaCs7CIMKz7TDthZmsPsaM6Wd-qVbgBhui_dcNfM5G5AdtYkCrgmFTGNlq0e5vwRp9UTfRGaVC7gf1N5myWaZ782bVXTp5jz61Jle8y3jznCdzr8M782Q2RdY3pqrNlbby9gDPN0g5XLVdkn5RgJ5DrNOVrDcSg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GO6QrzPaIN1WXcMvjMwAbCAdLLHfD3d-2_ElY768yhW25rPr2e1FPb92csAOSBnBVYOfabVyfTZoJMttSVtvPSM9tIx7CHwxW3GYwm4eIUUdsTfrLnKNIlt2E9sVDIDjtPhZopst9f_A0esdln2bVcIUQPRdinJX-BpZIyBdgzM-UbOJTFKpOiCNDB-Mu7ObjiUvBPFCq0PPxzVCOlCl-o4kYMwNGb4_Fva7oah5d9JWFZ841RxmrUlvWVbWcwE_-nw3AqrJUNj4bh9EaHlwqa7oFG7XgsG8eAWktr37X5G56Ma_e7pHlsQQs3_8WvTpuzlYYOhvdXPYReri1xMs3g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Пользователи Antigravity! Ваш лимит Gemini восстановлен до 100%! 😮 Руководитель…</title>
@@ -74,7 +129,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4572</guid>
       <pubDate>Sun, 06 Dec 2026 04:32:58 GMT</pubDate>
       <description>Пользователи Antigravity! Ваш лимит Gemini восстановлен до 100%! 😮 Руководитель Google Antigravity, Arun Mohan сообщил, что платформа преодолела отметку в 5 миллионов активных пользователей в неделю. В честь этого Google сбросила лимиты Gemini для всех пользователей по всему миру. Сброс распространяется только на модели Gemini. Лимиты Claude и GPT продолжают обновляться по обычному расписанию.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/UO8zBIQMqwa_ee_XkMUp5tnxJ4cLPWZdhOveCkz-y9jCCZzv9h137dD0M1_7YDMj3brxzpwfMCYISW9xTuX7TrmpWRIqPRYd_Gc8T8ri0KsuLiN6miGwedUgBmw90tkII1MoUfGhDF5WiFzZz48cVdJqZH2t4X2IelZzZetZQ9DY_syseR7yQjsmpzZwTMfqHIvu1zMpvixy2ekaptg1zSC6dMylGGFku-wfX0a42NI8bS9a5-MaVZarRQFOQ1Cp9yuXUv0LE9i7koa_sBte3hJnNU5pM6LzdTyk6Uu-OBOTyXZYsdEzHUYXG9zu-Oq1lEUPbbARchXtwxrrrkZzGw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/eJzfQ4BySdF_eIq33G_1-BfHMTz40JRqiMr-79q0Q1-tSJEnTwm3eZlZSYO2g2Co5lfT5uAFvnyweP9TJl-DRa4-bT2X5YPppGaV8gcTib_QHtDn51m62AVnWsXHm9Azkcwm7wbrNzIZlS3xAEDPEumJHBMnGxNQZOFDFZxnXPAZK7QH0xy3ogNmfl0wfYQAgzKZgE5rv6kJiQ-Xf7YwFUXYr8hoX5gLtyeAzy-c4IEjG0et6Pxw-W4nRbpqkpFJNUI6Z8lsfek3srkiGXvVpEzHRK_ayEgNkwawRjy31N7Gt4flTgnBuWT_usYizsiWcNHLkwlXM6wNlCZkecCNPQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4571</title>
@@ -97,7 +152,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4567</guid>
       <pubDate>Sat, 05 Dec 2026 11:59:58 GMT</pubDate>
       <description>Grok раздаёт разработчикам подписку Ultra стоимостью $200 в месяц бесплатно. Приём заявок уже открыт. 🍿 Участники программы получат доступ к Grok Build, API, Imagine и Grok Bot, а также ранний доступ к новым моделям и функциям. Кроме того, разработчикам предоставят прямой канал связи с командой Grok. Подать заявку могут разработчики, создатели проектов с открытым исходным кодом, авторы контента и команды. Если вы работаете над собственным продуктом, при подаче заявки выбирайте категорию Builder или Creator. Заявка занимает около минуты. Потребуются имя, электронная почта, аккаунт X, GitHub и ссылки на ваши проекты. Заявки рассматриваются по мере поступления. Если ваша кандидатура подойдёт, команда свяжется с вами по электронной почте. Подать заявку можно на https://grok.com/builders</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Ahlg7Hi9cBMnK8ZPaSXR8ursogq2JpeChenLYAdI0od3lt_rRYLUnWLON7NgnerJ7_wIJ-v01p7KfRuhDpPnlAz-UkQ6mwXooft_OX9tH348Nl1Pr3FsvDL87aEZOopfd4eZt7fo6OGX2h6VHOy7uOjSEkzRi8v5OodQdJhxh0Hpd4pJTQsft8piKRk7-h59Dqme49S_KaMZs3wH0OQAt5mDyBnjUPreJdjcyV-27wq6bpYvCQr033cC0fZ7pWaJKkfipCgYqEE8gPpza5D3pg8FSWB0MOChTvBbwTgFNZ-jDxZY-xrYUylbm09kSK52VFqHFhzaIcHVLoZPOHHuXg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Q4IeFJPyuAd-TNb1yO_5_Ms7CrNkuX8L2Q-aGpkC5P_n95Q1spAlTlPeJtgUpOs228oPxaO2PqNrZB4e0_WnsFVNTjYS7XuTEN_iteGW8VOPTR_DACuRxEiRVZCSVkuY215YAgf5mKhki64mljMw5-4M9A5e11WCmrHWjMx3z3Y8VURxZjfDae1MnzCoynB0_mUNih7oAgFpd38sZHHaTYR2PjDqnSp3xY4UJISO7wlUNUk5Qc5PESUjFIXA-lsIuqAHqsjxYxYu85p5q4f8voECGJuhjrlIFC0zsnOb1SkhkAvRbRiiKxzY2oeuTJ_rj8yfCXlX-CskR2qjCPvfLA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Microsoft представила SICO — нового мультимодального ИИ-агента для управления An…</title>
@@ -105,61 +160,6 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4566</guid>
       <pubDate>Sat, 05 Dec 2026 10:12:58 GMT</pubDate>
       <description>Microsoft представила SICO — нового мультимодального ИИ-агента для управления Android. 😮 В основе лежит дообученная модель Qwen3.5-4B. Она будет доступна в четырёх размерах: - 0.8B — 1,7 ГБ; - 2B — 4,4 ГБ; - 4B и 9B — пока не опубликованы. При этом в том виде, в котором Microsoft поставляет SICO, модель не запускается непосредственно на смартфоне. Она работает на вашем компьютере с GPU, а специальная среда Sico-GUI управляет Android-устройством через USB-подключение и ADB. Агент делает снимок экрана смартфона, анализирует его и самостоятельно выполняет нажатия и жесты. Затем среда передаёт устройству необходимые команды. Получается полноценный ИИ-агент, способный управлять телефоном через визуальный интерфейс. https://huggingface.co/microsoft/Sico-GUI-4B</description>
-    </item>
-    <item>
-      <title>Запускайте Qwen4-35B-A3B без цензуры всего на 16 ГБ оперативной памяти. 😡 Доля …</title>
-      <link>https://t.me/vibecoding_tg/4565</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4565</guid>
-      <pubDate>Sat, 05 Dec 2026 09:11:58 GMT</pubDate>
-      <description>Запускайте Qwen4-35B-A3B без цензуры всего на 16 ГБ оперативной памяти. 😡 Доля отказов снизилась со 100% до 0%, при этом модель сохранила 99,7% исходного качества. Квантованная GGUF-сборка объёмом 24 ГБ теперь помещается почти вдвое меньший объём памяти. Для этого новую 12-гигабайтную таблицу Engram в Qwen хранят на SSD и подгружают по мере необходимости. https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</description>
-    </item>
-    <item>
-      <title>Может ли LLM написать операционную систему с нуля? Claude справился с этой задач…</title>
-      <link>https://t.me/vibecoding_tg/4564</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4564</guid>
-      <pubDate>Sat, 05 Dec 2026 08:10:58 GMT</pubDate>
-      <description>Может ли LLM написать операционную систему с нуля? Claude справился с этой задачей всего за четыре дня. 🤔 В результате получилась полноценная настольная ОС с ядром размером 739 КБ. Переход от ядра к рабочему столу занимает 10 мс, а в состоянии покоя система использует всего 11 МБ оперативной памяти. В ОС реализованы собственные TCP/IP, TLS 1.3, SSH и криптографические механизмы. Никаких внешних зависимостей. Проект написан на Rust, имеет открытый исходный код и распространяется под лицензией MIT. https://github.com/DimitriFourny/vibeOS</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Smcdo-uFE57Lt8e5-F0-vRlmVGH8dsZ6XJXiQbBOLDBrVbmKNYpZ8eEoR7jlg3hBaVTuiEtnPPf4w2HcXcFEihpjWg-TZmyJr98YCiAJj--q5HsKxxsXvZvZVs6VVGoL6t3FdIoVPE-OBbS5gYERXtnRq3AaX47e4ambzmpqhXzcJcvlDogRyO3lEHe7Ut0eQuEC2pKX0omDkfGs7_hXP18lMlebCR1T7ulEry_MjWcG40tzG853jpat0_Ut6Y_Q666QzYXFKWDWwwc71k4HrPtgcR-nzhetoEMPQTHSksmM8EGBOZcZiRZq4D8tRmaGhDt74cQOVtXe4h-PYOgl4w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>В открытый доступ выложили веса Qwen4-35B-A3B! https://huggingface.co/Qwen/Qwen4…</title>
-      <link>https://t.me/vibecoding_tg/4563</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4563</guid>
-      <pubDate>Sat, 05 Dec 2026 07:09:58 GMT</pubDate>
-      <description>В открытый доступ выложили веса Qwen4-35B-A3B! https://huggingface.co/Qwen/Qwen4-35B-A3B Модель насчитывает 35 млрд параметров, из которых 3 млрд активируются при обработке каждого токена. Также заявлены 20 млрд параметров n-gram и контекстное окно на 1…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fXCSbvfz-8GO8vffztYS14gAJaC9E_4PJPKhqA-WdqWUi0GSvdM0NcBH4gF7vph90hyWa2G0N4Cjw2f8ELizPy_Y2hMwkztxgt8reHBDG9pssakqJIBUOCOh_NKykl6g78OXxjgOeZX3TqXLHA5Endw5tB5WaNlA0PIGAIvPk4e8MkbUImFPQzzyhhPqYWSVcHXfrVq66dslpuj8R94-vNfd6jzo70okLRanAaXdvE3GdFeqroIjC_xg2R5yd_1dT9RPPeT2Xnq4hT_YosqKA-cX7ZCvmMekaU1l0C9t0wWglAEeN9gnkj99v6CFVfzAUoaVEQewdvf4Tbg28Ym_qg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Кто-то навайбкодил альтернативу ElevenLabs на Rust, которая целиком работает на …</title>
-      <link>https://t.me/vibecoding_tg/4562</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4562</guid>
-      <pubDate>Sat, 05 Dec 2026 06:04:59 GMT</pubDate>
-      <description>Кто-то навайбкодил альтернативу ElevenLabs на Rust, которая целиком работает на вашем компьютере. 😎 Приложение позволяет клонировать голоса и генерировать речь с помощью ИИ локально, без платной подписки. С его помощью можно клонировать собственный голос по аудиозаписям, генерировать речь более чем на 60 языках, озвучивать текст своим голосом, переводить и дублировать видео на другие языки, а также создавать аудиокниги из документов. Кроме того, приложение можно подключить к Claude и другим ИИ-ассистентам. Никакой загрузки данных в облако, регистрации или телеметрии. После первоначальной настройки всё работает локально и даже без подключения к интернету. github.com/tarpetos/mimvox</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mX7_iAJwz70cdSZjQfmzNwFZ75Ez-yQEMTA8I8ftxkIsd3I5_GrBIMm1ElaHqYHZZduhe6f8ETVlnMOP-ljae7hYuSXbXQoaVf09VDo5BtK9ByXZ5zLOe5q9WRDJE710mdHyu677mh3dSDSd1RybKSb9ZVHGIfmPjCpPXC0_HRkZZpD7UV8HjSW1-GZT2EGdJlQFDNqISExgT6CO-7or_dfpZLpjCot6N6VlEMhRPbzyIQodMPCffZQJFPNsZrz_0QSTfEEBwqg1cRxqIPgdsQBpo8Fh15XviwJdlR3vvlXAhsfoutadp06Z-OxcW6XT0xUo1tOj03kWygCW9I1Zkg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Orca уже занимает первое место среди самых популярных репозиториев GitHub Trendi…</title>
-      <link>https://t.me/vibecoding_tg/4561</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4561</guid>
-      <pubDate>Sat, 05 Dec 2026 05:02:48 GMT</pubDate>
-      <description>Orca уже занимает первое место среди самых популярных репозиториев GitHub Trending . 😧 Можно забыть про терминал и всем управлять с телефона через одного бота Orca. И не важно, в какой обвязке выполняется та или иная задача. Antigravity, Codex, Claude Code, Factory Droid и OpenCode работают в одном месте. Можно набрасать идею с телефона, а дальше за дело возьмётся основной бот. Он создаёт изолированные Git worktree для каждого репозитория, чтобы изменения не конфликтовали, и распределяет задачи между подходящими инструментами и моделями. Gemini 4 Neon и Claude Opus 5.5 занимаются сложным кодом, GPT-6.2 Astra проводит глубокие исследования, а DeepSeek V4.1 Flash запускает группы недорогих агентов-разведчиков и контролирует работу остальных. Субагенты запускают собственных субагентов. Агенты напрямую общаются друг с другом, сообщают о завершении задач или запрашивают недостающую информацию, проверяют PR на GitHub, обновляют задачи в Linear и самостоятельно открывают встроенный браузер для проверки страниц. Основной бот пришлёт уведомление с кнопкой для принятия решения только тогда, когда действительно требуется вмешательство. Если вы до сих пор переключаетесь между пятью вкладками терминала и вручную переносите контекст, попробуйте поработать с ботом Orca хотя бы два дня. Возвращаться к постоянному присмотру за терминалами уже не захочется. https://github.com/stablyai/orca</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mO59j4FSlA6S4Ztsnf5ca6y2AGJwRpSiBnNzwyH4xDX4dthG7xUxBHPlMtUSAyVRldp55cyLj_vXVTieH4fychSYbeXbQLv1HCNZaRFxLp46wmSAFudahvz0RhScGN-RIV9HFaJo07QBNINhTrT7FBc6jlf1GN0m0KN0Guk5kairSb7Tc-Yrz0AZ0uaO-PNP4PeTCgR1qqGenLJ8X7eQI88F9q4BSXduVYSnJPKbc8t7nYg1M_zcuduAiPu5MiLYQN-au222GYaWoJCXpWYu71hmnrW3FETKdT3uYUi2wD2qgZ6YpKMl2f1fw6-bl_Yn0ZnnzxXBIZLM2zTTHDvlVA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Claude Code умеет выполнять команды ещё до загрузки навыка. ⛄ В SKILL.md можно и…</title>
-      <link>https://t.me/vibecoding_tg/4560</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4560</guid>
-      <pubDate>Sat, 05 Dec 2026 03:59:58 GMT</pubDate>
-      <description>Claude Code умеет выполнять команды ещё до загрузки навыка. ⛄ В SKILL.md можно использовать конструкцию ! + команда в обратных кавычках, например !`gh pr diff\`\ . Claude Code сначала выполнит команду, подставит её результат в текст навыка и только после этого передаст его модели. Это позволяет заранее загружать нужный контекст без дополнительных обращений к инструментам. Например, при работе с pull request модель сразу получает его diff, а не тратит отдельный ход на запрос изменений. Есть и ещё кое-что. При использовании context: fork создаётся отдельный субагент с навыком в качестве промпта. Он работает в фоне и не видит историю основного диалога, поэтому сам навык должен содержать весь необходимый контекст. Если команда завершается с ошибкой, загрузка навыка прерывается. Поэтому для команд, которые могут завершиться неудачно, рекомендуется добавлять || true . https://code.claude.com/docs/en/skills</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CTFBVeAuBMH3iIpzciEPJW5hzx97liI_M5B7tBjyxrCB_Cd2iKltJeW1JRxg6sxtj4W2EpyOBgCb2F1kWKeiPZkr5utupnEHzuwQRrSkmlO10RToPln1raa475g2vZTSQptc4vLTJxC3DdSEz1g9FypUGzXjq6YPUgyOUJjHg3zjS-DNXm0UHB8mh27IiGimC5-1QJsI7ECvA52BlFoi5NHoGZAVDtgwRX2V_X_69XzlHXd-snCAYmGtQHtFk7UYbUilgJL_P5elqWDdF-66YTDEyAGzAPhWReswEmZdlktEt09x0TcncDBPH3v63lOAKjpw3vV2TmkUyurwCnqx8A" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>В Claude Code появилась новая команда harness-audit для проверки инфраструктуры …</title>
-      <link>https://t.me/vibecoding_tg/4559</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4559</guid>
-      <pubDate>Fri, 04 Dec 2026 17:19:58 GMT</pubDate>
-      <description>В Claude Code появилась новая команда harness-audit для проверки инфраструктуры ИИ-агента. 🔪 Запустить её можно так: /claude-api harness-audit Команда проверяет настройки агента и помогает: - Находить код, рассчитанный на устаревшие модели. - Проверять ограничения циклов, субагентов и управление контекстом. - Выявлять ненужные обходные решения и дополнительные напоминания для модели. - Определять параметры, требующие повторной настройки. - Предлагать исправления в виде изменений кода (diff). - Формировать план проверки предложенных исправлений. Важно: проверка полностью выполняется в режиме только для чтения. Команда не запускает и не изменяет код вашего проекта.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/IgUBw-YPuF7Ka90i28_TAZqMPfYai-aLwzXZee0lae-1FtOpnXPdmv2ZqLXZuyvO-5-DNCW6FTtCSMJ_-wCM-D3doXKUm7LKZz4KP8sXBwTTVO3omXdPE2ErmaafWe9zbxswYI7zXAezhf2LccXhmFx8oBTEhFglmXM2cMg24o0xwAf_Vo3dflDRPZdmZsY_425Jp2r_s1guDTDxzeD7uJ2U9vJ8UoBZ1ycCCc98U6gLLzyLEtwThMjGnHO-LkF1A5-zOCBWDsDUGahopNAiXhEl1LJDf1BYo7DLh38GymuE3VeVkuMldgwh4MdtkQMEv2Evxgr6Q1Jkmm0EsJzlag" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
