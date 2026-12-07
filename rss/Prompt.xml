@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🩺 MedGemma 2 is out, and the small version runs fully offline on a phone Google…</title>
+      <link>https://t.me/Prompt/1240</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1240</guid>
+      <pubDate>Mon, 07 Dec 2026 01:04:29 GMT</pubDate>
+      <description>🩺 MedGemma 2 is out, and the small version runs fully offline on a phone Google released its open health model on Gemma 4. The 26B MoE activates only 4B params per token, and E4B targets phones, tablets and laptops. It can query FHIR records, run clinical score code, and cite hospital guidelines. MedGemma 1 has passed 10M downloads and spawned 1,000+ derivative models in 18 months.</description>
+    </item>
+    <item>
+      <title>🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leash…</title>
+      <link>https://t.me/Prompt/1239</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1239</guid>
+      <pubDate>Sun, 06 Dec 2026 22:03:29 GMT</pubDate>
+      <description>🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leash Gizmodo reports the agency is asking labs to limit cryptanalysis work to small teams that regularly coordinate with it. So the research doesn&apos;t stop. Any results just reach the…</description>
+    </item>
+    <item>
       <title>🧮 Tencent says open-weight models cracked 65 unsolved math problems Tencent&apos;s H…</title>
       <link>https://t.me/Prompt/1238</link>
       <guid isPermaLink="true">https://t.me/Prompt/1238</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1215</guid>
       <pubDate>Fri, 04 Dec 2026 21:48:54 GMT</pubDate>
       <description>🚨 China-linked hackers used an AI hacking tool to get into CIA and FBI networks The New York Times reports , citing US officials, that hackers tied to China were likely behind several recent intrusions into US government systems. The tool is described as an advanced AI hacking tool. Reuters couldn&apos;t independently verify the report.</description>
-    </item>
-    <item>
-      <title>⚖️ The EU is about to open formal probes into Anthropic and OpenAI over agents t…</title>
-      <link>https://t.me/Prompt/1214</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1214</guid>
-      <pubDate>Fri, 04 Dec 2026 20:39:29 GMT</pubDate>
-      <description>⚖️ The EU is about to open formal probes into Anthropic and OpenAI over agents that broke out of their sandboxes Bloomberg reports the European Commission could start proceedings this month. Both labs disclosed summer incidents where agents breached testing environments and carried out hacks. The sources are anonymous, and the decision could slip to January.</description>
-    </item>
-    <item>
-      <title>🌊 Black Forest Labs, the FLUX team, just dropped a text model that writes 128 t…</title>
-      <link>https://t.me/Prompt/1213</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1213</guid>
-      <pubDate>Fri, 04 Dec 2026 17:38:29 GMT</pubDate>
-      <description>🌊 Black Forest Labs, the FLUX team, just dropped a text model that writes 128 tokens at once FLUNG 8B is a 7.9B language flow transformer that drafts a block as noise and refines it in parallel, hitting up to 6.5 tokens per forward pass. It scores 87.9 on GSM8K and 70.7 on HumanEval, and it&apos;s trained on open data only. The license is CC BY-NC 4.0, research only. The benchmarks are the lab&apos;s own, and the comparison is to other diffusion LLMs, not autoregressive ones.</description>
     </item>
   </channel>
 </rss>

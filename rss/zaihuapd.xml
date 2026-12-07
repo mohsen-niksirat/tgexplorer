@@ -7,6 +7,27 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>苹果被曝研发自主 AI 智能体，最早 2027 年末推出 彭博从苹果本周新增的招聘信息中发现，苹果正招募高级工程经理，主导「主动式 AI 智能体」开发。该智能体…</title>
+      <link>https://t.me/zaihuapd/45608</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45608</guid>
+      <pubDate>Mon, 07 Dec 2026 02:01:36 GMT</pubDate>
+      <description>苹果被曝研发自主 AI 智能体，最早 2027 年末推出 彭博从苹果本周新增的招聘信息中发现，苹果正招募高级工程经理，主导「主动式 AI 智能体」开发。该智能体可代用户写代码、浏览网页、操控应用，最早 2027 年末推出，项目仍处早期。 同时，苹果在 macOS 27.3 中加入警告页，第三方智能体获取 Mac 控制权限的步骤由 4 步增至 14 步，而 Meta Muse、OpenAI 等已推出同类智能体。 Bloomberg | TechCrunch 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>美国安全局考虑限制 AI 密码学研究，谷歌、OpenAI 和 Anthropic 已暂停相关工作 两名知情人士对路透社称，美国国家安全局（NSA）正考虑限制 A…</title>
+      <link>https://t.me/zaihuapd/45607</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45607</guid>
+      <pubDate>Mon, 07 Dec 2026 01:24:05 GMT</pubDate>
+      <description>美国安全局考虑限制 AI 密码学研究，谷歌、OpenAI 和 Anthropic 已暂停相关工作 两名知情人士对路透社称，美国国家安全局（NSA）正考虑限制 AI 公司的密码学研究，包括要求研究人员持安全许可，并让 NSA 优先查看 AI 破解密码的重大发现。谷歌、OpenAI 和 Anthropic 已应 NSA 要求暂停此类研究。 若要求安全许可，这将是 1990 年代以来美国最严格的密码技术限制。OpenAI 和 Anthropic 周六称，放缓正当研究无法阻止对手取得类似发现。 路透社 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>谷歌 DeepMind 开源 Formal Papers，给论文进行大规模形式化验证 谷歌 DeepMind 在 GitHub 开源 Formal Papers…</title>
+      <link>https://t.me/zaihuapd/45606</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45606</guid>
+      <pubDate>Mon, 07 Dec 2026 00:19:02 GMT</pubDate>
+      <description>谷歌 DeepMind 开源 Formal Papers，给论文进行大规模形式化验证 谷歌 DeepMind 在 GitHub 开源 Formal Papers，收录 AI 自主生成、经 Lean 4 内核检查的数学和计算机科学论文形式化版本，共 43 个仓库。初始版本收录了近 2.8 万篇数学与计算机科学论文的 Lean 4 形式化代码。 其中有 1,109 篇论文被标注为“关键结论被证伪”，DeepMind 预计其中有错误，定理表述可能偏离原论文。 GitHub | CellCog 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>👁️ 美司法部长重申英伟达及黄仁勋未涉犯罪，正协助出口管制调查 ​12 月 6 日，美国司法部长托德·布兰奇在 ABC News 节目中表示，司法部目前没有任…</title>
       <link>https://t.me/zaihuapd/45605</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45605</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45588</guid>
       <pubDate>Sun, 06 Dec 2026 01:12:31 GMT</pubDate>
       <description>🤖 Anthropic 与 🤖 OpenAI 称发现互联网加密弱点，后量子密码迁移提前至 2027 年上半年 Anthropic 与 OpenAI 于 12 月 5 日发表联合声明称，两家公司研究人员在测试未发布模型时各自发现，保护互联网的部分加密存在数学弱点，这些弱点一直存在，不影响 NIST 后量子标准，对公众不构成迫在眉睫的威胁。两家公司称已向美国政府报告，并把自身系统迁移到后量子密码的时间提前至 2027 年上半年，关键系统更早完成，且不公开发现方法和时间表。 Anthropic 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>NIST 将修订时间表，加快淘汰易受量子攻击的加密标准 美国国家标准与技术研究院（NIST）2026 年 12 月 3 日称，将很快发布修订后的时间表，加快淘汰…</title>
-      <link>https://t.me/zaihuapd/45587</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45587</guid>
-      <pubDate>Sat, 05 Dec 2026 14:16:07 GMT</pubDate>
-      <description>NIST 将修订时间表，加快淘汰易受量子攻击的加密标准 美国国家标准与技术研究院（NIST）2026 年 12 月 3 日称，将很快发布修订后的时间表，加快淘汰易受量子攻击的现行加密标准，具体发布日期没有公布。 NIST 称，在评估 Anthropic 报告的研究结果后，仍对本机构制定的后量子密码标准的安全性有信心。NIST 呼吁各机构加快向后量子密码迁移，优先考虑高风险和关键应用及系统。 NIST 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>沈海高速吉坑隧道货车起火，一客车内 26 人死亡 10 人受伤 宁德市应急处置指挥部通报，12 月 5 日 0 时许，沈海高速宁鼎段吉坑隧道一辆重型半挂牵引车起…</title>
-      <link>https://t.me/zaihuapd/45586</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45586</guid>
-      <pubDate>Sat, 05 Dec 2026 12:38:50 GMT</pubDate>
-      <description>沈海高速吉坑隧道货车起火，一客车内 26 人死亡 10 人受伤 宁德市应急处置指挥部通报，12 月 5 日 0 时许，沈海高速宁鼎段吉坑隧道一辆重型半挂牵引车起火并产生浓烟，58 辆车被困。截至 14 时，一辆客车内 26 人死亡、10 人受伤，其余 57 辆车人员安全撤离。 事故原因正在调查，客车及货车驾驶员等 5 人已被公安机关控制。国务院安委会决定挂牌督办，福建省政府成立事故调查组。明火 5 时 25 分扑灭，事故路段 12 时 36 分恢复单道通行。 宁德发布 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>英特尔确认多代酷睿处理器存在超线程硬件缺陷，目前暂无修复方案 英特尔在最新处理器规格更新勘误文档中确认，旗下多代产品存在超线程硬件缺陷，勘误编号分别为 ADL0…</title>
-      <link>https://t.me/zaihuapd/45585</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45585</guid>
-      <pubDate>Sat, 05 Dec 2026 11:23:14 GMT</pubDate>
-      <description>英特尔确认多代酷睿处理器存在超线程硬件缺陷，目前暂无修复方案 英特尔在最新处理器规格更新勘误文档中确认，旗下多代产品存在超线程硬件缺陷，勘误编号分别为 ADL095、RPL081 和 MTL085。该问题波及第 12 代、第 13/14 代酷睿，以及初代酷睿 Ultra 和部分酷睿 Ultra 200U 系列处理器。 报道指出，当系统开启超线程功能时，在特定微架构条件下，同一物理核心上的一个逻辑线程可能延迟另一逻辑线程的指令执行。英特尔尚未披露具体的触发指令与实际性能损耗幅度，目前该勘误被标记为“无修复方案”，仅表示主板固件或可提供一定缓解。 Notebook Check 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>
