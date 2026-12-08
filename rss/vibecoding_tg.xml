@@ -7,6 +7,22 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Октябрь: Reverse Engineer Anything . Ноябрь: Rust Anything . Декабрь: Go Anythin…</title>
+      <link>https://t.me/vibecoding_tg/4593</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4593</guid>
+      <pubDate>Mon, 07 Dec 2026 19:01:20 GMT</pubDate>
+      <description>Октябрь: Reverse Engineer Anything . Ноябрь: Rust Anything . Декабрь: Go Anything. Теперь появился Go Anything — инструмент, который позволяет ИИ-агентам постепенно переносить существующие приложения на Go, не переписывая весь проект целиком. Что он умеет: - Анализировать существующую кодовую базу. - Находить узкие места производительности. - Переписывать отдельные функции на Go. - Сравнивать новую реализацию с оригиналом. - Запускать тесты для выявления различий в поведении. - Сравнивать производительность обеих реализаций. - Постепенно заменять исходный код на Go. Поддерживаются TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell и Swift. Получается ИИ-агент самостоятельно переписывает код на Go, а Go Anything проверяет, сохраняет ли новая реализация поведение оригинала. github.com/boracomet/go-anything</description>
+      <enclosure url="https://cdn4.telesco.pe/file/MMLyDqaszK_yAJ9Iy0q4rf5TtUNkFOywkzfkkpHTEZAiF37_p9gTKIAALadcMkm5FWZ5PXOCuoZMWbJHZAdoxy0tCQPcFaGpNYEQic_mVAXcR3PTZ6FCt_u5zLzniMOx9MMDkXXQ-DxhOJeYlyQmSxyOn7wKUANEwoJThqECUnhQXRCT-oLDzRW-rYhBgtdW7RduL0abygAhUU0sfdeLPz2nF2A05HmnUQgCHcxzrtq9XD7XMpC5si7oVcaudnQQAZjf6pcU07R_ziIedsckfrYJJ-nPY6QnsaasNtvWtYuo4PvntFPrHRGB2di_Oq_O0NwxYSC147tij92PBoocWw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>В Antigravity появились встроенные команды /grill-me и /plan . Если вы ещё не пр…</title>
+      <link>https://t.me/vibecoding_tg/4592</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4592</guid>
+      <pubDate>Mon, 07 Dec 2026 15:18:01 GMT</pubDate>
+      <description>В Antigravity появились встроенные команды /grill-me и /plan . Если вы ещё не пробовали /grill-me , она позволяет не тратить время на бесконечную доработку промпта. Вместо этого ИИ-агент задаёт уточняющие вопросы по одному, пока задача не станет достаточно понятной. В сочетании с /plan это позволяет получить готовый план действий, который можно проверить и утвердить до внесения каких-либо изменений в код. Использование обеих команд значительно сокращает количество переделок.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/a5B0Hxiex6nAXfhDLWGUgKsJphic4p24dFXzT81ZANfmtXNdc6bjNHCNg7cRUSKj3lp0K_gm6WRjdZabx2fwQbJAuMfspeuS7cOD7Zh7vDfXwbE5vTor6kTyBUM6eFryQHU4U_VGkX62aSjmrSwzN7skhIbklminzUYF3_RtFvuVvbjrjMTsRXs378F8Vem9tiRg7kYujath-jXGhW5pEqf2wJ7pXw80-85s5557kzNBigCXF8RHpL1OD8aFkGQgRtXklQ5b35nOsZSZD8XumKQUw7GKJidUz0ALrSuY_Q1aFj40a3rDCuX9vUe0oZJ3_airgQr9BsiNxjgps9Quxg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Исследователь кибербезопасности открыл исходный код Zword — альтернативы Ghidra,…</title>
       <link>https://t.me/vibecoding_tg/4590</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4590</guid>
@@ -59,7 +75,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4584</guid>
       <pubDate>Mon, 07 Dec 2026 04:01:01 GMT</pubDate>
       <description>MiniMax открыла исходный код MFlashKV под лицензией MIT. Технология позволяет хранить KV-кэш на SSD стоимостью $1,25 за ГБ, обеспечивая скорость на уровне HBM. Результаты тестирования: - Стоимость 1 ГБ: $1,25 для SSD против $220 для HBM. - 768 одновременных сессий MiniMax-M4: медианная задержка 14,2 мс на токен, на уровне конфигурации с использованием исключительно HBM. - Пиковая скорость генерации: 53 800 токенов/с против 38 800 токенов/с у системы с одной HBM. Полный движок на C++ и научная статья объёмом 35 страниц уже доступны на GitHub. https://github.com/MiniMax-AI/MFlashKV</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Tn4U8DYJ4Y8IDEsEzBMQwny9SqN_cgTbDhPOn-gKBWVRoEhPJJ6fh1Kz0ioIEYFZ1BALvse2MPKvC4MhC8GXDqXzBuRPM72N4l6Yhrf86zz9pe8jwayq0z05ScrUwsJlTy8k8WoCP9UIS1Mb3JPaezA-rxyI_Zep3cvdteArOw-eJ5KZde1H_zM1ZxsCa_cJ_u2uy2WE52mi5JR7Dbj-RyySzJ_PR4ETX1lnS9AsjEcpfs3Ciqs_v1-SHebAbelLiZVWQsT5nbXQHq3cA55VNJxWiqDJ1Qb5-TcXNvIWonFB4T4fcrdcTAtgqfsyxy3YS3g0AKAL44iUFi9xIdy0sg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tj5Q_m4zxn4ZdUNTjXTulQ2jYsFKGgiPTWJ4kaB_BMGJS_XnqKKZhUE6uNMSTRgYLgjiQ-NKJNay90lX6hCI7FVmrwgJP5ATTh677oaIijwJLY86zEBPnqqwuykgYqmpF7Z8_xLU3vfuKcWf3yvaRZUjO-Ov_OUZdW2paYu7wBq5FXhgkgS60XFDLm6lirCz8Fcz2YmOYkF5CgCPn3J5kLwzM_NN8_H_gcfGh5Q-sZqBatOY9UgvVzZ4K4xeajGGSezVOpCWxJIAnoHkbOXD_VfuogyIzh1xLxcji6fDC2-yTeVsspC_HaB4izIB-iQSxxbKxPo0EY8dHDg2cgtWSw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🚬 🚬 🚬</title>
@@ -67,7 +83,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4583</guid>
       <pubDate>Sun, 06 Dec 2026 20:22:58 GMT</pubDate>
       <description>🚬 🚬 🚬</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tzxbEOzbUKK4KAJnIFg4SPSME6M6IORy4ZJkwPgZgqxFJl141x1KB7tWBAsxG0YtoAjzVTA3BLHXw2mllo5Arv7b0EW5mG6R6XfFr3GLInu0Hw0yeFjlSd_01ocm6Y7W3W1x_LFQ9gXb19Dlwa55g04h5bY5kXumMoMn2NsWoztVvRZws6RhUXMyCa8Zyzqx_Laguc8ffqeSm5KwFnYiMTZGUwdyrI2C0B6zLeXCje7y06vIr9D6a24xJmpGAXowoIUTNAImBzsLmT8T2sdM-WLb1rHBCpVjXvutWs-d0EHXKmViPcotwXZlfnkgPQhGMmnTq90yXcJlf4tWPgliLA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/jCROg2kygRC46sIAdUhv5DxPscavgs6hZ8gleO8Gecaz0EvKB7teuVdzUgGWlP4bZNsCBtWbMzHtxMRfkxGiRP_qobZXlo1YjfV6pW3T7kwolfkecukGHbQ1CcywrEl0DqyoinXuRkg1xbI6yk6I1xXpDBzNPyCPCDmQKZH12dbq1zo4uNEuJ1CrmfT3jIGtb93MfCL9Kf8-VEBZ_vrbqJ9C6mFghi_Eq1x8qyQfYugFE96YI3rus4CArtUiXH-rSjICKW3qk6xPI227lswHluJ-fDHOD9aZ1GzFQ7Om8e-ahoqMSvgNDMqBZAKN5aJzKRET-8Uw6o2DCcH-QK8p2Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4582</title>
@@ -129,7 +145,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4572</guid>
       <pubDate>Sun, 06 Dec 2026 04:32:58 GMT</pubDate>
       <description>Пользователи Antigravity! Ваш лимит Gemini восстановлен до 100%! 😮 Руководитель Google Antigravity, Arun Mohan сообщил, что платформа преодолела отметку в 5 миллионов активных пользователей в неделю. В честь этого Google сбросила лимиты Gemini для всех пользователей по всему миру. Сброс распространяется только на модели Gemini. Лимиты Claude и GPT продолжают обновляться по обычному расписанию.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eJzfQ4BySdF_eIq33G_1-BfHMTz40JRqiMr-79q0Q1-tSJEnTwm3eZlZSYO2g2Co5lfT5uAFvnyweP9TJl-DRa4-bT2X5YPppGaV8gcTib_QHtDn51m62AVnWsXHm9Azkcwm7wbrNzIZlS3xAEDPEumJHBMnGxNQZOFDFZxnXPAZK7QH0xy3ogNmfl0wfYQAgzKZgE5rv6kJiQ-Xf7YwFUXYr8hoX5gLtyeAzy-c4IEjG0et6Pxw-W4nRbpqkpFJNUI6Z8lsfek3srkiGXvVpEzHRK_ayEgNkwawRjy31N7Gt4flTgnBuWT_usYizsiWcNHLkwlXM6wNlCZkecCNPQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/NP9cmURyK581p11LUBevLl_GQivbbeRgAkF8hZ9n6wZ25c3VqINOANHXBbv3CzsUkKOpwgtGBYxTykcdASQXg13Tb7kS3u0CdttUt2xRpFQCrpLVhM6S44oJtLtO-7nbrVx_Jh6t-ISo1tUVRU4JEOd_Y3jPpcqqGKH7im5YUoZ21ENVi6QfmSj0GeHa80pxqmOrRLTDJ0LwC8CryoWAu4e1mBvh9_SUB7D7WicLaLkM2yMqpKiO_FZvV5ge7C4lHp-ju7IK5QxQcDDggjqtHFvkRLnxB_Q-0wm9TXX7tiwdr61H4dGXc3OxQVeSp84gaJ4C_bfZlrSEjHZWNVM0oA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4571</title>
@@ -137,7 +153,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4571</guid>
       <pubDate>Sat, 05 Dec 2026 20:22:58 GMT</pubDate>
       <description></description>
-      <enclosure url="https://cdn4.telesco.pe/file/BmLCl1Ljrf44HnLJ3-5S0TZN5yYL-BiT2albguwjfX6wQdIiAxUSCB0jlEjRYD0NHIxkA3fdlhoQ5cJMjv95lvle2z59h0wvs-HVf-Tsc10nokmyFLjkq1sHaE_ixMi4dKcqCH4dI4q4FY_Gp_SjT67c34GhsyvpR3aamRKv4U3shovmGXp_2dEiSYGOt1kgfNBLqntO2_6M_CimFeSxqoqEpt0HpQvKgh-y3PjKRL6wrULxgIneKdbDcMGqTbCcJkJluk5RDFT9698NOWnNKMue7hWg64CBL_umzHMtQ0oG84aUgNXvJuJE4DID8-0JxMT3Q_mNhdXNm9fDCALSLw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/FiWy6E3uaOwlZROOjTAY8OJKOPvTdBPR1-H0LTnvtZFqJCIXH0h8re52u_FgSszufYb7yc5PrhJkdpwX5CCyQi4Cu1wK1hkgQUTOTAGuU2zm4gJ_m5Rc8VeYA1d6HA-KhvyW13Y2ooKnN4kKsZT54NzyIi4Aa7V_EahXZp3zIga83mwP6CTdt82NZHk4fuLlQVg4y7J1maHH7yiNps1DyRrEQHNvPEEoqgDL9Y1nH6lsKiC1_QP1K3svBlK27bGOwhsfCZXYsd9Az8ChZIryiOGAqF7LRlNL9mZLoda_KNVqAgC7HAqEOwoDgxkj_KMxC0XK_HWtvl1ea6mrhs2aNw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>OpenAI выпустила mcpfs — открытый проект, который превращает MCP-серверы в файло…</title>
@@ -145,21 +161,6 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4570</guid>
       <pubDate>Sat, 05 Dec 2026 14:16:58 GMT</pubDate>
       <description>OpenAI выпустила mcpfs — открытый проект, который превращает MCP-серверы в файловую систему. 👍 Теперь ИИ-агенты могут использовать инструменты MCP так же, как команды терминала. - Находить MCP-инструменты по мере необходимости. - Читать ресурсы как обычные файлы. - Получать доступ к файлам Agent Skills. - Объединять несколько MCP-серверов в одну файловую систему. Вместо загрузки описаний всех инструментов в контекст агент может находить только те инструменты, которые ему нужны. Это также позволяет существенно сократить расход токенов. Проект написан на Rust и полностью открыт. https://github.com/openai/mcpfs</description>
-    </item>
-    <item>
-      <title>Grok раздаёт разработчикам подписку Ultra стоимостью $200 в месяц бесплатно. При…</title>
-      <link>https://t.me/vibecoding_tg/4567</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4567</guid>
-      <pubDate>Sat, 05 Dec 2026 11:59:58 GMT</pubDate>
-      <description>Grok раздаёт разработчикам подписку Ultra стоимостью $200 в месяц бесплатно. Приём заявок уже открыт. 🍿 Участники программы получат доступ к Grok Build, API, Imagine и Grok Bot, а также ранний доступ к новым моделям и функциям. Кроме того, разработчикам предоставят прямой канал связи с командой Grok. Подать заявку могут разработчики, создатели проектов с открытым исходным кодом, авторы контента и команды. Если вы работаете над собственным продуктом, при подаче заявки выбирайте категорию Builder или Creator. Заявка занимает около минуты. Потребуются имя, электронная почта, аккаунт X, GitHub и ссылки на ваши проекты. Заявки рассматриваются по мере поступления. Если ваша кандидатура подойдёт, команда свяжется с вами по электронной почте. Подать заявку можно на https://grok.com/builders</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Q4IeFJPyuAd-TNb1yO_5_Ms7CrNkuX8L2Q-aGpkC5P_n95Q1spAlTlPeJtgUpOs228oPxaO2PqNrZB4e0_WnsFVNTjYS7XuTEN_iteGW8VOPTR_DACuRxEiRVZCSVkuY215YAgf5mKhki64mljMw5-4M9A5e11WCmrHWjMx3z3Y8VURxZjfDae1MnzCoynB0_mUNih7oAgFpd38sZHHaTYR2PjDqnSp3xY4UJISO7wlUNUk5Qc5PESUjFIXA-lsIuqAHqsjxYxYu85p5q4f8voECGJuhjrlIFC0zsnOb1SkhkAvRbRiiKxzY2oeuTJ_rj8yfCXlX-CskR2qjCPvfLA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Microsoft представила SICO — нового мультимодального ИИ-агента для управления An…</title>
-      <link>https://t.me/vibecoding_tg/4566</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4566</guid>
-      <pubDate>Sat, 05 Dec 2026 10:12:58 GMT</pubDate>
-      <description>Microsoft представила SICO — нового мультимодального ИИ-агента для управления Android. 😮 В основе лежит дообученная модель Qwen3.5-4B. Она будет доступна в четырёх размерах: - 0.8B — 1,7 ГБ; - 2B — 4,4 ГБ; - 4B и 9B — пока не опубликованы. При этом в том виде, в котором Microsoft поставляет SICO, модель не запускается непосредственно на смартфоне. Она работает на вашем компьютере с GPU, а специальная среда Sico-GUI управляет Android-устройством через USB-подключение и ADB. Агент делает снимок экрана смартфона, анализирует его и самостоятельно выполняет нажатия и жесты. Затем среда передаёт устройству необходимые команды. Получается полноценный ИИ-агент, способный управлять телефоном через визуальный интерфейс. https://huggingface.co/microsoft/Sico-GUI-4B</description>
     </item>
   </channel>
 </rss>

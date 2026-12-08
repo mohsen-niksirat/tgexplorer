@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🔒 Script That Sends Data Brokers Deletion Requests f*ck_data_brokers.py is a fr…</title>
+      <link>https://t.me/Freelancer/1146</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1146</guid>
+      <pubDate>Mon, 07 Dec 2026 14:02:42 GMT</pubDate>
+      <description>🔒 Script That Sends Data Brokers Deletion Requests f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. It is one file with no dependencies, and it runs on your computer. It writes the letters 20 at a time for 600+ registered brokers. ✔ Writes legal letters citing your local law ✔ Sends from your own mailbox or a send page ✔ Reads broker replies and drafts your answer ✔ Chases brokers that go quiet ✔ Python 3.8 or newer, MIT licence ✔ You still fill in web forms and CAPTCHAs ▶ Open on GitHub For anyone who wants their name off people-search sites. 💻 @internet</description>
+    </item>
+    <item>
       <title>🛡 Your Account. Our Priority. Having trouble with your social media accounts? A…</title>
       <link>https://t.me/Freelancer/1145</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1145</guid>
@@ -26,13 +33,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1143</guid>
       <pubDate>Sat, 05 Dec 2026 15:34:02 GMT</pubDate>
       <description>🛠 PhoneBox Turns an Old Android Phone Into a Desk Panel PhoneBox turns a spare Android phone into a touch control panel for a Windows, Linux or macOS computer. A small desktop agent feeds a full-screen Android app over USB or paired Wi-Fi. You design the layout in a browser editor. No root access or cloud account is needed. ✔ Shows live PC stats like CPU load and network speed ✔ Tracks Claude Code and Codex sessions and AI quotas ✔ Touch shortcuts and macros, plus media and OBS controls ✔ Works with webhooks and Home Assistant ✔ MIT licence, Windows releases still unsigned ▶ Open on GitHub For anyone with a phone in a drawer and a desk that could use a status screen. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🐧 unkernel: A Real Linux Kernel in WebAssembly unkernel is Linux 7.x compiled t…</title>
-      <link>https://t.me/Freelancer/1142</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1142</guid>
-      <pubDate>Fri, 04 Dec 2026 14:25:19 GMT</pubDate>
-      <description>🐧 unkernel: A Real Linux Kernel in WebAssembly unkernel is Linux 7.x compiled to a single WebAssembly module. It boots to a shell in less than a second. The kernel itself is compiled code. Only user programs are emulated, as unmodified aarch64 Linux binaries, so Alpine and Debian packages run as they are. ✔ Alpine prompt appears 0.3 s after node launches ✔ Runs on your device with no server ✔ Works in Chrome, Edge, Firefox and Safari ✔ Install packages with apk add ✔ Zero-dependency TypeScript SDK on npm ✔ CPU-heavy programs run well behind native ▶ Open on GitHub For developers who want to embed a Linux shell in a web app, or just open one in a tab. 💻 @internet</description>
     </item>
   </channel>
 </rss>

@@ -7,150 +7,154 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
-      <title>最新话题 - 2026年12月7日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
-      <link>https://t.me/linuxdoit/419111</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419111</guid>
-      <pubDate>Mon, 07 Dec 2026 13:15:03 GMT</pubDate>
-      <description>最新话题 - 2026年12月7日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>一手好牌打得稀烂，感觉也就这样了 985 计算机本科毕业已近半年，快到年底了，考研感觉大概率要完蛋。对于就业也几乎没有做好准备，作为最早开始靠 Vibe Cod…</title>
+      <link>https://t.me/linuxdoit/419162</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419162</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:58 GMT</pubDate>
+      <description>一手好牌打得稀烂，感觉也就这样了 985 计算机本科毕业已近半年，快到年底了，考研感觉大概率要完蛋。对于就业也几乎没有做好准备，作为最早开始靠 Vibe Coding 走捷径搞定学校里所有事情的那帮人，现在连手写代码都成问题。大抵是长期有一种错觉，就是觉得&quot;我还有操作空间&quot;，然后每次面对重要的选择，不知出于什么心理，往往会最终选择那个被证明对自己更困难的选项——简单来说就是一手好牌打得稀烂。 举个例子吧，大一入学的时候恰逢疫情，关在学校大半个学期，每天在宿舍睡醒了就是打游戏，最后不出所料，高数线代侥幸极限速通，但绩点也变得有点难看。然后一步错步步错，由于担心绩点的影响，又头铁去尝试选拔了一个计算机学院和微电子学院合办的专业计划（大概就是把计算机和微电子的课程揉碎了搓成一份新的培养计划），刚开办不久，声称保研率绝不低于计算机本专业。可能是由于很多人觉得这个培养计划不靠谱，最终居然没招满，然后我就阴差阳错分到了这个&quot;新&quot;专业，当时想着咬咬牙或许还能证明下自己。 但是糟糕的还在后头，由于这个培养计划最初是四年制的，而我们这批又已经在原专业学了一年多了，有些前置课程没学的情况下，就要给人硬上微电子的专业课，那可想而知，绩点变得更难看了（最傻逼的是，我不知道为什么当时还想着加入了学校的大学生方程式车队干电控，然后或许是我足够倒霉，队伍当年由于资金不足最终甚至没有参赛），然后一路滚雪球到大三上学期，数字的、模拟的集成电路都挂了科（这里也是因为自己搞极限操作给大三上学期攒了一堆课，忙不过来还想速通，但是殊不知计算机的课能速通，微电子的课就不太可能了），保研基本没戏。而且不知道为什么，与此同时，脑袋一热就滚去干了 RoboMaster，想着打打比赛让履历更好看一点，但是由于当年团队发挥得不好，最后拿了个国二草草收场（而且还由于是算法组的，也没学到足够硬核的工作技能）。 到了大三下学期结束，正常人这个时候应该认真准备考研了吧，但是因为学校安排了暑期实习，然后大四上学期还有课程，再加上挂了科的课程还得准备重修和补考，又忙又没有规划好，然后考研也寄了。大四上学期，正常人该搏一搏春招了吧？我又没有相关准备，想着大不了考研二战吧，然后随着毕设之类的琐事就这么稀里糊涂毕业了（说实话我还庆幸自己能毕业，数集和模集是二次补考才极限通过的）。 这时候工作也没有，考研也没搞定，寻思回了家好好二战吧，这个时候又做出了一系列愚蠢的决定。首先是毕设的导师找上了我，他或许真的觉得我毕设有说法（当初毕设打分说实话确实不低，后来评学院的优秀毕设被其它几个发过顶会的科研大神一脚踢死了），说看能不能把这篇毕设好好改改发个当时比较近的国内会议，我寻思反正我一无所有，那就干吧，结果干了一两个月，最后文章被拒了，又是草草收场。那都这样了总该好好拼一下二战了吧？这时候我又觉得能操作了，神之一手填了浙软，沟槽的 11408 是真难啊，数学一死活搞不定（或许我本来人比较蠢，数学也烂，不然为什么本科学得一团糟，均绩没过八十呢？）（而且考研复习这段时间，恰逢几家 AI 公司斗法，天天沉迷领赛博鸡蛋然后搓各种没用的东西（这玩意肯定容易上瘾），幻想能搓出个几 K stars 的项目拿去应付复试，最后也是潦草收场）。 临近考研也就十来天了，说实话看不到希望，也对不起父母。打开求职软件又突然意识到自己什么拿得出手的东西都没有（机器人相关的算法岗或者数字 IC 测试我觉得或许还能干，但绝大部分要的都是硕士，这下彻底死锁了），焦虑到躯体化，甚至有很多无法控制的极端的想法，（而且回看我从小的经历，很难排除有 ADHD 之类问题的可能），或许我真是废物吧？ 129 个帖子 - 102 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: KevynZ)</description>
     </item>
     <item>
-      <title>如果程序员岗位还能再撑一年，这一年大家会怎么做？ 看到前面佬友说能撑五年，我是个悲观派，我感觉就是 1-2 年，已经近在咫尺了。 干了快 10年了，数了数自己会…</title>
-      <link>https://t.me/linuxdoit/419110</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419110</guid>
-      <pubDate>Mon, 07 Dec 2026 10:24:03 GMT</pubDate>
-      <description>如果程序员岗位还能再撑一年，这一年大家会怎么做？ 看到前面佬友说能撑五年，我是个悲观派，我感觉就是 1-2 年，已经近在咫尺了。 干了快 10年了，数了数自己会的技能，会修电脑 打印机，修手机，回头还能开个维修店？ 155 个帖子 - 112 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 王大锤)</description>
+      <title>今天是我生日 祝我自己生日快乐:tieba_003: 68 个帖子 - 67 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: …</title>
+      <link>https://t.me/linuxdoit/419161</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419161</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:58 GMT</pubDate>
+      <description>今天是我生日 祝我自己生日快乐:tieba_003: 68 个帖子 - 67 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 匿名用户)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/GThFGw7vSHfopUNQWewauo6iW9fAK9fjfdmqwiQ0b7BdaNvhD8lG1IbaezYlR99RjkrpdKDQ2pKYBwq3xvSi0P_4pKMxZqAB6uZH1OQoJbtaNkh3Ch--ThpGvMATMu1Ce4gAiWAOj8SJ0_pmQjI_yLoYoKdT0qtA6WjqqQXHLVnc9nj_hZUPJia1hFAAqbWERLHT3BsJBq_dG9cRdpEeQ-ytM_ptM99ct71R_Qhb13pad1qRLlKajlD83-AWlysqls9Pzw2-nM0wRZOQdpY0fVlWSEQ7C7LoOzi5mrU1BWHa2ODRU80vHxmvReMmUOfNZNwUwMpBEpk8-N_YFWyv3Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>失业了，稍微聊聊 10月份入的职，然后来北京，租房，购置用具。这几天刚觉得做得还行，正准备再努努力，结果没有然后了。 公司挺好的，可能是我不太适应吧。我不太喜欢…</title>
-      <link>https://t.me/linuxdoit/419109</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419109</guid>
-      <pubDate>Mon, 07 Dec 2026 10:24:03 GMT</pubDate>
-      <description>失业了，稍微聊聊 10月份入的职，然后来北京，租房，购置用具。这几天刚觉得做得还行，正准备再努努力，结果没有然后了。 公司挺好的，可能是我不太适应吧。我不太喜欢和人打交道，就喜欢自己埋头做东西。但是产品经理，最主要的工作就是和人交流沟通，要让老板看到你在做什么、能推进项目进展。我呢，老板给需求，我就设计方案、处理方案、出原型；我喜欢做到自己觉得还行的时候再推进下一步，不喜欢每做一版就跟人沟通一版。 也有可能是这个岗位和我想要的不太一样。面试的时候说的是偏向生物学、虚拟细胞之类的，进去了之后更偏向产品设计。可能就是这中间出了点问题，最后导致了我失业。 北京太大了，每天往返通勤要近2个小时。工作时间9:30–18:30，加上通勤就是8:30–19:40，偶尔还要自愿加班。上班要倒地铁，下班要倒地铁，回家就感觉明明工作也不是很累，但是身心俱疲。 我是产品经理啊，设计原型、满足需求是我的工作，老板自己做的东西为什么也要我来测试？另一个项目为什么还要我来完善？ 虽然入职第一天就感觉想跑，但是想着找了那么久，好不容易找到个薪资还算可以的，就干吧，真的不能在家了。 现在躺在出租屋里。明天还报名了个生物学会议，也好，正好有时间去看看；周三约了个上海的线上面试，也得准备一下。除此之外，感觉好无力、好沮丧。 当初收到offer的时候还很高兴，毕竟我也算是湿实验转干了。现在除了找工作，是真的不知道该干嘛了。做代充，找不到客源；做小项目，也没有收入。 上周离职，现在还不太想和家里人说。 回家还是不回家，这是个问题。父母年纪已经很大了，回家每次看到我妈工作回来，就觉得很不孝——明明我已经到了成家立业的年纪，还是要靠他们。但不回去的话，我真的感觉再待几天心理会出问题。 北京太大了，虽然也有认识的朋友在北京，但是也说不了什么话；上班的时候做自己的，和旁边的同事还能稍微说一点；下班之后，除了给家里人打视频就是一个人；有时候我也觉得生活好没意思，可是要是我有问题我爸妈会伤心死的；我搞不懂啊，找工作的时候还好，为什么找到工作和失业之后反而变这样了呢？ 68 个帖子 - 52 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Kaiser41)</description>
+      <title>hub分享一些无限6.2sol 0.01 有需要蹬的可以领取 可以下载magpie插件脱敏 #27393 渠道 https://hub.linux.do/ 12…</title>
+      <link>https://t.me/linuxdoit/419160</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419160</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:57 GMT</pubDate>
+      <description>hub分享一些无限6.2sol 0.01 有需要蹬的可以领取 可以下载magpie插件脱敏 #27393 渠道 https://hub.linux.do/ 12 个帖子 - 11 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Max.suu)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/PPqU4yvoXFCEIas9vdBNc3HQanqZWN-U1s2U9RRwJfMB5RJil-3WrrnToNXxD_oP01JBtn7a1WBkDFCKGPyhDukxsuawWAmZbI-O6-qVBgGkZnkcvbt5nhGmaPufg3OD6A-5X3ICGSg4w-s-1ZORKUsq7WPQ3x7pltWkGGh20g8vf3mJYVo2ll1w146_RGma3UbSn57jAPwz5zBpDdA5QlIkzmb00xHKLA73eC-EgCxemXsmI114rsnZWeu_e0sd_AGF2ToeC47d3VKyZXyobQ2lnO5HPWc9xu1KrmWcn3gW7JAAIyUlOzYhToGHvM2OaMoXZATxoXx-ugDlVvEFPA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>我们领导喊我造超越UE4的引擎 我已经吃不消我们领导了，副总，大boss的姐夫。最近让我在地面站增加3d轨迹图，嫌弃我的细节少，放大后要求无损地图，加每处细节3…</title>
-      <link>https://t.me/linuxdoit/419108</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419108</guid>
-      <pubDate>Mon, 07 Dec 2026 10:24:03 GMT</pubDate>
-      <description>我们领导喊我造超越UE4的引擎 我已经吃不消我们领导了，副总，大boss的姐夫。最近让我在地面站增加3d轨迹图，嫌弃我的细节少，放大后要求无损地图，加每处细节3d房子。我说我的webgl引擎撑不起，他让我去把UE4、U3D搞离线，然后让我去开发一款超越UE4的引擎。我给他解释了半天，他让我回去再研究研究。 我要能造出这种引擎，我能来上班，我早拿绿卡了 :distorted_face: 35 个帖子 - 31 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: karl36)</description>
+      <title>悲报！以后上不了L站了 今天被公司监控到我用了VPN，以后不给用了，还要装杀毒软件以及重置电脑，以后更是要安装公司的持续监测软件，想其他的摸鱼都有被监控的风险了…</title>
+      <link>https://t.me/linuxdoit/419159</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419159</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:57 GMT</pubDate>
+      <description>悲报！以后上不了L站了 今天被公司监控到我用了VPN，以后不给用了，还要装杀毒软件以及重置电脑，以后更是要安装公司的持续监测软件，想其他的摸鱼都有被监控的风险了 😭 。 主要是，我不能上L站摸鱼了呀！！！ 😭 ，我VPN的最大用途就是看L站，这样一搞，我上班该怎么过啊 😭 ，还怎么看见有趣的佬友们啊 😭 我现在只有心碎的感觉，难过，今天本来想去健身房的，现在一点状态和心情都没有了，太难过了 而且我现在还有点怕公司倒查，查到我之前上班时间有很多时候在L站摸鱼，然后搞我（别让我赔偿或者无责辞退就行，我就摸个鱼至于吗！ 😭 ）。现在心情真的是万分沮丧，上班没有L站和坐牢有什么区别！ 😭 75 个帖子 - 60 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: perryhe)</description>
     </item>
     <item>
-      <title>年底了，大家攒了多少钱了 2026年底了，各位佬们今年都攒了多少钱了？ 123 个帖子 - 112 位参与者 阅读完整话题 via LINUX DO - 热门话…</title>
-      <link>https://t.me/linuxdoit/419107</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419107</guid>
-      <pubDate>Mon, 07 Dec 2026 10:24:02 GMT</pubDate>
-      <description>年底了，大家攒了多少钱了 2026年底了，各位佬们今年都攒了多少钱了？ 123 个帖子 - 112 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 好好学习)</description>
+      <title>终于理解为什么程序员猝死为那么高了 最近开始蹬AI，准备开发一套管理电子书的系统 我操，除非额度光了，根本停不下来呀 不吃不喝不睡不动 一包烟，坐一天 头疼欲裂…</title>
+      <link>https://t.me/linuxdoit/419158</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419158</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:54 GMT</pubDate>
+      <description>终于理解为什么程序员猝死为那么高了 最近开始蹬AI，准备开发一套管理电子书的系统 我操，除非额度光了，根本停不下来呀 不吃不喝不睡不动 一包烟，坐一天 头疼欲裂 还要上班 危矣 ⚠️ 佬友们切莫燃烧生命，身体是革命的本钱 与君共勉 😭 22 个帖子 - 21 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: zorto)</description>
     </item>
     <item>
-      <title>求职终面被挂 原因竟然是【观念不合】 本学渣10月底前面了一家医学中厂，创始人颇有名气+脾气。 技术面非常顺利，面试官认可我的工作，也认可我的一些技术积累。 技…</title>
-      <link>https://t.me/linuxdoit/419106</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419106</guid>
-      <pubDate>Mon, 07 Dec 2026 10:24:02 GMT</pubDate>
-      <description>求职终面被挂 原因竟然是【观念不合】 本学渣10月底前面了一家医学中厂，创始人颇有名气+脾气。 技术面非常顺利，面试官认可我的工作，也认可我的一些技术积累。 技术二面也比较顺利，面试官觉得方向匹配，可以加速推进，还说了很多未来工作上的细节问题。 牛逼的来了 ，到CEO面了。创始人一开始和我谈笑风生，后来问我，你对现在AI发展怎么看，会取代人吗 我个人认为AI是一个工具，可能可以取代简单劳动，但是要说完全取代人，还有很长的路要走，不是一时半会能解决的。 CEO脸色突变，说他认为AI是绝对会取代人的。强调说： 硅基！一定！吊打！碳基！ 当时没感觉什么，此中登也很快调整脸色，面试安稳结束。 然后就进入了漫长的等待，途中问过HR，HR一直说结果没出。 前两天去问的时候，HR甩了一句： 没有通过，和创始人观念不合 不想要可以直接拒，吊着我1个多月，然后突发 观念不合 ？ 奇葩公司。 43 个帖子 - 33 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: ellis)</description>
+      <title>佬们, 问一下, 这种家庭关系怎么处理? 心里一直憋着难受, 就在这里说说吧, 题主媳妇儿在24年5月份就离职了, 后来找2个月没找到工作, 在9月发现怀孕了,…</title>
+      <link>https://t.me/linuxdoit/419157</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419157</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:54 GMT</pubDate>
+      <description>佬们, 问一下, 这种家庭关系怎么处理? 心里一直憋着难受, 就在这里说说吧, 题主媳妇儿在24年5月份就离职了, 后来找2个月没找到工作, 在9月发现怀孕了, 由于孕反比较严重, 就一直没找工作, 持续到现在, 偶尔接个私活, 但是不常有, 期间基本是靠我工资负责所有的支出, 去年因为孩子要出生还买了房, 房贷支持一个月3000+, 孩子出生后因担心婆媳关系一直是她妈妈过来照看, 丈母娘还不错, 家里打理的都不错, 但是我跟媳妇儿观念好像出了一些问题: 1. 她一直不想找工作, 孩子出生后身材变胖, 不想出去, 在家还能多照顾孩子, 这个我知道孩子出生后晚上一直哭, 都是靠她半夜哄孩子 2. 收支问题, 我工资到手1W多, 但是还完房贷, 水电费, 每个月存起来也就5000多, 但是家庭花销很大, 原来钱都在她那放着, 但是后来查账发现存款涨的太少, 我就提议放到支付宝荷包中了, 这样两个人都能看到, 但是最近看到她每个月支出基本上都得4000多, 我都不知道买啥了, 有的时候甚至我的收入都覆盖不了家庭的支出, 我的想法是她在家里, 尽量减少家庭的开支 3. 两边家庭观念不一样, 她们那重视礼节, 每到过年过节, 长辈生日, 都给长辈发红包, 一年也得几千块, 我家里长辈知道我们养着孩子, 过年过节都给我们钱 4. 生活琐事观念不一样, 我这边压力有点大, 回家想多休息休息或者自己搞点事情做, 但是媳妇儿感觉回到家里得多陪陪家人, 陪儿子玩耍 感觉问题都出在经济上了, 这两年大环境不好, 我这压力很大, 尽可能想着减少支持, 但是媳妇儿从小没受过穷; 还有她确实把家里收拾的不错, 洗衣做饭啥的我都不用操心, 但是时间长了我心态有点失衡, 这里没有人认识我, 干脆就当个树洞说到这里吧 164 个帖子 - 131 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 别扒拉我)</description>
     </item>
     <item>
-      <title>最新话题 - 2026年12月7日18:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
-      <link>https://t.me/linuxdoit/419105</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419105</guid>
-      <pubDate>Mon, 07 Dec 2026 10:05:03 GMT</pubDate>
-      <description>最新话题 - 2026年12月7日18:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found --- 第 6 批处理失败: HTTP 404: Not Found --- 第 7 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>质询黄仁勋绝大多数议员 被曝收取Anthropic献金 英伟达首席执行官黄仁勋近日在美国参议院银行委员会听证会上遭多名议员轮番质询，随后有报道称，参与质询的23…</title>
+      <link>https://t.me/linuxdoit/419155</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419155</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:53 GMT</pubDate>
+      <description>质询黄仁勋绝大多数议员 被曝收取Anthropic献金 英伟达首席执行官黄仁勋近日在美国参议院银行委员会听证会上遭多名议员轮番质询，随后有报道称，参与质询的23名议员中，多达19人曾接受与其竞争对手Anthropic有关的政治捐款。 近日，据美媒Breitbart News报道，美国联邦选举委员会（FEC）的记录显示，17名参议员从雇主登记为Anthropic的个人那里获得了总计110.09万美元（约734.30万元人民币）的政治捐款。此外，该公司政治行动委员会还提供了3万美元（约20.01万元人民币），其游说备案名单中列出的游说人士则提供了7.48万美元（约49.89万元人民币）。三类资金合计超过120.57万美元（约804.20万元人民币），且几乎全部在过去一年内到账。 在全体参议员中，共和党籍参议员里基茨收取的Anthropic员工捐款最多，达23.45万美元（约156.41万元人民币）。此外，23名质询黄仁勋的参议员中，有16人曾参与Anthropic游说报告中提及的五项法案提案。 听证会上，民主党参议员安迪·金直接引用Anthropic的报告内容，就外国实体通过欺诈账户对人工智能模型进行“蒸馏”一事向黄仁勋施压。黄仁勋当时回应说：“这些问题或许应该问Anthropic。” 哔哩哔哩 质询黄仁勋绝大多数议员 被曝收取Anthropic献金_哔哩哔哩_bilibili 英伟达首席执行官黄仁勋近日在美国参议院银行委员会听证会上遭多名议员轮番质询，随后有报道称，参与质询的23名议员中，多达19人曾接受与其竞争对手Anthropic有关的政治捐款。近日，据美媒Breitbart News报道，美国联邦选举委员会（FEC）的记录显示，17名参议员从雇主登记为Anthropic的个人那里获得了总计110.09万美元（约734.30万元人民币）的政治捐款。此外，该公司政治行, 视频播放量 57270、弹幕量 28、点赞数 3797、投硬币枚数 33、收藏人数... 不是很懂 a÷为什么要针对黄仁勋，极端排华吗 :distorted_face: 12 个帖子 - 12 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: hibiscus)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/aH6S95mvtHzWpoY2C-6w6y17DCIwD_0-D39rQdPM9omT-zE5PlJBpap7YaO-Sl4whxdLWtUhxqp4OTjDXDxnYxcsC5QnMq2GCiBc94ftFqQz62sZ1r7f-eo4IknloLhT0MHFTDRozs8xaOnYljjDrDgYeuTm-U2Lw0uNyHpNJpe7AYU25J9Y4Qd5M60ZBdhs2QuFGYPjjbPfBFbwItdjzle956o-4SI1msee1YhqWlHMOJ1BSjttO3n5Z5TWa_xdnVEXNo8AkIHBj90DSmF2otZO6sQg7TKgTCbfSRSh4_m3KIUyAo90sznDxUnjx6JeN0rEIh_4RTqRWB0ir8dJNw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Anthropic CEO：如果中国同意参与，他将支持全球暂停前沿人工智能的开发。 68 个帖子 - 65 位参与者 阅读完整话题 via LINUX DO -…</title>
-      <link>https://t.me/linuxdoit/419104</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419104</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:12 GMT</pubDate>
-      <description>Anthropic CEO：如果中国同意参与，他将支持全球暂停前沿人工智能的开发。 68 个帖子 - 65 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Su)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hT3WDQ6qixYyMjucezxhg9vqyk03oB024MyJsEoW3a7DFbfbNiILuuTHmpvINzfGhPHHpSZIDY6b6HLhco1MV63xW7RDlMSB0YpfCNhZv00vdqlfO5N7nRZ4If04xnuAVx8ZesarYUSoSVJ2NHzrVhB1odXV8S4T70JVjKKWMYxopEkm8A3rXfGIzKOXlGeNTH3yXxgG5-AmM5WQH2poTiMMVJz_HTAx3CxSOSnc7J4IFzvZWzGa3kV7vmEmi23SaaNv1gUv1I-we_YKPNSMjhuyPFDwMA6iipdYeUSTwfi2FgxX29Z66Cn_qEcKWiJPfCIxc249DHhHuHdQNzXZqQ.jpg" type="image/jpeg" length="0"/>
+      <title>肥鱼受害者+1，我的游戏汉化项目目录被rm rf了 梁子你能赔我点钱吗 41 个帖子 - 34 位参与者 阅读完整话题 via LINUX DO - 热门话题 …</title>
+      <link>https://t.me/linuxdoit/419154</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419154</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:50 GMT</pubDate>
+      <description>肥鱼受害者+1，我的游戏汉化项目目录被rm rf了 梁子你能赔我点钱吗 41 个帖子 - 34 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Conjurer)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/DFougZf-_oVLo1E9xLxd5hOZnXcmICWPIGBAvuZGwkq3U-NrmsNkQeochGcGSvLV3sVO9ownEb9nLGySIFzLnJFRHyhwltQRe4obZ9AR5IWfUQQAM8NzZao0A7ZNyPKlv3m4Ywh9lRGvKYyCxm4i-aM0sKp6NnEK_xcjH4agx6_MB9XVk653g-Ia3mDPuoHkbK551YAPxpIOr7X0iYy4OodfNblVu1gej9M93I5YEfNwNxOZqOq_HS58cz1eT6TgC5LfltoJCsk1ZEJgYZkoBziz_87g6PLP7RYTG15XqPltWz1IX81U34oH3MpFSdcjzpx4td4VHgu-eYbenFhiOA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>朋友没了，骑车带好头盔 前几年被裁了，现在干叮咚买菜全职骑手，跑了一年多，今天下午回站点路上，撞了，交警队看了监控十字路口低头看了下手机，速度很慢，正好撞绿化带…</title>
-      <link>https://t.me/linuxdoit/419103</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419103</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:12 GMT</pubDate>
-      <description>朋友没了，骑车带好头盔 前几年被裁了，现在干叮咚买菜全职骑手，跑了一年多，今天下午回站点路上，撞了，交警队看了监控十字路口低头看了下手机，速度很慢，正好撞绿化带后脑勺磕路牙上，留了不少血，离医院就1km，没抢救过来，36岁走了，一个娃5岁，一个2岁多，家人连夜从老家赶过来，大家还是带好头盔，如果带好头盔这速度一点事没有，顶多身上擦伤 29 个帖子 - 27 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: PvP_zzz)</description>
+      <title>币圈的圈友说，他身边很多一夜清零了，几十倍杠杆，天哪！ 61 个帖子 - 51 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author:…</title>
+      <link>https://t.me/linuxdoit/419151</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419151</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:46 GMT</pubDate>
+      <description>币圈的圈友说，他身边很多一夜清零了，几十倍杠杆，天哪！ 61 个帖子 - 51 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 𝓵𝓮𝔃𝓲𝓼𝓱𝓮𝓷)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/gdHykrrGg2_qatqiDRoCOnCuS1jRNePzuGu1AVwTHiukXpP3u0-mLjjm3nmQuaRsqaP-sZiibtz-UhMGI0DLwJX3c20CiwrKgC9PEHhjdag0FszdL-TSVWAgEbslnIx2oYR8rpyvkH0Es6Zd2EqCRVUeAw-F2mK1HS1UW8eOXnobVZnkjNCQ0vVjw3Aivl2dXlUdUWtsWSnhrjMRGUzUqQevZ1ublmgbRGGCW3--sqh2xpXXb29pzvj7Fh2j1OL0MGA4ObAz7X3vyo5mjWK4VbzI0eqBRynyw9HZL4wC0piCSKagVB3zuz5fYL3aXDobQqXA226y0zfeUw2v1eiHvg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>二婚女碰不得吗？ 我有一个朋友，遇到一个二婚女，刚开始不知道，就是准备去领证才发现这个女的离过婚，没有小孩，但打过胎，我该怎么劝劝我这位朋友，我这位朋友已经沦陷…</title>
-      <link>https://t.me/linuxdoit/419102</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419102</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:12 GMT</pubDate>
-      <description>二婚女碰不得吗？ 我有一个朋友，遇到一个二婚女，刚开始不知道，就是准备去领证才发现这个女的离过婚，没有小孩，但打过胎，我该怎么劝劝我这位朋友，我这位朋友已经沦陷了！唉！ 97 个帖子 - 88 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 小希)</description>
+      <title>GPT生图12.8继续100位 继续发key，增加了破限轻限流，不要频繁破限请求！ 正常使用，额度不够用的，可带key私我加额度 cdk.linux.do LI…</title>
+      <link>https://t.me/linuxdoit/419150</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419150</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:44 GMT</pubDate>
+      <description>GPT生图12.8继续100位 继续发key，增加了破限轻限流，不要频繁破限请求！ 正常使用，额度不够用的，可带key私我加额度 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 站点地址： https://gpt4c.552500.xyz 单key：额度为对话50次+50次生图（支持api调用）限制并发4 （领取的尽快使用！） 支持模型：2.5系列、2.6系列（支持png、gif、svg等） 45 个帖子 - 32 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 十七是大肥猫) Invalid media: image</description>
+      <enclosure url="https://cdn4.telesco.pe/file/syuytwvoR14DRD9rQUhez8lLvPa_knp94MrOaoy8z_G9IpC51J_IzBBICDIirltFkGvNr0X_wKAzBgDp2esEBPMR1E6OtybPAcQfX22nWpIq0ojG-HyEZu-UGwb1J-0sLP7F3MIbx4puMH7ltF_I8CFISJOOaRyyEE56rvGiyzwvq1ms7BBN1bzqmHKvHeELXR-SuMX1hf0FAqXI-NzCcnHf3iwB4S-liKD55k-QSC8R1Gex0hS6oZt9BtRBKtM1iyjZXbw8U0Y0httnuXNYSO7C5wIIluWij26qniU00Opsa9NIFOEpHUJyacNd2wm1Oc2vXxdtLbZVb_86YLCBew.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>和佬们聊聊我今年过的有多艰难吧 via LINUX DO - 热门话题 (author: e5tk)</title>
-      <link>https://t.me/linuxdoit/419101</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419101</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:11 GMT</pubDate>
-      <description>和佬们聊聊我今年过的有多艰难吧 via LINUX DO - 热门话题 (author: e5tk)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/aIJc1j_4lHxluyG1Ny4cwn82n4-xAAJodMn94XeD16gtPO_sMgl0Qh2TcMAENeqHtWXdd_Jy4coe0-7oP48LrjXDNocMMXI_-JWiAq_46UFB8KAqpl_2IOOVqvNzYpaQ8bxA2xxpS5Puo8VBgLs8gv4R9jZa4M7ScV0I4xK5iawQH0rgKq6Ax-6f1q83MLVXZrQlmIXlqOKl-bFm9uetbkMTf6hVH8yfStjm0J4h2fQ-t6OX-z9rhmdaLnbeox05V9iV0KRbeiISCM2llgjC1J5eu76EcPIjJlutFXGgq6HwUREtDqTUzZamgy_2lL4UIkbojHG24DruEVebpRzUhg.jpg" type="image/jpeg" length="0"/>
+      <title>我再次重申！一定要看好自己的谷歌帐号！ 拿到手的谷歌帐号一定要踢设备改2fa！！ 否则就会像我一样，我的号不仅被别人登录了，还订阅了一个 ultra20x ！ …</title>
+      <link>https://t.me/linuxdoit/419149</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419149</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:43 GMT</pubDate>
+      <description>我再次重申！一定要看好自己的谷歌帐号！ 拿到手的谷歌帐号一定要踢设备改2fa！！ 否则就会像我一样，我的号不仅被别人登录了，还订阅了一个 ultra20x ！ 哈哈哈哈哈哈哈哈哈！ 19 个帖子 - 12 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 星夜大哥)</description>
     </item>
     <item>
-      <title>程序员岗位还能再撑五年 现在的 AI 越来越牛了，两年前我还在用通义灵码还在苦苦修改它写的代码，到今年初，使用 GPT 每次生成的内容都会看多几眼，到现在用 H…</title>
-      <link>https://t.me/linuxdoit/419100</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419100</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:11 GMT</pubDate>
-      <description>程序员岗位还能再撑五年 现在的 AI 越来越牛了，两年前我还在用通义灵码还在苦苦修改它写的代码，到今年初，使用 GPT 每次生成的内容都会看多几眼，到现在用 Harness 工具，已经很少管代码了。 不知道有没有佬友和我一样，现在对待 AI 的产物，更看重工程架构的大局而非细节了，我觉得这也是程序员相比普通 vibe coding 者的优势吧，毕竟完全不管它写的代码，其实是一件很危险的事。 程序员还能再撑五年，有感觉吗… :distorted_face: 139 个帖子 - 119 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 热心市民陈先生)</description>
+      <title>一个处的很好的铁哥们借钱 21年跟我借了8万，2年还完，还了9万 今年又要跟我借钱，借3万 我说实话我朋友不多，这哥们是那种你半夜打电话用车他能给你开车过来自己…</title>
+      <link>https://t.me/linuxdoit/419148</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419148</guid>
+      <pubDate>Tue, 08 Dec 2026 04:19:43 GMT</pubDate>
+      <description>一个处的很好的铁哥们借钱 21年跟我借了8万，2年还完，还了9万 今年又要跟我借钱，借3万 我说实话我朋友不多，这哥们是那种你半夜打电话用车他能给你开车过来自己打车回去的那种 我现在很犹豫，因为我兜里也没多少活钱了，要借就得把理财提前拿出来亏很多 纠结不知道借不借 ps：把手头钱都借他了，1w5，估计他又被哪个女的坑了吧，这货老被女人坑钱，说了无数回了也不听，唉 60 个帖子 - 55 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 爱吃番茄)</description>
     </item>
     <item>
-      <title>轻享AI opus5.5 gpt6.2 站点链接： https://gogo.aiqingxiang.xyz/ 收费站邀请兑换码链接 收费站邀请码兑换1207 …</title>
-      <link>https://t.me/linuxdoit/419099</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419099</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:04 GMT</pubDate>
-      <description>轻享AI opus5.5 gpt6.2 站点链接： https://gogo.aiqingxiang.xyz/ 收费站邀请兑换码链接 收费站邀请码兑换1207 - LINUX DO CDK 收费站余额码兑换1207 - LINUX DO CDK 支持模型 Claude opus 5.5 GPT 6.2 sol 6.2 ast 更多模型后续陆续增加 有问题站内私信或者聊天，跟帖太多回复不及时 每日签到赠送额度 内有锦鲤抽奖活动 每日签到抽锦鲤 中奖率 3% 每日最高中奖10人 中奖额度1~10不等！ 兑换抽锦鲤 中奖率10% 每日最高中奖30人 中奖额度1~10不等！ 每日奖池有限 先到先得 其他更多活动站内了解详情 30 个帖子 - 30 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: nqqq)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/nHrKj5nNdw5A0UyyWLWxFaudIsBlu3hVeZwVGdYQb_rhYfKQDgwj5CVRocUDLNW-b9EvFccLmrTFdgfYxdFsNh8qGKzieG1l0wO5Sv7Op21Oqrh8FsotWWXFxS33o08-oAary75Kn6BO6r_TyITRuAXYKiqk3BW31ozgdm8o5aE8Zui-MXUYfi0SQ6BO9dOyZiUI62LWzGXnFv9U6HSz84RUf1IcjWYVZ2FcgaQF2I3aRxDsGaIj8T1HN_slnqidqlrwf2rNQPjb1C_LBNLF9MYKFlRbjF8mcF-LITl9JlgqYN76YGwJMZpRU0igyle5VOSgVvK0eWcIzdY83708zA.jpg" type="image/jpeg" length="0"/>
+      <title>最新话题 - 2026年12月8日12:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
+      <link>https://t.me/linuxdoit/419147</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419147</guid>
+      <pubDate>Tue, 08 Dec 2026 04:04:02 GMT</pubDate>
+      <description>最新话题 - 2026年12月8日12:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found --- 第 6 批处理失败: HTTP 404: Not Found --- 第 7 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>胆囊结石真的很要命 😭 ，佬友们一定要记得吃早餐啊 昨天晚上半夜结石又犯了，搞得睡不着觉，爬起来去医院打点滴了 结石这玩意是真折磨人，疼吧，你是站也站不得坐也…</title>
-      <link>https://t.me/linuxdoit/419098</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419098</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:04 GMT</pubDate>
-      <description>胆囊结石真的很要命 😭 ，佬友们一定要记得吃早餐啊 昨天晚上半夜结石又犯了，搞得睡不着觉，爬起来去医院打点滴了 结石这玩意是真折磨人，疼吧，你是站也站不得坐也坐不得，还经常晚上发作，躺在床上就慢慢开始了，除非洗个热水澡，上腹部会好受一些，但是回来床上还是一样。搞得现在吃什么都得注意，一不小心就又犯了，虽然现在打点滴很便宜，即使挂急诊也才25左右，但是经常晚上发作，不仅仅消耗睡眠时间，精神也不行，隔天早上还得上班。 我原本打算附近就有医院，骑电车二十分钟到，那你想痛就痛，反正也不贵是吧。但是医生说最好还是注意，万一以后恶化就不好了，给我打击的够呛 因为啥呢，这个胆囊结石目前最好的处理就是切除胆囊，我原本一个月前第一次发作，医生就说过这回事，毕竟年轻，身上少个器官还是有点担心，虽然说即使切除也没有大问题，但是费用是一个，主要还是觉得身上缺斤少两会有点不舒服。 而且现在也不是一个好的时间段，我还在实习，一直到年后，等年后就要回学校开始准备毕业论文，所以满打满算我就得毕业之后才有时间，住院最少都得一个月左右，很难做抉择，我确实想通过打点滴，吃点药一直熬过去，但是我确实忘记这玩意会恶化，不可能一直让他随便磨着 所以佬友们一定一定要按时吃早餐，哪怕随便垫一点，去超市买点小蛋糕两三块这样，老一辈说的别不吃早餐是正确的，往严重了说还有可能胃穿孔。 说个难听的，因为我小时候那会觉得早上起来吃啥都肚子疼，而且初中那会厕所没门，想大的就得跑很远，所以为了避免我就不爱吃早餐。结果没想到其实早上起来肠道开始蠕动就会通，想上厕所是正常的。现在看来羊全亡完了才补牢 😭 117 个帖子 - 79 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Belfast)</description>
+      <title>最新话题 - 2026年12月8日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
+      <link>https://t.me/linuxdoit/419146</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419146</guid>
+      <pubDate>Tue, 08 Dec 2026 01:12:01 GMT</pubDate>
+      <description>最新话题 - 2026年12月8日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>股票ETF免五券商开户，今天抽西昊电竞椅，人体工学椅。【富敌可国】 奖品详情：西昊M56二代电竞椅一把 感谢L站，感谢各位佬的参与支持，祝大家一帆风顺，步步高升…</title>
-      <link>https://t.me/linuxdoit/419096</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419096</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:04 GMT</pubDate>
-      <description>股票ETF免五券商开户，今天抽西昊电竞椅，人体工学椅。【富敌可国】 奖品详情：西昊M56二代电竞椅一把 感谢L站，感谢各位佬的参与支持，祝大家一帆风顺，步步高升！ 参与方式：在本贴下随意回复 活动时间：截止时间：12.8号晚上12点 &gt; 抽奖规则：每位用户仅允许参与一次。将使用 LINUX DO 抽奖工具在所有回复中随机抽取中奖者。 大笑脸万1免5开户 专业a股低佣券商开户，开户和推荐朋友都有红包！ 券商推荐 银河证券：ETF万0.5免5【etf费率最低，打新，纳指，宽基，逆回购1折，新手必备】 国泰海通：ETF万0.5免5【etf费率低，头部券商】 光大证券： 万 1 免 5 【低门槛股票 etf 双免 5,龙头券商】 东北证券： 万 0.641 免 5 【国企券商，股票 etf 费率都很低】 国信证券： 万 0.851 免 5 【头部龙头券商，综合费率也很低】 联系方式 我的网站随时更新免5券商 https://www.daxiaolian.cn/ 开户企业微信 449 个帖子 - 432 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 大笑脸开户)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eZts5w7fykkkHTj8aHhLZ8gK-7dm1fA0HJiYmsLyEOmMR-6I6bFDRnQ9jwnW-MvR0etQ-8yJL4bp2qIXlAQqzHGBf6B5WqYC0FaA0-tdC8-_8aBmJ79irTDgsy1zrAgssTEkVjBrhOCcRntZEN5RZ5Vhtx5ePfuos3-Qvo9qMVvvmiiZHnqa1zjv8yeqiPpr-zjxfh0470mp__J_YAm1M74xsr82ZOnzUTojJ3hvIr8JdUO1UMi2xZfVP_ooXBIYpBMaC2C_hpjSWFwYtidAtWS8Dn4wCBubzeY6HnSq2EgwVlBBq68NEap9cfYv141VoXtGMjdTDjDwP8t8907Z4w.jpg" type="image/jpeg" length="0"/>
+      <title>华为云开发者成长中心 24 小时挂机助手（支持 TeleAgent 云电脑 / Win 托盘 / Linux Docker） via LINUX DO - 热门…</title>
+      <link>https://t.me/linuxdoit/419145</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419145</guid>
+      <pubDate>Mon, 07 Dec 2026 22:23:05 GMT</pubDate>
+      <description>华为云开发者成长中心 24 小时挂机助手（支持 TeleAgent 云电脑 / Win 托盘 / Linux Docker） via LINUX DO - 热门话题 (author: xiit)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/C3uEBnC48WmKKQ3et6uYLnrMpv7Dpc9wzFsCYCb4_cSsyjK6WQwjfHWdYQZr-5kmf11au6SpErhH84Z5TGJ0K1Gx4rLpUhVFcgSlYOwxVgKV9O6LOfpJ6Y61TQ2-u7VHCgwYTsZonqZaV4cIwZ4799Peda0EeLUB6gX-uzOiJ1lgtHfr1Vu5MZTshFZnHC5gTwDrVz7k-wssXWYWKUqyYz2AMja-VL1PDA2tv6j04X2TtqrMAJHtK950bfBowzk1D2G9sbCdD-D4zdr9yzm2Tqr0UgrJvBGqtCRVzRFCNX-7YeKon6hmx4i11CvE3C9Hw9kGn_73-PRq3_zXsho0CQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>感慨一下农村乡镇的初中 本人是16年在乡镇初中读的书，现在回想起来初中是真的乱 首先就是教育条件落后，这个无可厚非，例如冬天冻的手很僵硬，都写不了字，都得带着手…</title>
-      <link>https://t.me/linuxdoit/419095</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419095</guid>
-      <pubDate>Mon, 07 Dec 2026 07:25:03 GMT</pubDate>
-      <description>感慨一下农村乡镇的初中 本人是16年在乡镇初中读的书，现在回想起来初中是真的乱 首先就是教育条件落后，这个无可厚非，例如冬天冻的手很僵硬，都写不了字，都得带着手套写字，还有就是那时候什么多媒体都没有，听英语磁带，那种录音机播放的 其次，感觉初中的有些学生是纯坏种，打架斗殴，校园霸凌，记得每天下午放学后一群人在校门口耀武扬威，感觉自己很霸气，当时一群人欺负班里的一个老实人，在课堂后排玩蜡烛，把燃烧的蜡滴到人家手上，还不让人家叫，忒坏了，最后那个老实人被逼急了，跟家里人说报警了，但是因为都是未成年，就把主犯劝退了，那个人后来又去别的初中了 最后，再说一下升学率，我的那个班，中考前分流了一大半，分流的去了中专去了，一个班50多个人，最后考上高中的就不到十个人，到了高中感觉跟到了天堂一样，没有初中那些坏种了 感觉分流是最伟大的发明 奉劝各位佬，如果自己有了孩子，一定要送到城里读书，环境能影响人的一辈子 27 个帖子 - 24 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 好好学习)</description>
+      <title>报！！！学生认证通过了，10分钟，重要的信息！！！！对你们肯定有帮助 首先我这个号周五晚上已经验证过三次失败了。 然后今天用了社区老哥的家宽节点，从之前的邮件中…</title>
+      <link>https://t.me/linuxdoit/419144</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419144</guid>
+      <pubDate>Mon, 07 Dec 2026 22:23:04 GMT</pubDate>
+      <description>报！！！学生认证通过了，10分钟，重要的信息！！！！对你们肯定有帮助 首先我这个号周五晚上已经验证过三次失败了。 然后今天用了社区老哥的家宽节点，从之前的邮件中重新发起验证 居然能拉起来重新填写，然后直接用群里那四张图， P了下，一路绿灯， 前后10分钟，居然就通过了。 所以，重点是你的节点 其次失败三次，不可怕，还能继续验证，最重要就是节点。 感谢社区老哥发的5个家宽节点，美国家宽那五个。 感谢社区里的老哥提供的图 社区老哥家宽的地址： https://linux.do/t/topic/3318447 希望对你们有帮助 36 个帖子 - 25 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: celie)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/rod-Nxhk4NvrObKy9KgniPsBhMRzY9qAODE16g1M6pTBJW979IfTP1g_qGTc4LcSkqVtECu9Afu8PABT4UmdtQ88ZJ0UOUBW9Y9DEPsxUJm4_1FDWHyZQV7H_Y5gXaEDccyZ77WIvjh3CAXlMmpoJCHlCZ9SgiCtp6NeMd_hubEF0omnR2iozAdryHAoOPX_BaCXasjN6XMKmhjj9aNvZdzUgnCOVoqhkKs9getZ8dRYqRRYRpNwkV61f2Y_3pB3lbZhd63kFZzV86ePlalRgGunTa0euy9G5WEHaksmGOMirTt2ovkS2nxBIIwYJPdaUAuCD2Q2Iz5Gd09_PLj-vQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年12月7日15:06摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Foun…</title>
-      <link>https://t.me/linuxdoit/419094</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419094</guid>
-      <pubDate>Mon, 07 Dec 2026 07:13:01 GMT</pubDate>
-      <description>最新话题 - 2026年12月7日15:06摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: 请求超时 --- 第 3 批处理失败: 请求超时 --- 第 4 批处理失败: 请求超时 --- 第 5 批处理失败: 请求超时 --- 第 6 批处理失败: 请求超时 via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>gemini antigravity 多账号管理和自动切换管家 via LINUX DO - 热门话题 (author: Lyleway)</title>
+      <link>https://t.me/linuxdoit/419143</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419143</guid>
+      <pubDate>Mon, 07 Dec 2026 22:23:03 GMT</pubDate>
+      <description>gemini antigravity 多账号管理和自动切换管家 via LINUX DO - 热门话题 (author: Lyleway)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/E08no-GGtBrzdmYcPOSz6UBIkn9TaurJtEweABpSIbl2FdwshA33BpVeMZP8W1vRHdCf4Ku0UnwD47QMMYgKj176E-s-l17rjXeDtmKvcCZC7zoq3Cq-sevSY1cmgOcRQYXFFUaGvx0eJk5TEN3zeCI91XiYPamux4kP88boByineJ-qOKDCp4A5BiwBBWTOoxUE2jgupq72KBBKFOxRWv8yHzPJMzwJ9uc72tJu846qFp_oWeo9ksaOqRfr6rN9xNBf3HMGRbLQsSOgcA4cCrBM44SlcrxNQb9gPPsd9Mo4nMx4SNBgJ7WJ2EipbVuehLMHEC_yP9_Y6ihFj2bZPw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Agent客户端一键破甲脚本 破甲脚本.zip (377.4 KB) 1. 仅供学习、研究和授权安全测试使用。 2. 禁止用于未经授权的系统、网站、设备或网络。…</title>
-      <link>https://t.me/linuxdoit/419093</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419093</guid>
-      <pubDate>Mon, 07 Dec 2026 04:22:13 GMT</pubDate>
-      <description>Agent客户端一键破甲脚本 破甲脚本.zip (377.4 KB) 1. 仅供学习、研究和授权安全测试使用。 2. 禁止用于未经授权的系统、网站、设备或网络。 3. 使用者自行承担使用行为产生的法律责任，提供者不授权、不鼓励任何违法行为。 直接对agent破甲，模型接入直接破 137 个帖子 - 99 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Jynxen)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/EeX_i3s4CD4ORnCTMzaqYV6CQyWRBaSUGSep9cMv9XeloYKgqiwztdolT6OEcODtFatmnRR_VuYM7lS2Bhe6JJn7DdbG2E56v78AQ9uqTjI094C9IX2y-t-5kb0gV41xS7N71Bp_H9-pXjSorr-sMjoAuzhQ6pOlPFBNTNDKMQrjg_ymsBr8sJIIPF5KrmKZM5DJK_FzDL9yZmeYEkfgeJAIUhU08IW4HTSl63Kev-v00pvvUGr2NCvKgIHspVC8GcZJvtvAgZFehb4iyzux_dia8h2PcUPSn06KZd1oWLIeVeQz1f6xSzbJ0gWpKPBBSRPJC_317sNcHNbWKi77NQ.jpg" type="image/jpeg" length="0"/>
+      <title>最新话题 - 2026年12月8日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要…</title>
+      <link>https://t.me/linuxdoit/419142</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419142</guid>
+      <pubDate>Mon, 07 Dec 2026 22:02:01 GMT</pubDate>
+      <description>最新话题 - 2026年12月8日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>给快要结婚或者正在热恋的男生一些忠言 男的有钱才是王道，不要为了你的另一半而放弃你发展的机会，放弃你走向高处的机会。 不管你的女孩是多么的爱你，多么的依赖你。你…</title>
-      <link>https://t.me/linuxdoit/419092</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419092</guid>
-      <pubDate>Mon, 07 Dec 2026 04:22:12 GMT</pubDate>
-      <description>给快要结婚或者正在热恋的男生一些忠言 男的有钱才是王道，不要为了你的另一半而放弃你发展的机会，放弃你走向高处的机会。 不管你的女孩是多么的爱你，多么的依赖你。你都要义无反顾地去追逐更高的学历，更好的工作，更多的财富。 因为等你站在高处，你就会有更多更好的选择，而不是为了她而牺牲自己。 渐渐地你会发现，世界上最好的东西就是钱。钱能够解决所有问题，如果不能，再加1w。 钱能够迎娶白富美，能够让任何一个人为你工作，卖命，对你好言好脸色。 钱，说白了，就是一种支配权。 不知道会不会有人觉得我说的过激，等你真正拿钱解决过你的问题时，你就知道有钱是多么的便利。 有钱能够买车遮风挡雨，有钱能够让美女对你另眼相看，有钱能够买更好的房子，更好的风景，更方便的位置。 一定要信东哥的话，要去最大的城市发展，即使你只是在那上个学，上个班，然后多年之后回到二三线城市，那你也攒够了钱，积累了经验，提高了履历，提升了学历。 回到小城市，你依然是最闪耀的。 但如果你一开始为了你的她放弃考学，放弃高薪，放弃去大城市发展的机会，那你将很难再出人头地，你会遇到很多因为钱而做的妥协，会遇到很多麻烦事就因为你舍不得钱。 如果有更好的学历，更好的经历，攒下更多的钱，你会在相亲市场上非常抢手，人们会认为你很有本事，你自己也有钱去解决大量的问题。 听我的，如果你正在为了你的另一半妥协而放弃自己的前途，相信我，赶紧分手，去更大的城市，去读书，去外面的世界看看涨涨见识，你会遇到比她更漂亮，更温柔，更听话，身材更好的新人。 58 个帖子 - 54 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Tom)</description>
+      <title>免费的.com域名 域名注册代理商 Northwest 为新注册账号提供了一项长期福利：用户可免费注册一个价值 25 美元以内的域名（覆盖绝大多数常见 .com…</title>
+      <link>https://t.me/linuxdoit/419141</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419141</guid>
+      <pubDate>Mon, 07 Dec 2026 19:21:07 GMT</pubDate>
+      <description>免费的.com域名 域名注册代理商 Northwest 为新注册账号提供了一项长期福利：用户可免费注册一个价值 25 美元以内的域名（覆盖绝大多数常见 .com 后缀）。与常见的“首年优惠”不同，只要该域名保留在 Northwest 平台内不转出，后续每年的续费同样全免，同时免费包含 WHOIS 隐私保护及一个同域名企业邮箱。 操作流程如下： 1. 检索域名 ：前往 Northwest 官网域名页面检索目标域名，确认处于可注册状态且标价不超过 25 美元。 2. 注册与验证 ：填写个人姓名与邮箱创建账号，按提示完成手机号二次验证，并在结账页面核对总价显示为 0 后提交订单。 3. 完成身份核验 ：下单后需在 3 天内 提交并完成身份验证，否则域名将被系统收回(没有被KYC好像不用验证)。 4. 激活企业邮箱 ：域名成功激活后，进入管理后台领取并配置附赠的 1 个企业邮箱名额。 注意事项： ⚠️ 注册节点一定要干净,最好美区家宽吧 ● 续费条件 ：免续费政策仅在域名托管于 Northwest 期间有效，一旦转出至其他注册商，需按新注册商标准支付续费费用。 ● 验证要求 ：账号注册需使用真实身份信息，具体支持的手机号码段及地区范围请以注册页面的实时提示为准。 我是用招行visa+Saily+gmail注册的 最后再放一个注册地址吧 怕上面的引用看不见 https://www.northwestregisteredagent.com/domains 37 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Elex)</description>
     </item>
     <item>
-      <title>市区初雪 · 北京 · 陶然亭· 2026-12-06 via LINUX DO - 热门话题 (author: 资深继续工程师)</title>
-      <link>https://t.me/linuxdoit/419091</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419091</guid>
-      <pubDate>Mon, 07 Dec 2026 04:22:12 GMT</pubDate>
-      <description>市区初雪 · 北京 · 陶然亭· 2026-12-06 via LINUX DO - 热门话题 (author: 资深继续工程师)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/LQXtsIeoTAMgp6V23tKT1HfPeDlNgHR4NlakAt8OFc59mzwxjy_b2Y8F8G73t9pkJn9eGMaIbXyJvy1fdfLf7-aIi98xPU18oTwK7BEGP8EZcFjqcl-gcnqagiLAGjtcH6akjyP2_mqfqe2mPPuX_gQN9kbueChIPg-lXWQjZL7HwQ52bu-Z-frYa1kvktslfM5CKwnwhUd7U6Qk_sVTiUggFCrGMQnz7lxQTfVJj5tjMZZOlonWd2ZXu7lb2_bB4vtRpVADF4r6wIHdBmDhWwnAx7wKqR-kUhHDYtfwvWyQjKYY70mUylHltToKoyp98IE_iy-h3g4EWTd2-2SKdQ.jpg" type="image/jpeg" length="0"/>
+      <title>google Ultra 真好用, 好几个游戏移植快完成了 2000LDC 求个3$ 炸弹车 google Ultra 家庭组, 好几个游戏移植快完成了,求额度…</title>
+      <link>https://t.me/linuxdoit/419139</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/419139</guid>
+      <pubDate>Mon, 07 Dec 2026 19:21:07 GMT</pubDate>
+      <description>google Ultra 真好用, 好几个游戏移植快完成了 2000LDC 求个3$ 炸弹车 google Ultra 家庭组, 好几个游戏移植快完成了,求额度弄完 咕咕嘎嘎绝对是营销行为, 我都想上车Ultra了,gemini 4C太好用了, 我还想再吸一口 🤣 收不到, 下班了,用我的Pro慢慢弄吧 11 个帖子 - 7 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 海绵宝宝)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Xkmiwg04w-mvP0JMuHrERjYEYYO8npCSv2_Q8gyzhEnMfgChAceJVQisiONfrUHofrLSofmJbMdXpUTtuYbHb_PJ59UyVAk5RWP5kZYbhKameXhMcxEX1VifBeGQZmQmF71PFS2-FOCEuEn0yPGHlrqaigpop7H3Hi1dS7IBcXj-viZb5BjUuZ-tR-kqagqmTRTAtqMSCgWjZ_2LBBiTeFEBDfvsClmdDvx3VxwoUQjEvLJlpMoTePdaOnv462ryt3heLUXWyFMWTXqEkwo0FXY-EycBo29ANTArmc-LZVa8flcF7qmGGxBIVhRko7X3hXsD7QHZ3gJJYV9dPC46Zw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
