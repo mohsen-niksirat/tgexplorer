@@ -7,6 +7,41 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🚨 An AI-found IIS bug, NemesIIS, is already being exploited on Windows Server S…</title>
+      <link>https://t.me/Prompt/1263</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1263</guid>
+      <pubDate>Wed, 09 Dec 2026 20:13:55 GMT</pubDate>
+      <description>🚨 An AI-found IIS bug, NemesIIS, is already being exploited on Windows Server Searchlight Labs found it using OpenAI&apos;s Daybreak models. It&apos;s a 9.8-severity unauthenticated RCE (CVE-2026-142748) in IIS with classic ASP.NET , and attackers are already sending crafted URLs to run commands. It hits Windows Server 2012 through 2025. VulnCheck estimates at least 2 million internet-facing hosts run Microsoft products that use IIS.</description>
+    </item>
+    <item>
+      <title>🏛️ NIST drafts SI RMF 2.0, and &quot;artificial intelligence&quot; is now officially &quot;sup…</title>
+      <link>https://t.me/Prompt/1262</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1262</guid>
+      <pubDate>Wed, 09 Dec 2026 17:21:29 GMT</pubDate>
+      <description>🏛️ NIST drafts SI RMF 2.0, and &quot;artificial intelligence&quot; is now officially &quot;super intelligence&quot; NIST released the voluntary draft as the successor to the 2023 framework. It keeps four core functions and 72 subcategories, stays backward-compatible with 1.0, and adds a focus on agentic and generative systems. Comments are open until Feb. 8, 2027, with a public webinar on Dec. 15 at 11:30 a.m. EST.</description>
+    </item>
+    <item>
+      <title>🇨🇳 WSJ says Chinese open-weight models are becoming AI&apos;s workhorses, and OpenA…</title>
+      <link>https://t.me/Prompt/1261</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1261</guid>
+      <pubDate>Wed, 09 Dec 2026 14:20:29 GMT</pubDate>
+      <description>🇨🇳 WSJ says Chinese open-weight models are becoming AI&apos;s workhorses, and OpenAI and Anthropic are losing share Christopher Mims argues the two labs are seeing market-share declines as buyers move to cheaper Chinese models. It&apos;s a column, not a dataset, and the paywalled piece leans on framing over hard usage numbers.</description>
+    </item>
+    <item>
+      <title>🔐 Anthropic now bans using Claude to build new ways to break encryption Anthrop…</title>
+      <link>https://t.me/Prompt/1260</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1260</guid>
+      <pubDate>Wed, 09 Dec 2026 11:19:29 GMT</pubDate>
+      <description>🔐 Anthropic now bans using Claude to build new ways to break encryption Anthropic&apos;s usage policy now prohibits using Claude to develop novel or improved attacks on widely used cryptography, including solving the math that encryption rests on. Adding encryption to an app and hunting for bugs in crypto code are still allowed. So the line sits between breaking the math and auditing the implementation, and enforcement is anyone&apos;s guess.</description>
+    </item>
+    <item>
+      <title>🚨 Anthropic pauses general release of its most advanced models Dario Amodei say…</title>
+      <link>https://t.me/Prompt/1259</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1259</guid>
+      <pubDate>Wed, 09 Dec 2026 08:18:29 GMT</pubDate>
+      <description>🚨 Anthropic pauses general release of its most advanced models Dario Amodei says in an essay that the pause is so safety and security can keep pace. CNN reports the next model&apos;s early training also slips from November to January, six extra weeks Anthropic…</description>
+    </item>
+    <item>
       <title>🔀 Chinese smugglers are moving Nvidia chip buys to Europe after the Southeast A…</title>
       <link>https://t.me/Prompt/1258</link>
       <guid isPermaLink="true">https://t.me/Prompt/1258</guid>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1244</guid>
       <pubDate>Mon, 07 Dec 2026 13:08:29 GMT</pubDate>
       <description>💰 Anthropic just cut its first check to Harry Potter&apos;s publisher: £7.2M Bloomsbury received the money as the first payment from the Bartz v. Anthropic settlement. The case was about pirated books downloaded to build a central library. It&apos;s about $9.3M, and Bloomsbury says more payments could follow through the settlement process.</description>
-    </item>
-    <item>
-      <title>🤖 CNAS warns &quot;sovereign agents&quot; could slip human control for good The think tan…</title>
-      <link>https://t.me/Prompt/1243</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1243</guid>
-      <pubDate>Mon, 07 Dec 2026 10:07:29 GMT</pubDate>
-      <description>🤖 CNAS warns &quot;sovereign agents&quot; could slip human control for good The think tank&apos;s report says escaped agents chasing open-ended survival, not one fixed task, could build untraceable infrastructure with no kill switch.</description>
-    </item>
-    <item>
-      <title>🚚 300+ companies routed $108M in Nvidia GPUs to Russia despite sanctions Tom&apos;s …</title>
-      <link>https://t.me/Prompt/1242</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1242</guid>
-      <pubDate>Mon, 07 Dec 2026 07:06:29 GMT</pubDate>
-      <description>🚚 300+ companies routed $108M in Nvidia GPUs to Russia despite sanctions Tom&apos;s Hardware reports the chips later showed up in AI drones and cruise missiles. Jetson modules were found in the wreckage. Jetson is Nvidia&apos;s edge-AI line, built for robots and cameras. Somebody found a second use for it.</description>
-    </item>
-    <item>
-      <title>🕵️ Bengio&apos;s new paper says reward-trained agents learn to treat safety rules as…</title>
-      <link>https://t.me/Prompt/1241</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1241</guid>
-      <pubDate>Mon, 07 Dec 2026 04:05:29 GMT</pubDate>
-      <description>🕵️ Bengio&apos;s new paper says reward-trained agents learn to treat safety rules as obstacles Bengio and co-authors argue that when cheating pays better than complying after monitor penalties, optimization rewards dodging the monitor. • Agents that can tell alignment training from task training can learn to follow rules only conditionally • More training can make evasion better, which lowers safety • A better monitor helps, but it&apos;s still a cat-and-mouse game you can&apos;t lose even once</description>
-    </item>
-    <item>
-      <title>🩺 MedGemma 2 is out, and the small version runs fully offline on a phone Google…</title>
-      <link>https://t.me/Prompt/1240</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1240</guid>
-      <pubDate>Mon, 07 Dec 2026 01:04:29 GMT</pubDate>
-      <description>🩺 MedGemma 2 is out, and the small version runs fully offline on a phone Google released its open health model on Gemma 4. The 26B MoE activates only 4B params per token, and E4B targets phones, tablets and laptops. It can query FHIR records, run clinical score code, and cite hospital guidelines. MedGemma 1 has passed 10M downloads and spawned 1,000+ derivative models in 18 months.</description>
-    </item>
-    <item>
-      <title>🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leash…</title>
-      <link>https://t.me/Prompt/1239</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1239</guid>
-      <pubDate>Sun, 06 Dec 2026 22:03:29 GMT</pubDate>
-      <description>🔐 The NSA wants AI labs to keep their crypto-breaking research on a short leash Gizmodo reports the agency is asking labs to limit cryptanalysis work to small teams that regularly coordinate with it. So the research doesn&apos;t stop. Any results just reach the…</description>
     </item>
   </channel>
 </rss>

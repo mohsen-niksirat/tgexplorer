@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🛠 Magnitude Runs Big Open Models on Everyday PCs Magnitude is an open source in…</title>
+      <link>https://t.me/Freelancer/1148</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1148</guid>
+      <pubDate>Wed, 09 Dec 2026 15:10:20 GMT</pubDate>
+      <description>🛠 Magnitude Runs Big Open Models on Everyday PCs Magnitude is an open source inference engine that spreads models across GPU, RAM and SSD. Big open models are often sparse MoEs, where only about 5% of experts activate per token. Magnitude keeps the most used experts in VRAM and RAM, leaves the rest on the NVMe SSD, and prefetches them before the GPU needs them. ✔ Apple Silicon, NVIDIA, AMD, Intel or CPU only ✔ Runs GGUF models from Hugging Face ✔ One click connects Codex, Claude Code, Cline ✔ OpenAI-compatible API for other agents ✔ Apache 2.0, works offline after download ▶ Open on GitHub For developers who want local models behind their coding agent with no token costs. 💻 @internet</description>
+    </item>
+    <item>
       <title>🛠 Unsloth: Run and Train LLMs in a Desktop App Unsloth is a free desktop app to…</title>
       <link>https://t.me/Freelancer/1147</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1147</guid>
@@ -26,13 +33,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1145</guid>
       <pubDate>Mon, 07 Dec 2026 13:03:45 GMT</pubDate>
       <description>🛡 Your Account. Our Priority. Having trouble with your social media accounts? ADAB TEAM GLOBAL provides professional account recovery, security, verification assistance, and brand protection solutions worldwide. Discover our services, recent success stories, and client feedback.</description>
-    </item>
-    <item>
-      <title>✨ Most-Starred New AI App Repos This Month Five new repos built around AI models…</title>
-      <link>https://t.me/Freelancer/1144</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1144</guid>
-      <pubDate>Sun, 06 Dec 2026 15:50:26 GMT</pubDate>
-      <description>✨ Most-Starred New AI App Repos This Month Five new repos built around AI models and apps, from a chat client to CPU-only inference. ✔ nexu-io/opengame : a game-making agent for 20+ coding agents such as Claude Code, Codex and DeepSeek, with 100+ games to remix and publishing to TapTap, WeChat, Douyin, Telegram and itch.io . +5.8K stars since Nov 25 ✔ deepseek-ai/chat-demo : a static chat demo for the DeepSeek API. No application backend, the browser connects directly to the API. +5.7K stars since Nov 12 ✔ FrigadeHQ/yogurt : free, open-source meeting notes for Mac, Windows and Linux. It transcribes and summarizes on your computer, with no meeting bot. +4.3K stars since Nov 10 ✔ opensetlabs/openset-llm : local LLM inference on CPUs with no GPU and 8 GB of RAM, with an OpenAI-compatible server. Its README claims a 27B model at 17-20 tokens per second. +3.5K stars since Nov 13 ✔ iamajmeena/neonclipping : a free, local, open-source tool that turns long YouTube, Twitch or Kick videos, or your own MP4, into captioned 9:16 clips. +3.3K stars since Nov 19 💻 @internet</description>
     </item>
   </channel>
 </rss>

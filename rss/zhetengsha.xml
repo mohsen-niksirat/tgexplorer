@@ -7,6 +7,28 @@
     <description>Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488</description>
     <language>zh</language>
     <item>
+      <title>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.49 🌐 前端: 2.34.6 ▎ 📈 Surge WireGuard 支持 peer-passth…</title>
+      <link>https://t.me/zhetengsha/7732</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7732</guid>
+      <pubDate>Wed, 09 Dec 2026 15:45:36 GMT</pubDate>
+      <description>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.49 🌐 前端: 2.34.6 ▎ 📈 Surge WireGuard 支持 peer-passthrough-ports ▎ 📦 sing-box 支持 WARP over MASQUE 但是没实测 🫨 累了 ⚠ 这个得使用 风大的 @sing_box_reF1nd 使用 includeUnsupportedProxy 参数或 开启 含不支持的协议 开关 ⚠ 官方版的 MASQUE 跟已有的都不一样, 不存在转换关系, 故暂不支持作为节点输入 如果想用 可以跟 sing-box 的 OpenVPN 客户端/OpenConnect 客户端一样, 直接写到配置文件里 承接频道/群广告 有需要的老板可以私聊联系 🙏 🤭 Sub-Store 合集 🧐 合集 😄 恰饭推荐 💬 群组 🥰 联系推广 🥰 #SubStore #更新记录 #changlog #updates</description>
+    </item>
+    <item>
+      <title>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.46 🌐 前端: 2.34.6 ▎新增通用订阅流量面板脚本 flow-info（支持变量模板、多端适配…</title>
+      <link>https://t.me/zhetengsha/7731</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7731</guid>
+      <pubDate>Wed, 09 Dec 2026 13:05:30 GMT</pubDate>
+      <description>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.46 🌐 前端: 2.34.6 ▎新增通用订阅流量面板脚本 flow-info（支持变量模板、多端适配与并发控制） 由于代理 App 脚本中发的请求无法再进重写 所以你其实没法在自己的面板脚本中通过 sub.store 的流量接口获取流量 现在有了单独的脚本 可以自己配置 详见此 PR 感谢 PR ▎更新依赖 承接频道/群广告 有需要的老板可以私聊联系 🙏 🤭 Sub-Store 合集 🧐 合集 😄 恰饭推荐 💬 群组 🥰 联系推广 🥰 #SubStore #更新记录 #changlog #updates</description>
+    </item>
+    <item>
+      <title>鸽子下载: 支持四大网盘的 Windows 桌面下载器 • 解析夸克、UC、阿里云盘和迅雷云盘分享链接，夸克与 UC 支持免转存下载 • 支持多连接并发、断点续…</title>
+      <link>https://t.me/zhetengsha/7730</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7730</guid>
+      <pubDate>Wed, 09 Dec 2026 10:02:01 GMT</pubDate>
+      <description>鸽子下载: 支持四大网盘的 Windows 桌面下载器 • 解析夸克、UC、阿里云盘和迅雷云盘分享链接，夸克与 UC 支持免转存下载 • 支持多连接并发、断点续传和限速自适应，提升下载效率 • 支持多账号管理、直链导出和通过 VLC 边下边播 https://github.com/huaotem-bot/GeZi-downloader 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #网盘下载 #下载工具 #Windows #开源项目</description>
+      <enclosure url="https://cdn4.telesco.pe/file/gw6NJ2oaHF9HmTBZdLH0ngTQLZptDI1TML3ucmDKdKTmY4atO98-p8pzzYgfUyKOQZGwqQhA9k7dAdkM2NFnbQ4y-kLG7pDPkiMQSQdCB6mszXhbV1N_Vzd-RzfRKhr_Jgxa0xFg82YIllnh1IOoK6a2DEwaUkcDofDuPKOc8w2olUbzeJmiN3VyJVlw973o1cgUxXlnhCofDWU6g5O-jw-x9WuWpKjpoZL_e6h4NCSYeJDLCGhVH-VHsSZDPvlL4zHvoGmXvikSd755R1-YA6Edrl_e6p84KoeQiEBOfV6YdAGMalHprMskqA_Qmua5_s8nkrbB1Q0l74b3JF8nWw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Project Malum: 探索在树莓派 5 上裸机运行 macOS 的实验性项目 • 通过静态二进制转换适配 Apple Silicon 指令，采用 EL1…</title>
       <link>https://t.me/zhetengsha/7729</link>
       <guid isPermaLink="true">https://t.me/zhetengsha/7729</guid>
@@ -35,7 +57,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7725</guid>
       <pubDate>Tue, 08 Dec 2026 14:16:39 GMT</pubDate>
       <description>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.44 🌐 前端: 2.34.6 鼠爸 PR 了 😚 ▎ 🐿 Egern 支持 XHTTP、HTTPUpgrade、VLESS Encryption、Snell v6、Hysteria 2 字段调整等 由于旧版 Egern 读不了单个节点会拒绝整份订阅, 需要使用 includeUnsupportedProxy 参数或开启 包含官方/商店版不支持的协议 开关 承接频道/群广告 有需要的老板可以私聊联系 🙏 🤭 Sub-Store 合集 🧐 合集 😄 恰饭推荐 💬 群组 🥰 联系推广 🥰 #SubStore #更新记录 #changlog #updates</description>
-      <enclosure url="https://cdn5.telesco.pe/file/tFsIFyxb3EYp7FLyuHlp7uCQrdg-1aoo06PuOjysAEd2Ni07-Aquvrpay62Fqh1Whr8GHL8aGJ8cCRCzW5qndyoGcsGmAOrCMo48B1Hfb-rNT2co3oqGJ33aK3n4zCn-UnIPnZnufl2uyCSpO-bEf3-JSl8WyULicTrH-Juhp7lO_h-FCZeReim6FGblggtyEaumzJWM0vGP1cbZu3axXxBpq4jsvXHgMZXlTGGhuJUUSZ20viMGxxBzAIi_Exy85LwZWIQ_ic8L2IPYD_r8gJYhS72QdaUj_eSoZLV5mnTsbiwAVNGV2-pME-pj9wvZFFNdoWOE1fwLNVtm84YyGw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/s5wsSnmPQqK045U7JE3s9rBnymvjITO41q8jQKJwMhuLdy6GpV0gAr-bLJJKOJd0OkmiqHUw6tB9Y5mwo9bTifuYT1Zrzbgjg9c98NsUl1zR-Pxpk9o2kO6_n7ssPfaMdolvQ47KxPG1P3vu6pETnPlGp1poS7dzoDsdD7ORXfK8jnJ2zQkSWsKnzfXA5xbWi744NnRHNlA3lqG8-J5XCk8e2-7nyIFOrzBFH-xoTP2_QOfNjJzj6bIA2TL5TV3BPwHpiZfw-H1Aixe_ouSyO6qHxsJIWybXWqgzzOE4VbiG1dQFvcAZ1xYNyKCsf71RxPAGsYUiM2deDI4SNHNwEw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Oink: 面向 Windows 和 macOS 的跨设备共享工具 • 通过对等网络共享键盘、鼠标和触摸板，操控邻近设备 • 自动同步剪贴板，支持跨设备拖拽文字…</title>
@@ -43,7 +65,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7724</guid>
       <pubDate>Tue, 08 Dec 2026 13:04:08 GMT</pubDate>
       <description>Oink: 面向 Windows 和 macOS 的跨设备共享工具 • 通过对等网络共享键盘、鼠标和触摸板，操控邻近设备 • 自动同步剪贴板，支持跨设备拖拽文字、图片和文件 • 支持多设备音频汇聚、局域网自动发现和默认加密传输 https://github.com/oinkvm/oink 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #跨设备协作 #键鼠共享 #剪贴板同步 #Windows #macOS</description>
-      <enclosure url="https://cdn5.telesco.pe/file/VTa0DgDzaHHlSN5x_hDHvxnZB78HXKNLoDvUaKsDURFahCP4b_W-8OmlY6jJnmLqp3q1S9EDkMVDRQk_oazRGqP-BlgvcIJkMJl3c4WJDww2qL-iT_3uk1TFlziQo2ssLohF4ckt1Zi4O5dgnf9lzRwA3hpgMni8RQ7vlfM48NB9vby0xF_QmGQ-eByQGCkWaIsIVwQPJvnw5S_N1srvDaeCMB1XQx3gchRTU2-Lukpz1zkxW5Pw_x49XeMtJisKQ0mX4_m86VcYI1-fuaWB48mmbYnKnxrOxNOF96QZGsjliLoxmdKRLzTsD4oRmgOz2m266E86mrXDr1Mx43i5Cg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/rU1CWA8geo6aYjcok43kNMzRAvK9HAvIkpPP0W8EIqoCRSi29hd_b89yUMsZuD2JAkrDEUhgeKSdjdUKO-f9mP1faWolIAdaOfwsYdwaOwniAiQq_KL5iZPdWFKdlSW_qFSUdwjxbYQn1wcKwqjpe8S3hnVW83Vn8PP46kUUi8hP81T31v9T9hbTqdTI1nCZwjzHqBA4i7WXGqLqsyKBe0e0776FfgS32ccOpYuLHDbvW0eN_NHqJPqTOPUsLtLd7J5il5Fk8zY7q2WeFyN15B-34ZxJcxVCTqR-Teq_NSKrPE3zSVEMPN7B9cHKP0PKncEOhTuJiTP6Ab2_3q_bTA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>CloudSSH: 基于 Cloudflare Workers 的无服务器 Web SSH 客户端 • 采用纯 TypeScript 实现 SSH 协议栈，支持…</title>
@@ -51,7 +73,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7723</guid>
       <pubDate>Tue, 08 Dec 2026 10:02:09 GMT</pubDate>
       <description>CloudSSH: 基于 Cloudflare Workers 的无服务器 Web SSH 客户端 • 采用纯 TypeScript 实现 SSH 协议栈，支持多会话终端、跳板机和 Cloudflare Tunnel • 内置 SFTP 文件管理器，支持文件上传下载、批量操作和在线编辑 • 集成 AI 运维助手，辅助服务器部署、配置与故障排查 https://github.com/newbietan/CloudSSH 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #SSH #Cloudflare #服务器运维 #文件管理 #AI</description>
-      <enclosure url="https://cdn4.telesco.pe/file/DMiOTt1x7GzTFHrCPNyaqWGgVwkQLSQR2RZ59eZj9TY4mpna-014Jz7wM5OI0EZ8VKJw5yw4gOGOziMx0202XmmuLJ90kV7TBKCPChs6Sc8B2iCZ2fhtRfzjireRruaebuT2KmxHz0ZKnigI4Ttsu8tRL6weiFfYuWmI5P8XT2ms_R73Ak5QbzcB66Kb6ILrlGroLCyg8alCcyBI6b-PZ5eBdrhbtcPkvQqKKPg_TFyvGDJ9DYby73aNi8dOROMkqzvnvxb8X_EWTD9ezZ5XhCoeNXYrE3_nbQHjblfC78igiyd2egatt3yFigxIpLn9vVN5JLIGmP4SW7cwAtUmIQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/RyCPYPzal8QwsFI71VzgbaOON1JrUs-6B6qj5zMKNeTNNJDvrsfWDhvGRNjNj06Vnuo8TBArANq-UeCAEXpohADkyWX9oF9Gea_QOaeyeWRqAezUz46XbIe48cYhumpdfApishey_KAhCnbv0Gqq9t85Uny2UiKSjf18yNZ75LnGVo_6yhn9LUs1aK7IuDoJjaVidXxsxrEZ6mOPObd22cZ9-cqcpO0KJxiNk0sFdHqLaKRpDokeDGyTKNPuSISTSbyIUpvhygc6f1KCY1iJDTkwpB4h351MsRobrn0hrLtc1KAR0UEmppoNYQ_49pmtMy0hONqQRvhMSgRZ4z9IIg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>WCLab: 在 iPhone 上管理微信灰度实验的工具 • 通过修改本地实验缓存，开关液态玻璃、半屏相册等功能 • 支持配置导入导出、实验键值编辑，以及多账号…</title>
@@ -82,7 +104,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7717</guid>
       <pubDate>Mon, 07 Dec 2026 15:12:53 GMT</pubDate>
       <description>How the recent elliptic curve cryptography (ECC) disclosures affect Surge. Recent disclosures point to weaknesses in widely deployed 256-bit elliptic curves such as P-256 and Curve25519. ECC is used only for key exchange and signatures during the handshake, so the symmetric encryption that protects your data afterwards is not affected. • TLS and QUIC: Surge uses the hybrid post-quantum key exchange X25519MLKEM768 by default. TLS has used it since Surge Mac 6.5.0 and Surge iOS 5.18.0, and QUIC since Surge Mac 6.11.0 and Surge iOS 6.0.1. The hybrid key exchange takes effect when the server also supports it, so keep your proxy server software up to date. • SSH: The latest beta builds prefer the hybrid post-quantum key exchange mlkem768x25519-sha256, which requires OpenSSH 9.9 or later on the server. • Snell, Shadowsocks, and Surge Ponte: Not affected. These protocols derive their keys from a pre-shared key or password and rely only on symmetric encryption. Full details: https://nssurge.com/blog/post-quantum-cryptography/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iiCqQtEc7Zut_3ej-J6ZoCsi2hTBaOh-puki0FCrhRibWUyvcoMkay6I_6B6ttBM6t4WKY6gf_P2sr069_mPTRKZg1ubEkWbkqIIu8bQWKcv4XTVolQV5D_p0rgwifyVwmaGkhNAi4bbjujzDRjxync-iMEDCKoNdaDR1lAQuPnA2K8CBCpLTYLr8232ByqSZHvFrQoEA8WByFpl78On3XM2sU1snZ-qJ5uWl4lEsAMXWT_PBfzqtdkLIoaIDoawEzoBsPuhD4U1_g9Qzfh-v4o7jyCHLwLou7JkMuh6BUzC6Sc_KbVSfo7hcJQvTtJ2jvWvPnrH4u5NbFGTSqgOvA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/C8PgHVRjJ2m-q9glRNAF6JB-ZV93lNp6EI6iI-HZ10fEU95NeMAnG5pxd28kljGEb3-TB-L3J2hgCEEFrCTWUDC_58RVI-dVy-1ub_Bwzl1TA-UmL-2Jx8_J46ByS4-6CchBWGZn8JO47dgeofwNIsEWW8vS0xKZ_1nb5YDWgIEIeV7gcq7yb_hzyBLsBBpph20zgsWaC7DNTzRuGWb_p5bMr7ptnlk0g6KsUBIGj3MjivoDeKiy4RckMHfpFEZej9HCmyAaK8I3bLIFh1h3OdRMeS_xng0O7ZTVoyAnGgod0I57rxEVaXCS1bCJ42XL0MjdzEPIUzkO4i-O-yxNpw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Sill: 将 Mac 窗口实时投屏至 iPhone 和 iPad 的开源工具 • 支持投屏单个窗口或整个桌面，通过触控、Apple Pencil、键盘和触控板…</title>
@@ -90,7 +112,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7716</guid>
       <pubDate>Mon, 07 Dec 2026 13:01:18 GMT</pubDate>
       <description>Sill: 将 Mac 窗口实时投屏至 iPhone 和 iPad 的开源工具 • 支持投屏单个窗口或整个桌面，通过触控、Apple Pencil、键盘和触控板远程操作 • 支持局域网、USB、点对点无线连接，以及通过自有 VPN 远程访问 • 免费开源，设备直接加密连接，支持文本剪贴板同步和音频传输 https://github.com/Saffsanity/sill 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #开源 #远程桌面 #投屏 #Mac #iPhone #iPad</description>
-      <enclosure url="https://cdn4.telesco.pe/file/u28_cgSnnei3T0nGrfz-Ps-PWBgMuX44ksNcmWz_KRJ6BBb32QGEMmxXHybT3CWT85jsjDkCK8-XHgrE5pYFuloYE4EMmRKd0GEzuB6QcrSqm24CipuuR62u19I2ejUwOl0B4Z1OnrSpSn9OUQHE0BUt1VzOLudWvIPVFjsXHrfu9PeErx_hWNzLELbWK246MRyioCYQZPmCLESERI7v-Ocpaz7RejTx5pKPAkymJyDc-LtTy5nws1gTYgO3Jicpg6DK8XLIOBZkyjdoojIknlu1dID_oyc_LTmvOnyFhcdobdQjcqGN1bb3129pXz8E0404FKXWnmNgXJ6jfSzTzg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/IQdlBhYdEXlC_kvglVpE86xOy4d3pm-yKnpoj_LuCJE9axrru2takcJUQfhXV7VYeAPIUgKkXdjPGU8ia1yiD_4gZVWtzkOMht7qTElMrNh4nFNMBCM9qEL6NxU892ux6qoSCCfhE4kq_hvazNrvIjYmagi1xLuj591HuG7HRbP1Dc0TbWeXCJULHD4mRjT7SwyIOxFv01Jl39t9q7fZhT8G35Z8QdN6Sybn1OB3_rlJCz_o-gjnaU6jAMbd8cUaK03DWB4A82USCDOtht0-eVreRPL3LZHkHu2JGamjyRv66R0L__X3jLGAm8__KD5Pu8d37Sqog_aBs31RHPm8cA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>▎岁寒三友 · Winter Trio 给 Monitor 探针做了一套中国写意水墨主题，宣纸 / 玄墨双色，纯 Canvas 2D 实时手绘，无重边框堆砌，开…</title>
@@ -98,7 +120,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7710</guid>
       <pubDate>Mon, 07 Dec 2026 10:02:57 GMT</pubDate>
       <description>▎岁寒三友 · Winter Trio 给 Monitor 探针做了一套中国写意水墨主题，宣纸 / 玄墨双色，纯 Canvas 2D 实时手绘，无重边框堆砌，开箱即用 ▎竹 · 梅 · 松 三境 竹｜墨竹手卷 风拂墨竹、太湖石与薄雾，夜入玄墨见满月；右侧留白配竖排题跋 梅｜红梅舆图 老梅疏影、落瓣涟漪与孤舟暖灯；右侧东亚中心水墨舆图，点按朱砂印筛选地区 松｜苍松态势 中峰迎客松、远山云海与丹顶鹤；右侧集群 CPU/内存/硬盘弧环、三网晴雨与负荷前沿 ▎一些细节 - 宣纸 / 玄墨 / 系统丝滑溶入切换 - 朱砂方印 + 宣纸滑块分组栏，支持卡片 / 表格双视图与三网延迟色块 - 详情页虚线账本 + 轻量纯 SVG 图表，历史数据缓存秒开 安装方式： Monitor 后台 → 主题 → 从 GitHub 安装 https://github.com/52Lxcloud/monitor-winter-trio 🌐 在线预览 🔗 GitHub仓库 忙活到现在，觉得不错欢迎点个 Star</description>
-      <enclosure url="https://cdn5.telesco.pe/file/D_pyiCFCYZ17FVW7MDhxsfjTAIt8uniXZLiM_0urUc091oF5lvca63b-24_D4pTy8tWo_Ffj8H7KZs8BtjdXnGEqExo6iZ8cYozs4N-GO1cohTgNll3PGrycKar6w5zCQveBho7gC6OuVt7KwIAZNV-aPfmbcC6mc0dafYUmk2jkZJe2xG4Wd8HuEJDpcUTQPqVqSgLHSrVIBGf7Hh7Z7AxRjcJGd5Cjwzx_A9UqpuTUuA1yjvbfa3AFbC3MzA-vO_ll0YEeIkGSb-mJ75jVh858D0ZCo9ZqabBosH55DsAG4xmWsRF_nD0PHUMJ2LIyZL4xLNzGfS9PblgHhJuhvw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/dSKX7bTIb7Cx2ktcKarDebVp6VYkDTRa_0I8PqvNPplUSxXpkhEGQ6TE6PwEwCpa2xBF2OVg3vgSuL0IfC2hYbNHSEuXh1bKJYnv4uDSL817Wsn7tX9O-oAFGNvPCCXn21_f_A8aupcoy6CLjgdMYCeA9_rh81vP7PfDpdGBMQKVupI3Nq0byWQK-lyQtLMyHVO8iN3_iSKNZFPNSUHszTGcj0KvwubTOiUIlpF_ZxPEOgMjlXDK2xJCNQnkVZxNlH25GWPOJTKQCy8i3RCVLAWn0vmHohZ9jMazJzfKcVGG-Oi6QlFRDW_ic5r764oj3E570IVpessOuMut5m--2Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>JebyTV: 轻量易用的 Emby 和 Jellyfin 电视客户端 • 支持 Android 6.0 及以上系统，根据设备性能自动调整运行档位，兼顾老电视 …</title>
@@ -107,29 +129,6 @@
       <pubDate>Mon, 07 Dec 2026 02:01:06 GMT</pubDate>
       <description>JebyTV: 轻量易用的 Emby 和 Jellyfin 电视客户端 • 支持 Android 6.0 及以上系统，根据设备性能自动调整运行档位，兼顾老电视 • 自动选择片源和音轨，硬解失败时切换 FFmpeg 软解 • 支持遥控器操作和手机扫码输入，同步播放进度 https://github.com/yoyocat/JebyTV 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #AndroidTV #Emby #Jellyfin #媒体库 #开源客户端</description>
       <enclosure url="https://cdn5.telesco.pe/file/oqdsF8EuX_p1SxfUXrFxYVhL1OMkYsBaes56C_3XW_b6znCmYAn3dHjKS7E-xyqGX4DF0zbIt4LNainXGIHixwYVR_10sBdGBiOCUmvWlLEQPqjMca3BAN5GQP4jF-C0bRtw-Cl6jT7oCpOfnB5lNFoD8kz0RamNmD5PUrUguJHSTTlLrMYmM6HiI9OUMbhTZgaXOj37uJga7haRArB3rOpPF7nrMOkRaQWbkxwKocuVMObVVj15l0kIrc0_t2_WdkPUEsqTw9gFoyKxdHoQm7bVq1tdWBFximXOtH5NU3fUNfmqgc_LUl9S_ZAdZQEclKGv_wydUEa2CE6sDpwxtA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>xnulinux: 在 arm64 Linux 上运行 macOS 内核与桌面 • 将 XNU 编译为 Linux 可加载内核模块，让 macOS 与 Linu…</title>
-      <link>https://t.me/zhetengsha/7706</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7706</guid>
-      <pubDate>Sun, 06 Dec 2026 13:03:12 GMT</pubDate>
-      <description>xnulinux: 在 arm64 Linux 上运行 macOS 内核与桌面 • 将 XNU 编译为 Linux 可加载内核模块，让 macOS 与 Linux 进程共享 CPU • 支持启动 macOS 桌面及 Safari 等应用，通过桥接使用 Linux 的网络、存储和 GPU • 已在 Apple Silicon 的 Linux 虚拟机和 NVIDIA DGX Spark 上测试，需自行准备 macOS 安装镜像 https://github.com/AFK-surf/xnulinux 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Linux #macOS #XNU #ARM64 #操作系统 #内核开发</description>
-      <enclosure url="https://cdn5.telesco.pe/file/EPyK05lW0zjrh8RSgMNmSHAgyXu75N4Jk_Am5LNojtfeLdx_sW6pastUJsa-dLiUBvjkxjyWM6LVJsScopB0LH305KzUoa__1AW4C5mv_ispLmtDImK7xNloqR1Fu4RvXUFqf6FRd2p7o5-3k47ONSAtDeOxH6vrKp3g6QHG2D3e7rU84eqUunbaJF1V7EwEX8i4Ohi-ilrR2ow6cNf1AaNKCu_Pk_bDicA4byBUgHjcRUEwke38jImB8FaV_uL5TqALKYvAc_quOQi9ObSc5CLdjjfsXePkdVOzEryyzgbN-iR05wSYtfhItCIzh3UbU7bpTTAdfKYyIpTZMlZzCg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.41 🌐 前端: 2.34.6 Egern 的 XHTTP 和 ENC 还没更 等鼠爸 PR ▎修复 …</title>
-      <link>https://t.me/zhetengsha/7705</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7705</guid>
-      <pubDate>Sun, 06 Dec 2026 10:16:01 GMT</pubDate>
-      <description>🔗 Sub-Store 更新 ⚙️ 后端: 2.44.41 🌐 前端: 2.34.6 Egern 的 XHTTP 和 ENC 还没更 等鼠爸 PR ▎修复 mihomo VLESS 下行 REALITY 感谢 issue 的反馈 承接频道/群广告 有需要的老板可以私聊联系 🙏 🤭 Sub-Store 合集 🧐 合集 😄 恰饭推荐 💬 群组 🥰 联系推广 🥰 #SubStore #更新记录 #changlog #updates</description>
-    </item>
-    <item>
-      <title>🚀 全线升级｜加量不加价 - 倍率 3× → 1× - 同价流量，直接翻倍可用 💰 低到离谱的价格 - 最低折合每月仅 8 元左右 - 日常套餐价格，专线级…</title>
-      <link>https://t.me/zhetengsha/7703</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7703</guid>
-      <pubDate>Sun, 06 Dec 2026 09:58:08 GMT</pubDate>
-      <description>🚀 全线升级｜加量不加价 - 倍率 3× → 1× - 同价流量，直接翻倍可用 💰 低到离谱的价格 - 最低折合每月仅 8 元左右 - 日常套餐价格，专线级体验 - 不限新老用户，直接享受 ⚡️ 你能立刻感受到的变化 - 更低延迟 - 更稳晚高峰 - 更少波动 🔮 还没结束 - 后续将增加 低倍率直连线路 - 持续优化，不玩一次性升级 🐱 优惠购买 ➡️ ️ 【 点击这里进入 】 🇨🇳 官方群组 ➡️ ️【点击这里加入 】 承接频道和群广告 有需要的老板可以私聊联系 🙏 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #机场 #推广</description>
-      <enclosure url="https://cdn5.telesco.pe/file/d3_EwfIVvONs9rOAUoKgKdOCF_ZxcFiAVnIz-VmJnZqCwYZxiQe5slLRanwNVaVlgPfvEHnRepIeHVp-g2PW5MvFOTvSbuv-0e8DDDZFyGhLQooDxcWbvCr1h92OYiDhaPdU8CVwjN3nzMncjPE9-QpaHux80jOGES83CZpbkqNv9LCZMnsMj0_w8r7tmSxby6edDtuZBGQf1YqLs_CRj3h6ing8AGsLzA6vzNja28pnA5WAsiA0_1PBZ02PbPSb1BNI9UioG2qY4foXfp--Rofw9h23PfxNhTqRN_0XBDC-UBO_Hnff_nCEWKQ4ys9ab0i6oOTzg3iznwEhL_7d2A.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
