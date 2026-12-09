@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/spotify.xml" rel="self" type="application/rss+xml"/>
     <description>Music news from Spotify</description>
     <language>en</language>
-
+    <item>
+      <title>🎙️ THE #1 GLOBAL PODCAST OF 2026 🏆 ​Rounding out the biggest Spotify Wrapped 2…</title>
+      <link>https://t.me/spotify/26</link>
+      <guid isPermaLink="true">https://t.me/spotify/26</guid>
+      <pubDate>Tue, 08 Dec 2026 18:15:01 GMT</pubDate>
+      <description>🎙️ THE #1 GLOBAL PODCAST OF 2026 🏆 ​Rounding out the biggest Spotify Wrapped 2026 winners, the podcast charts have an undisputed champion once again! 🌍 🔥 ​ 🎧 The Joe Rogan Experience 🎤 ✨ ​For an incredible 7th consecutive year , the show has officially claimed the #1 spot as the most-listened-to podcast in the world on Spotify. 📈 🤯 ​With millions of global listeners tuning in every week for hours-long conversations, its dominance over the audio space shows zero signs of slowing down. 🚀 💚</description>
+    </item>
   </channel>
 </rss>

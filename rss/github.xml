@@ -7,6 +7,30 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Social-media-scraping-apis — подборка API и инструментов для парсинга социальных…</title>
+      <link>https://t.me/github/11961</link>
+      <guid isPermaLink="true">https://t.me/github/11961</guid>
+      <pubDate>Wed, 09 Dec 2026 05:34:56 GMT</pubDate>
+      <description>Social-media-scraping-apis — подборка API и инструментов для парсинга социальных сетей: Instagram, LinkedIn, Twitter/X, TikTok, YouTube, Facebook и других. Извлекайте посты, профили, видео, комментарии и показатели вовлеченности. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/OsUtOwa1340oGpd6cygIcrTTjHHOuK1K_etuDHtTQfwwRdQWejz2CG6NBu46-CqdvNWG1g546yOJHa0bCUtk42M-67MtyF6SfjQz3nf-HKV9d4EvOB_0MK5QSxizQFJBW7tDZNjOIwSXpl0B-N3Mrr2XXP3oJ9dE2CMAPPQqqPHf1V5BMFf_uTZaLXwbadmF8qKHbf9I1pbrdASHBab7to9eKMCcZ-_YXS3M4GVDWeFuBeiHjMCFZoRaUxLpQzuJESlXmlfVRv3rGNu72mqYVymH3l2uj3-xjIf1U1pygVfyFD7tsTLacxWzlBLIsELyqNfBLczO9CRP9mPfe75UEA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>WLK — локальное преобразование речи в текст в режиме реального времени с потоков…</title>
+      <link>https://t.me/github/11960</link>
+      <guid isPermaLink="true">https://t.me/github/11960</guid>
+      <pubDate>Tue, 08 Dec 2026 21:45:16 GMT</pubDate>
+      <description>WLK — локальное преобразование речи в текст в режиме реального времени с потоковым распознаванием речи, диаризацией, переводом и API, совместимыми с OpenAI/Deepgram. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/YtMiaiychNEWtU0gvxA9mii1GgN_1YaB4aOStTZDFFV62VXTGC8jvH84nvZL-55nvn1otBDM7pemNwNGFY0MutBVYCXeBBDry78vYmt3ykhEFtfufP7LV6zD71AOAoQcLVcyr5ejDXUQGLtiUEvKzKCQnU4iRUAQiRPFMhUsqCbYjUL4cZjoXxzjXGota-DUda9HJzFbqrxeWzYJ3bmFrKuQy0Qx5CsvdTnRs6q9Yr5TkURqcYidq_gOyn9e1cqdj1c2BChzGTWtHhINxV-wCIcaIU6eaEjXxjquuRxtg_dbc3CkOa3ZBaSgv9R8wEeNKTHtsZRDX39tktpbLuD0Wg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>TapType — минималистичный тест скорости печати в духе Monkeytype прямо в вашем т…</title>
+      <link>https://t.me/github/11959</link>
+      <guid isPermaLink="true">https://t.me/github/11959</guid>
+      <pubDate>Tue, 08 Dec 2026 19:33:53 GMT</pubDate>
+      <description>TapType — минималистичный тест скорости печати в духе Monkeytype прямо в вашем терминале. Никаких внешних runtime-зависимостей и браузера: 5 186 английских слов в нижнем регистре, режимы 30 и 50 секунд, живые WPM и точность каждую секунду, строгий backspace по словам и мигающий жёлтый курсор. На экране результатов рисуется ASCII-график истории WPM с наложением Raw WPM. Фишка — звук настоящих механических свитчей NK Cream с минимальной задержкой и отдельными сэмплами для пробела, Enter и Backspace (можно отключить по Shift+M). Работает на macOS, Linux и Windows. Бесплатно, MIT. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/e2ODgUYhPWGJA7D6nwasyDVvJGtzn1bqC4KgiCpqtJkEpaZhWZViKmYv39ao2NjSsU6W9NCG3_c-IZYL-ejGfnqwWuYW13hbBR9yMsQAiISKTAjO2UU50l_5JUvjzZd4kPMISfrEvTCFvKd34ov5uSlJOPFq_ahysWdw4CZSGdl52okfXutahX37ZBeDJhys8dwLEqbgONpiSbSkk78MeN_D9wTQ1ZV7HJFwdBIH4Y0ZJUhohOR6OvbwYGVMT18kKNjqc0Npo7ZRMD_Cx93Ga2HoMJQB2AvYsH1rRZRH0eXJFqsQqIiFYdHJazSrPsFqF1mhG8k1rxiGNXCIV56DRA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>OpenClaude — это интерфейс командной строки с открытым исходным кодом для облачн…</title>
       <link>https://t.me/github/11958</link>
       <guid isPermaLink="true">https://t.me/github/11958</guid>
@@ -44,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/11954</guid>
       <pubDate>Tue, 08 Dec 2026 05:31:43 GMT</pubDate>
       <description>There Is No Spoon — учебник по машинному обучению, основанный на фундаментальных принципах. Для инженеров, которые хотят анализировать системы машинного обучения так же, как они анализируют программные системы. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/rTVZPSAnoRKTiccaxocakdKtn4GTNaEFe6nY06OpvNXlJXlIim3qftKMOQGEAPVCvisRxdyZKJ77M21IKfWhNgIoJMLQn3cCvx20T2LjEfa-LYkZipkgCr780zrsmqUSqCa2xl515NBPdz9994QQ1yo92exZsTADU4M9ZdfLGIRpzGCsVWDAGmrBi--Ca-jXBBzZpWohu6KIkGOeOFwrqVjDuDPBmaQShUENpjz-3mdq8IaTud0dU52zZlLAMA6zHbZ_mIE9veA6X0dculXSFwoeFRV4wRbpByueo7V_SBv2WneRbok8pZ8aaiHd2tPPcHG0D7tI9UaDmRJ8wyC7mQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/L6wiZh0XedK8xGSDl_VKagaLhMKeIp6aVh9c0KL1YGQmDUfitYzq6bHG45U86baGzAZkzi81mKPuSxahv1XE4481R5ZeXUAZBhFYtjMrMBWR9RkISu_hi7bFq4uD1D9hQdiA_pvtTVejLw1LXE9noXBE8BmuF5T8AssB3EpUYJj85BHRF08qp7oyxu1YIM-rdJ8qQ1J-OEwqc4OMF9u6LRvBmcN_5rjilDSKq6yLnTK2WGTwZNV2oh9jlSYUuQ9wIB6s78OtsnwoNoRGYFpJENQ7MlvQRtdKkClmU7SNcnw87zWybsMsOUXsbk2IelqDIuYDm2e0HlR2ZJWrTp5esA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>OpenCove — это пространственное рабочее пространство для людей, которые ежедневн…</title>
@@ -52,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/11953</guid>
       <pubDate>Mon, 07 Dec 2026 21:45:13 GMT</pubDate>
       <description>OpenCove — это пространственное рабочее пространство для людей, которые ежедневно работают с ИИ-ассистентами для написания кода. Вместо того чтобы прятать работу во вкладках, на боковых панелях и в длинных цепочках чатов, OpenCove размещает ваших ИИ-агентов , терминалы , задачи и заметки на одном бесконечном двухмерном холсте, чтобы вы могли видеть все этапы работы. Он создан для таких рабочих процессов, как: ▫️ Одновременный запуск нескольких Claude Code или Codex сеансов ▫️ Сохранение планов задач, заметок и вывода терминала в одном общем рабочем пространстве ▫️ Переключение между проектами без потери макета, контекста или истории выполнения 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZGJ6anT04J8OWYDRU2RzbS_1TTAfXsmzMIGc4qbRlYPXV5ST_hsnhrZfX-Mo1wIdpaac8TZRz3NdezrUcSB7nWwLFEewXnNbtJaNHSX_YfVIlEHC_2zARAUC1S7EdYp1317GSmT1Be-BxsQ96tp2CYN3cQsTWUenrYcKjU6I4ZvjBxs40VkvwyruG7eVLk9jfzl6k23bhTgvDRwG5lHpD3wtYAUaxOvKjTnpYTzY9hYlS90o30nIHhY8YGXJ0SStYyUYSo9YuHeeF_oWx5BvMsfd3Y188UUe_YOYKkzMCt1XQu9Dq-OV3RJAjPtru-zvVR7VSR7J9tJBw4SjVMVOEg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Pf4DVqMwvn3kguFIGnmd7Vot3MpxexP0_JFlVglj_rZ04NcKRnMp_vNPV2nYi8n5ynMtL--tfaabEkyAwVsoQJwzzgcL_i0lAUQ3M-E5Be040lrDX2gw6B975jratj4fslriFjimUgENOMAU1L2mhhr1N3oviGKUJPdYM4T4aPUH67MzHn4iONC1Fdvp6BRWGo6VzplGgCqEH9lexexzMMN8tDQYo0fSITIn9OTVFRFbqrz01MgSlfTjqC8WCPHrlTq0ueGkuhGqSPhODeyYfNrepYaJ7ujWqqAF3ncR_1c4Gf6S9EKAFeBTO2Xfldr86z1IscJawRKHeTdu3M-Ghw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>TREK — самый полный планировщик путешествий с открытым исходным кодом: совместна…</title>
@@ -60,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/11952</guid>
       <pubDate>Mon, 07 Dec 2026 19:34:55 GMT</pubDate>
       <description>TREK — самый полный планировщик путешествий с открытым исходным кодом: совместная работа в режиме реального времени, бронирования, бюджеты, упаковочные листы, журналы, автономный PWA, единый вход и MCP-сервер с поддержкой искусственного интеллекта, со встроенным поиском мест по всей планете и маршрутизацией. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pyDkeJMAl94AnDbC_Q3idPMYw5wMnd4mGfff1iEPAqZNwjRalxde11bBtcE-wQPrHGxQ-UCtONcOPxmvq53-uEHg0Kt1_c2s6LFgKfYud9M78HFLgsA0_E_zUu6eBuX62LT4mPIcDaiS_e9GQt7P8mWUdSH3FgbR36VG3TbmllasMMIHRw2a5VI8xEXE74L0uTqUPp8RjSHT_7QioMKO9AcJhpjdc_z7RG_9GwMnIDjaQTGjBPNl2AGMATV0E2USIayuESKD8HrKtE2mtE72L7TvTDPpU7G07dsGUn_pXpLPuksLNbMEi7pa8p-OdqOTVwNQXMKUcf5YZUFVCaLOJA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/h4nYtmk69O8IrtmrEmsM034L7kT6HyClx6iaKvt18YIjQwBUcoAlMLeNDE4spVVS0hEFFgwTFCyhhvwPLrOIcKRwrd99c3tr4q_WHNpqqzetZMdd8-hOpBgXrN3Xgq2TWx0ARC6LRZwzO08swPUDPE8ZYCSqYb-ugjKBk1TPSvbl1z9jOZDaIs5c6wnL9vFmyD1BN0q7KVAeNb_o4WhZKiSdqANf1WEdhVtaqbzT5HMMnm3dbtvbgidfvpTN_CIXi_YN_KVrZ6LQjtB6OexTCUfAOLn2ms9rU3Vhh5zlAibuOtsCZnlf4DAJMrgswCy0ycpF4VyewrL76VKwqmDJvg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Ai-legal-claude — проверка контрактов и создание юридических документов с помощь…</title>
@@ -92,7 +116,7 @@
       <guid isPermaLink="true">https://t.me/github/11948</guid>
       <pubDate>Sun, 06 Dec 2026 19:33:54 GMT</pubDate>
       <description>Thesvg — открытая библиотека брендов в формате SVG: более 7600 логотипов брендов и облачных иконок (AWS, Azure, GCP) в формате SVG. Поиск, копирование, отправка через npm, CDN, CLI, React, Vue, Svelte, Figma, VS Code, Raycast и MCP. Бесплатно, лицензия MIT, без ограничений. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZBB-Mkg9iKVpGK6__c2zy-um7zn8l_cWlvqw_kN4d_cfK3UQCrcetzNgC8uzzju5stTQPgCbBev9fCsXVMjqyQzJ6F7sLYaqobZmkJLjBfxyyc03OUiOSt_KgjpnRNE-PF7jHCupRD1A8YnyldgEHilZMqVi2l8Dy-7IzULv6dNy5vZUpzEd5Gv90ZjN-HhEV8Thi-TMsvpP4aVh2h7SY2bQM35_vR46s1OvjA72obGc_BfU-a4NDH6TLai8K89MboEX0AHBB2FVD9Y4ewtoKpGZVD3bs_jp7RtGQNLV5PD1GVJgHXeEBeRSfjFsGp9fGvhY0q6_VlpvZ65GuW_5eg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/eHBSPPDcBOC-f0oloUWATMeubtT-Ig9y3MED1gVAzPoU2-hH4aYITFIGNWRRp95BGd2XRrXc2eM2mskzjkv59YR-nzyfbW8_3hWCPKCMu6IRW8VimOA-dXttFHN62nOGd4lBdEyriu_wO6LlY7fOzFGHcH2pM5x8WRvP8ke5pIo8ouXFFFlkLafqfgLTeqhXxdgMErDzgUxF3BquYeJLR8UpOAFPq_qUTHnH2tzaN-1ISSRxDvEkKCyvSDYi7Ko7s63G4Y4SiuObYHgijRCuVzHtVoiZo1EdNsudQBQDHbg3wnZVACFZn9jJ_BCwldwRTfydCU_0jrnEI3aK_LYWpg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Folderhost — ваше собственное частное облако в одном исполняемом файле. Делитесь…</title>
@@ -125,30 +149,6 @@
       <pubDate>Sun, 06 Dec 2026 08:33:36 GMT</pubDate>
       <description>Agentic SOC Platform — это платформа для управления безопасностью с открытым исходным кодом, созданная на основе Agentic AI. Она позволяет агентам активно участвовать в сортировке, расследовании, дополнении и накоплении знаний, чтобы команды по обеспечению безопасности могли перейти от усталости от оповещений к принятию решений с помощью искусственного интеллекта. 🐱 GitHub</description>
       <enclosure url="https://cdn4.telesco.pe/file/TPgC3CmTbgCzSbFnh7_01tYIsFDGKaLxn9JXoNGjjACpwZn0JVtmUUtIJyxKEVVRmnC0mUQsRHHwuFONDVLYHpbyg3dRHM47mBSYke4E3Pharl5S3PF4lYoS8kDoRqX1LJ_I_DQ-VYiK8ofpDFd962OIHy6Ok7j6rB1gbzv7FaygKqBwcyt-SdFWbPzsy2eOyrpA1C_XeltekO0Vp-nsIi2BvENSGR0MOs-FASRRVciofRzFzHBXbxRq6LjECXdrmjB_78qCzAsydNQgXTo6B6JBGp9och7KFlPOkWViYnkWFVaCZ68WHn_ERupNTiYehK3nelVvSaIRH-xLyTXz2A.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>ClawFeed — дайджест новостей на основе искусственного интеллекта со структуриров…</title>
-      <link>https://t.me/github/11943</link>
-      <guid isPermaLink="true">https://t.me/github/11943</guid>
-      <pubDate>Sun, 06 Dec 2026 05:33:02 GMT</pubDate>
-      <description>ClawFeed — дайджест новостей на основе искусственного интеллекта со структурированными сводками из Twitter/RSS-каналов и веб-панелью Возможности ▫️ Многочастотные дайджесты — 4-часовые, ежедневные, еженедельные и ежемесячные сводки ▫️ Система источников — Добавляйте каналы Twitter, RSS, HackerNews, Reddit, GitHub и многое другое ▫️ Пакеты исходных текстов — Поделитесь с сообществом подготовленными пакетами исходных текстов ▫️ Отмечайте и глубоко погружайтесь — Добавляйте контент в закладки для глубокого анализа с помощью искусственного интеллекта 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hrMUaqHAWnD7fcFMQSW5Ctd3q5oGlP1uA0JYp4-OjF-ShOozP_i0hxVLFEzF_ynB0ws-bO9w-RTFubEFgsFzFrlYNXHcIojaCCc9kiloiHA597r99rLPohY76eTN3aQFtKYTzdYAOrVEDrRxIVDWVRfRPoBYSg15WaW11U_IyigYiIT6KZMToOQDxec9UkPlXm9YHx4hkC2ah1Ecmlpg68z1MQI-xnw2fm063Z4GInxeWMtdjPgVkLwsmknMyn9MoNyVnWPMcD_YlCg0ISe8VdGC5eztMoDQpDQo62qFlfWHScoDCJy1Ib-9RIaWaMFeBlLtA2QBnIScdw-ok5dY9Q" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>AIRecon — это автономный агент кибербезопасности, который сочетает в себе локаль…</title>
-      <link>https://t.me/github/11942</link>
-      <guid isPermaLink="true">https://t.me/github/11942</guid>
-      <pubDate>Sat, 05 Dec 2026 21:45:10 GMT</pubDate>
-      <description>AIRecon — это автономный агент кибербезопасности, который сочетает в себе локальную большую языковую модель (Ollama), песочницу Kali Linux Docker и текстовый пользовательский интерфейс. Он предназначен для автоматизации оценки безопасности, тестирования на проникновение и поиска уязвимостей — без использования API-ключей или облачных сервисов. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Vxy3uCn8bppQtnFeegv1CJP_9Om68psBagZ3rjgvQipyd14RiTocXBOFMeStwBqWcmAQf-jpUt6jEE4ddrV20TKxSEUmh_fEi3F-goVwxPHfcLHdOttKA5dWjrr6mAwwNGXJLwBEPnFm2Ewv3fT_PGbl9coj-CoS7K_lnKoijwKCdvOV0uaL8zFENkZpQOlvXAn6DVXir4aB5iA7STjMelibpbeGGfHmh6nXxWQdprU78khpx5_Nxek-6I9p1SBYORL2p6P91l6URp9r-WAe_8i0r0-NlKsDKElKn3vzGQ6ZDFcC2pJodrb6BTYX1C6HGKEk7zI8Ftn8mvv55d9Emg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>ClaudePrism — автономное рабочее пространство для научных текстов на базе Claude…</title>
-      <link>https://t.me/github/11941</link>
-      <guid isPermaLink="true">https://t.me/github/11941</guid>
-      <pubDate>Sat, 05 Dec 2026 19:33:52 GMT</pubDate>
-      <description>ClaudePrism — автономное рабочее пространство для научных текстов на базе Claude. LaTeX + Python + более 100 научных навыков — работает на вашем компьютере. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/o3PB6Mt3CiRnkV8JkyOr8petVLqQgpNG8vv1E3XsKvjoeZnIW44FJ-A7Ur7wsiuXg46x08YURy9xrBH8Qou0IjkPheJeY_mW6QqQIYlNF3iMIm1UE1rElHrQd-XljPDhOHfXj4sA7hwdDygQUI2PXmtEu5d7vv1pQqlw5yc29BjstsgDZJT4yxECR6XcLOeiSwzlXfk7g7PqpWMZk7JW5BJV_0463D6eWlbnravMGKDkv_DHJfJRN_Usyh37ENE2WtGJymRwr5x77bJCnEhLOllS_JJbgARBBWmdIOlS9beY5CEJlqjnolZsFhPNrXJf5_akq1wVllBo_jfMLE6YVg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
