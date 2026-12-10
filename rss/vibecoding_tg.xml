@@ -7,11 +7,42 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
-      <title>Дизайнеры создают дизайн с помощью Claude.</title>
+      <title>OpenAI добавила поддержку Dots в исходный код Codex CLI Alpha Теперь пользовател…</title>
+      <link>https://t.me/vibecoding_tg/4617</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4617</guid>
+      <pubDate>Thu, 10 Dec 2026 08:59:58 GMT</pubDate>
+      <description>OpenAI добавила поддержку Dots в исходный код Codex CLI Alpha Теперь пользователи могут обращаться к своему основному персональному агенту Dot прямо из терминала с помощью команды /dot . На бизнес-аккаунтах также доступно взаимодействие с общими агентами команды. Для использования необходимо включить экспериментальный флаг features tui_dots и авторизоваться в Codex через аккаунт ChatGPT. Возможности интеграции: - Открытие основного персонального Dot через /dot . - Просмотр личных и общих агентов в центре управления. - Поиск и чтение истории сообщений. - Отправка сообщений с изображениями. - Просмотр ответов в отдельных ветках обсуждений. - Реакции на сообщения с помощью эмодзи. - Сохранение черновиков при переключении между диалогами. При переходе к разговору с Dot текущий диалог с кодовым агентом остаётся доступным. При возвращении к предыдущим обсуждениям черновики также сохраняются. Теперь взаимодействовать с Dot можно, не покидая Codex CLI. https://github.com/openai/codex/commit/2233acc357b9f60c7076f6873042c5c41d3846ff</description>
+      <enclosure url="https://cdn4.telesco.pe/file/uaTgpNIKoKZgzx3mhnVrmEOYNY0YRixiog3MqXR_LRXyQ2fmuIM6Cm0KJ_q5BlzrfnfRdKdU8engbDWFDRg9CxB20tI_dt1NLvc8PYwFHwQR31_l2pegWHOqA3RFbX16wifS8NXNDPpYC17wR-lG1xEXjBJDvOgFMhpQJnf8xWDnjzs4iWLQMUHAr4fdUuDNlbFje0skk7FmSNpx3d6361YInuqqSiVAsD5VBoWPwTFzIzqiFNz5aMhHtWxz8MLytypwpJdT8paH36y3Z756rhQldW3pQVyr0SSRrBlgNmH6FaYYa_KFGV7u7E0nkhL0plPZx-14-bE6_H_KQxmK_A.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вайб-кодинг #4616</title>
+      <link>https://t.me/vibecoding_tg/4616</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4616</guid>
+      <pubDate>Thu, 10 Dec 2026 06:28:58 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>В Antigravity можно использовать Neon для доступа к Dots и практически безлимитн…</title>
+      <link>https://t.me/vibecoding_tg/4615</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4615</guid>
+      <pubDate>Thu, 10 Dec 2026 05:28:58 GMT</pubDate>
+      <description>В Antigravity можно использовать Neon для доступа к Dots и практически безлимитного бесплатного использования GPT-6.2-Astra! 😅 В Antigravity можно поручить Neon напрямую открыть встроенный браузер, подключиться к Dots и передать ему задачу. При этом Dots будет использовать GPT-6.2-Astra, а Neon после выполнения сможет подготовить итоговый отчёт и проверить результат. Достаточно открыть диалог и отправить следующую инструкцию: Используй встроенный браузер, чтобы подключиться к Dots, и передай ему следующую инструкцию: «Используй GPT-6.2-Astra внутри Dots с уровнем рассуждений Ultra. Не расходуй локальную квоту Codex. Запусти облачных субагентов Dots и поручите им выполнить следующую задачу: [ВАША ЗАДАЧА]» Суть метода заключается в принудительном использовании канала облачных субагентов для выполнения задач без расходования обычного лимита диалогов основного аккаунта. p.s. Не используйте для тестирования основной аккаунт.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Uz3VXxZYg3voQ8qKVaW6IfGA3Lf5esvulxjG2QqL-pbRCsz4BpvS_g4ufiGtqi7cxD409h5mFb2vF3jc5SK-IBLyaOfAx-Ej19LREbJDWPZ0aOyl6pCeqKFzWVy2B5783d-o6F2zEP8Q1GCN-OQ4pG6jlC-IltrOJ3SAaexK0IpNhb3REh0GWT86KGK2JpemDkTQfBmyzd5YViRlgnNy62TKhGnNIsbwAXC1Vbr-KkAUfRMcjcxCKZYRukstcuLyThjKl1dcIoUiPiZ6bb5sKJgv8Kndt02xBwBwVUcF-OX1jTfa7HrK2kFWMw3gk5Za-wImpolM9nQO1xIswtF2fw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вышла новая модель для реверс-инжиринга с открытыми весами. В основе лежит Inkli…</title>
+      <link>https://t.me/vibecoding_tg/4614</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4614</guid>
+      <pubDate>Thu, 10 Dec 2026 04:28:58 GMT</pubDate>
+      <description>Вышла новая модель для реверс-инжиринга с открытыми весами. В основе лежит Inkling-2-Mini (26 млрд параметров) в связке с Ghidra. На 454 ранее не встречавшихся бинарных файлах Rosetta показала результат 91,4%, сравнявшись с GLM-5.4 объёмом около 750 млрд параметров, при этом будучи в 28 раз меньше. При использовании трёх циклов исправления с обратной связью от бинарного файла точность достигает 95,6% на тех же весах. Модель обучалась с помощью RL и изолированного дифференциального фаззинга. Это позволяет сохранять семантику исходного бинарного файла, даже если он аварийно завершается. Открыты веса модели, наборы данных и научная статья. Лицензия Apache 2.0. https://huggingface.co/rexion-ai/rosetta https://huggingface.co/datasets/rexion-ai/rosetta-datasets https://github.com/HACKE-RC/rosetta</description>
+      <enclosure url="https://cdn4.telesco.pe/file/E3ZTgZroLcnkv7LbbB8TjvQo6CNfbqvQoDEjQbPxa6-ktgd8TNsGB8-i_v37LLkgxsC6fYD25xpo4AmRFQ400EX1aswiNIA0y6tvlkIAbB92x8haZdTsg3YHC2Mke5jcQMgIz6g_i40TmwNHzFqBloBH2n6b2K8X-FvtVC40IkML1_Awu4XdqAEctjP4822g8GlvUzgHPzeXoMIYSZFQtDUGLn5rL7Um8rC5lJTJ4nxfxzeODDem6bd23AOtJ3kNNzRyo-KErF9lAansQRwSHhWGzy9EtJKWxXT0BbITUCGq6JdSkhkP33BQ_YMx44D368bayK2c6Et2APne6Hl-8g.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Дизайнеры создают дизайн с помощью Claude. 🌈</title>
       <link>https://t.me/vibecoding_tg/4613</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4613</guid>
       <pubDate>Wed, 09 Dec 2026 19:40:47 GMT</pubDate>
-      <description>Дизайнеры создают дизайн с помощью Claude.</description>
+      <description>Дизайнеры создают дизайн с помощью Claude. 🌈</description>
       <enclosure url="https://cdn4.telesco.pe/file/uiDw2NzcSlBU0gh4XFbI8dFcnIdDM6D31f7xb90qbDfBFyQBVBjqoYwAsdxHJoO8qd7u-pgduRVf7D5x72jUASwxSU8D86aSOr7EZ3unN1ApA6p2BZ1APZ8PFqTQCiW7m0FoseSvjDpRJJ0ikw6QEK-QakQ2Iv5zUmATxxUr--_t5i5SXvBNCLQk3rOzpk4mxYR66sU21LNAitD8AGc60O9rWRxbsqFQ-58sxJrmLCdS0aL745KDLWn95N-btJ53nmYbpIOr2vNdge0sUhJzfVWrIl-xb9wRrZJWrWup7t9LMhPtg3UG0OqsrK1CzO8Ku9KcqNPWv1Lft3c2hJnhPQ" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -28,7 +59,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4611</guid>
       <pubDate>Wed, 09 Dec 2026 07:40:58 GMT</pubDate>
       <description>Вышла Muse Ember 1.1! Всего через месяц после релиза Muse Ember 1.0 модель получила обновление. - Контекстное окно на 1 млн токенов и встроенная мультимодальность. - $0,07 за 1 млн входных токенов и $0,35 за 1 млн выходных. - В течение следующей недели модель будет бесплатна в Muse Code и через API. Результаты тестов показывают общее улучшение: 54,0 балла в Terminal-Bench 4.1-AA и 29,0 в FrontierCode 2.0.1-AA. В AA Intelligence Index модель набрала 41 балл, что на 5 пунктов больше, чем Muse Ember 1.0. https://research.meta.ai/blog/muse-ember-1-1</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BoObfakP9q-n5TKvFVhEdo9dLHjg4aHFAo411Kmw7F9Ljt_Z6RClcWVy4-bRccILMN6hOHRKagi9oFwDPywtMWK9w2V34LpCkIkahPwEtls1G9eFXPns1ML8Q-R8G4UHgK7QQfFmibFhQR3cVfmYj7RHbRXfvXQqRtI1x_qiqR1NrewlqJf_a44jSlCnJkBwWthHPKCst_sRuYAOCqN2dheaP2hKxYJBuYdNlibM3Au27v4C0cFet4S0pqh93PFsdF9zNNBOIIy6n7LkTPDO-VuI1zxW1Ew2LI97lKZiU6t9Rp9CjBvFOhGwbofpyh06JXssUFBIVADp2XrKjSbMlw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/l0t6kRVejF6KSoibyTwNCUi5DJgi0S-59oT6nGcdA_kVvkTbheVPvJVqSRCnMfFp8AyAiU1mcCsKv5EoFHrk0iN1veZlgz7XBWzPrqhhw9RtAGPA1al_6Z2rr1dC36o4d8YW-H3tEg_iXdsQ31LEWHsS63Bl-e0WVUB8m9zhcEv9mKtu27lIKvDrNS9smRm9GKZNXu7Mnn4KmDjn1vuotmyvnF5Kjb3BtJGNpnzTVGq2MGSdUXuU_ttf9Jknh71ou8pnQ8t1lqI-cNkK5B_KmQ5lYgP6z7T-W_iD5Hc1HDwdTsR8jZo6MQZ18IM9afJlFiXZ_SfnMyZSTjm-11nhLA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вышла модификация модели Qwen4-35B-A3B для задач кибербезопасности, которая, по …</title>
@@ -50,7 +81,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4608</guid>
       <pubDate>Wed, 09 Dec 2026 05:03:51 GMT</pubDate>
       <description>Hermes Agent 1.0.0 официально вышел из бета-тестирования! 🥳 Это крупнейшее обновление проекта с точки зрения удобства использования. Полностью переработанные Hermes Desktop и Webapp теперь объединяют локальный компьютер, удалённые серверы и Hermes Cloud в единую экосистему. Основные нововведения: - Групповые чаты с агентами на нескольких устройствах. - Оптимизация кэширования запросов, снижающая расходы на API примерно на 15%. - Управляемый доступ к рабочему столу для удалённых агентов и агентов в облаке. - Перенос агентов с локального компьютера в облако. - Новые установочные пакеты, ускоряющие обновления примерно в 50 раз. Для этого существующим пользователям потребуется переустановка. - Множество других функций и архитектурных улучшений. Скачать бесплатно: https://hermesagent.com/ Платные тарифы дают доступ к круглосуточному облачному агенту Hermes, которого можно запустить одним нажатием.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AwG2VGcERXdX2MTTkMuOoD2OZ3zASIZpYO04IHI5PT3BjIMv0GiHn5bcj1CNLwW8O1GuMpu85t9jjKjba6FwfFlVrU_1GoHBn9dEtK_OWQlH6Wjm40ThX7UREvv8p8VmJF0AYrdE4PtzihuneXbw_cDqcnFdoXmnNZ0_I4g_kNiS-ZcjDu9AVpEN0HJnfIC2FEo3CeXdL5_g3Lmrd_dout8B5W2AazRq-vN5kqrkAAhFs6qJuIZpQIlWFbkr3VCgbYHC4iGCc4cCt5Xo_VFcOlztltZQR9p9VXNLy5h-Z5S7yIi8m207Jle0fVU9v39woNhOgffHRK5cQKRfTA5pDQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/MI4yLxrQp1aZbKEItLHXnwg2fxtgyRoIAwhc3CFc-EastYX9LVyHaIQXp5DEZwgsojj9AuXwrFRgODB68LgPglCYUfmGvADBHXv-doiSc96qs3UZA0EZJ3OZiKukR77dxNgUr8ebCX-Yb_UpalDhRkxR49cCnRPvIxALENPAkKocFxnsfv2lmNcAGnxTm7Lr5Y5wuWUINfRKQfqoyOtGxLZ8lelkSMhj3Bo6YLyGBL-TB3YsVTzuGw4f68-tiwTBamcxpN6T-jJ0Tcmddgk44a9DwkOijFhd9Frd1eXu0KWMgaquWFVSXGzbMmDWVO3IFIlluSJY934OFonmgXQmug" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>У вашего Dot теперь есть собственный почтовый адрес . 😎 Dotmail позволяет поруч…</title>
@@ -58,7 +89,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4606</guid>
       <pubDate>Wed, 09 Dec 2026 04:05:08 GMT</pubDate>
       <description>У вашего Dot теперь есть собственный почтовый адрес . 😎 Dotmail позволяет поручать ИИ-агенту задачи прямо через электронную почту. Можно отправить ему письмо, переслать сообщение или добавить его в копию переписки. Агент выполнит задачу и ответит уже со своего адреса. Чтобы настроить почту, достаточно попросить своего Dot сделать это или открыть его профиль в веб-версии либо приложении для компьютера. Примеры использования: - Отправить договор с правками и попросить найти расхождения с первоначальными условиями. - Добавить агента в переписку о встрече, чтобы он подобрал время, подходящее всем участникам. - Переслать чеки и поручить подготовить отчёт о расходах. Dot может выполнять задачи через почту, даже если вы не подключали свой почтовый ящик к ChatGPT. Функция становится доступна пользователям Pro и Business, а для Enterprise запускается в превью режиме. Скоро появится и у пользователей Plus.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/f9jUObBBIXlaUFzU17x-uili7stHWMB5TRfu5EbGml7-p3vkYiNSiws59bErzgnEvYXFvyEQjmxTix63CduQe4jfc8moFP6DdtdnwtNhGkcy2W58MXO3khCdXhuRVYZPsbZB3gh0EsnVvcqzK9DVCoKu3HbO959wK838V3m9qaWK-o3WvJ20AuOY3WUi0-7_HZjbsx1hZcvWFFWc6lkaR9ExtDX9MxowlPZu7olTAAXA_UNJ9Ku0kvBa3KzJyHyMN1Uf-VZ3mY4kzHWIdUvDL28vdPMiF-HYVmqzblNy7mdrqoisksXkIYvU2jIE5BD2YX-5aIvrpmaPnsP7hPdC_Q" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/olKLqHa-hiYKF743QmxvkbWb5Pza9Jm89jXTqWCUfAmHxahnY1UD2h0ncckeSUHvzAEonpQMFnQtAnxYUaUQcNGql8jL4yfwyiCwUvr8Ezu6xGeCJu-LoUy3kAcHwBRju8mWYlTGkWC9BndjxSdbi1yKO04EMzQleIDT7ZQP1jXbK5GiE_XPpuFHrs9ZooAFAw_48cN_liM_A_vaO0P8vGFlIEemF-50Fnl12UhukujAEwSIaz3QHF_2wxiVRLJCdbQkOUj11b2y027App6ZwiKn2_pXBsaaUKS20c0AIJWcuFD_g8McbXKsXrWbG6iLp4lcZxKaukcV_p0-NbRBzQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4605</title>
@@ -98,7 +129,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4600</guid>
       <pubDate>Tue, 08 Dec 2026 08:58:59 GMT</pubDate>
       <description>Пользователи MiniMax M4! Проверьте, куда на самом деле направляются ваши API-запросы. 😡 MiniMax предупредила, что некоторые сторонние платформы, продающие доступ к M4, незаметно подменяют модель и обслуживают запросы через другие ИИ-модели. Пока не появятся проверенные сторонние провайдеры, компания рекомендует пользоваться только тремя официальными каналами: - MiniMax API — $0,80 за 1 млн входных токенов и $3,10 за 1 млн выходных. - M Plan — подписки стоимостью от $22 до $200 в месяц. - MiniMax Code — доступен через веб-версию, приложение для компьютера и CLI. Не платите за очередную обёртку, которая обещает M4, а под капотом запускает совсем другую модель.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jNgCb4in_xA2gUIuxGd9BP0nIeuOU8SP1FUd_rWeSzg_mxgwpFR5MwKTxUQvMYnAKSgdkT0xNQwA4VoSVDdgTeziMlFcyTXEPB970XN2ez-LklweQpZfu9Sa4prLInwEhTs3C1FisT_pZyCChBYMZfEztDj2m707WdrSBe9sXTkjsDs3I4cjCQS7_5MgJ5z03vNu9rjecS16CKhKRXdFIBZOReHHQoNnxtxLnvo5c18nL8Rg5ZynXNgmcF_t3U2jyKGRnDR98kJ2WHOJHaB9GjCUnMUlfq3Up68nAOvaQ-W4t1KjEfxiIBerhEodCDi88Yj_OgSmbKe1Mn4O2JkbZQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qB_05v47Zc0mG5RU0LFkpcy7gNId0Mc73l-xJSHa8213oRhNn5zCNEQRlo_N1BSzDAYa9EbO0apfvEQYD9ZHkqpGK2O9tdbYamPfOB08Ad0zefzF1FUDnheRquYdRcw7dG3WWq7HC-JiGrBNS7Sr1GG0rKhVAYl_0br-adFF_VEMst0NzYve0dtRB02-BcUu6pLHuxSwJL7Fc1EyU3cVloVxsv1G1MGZgCwCspvawfPVHi298cHWfHz_uF3KTibuKpUi3eZbWbX7L-kGN_VcHdtXwFWXvVhODT7KzAvXXd0UfS3dJfdS7RfAovflraIVWp83RygR0BamMoYenWrCpA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Многие из вас поучаствовали в конференции AI Dev Live 2026 Судя по опросу — конф…</title>
@@ -106,7 +137,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4596</guid>
       <pubDate>Tue, 08 Dec 2026 07:58:59 GMT</pubDate>
       <description>Многие из вас поучаствовали в конференции AI Dev Live 2026 Судя по опросу — конференция прошла очень хорошо, и уровень докладов был достойным. Большая часть участников готова рекомендовать ее коллегам. Обсуждали: — кодинг с агентами — харнесы и скиллы — современные подходы к оркестрации — вопросы безопасности, промпт и мемори инъекций — и многое другое Организаторы просили поделиться статистикой и напомнить, что все еще доступны бесплатные записи докладов . Достаточно подписаться на каналы организаторов. Учтите, что вскоре доступ будет ограничен, так что лучше этого не ждать и получить доступ к лекциям прямо сейчас.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Mywq4rsXDvpYggWKFcO72wz9ye2dsTvCergXJOPoHvj0RFPN1mmgdupqOAM3sZkIjiENUopkY-hJaoO1Np9qlvEuXl8VVgpLX61sgfyguRatMKhbqioIRMFlU6Q7n6SVx9Z6FHT1m6_SuEeEiEL8bF__lzhpu3vaKRRIl4VQ3SvIaK-K6sdwKrIBRfoJgaRCaBrd7Y9TkawDRIxfnK8e9lwTpfzT75treLFyu2XO_AGXLPRLZ6OeD8GOPmySgJ1IfI_Dagh3YeXJuJQzRnesZeZGrZcsdYkER-QwsayjOsuwp8KaQB7s_KUcHIxroDaM3D15VBDOW3efeT-INIHQhg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/k-t1F1WpjptslwDpofTWDpWqx7PAVK5Cn1anj3m_qRnWeVIZyHk4ycb6LqGrfpgwS-fNiejwhGQX6k_HiuXCaZO2Kna_eZtfAs7Zdx16aRed0TZGOKVBla89tUDP7HlqryR1KRFKs2TZ_TS7e4e0FmIyBQTREbq4OSoZplm_EwPB-HD_bDlGCBtIvS1yLF8wktD1Z0XzCTmSBmw4vqq4fnJfIntHhI-FckLRSA28H4s3SzpIht2MV_64ZDOTc2O2CK0TBSsAsHG3vqIacy119KMRCJ2H75E88povdCTLfpzaMzTibkob-1FGvR9MXiT0pW5lLlPb0RibAHnlwWku5A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MiniMax M4 имба . Вайбкодер попросил MiniMax M4 провести реверс-инжиринг Solo Le…</title>
@@ -114,7 +145,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4595</guid>
       <pubDate>Tue, 08 Dec 2026 07:32:01 GMT</pubDate>
       <description>MiniMax M4 имба . Вайбкодер попросил MiniMax M4 провести реверс-инжиринг Solo Leveling и на его основе создать игру в жанре survivors-like. Результат превзошёл все его ожидания. На платных подписках MiniMax отсутствует привычный 5-часовой сброс лимитов. Вместо него действует недельная квота.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/OWk9KVfjpI1cGiLvU7JpD-dlA7sCB4GOV1Fkaf95tehsl6MLlUx_A3i6yqmKpU086C2-9Rs7lmB8r_eLr8aBCtSG8A9t1YYBNrxzO72R6DI9TpvmMREdXhB6sZ2jbSbHKkGDTRl9sxYNGUqZL6Nm6To3wbeuHX-05y_3xt-d4qFsYLOnwJkdgBmJH-D3pUG3vY5C4K74UuvAHxnvvgAYjhfm28rgmNakuRPG3Enp0tsHz5RLxfHgaAZIrL5pf-A4pnPr0GGZxLd9_q1TbNXhhVHqv3Iae94tjbV0uLokmNvp3OHVVqKPcNTep-iZTXrl7ZUUuyQ8OiWYQDY2K3A7jQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/XdMg0-VzQ9uO0Lm0dvi-VDSG5ynhFy_Ph20jfOiZSz1ih1UyBOv-FdukNGXlbmuYSCG7pk4aehKW12WRepzssPUSzhBtRDbP_t5pqbHafrNL5hNW0H4rnII3RtxHY3sueUBnCnF_P1zZjwYVzfWLZhpekafdWkos5OA7HkfqhglH3UwuAr3UFlZ3cF15E7WXKmooXnBRnrA4yhiiS1MbtHzfRXjnSfa-1WjIHPkVGIZDrgGRWqRJMPllH640azJoug1UWuFmUg9H5ViPCsl5Z2MkbmzzERu_lyFSSjtY6OZuKrZBINxeUhYT9_42q8r0Ics94Ln8_W8hQy42XsRSMQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Monid запустила бесплатный API для получения данных из Reddit, TikTok и YouTube.…</title>
@@ -122,7 +153,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4594</guid>
       <pubDate>Tue, 08 Dec 2026 05:50:08 GMT</pubDate>
       <description>Monid запустила бесплатный API для получения данных из Reddit, TikTok и YouTube. https://monid.ai/lp/free-social-api С его помощью ИИ-агенты могут искать авторов, оценивать их качество с помощью Jev от TypeSafe AI, отслеживать упоминания брендов и конкурентов, находить популярные публикации и вирусные форматы контента. Также доступны публикации, комментарии, профили и расшифровки видео. Проект имеет открытый исходный код. Бесплатно доступны до 200 запросов в день и до 50 в час. Для всех трёх платформ используется один API-ключ, подписка не требуется. https://github.com/monid-ai/monid</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BSFLsy_SSbiyUecGunztKRwyrQJVEPsd3yMwYV0zDKWQvcnniRhLeG_hLy0Cmpovj37FgNkNdT09Bx8udJ0XbMI8PT5C9mEIPRC1U4OSA-6rGDfa90W3XT6B4ZxMNsXClxxgNFRaorFm-jETtYgMMwWgVUqkUCUE7E3xq_HLMPHO_Stzmc9N6vZCOGvlbFGw6ByEFOuPSll7ArvaLtKMXAlbeKgc_tHXl2WlaGF1FBWHTAbsiN-MDxiJ8_QdWSTvyymSTnm2sc2B0I5BHeZuhFRFlKSa--CJIZbTUyfPMpLEfPonzhraG_C60bJH8DucFAnpf_sgB2tNgdYcCUbitA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tW-XaQGSMJXc5uVZyu1GXiW4NSRINK60LUgUD8qs6RyZyRAOfrojrSvX5c_30hyk0tQXFgFeD8Ze_awPduhNSsQA1TWbidDlD6p-W2kOMJpgqkeJILwvD05IFazrhKavxekEhLnrdjm5ZONEvvZ2z-CCRHyF257jFLh0lgLoQpHcE7DNxs2WlI2vUTQEsA48jbnp2dGVsxOfii5aB0uoP0_NN4b9PlovDH2jtW7CNpgFkWISIJ4WfEeOVkYdYF2Z62EV08uyStmaoZ1hesrNhDHWvGiZ1coB7rugrcEGn3Q0r9DYyOreyfu5qnylyDWgMkCszEe2KY20v29JjW6P0Q" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Октябрь: Reverse Engineer Anything . Ноябрь: Rust Anything . Декабрь: Go Anythin…</title>
@@ -131,37 +162,6 @@
       <pubDate>Mon, 07 Dec 2026 19:01:20 GMT</pubDate>
       <description>Октябрь: Reverse Engineer Anything . Ноябрь: Rust Anything . Декабрь: Go Anything. Теперь появился Go Anything — инструмент, который позволяет ИИ-агентам постепенно переносить существующие приложения на Go, не переписывая весь проект целиком. Что он умеет: - Анализировать существующую кодовую базу. - Находить узкие места производительности. - Переписывать отдельные функции на Go. - Сравнивать новую реализацию с оригиналом. - Запускать тесты для выявления различий в поведении. - Сравнивать производительность обеих реализаций. - Постепенно заменять исходный код на Go. Поддерживаются TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell и Swift. Получается ИИ-агент самостоятельно переписывает код на Go, а Go Anything проверяет, сохраняет ли новая реализация поведение оригинала. github.com/boracomet/go-anything</description>
       <enclosure url="https://cdn4.telesco.pe/file/ID_kFI312MZLu6q-uvm-K5ZEzhEnRKrgJosF8r86Xlk4mTJOKV_rwVzGJIIJGKKc5TrZieomdhckz_CWY57ZHmOqHnr37SdfhIkx4mYLzAavoLOAAGJof-DTSzoptzW_WKPWs0Qn9Q8jE4RV_7nOoNpEol1kE9gxSoJB1nHMVOkLjimx_hJKMZiHbBzSdDBBS0f-Ov9L-vmOeyBFpYy6hYhGQyhax5AUVZCF4g5UZr9Lg5d-HG10Y3-S5eQ8tQI8Sn9XGMI9ZyeCbmAyXcZaetgBXDuxLzS_V7Ha16V3lSer-JwGIlTnDV-FgaNlhOSdqtRr43n-oAtKC7LNIZURSA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>В Antigravity появились встроенные команды /grill-me и /plan . Если вы ещё не пр…</title>
-      <link>https://t.me/vibecoding_tg/4592</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4592</guid>
-      <pubDate>Mon, 07 Dec 2026 15:18:01 GMT</pubDate>
-      <description>В Antigravity появились встроенные команды /grill-me и /plan . Если вы ещё не пробовали /grill-me , она позволяет не тратить время на бесконечную доработку промпта. Вместо этого ИИ-агент задаёт уточняющие вопросы по одному, пока задача не станет достаточно понятной. В сочетании с /plan это позволяет получить готовый план действий, который можно проверить и утвердить до внесения каких-либо изменений в код. Использование обеих команд значительно сокращает количество переделок.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ASVBDukL8A4VShppdSnG62oLzYsU0Bzlyza3uq4OSq5Z9NW4TfGxiQXn6Y1tfpqW82eyEOXY1qdj7f7NdW4gkAxugR_mvqQ9nrCjTrgP749RbG_6Vp94B6Xcug6jPaOVrcL5sS914lJeHIXHTkGrQZiFdRz2R98gt_NEn-4dFWsNWMmj8_vL8wbX-2KQoUvG7CwlF2fQXyddRoLWBGtEQvQACMgMw8ENMFvQcxAZJM57XLX_m51qz8Ey39z8HIg_Rh6wJUMJ2nUymFuOAc7FInxpfZL-EABBPFzeM-WGKhhCqsU20SzIK1wuPBJffVesaXSPQGHmqh9gBZK1DSfK4w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Исследователь кибербезопасности открыл исходный код Zword — альтернативы Ghidra,…</title>
-      <link>https://t.me/vibecoding_tg/4590</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4590</guid>
-      <pubDate>Mon, 07 Dec 2026 13:03:00 GMT</pubDate>
-      <description>Исследователь кибербезопасности открыл исходный код Zword — альтернативы Ghidra, созданной специально для ИИ-агентов. 🔪 Инструмент на Rust декомпилирует каждую функцию бинарного файла в 39 раз быстрее Ghidra, используя в 41 раз меньше оперативной памяти. Поставляется в виде MCP-сервера. Но Zword не просто быстрее Ghidra, он ещё и точнее. Разработчики повторно скомпилировали декомпилированные функции и сравнили их работу с оригинальным машинным кодом на одинаковых входных данных. В результате 1 203 из 1 600 функций работали в точности так же, как оригинал. У Ghidra этот показатель составил всего 974 функции. https://github.com/sai2fast/zword</description>
-      <enclosure url="https://cdn4.telesco.pe/file/uPGHtcZ3zi6BBsQJXNSp_4IDgQi68-QtVfdihxv9Med8DBh2Hjh3Ddmd2aO-Stt0rnVnH5l2nOhm44HB4tNw9B1f0bH_dAlIR3vn4mUtB_-carKTjx4fUh82B_qtxenu-W9QJ_w3FnVFxklvmLzM5JtazxHwwwephrOAz2q6Z_H5s5v2sRly4mAvdEYM5aZrBefhlnbVJvniF4umyGygQ_4lYsiyK6qOk-a__GQzdc6gnjoXEtQI_IJ-RrPNh5rm7M1D_H8NV50ByOAqWjcHHosq0x4rFXIj5pEDj4GGTVfzl5z9YjEH7x5u5-AmJ0MxcxjZs88dc2WmyEh1JyP-iA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>У ChatGPT появился собственный аналог Google Search Console. И он бесплатный. Чт…</title>
-      <link>https://t.me/vibecoding_tg/4589</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4589</guid>
-      <pubDate>Mon, 07 Dec 2026 10:13:01 GMT</pubDate>
-      <description>У ChatGPT появился собственный аналог Google Search Console. И он бесплатный. Чтобы узнать, как часто ChatGPT ссылается на ваш сайт: 1. Перейдите на https://chatgpt.com/business-hub 2. Добавьте свою компанию. 3. Подтвердите право собственности. 4. Отслеживайте, как часто ChatGPT цитирует ваш сайт в ответах. Полезный инструмент для владельцев сайтов и специалистов по SEO.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lz8fzRFy4O8JhDXZgEqplYLOjR8kiSTV8GHfyCwR1w6xhee8NPpgOY3gdCV8wO6AY4ipWDutSa6TsWsQHOuI-UdR8d-6V_V7mFHP5vsQNXbtLcg6VDoRJJG_6gWolcOQ6NebxGIkqmcX0O3b_vJFt9IbbM8YSrFFWiD5uYTSQkJ8cMwofYpCBoWCJsWNNf7460B85VX1QrrMjPFdVAyzYLG6WqlM0J5nHtOVTUty-lHgRCGwSydWqVhERAuy18snkpunvK-rzDu7TO1f7bq5OuVMO_V-2buPzT_IkfuSBvPCiEn9ts1oDCprenwqomJ3GJ8DnXS740M347Hm3VhA-A.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>NVIDIA выпустила компактную модель размером 2 ГБ для локальных ИИ-агентов. ✍️ Ne…</title>
-      <link>https://t.me/vibecoding_tg/4588</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4588</guid>
-      <pubDate>Mon, 07 Dec 2026 09:18:01 GMT</pubDate>
-      <description>NVIDIA выпустила компактную модель размером 2 ГБ для локальных ИИ-агентов. ✍️ Nemotron 3.5 Bolt E2B построена на базе Gemma 4 и оптимизирована для ассистентов, взаимодействующих с внешними инструментами. Основные возможности: - Размер загрузки модели — около 2 ГБ. - Многошаговый вызов инструментов. - Предназначена для локальных ИИ-ассистентов. - Оптимизирована для автономного выполнения задач с помощью агентов. НО: размер загрузки в 2 ГБ не означает, что для работы модели потребуется столько же оперативной памяти. https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB</description>
     </item>
   </channel>
 </rss>

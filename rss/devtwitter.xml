@@ -7,6 +7,21 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>پروژه Immich؛ جایگزین متن‌باز (AGPL-3.0) برای Google Photos که روی سرور خودت نصب…</title>
+      <link>https://t.me/devtwitter/14290</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14290</guid>
+      <pubDate>Thu, 10 Dec 2026 07:41:00 GMT</pubDate>
+      <description>پروژه Immich؛ جایگزین متن‌باز (AGPL-3.0) برای Google Photos که روی سرور خودت نصب می‌شه پشتیبان‌گیری خودکار عکس و ویدیو از گوشی، جست‌وجو بر اساس اشیا و چهره، آلبوم مشترک، چندکاربره، نقشه و خاطرات روز https://github.com/immich-app/immich @DevTwitter | &lt; جاده خدا /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/EHHdZ2_x61mTd571TTKI6_uvPQQgXtqlShOzNj3dQkYVwoUeJyTaE6rmuEkIwaZhLk64-1lAt64A_--uCVWwA0J--mkYFV0aJGnl63TavVLznkksJb_Zm8NKy5de4Tyeq8d6pB-Qp7KF4ecSAenr7kBGHZuotfd_5TR9eivN0aEN7hSgrUmDx3jX636CgRtmvTsVeDJ-jeBklF7BfuaVS8UlywtQXOKLcPPyuFkOI3ux_9u3DHrTzSNIsKvbrmIuevlqIVCoJs3dNch88rY11dL61mdFkl7IrqkcVdpeYyiRqJGwmUVj4sLvwUqQwRiLSdEvHtdF4oZePu0kIDnYMA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>️ اوپن‌ای‌آی یه پروژه Open Source جالب به اسم mcpfs منتشر کرده که رویکرد استفاده…</title>
+      <link>https://t.me/devtwitter/14289</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14289</guid>
+      <pubDate>Thu, 10 Dec 2026 05:30:00 GMT</pubDate>
+      <description>️ اوپن‌ای‌آی یه پروژه Open Source جالب به اسم mcpfs منتشر کرده که رویکرد استفاده از ایجنت‌ها و MCP رو خیلی جذاب‌تر می‌کنه. به زبان ساده: این پروژه هر MCP Server رو تبدیل می‌کنه به یه فولدر معمولی روی سیستم! ایجنت می‌تونه محتویات این فولدر رو مثل فایل‌های عادی بخونه، توش سرچ کنه و ابزارهاش رو درست مثل دستورات ترمینال (اسکریپت‌های Bash) اجرا کنه. چرا این کار خلاقانه و مهمه؟ بهینه‌سازی Context Window: به جای اینکه از همون اول صدها تعریف ابزار (Tool Definitions) رو وارد کانتکست ایجنت کنیم و هزینه‌ها رو بالا ببریم، ایجنت فقط و فقط همون ابزاری رو که نیاز داره، در لحظه پیدا و استفاده می‌کنه. کاهش شدید هزینه‌ها و تاخیر (Latency): با رویکرد Progressive Disclosure، حجم پرامپت ورودی به شدت کم میشه و مدل خیلی سریع‌تر و بهینه‌تر پاسخ میده. استفاده از مهارت‌های قبلی ایجنت: ایجنت‌ها از قبل بلدتن چطوری با فایل‌سیستم کار کنن، سرچ کنن یا دستورات ترمینال رو اجرا کنن. حالا با mcpfs، همون مهارت‌های قدیمی برای مدیریت پیچیده‌ترین ابزارهای MCP کافیه. جست‌وجو و کش محلی: امکان سرچ سریع در کاتالوگ ابزارها بدون نیاز به ریکوئست‌های مداوم به سرور و همچنین قابلیت کش کردن منابع فراهم شده. این پروژه که با Rust توسعه داده شده، فعلاً در حد یک دمو برای توسعه‌دهنده‌هاست (روی لینوکس) و مسیر جدیدی رو برای معماری ماژولار ایجنت‌ها باز می‌کنه. https://github.com/openai/mcpfs @DevTwitter | &lt; Abbas Bahadori Pour /&gt;</description>
+    </item>
+    <item>
       <title>۷۵ درصد تخفیف در جشنواره پاییزی لینگانو ! دوره جامع آموزش زبان لینگانو : ✅ بیش ا…</title>
       <link>https://t.me/devtwitter/14288</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14288</guid>
@@ -90,7 +105,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14277</guid>
       <pubDate>Wed, 09 Dec 2026 09:43:00 GMT</pubDate>
       <description>تازگیا روی یه ریپو کار می‌کنم که Skillهای موردنیازم رو توش می‌ذارم. مثلاً این کاور رو می‌شه مستقیماً از روی کد جنریت کرد؛ با تغییرات دقیق، خروجی قابل پیش‌بینی و امکان ورژن‌کنترل، برخلاف Image Generation. میتونین از اینجا نصب کنین. ممنون میشم استار بدین https://github.com/vahidvdn/skills @DevTwitter | &lt; Vahid /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jZG9sLSteuz1rtheR-dVOc87fdLYM71ozyk1UDgYRjEuO1itcheZaJqeD9ZFQHhktitLnvrfW2SCb5bXmZAemMf5sTqatkk-kG3mo0MPaBvbOcemwBWx7DWwqfUR3SmvC3KRLzreXOaC9UjiMe-h2ON_AAci8mnLdlCHSnf4dBIfL-LDsHuchw9-NFTIpoU626jIZ_VAmbw3Vk1uZLTvkZgcpFwy65UhMe5oD1V1AiSzgW8QEH2571Ci4k2Mv1VL7dDLgvA_Xf4VRM0mZhGzjKYRI4kKVxfIm4wxFXi8PKnnlY9LeB38wXsHm403dXwmDSBe5hYYLZ2bVfv-6cbYUA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/mOXnKQBpAZ1oHGoiZMB7DyfeVlpKTBK0BntyT6fk4OZdAAmmd6KGOTANK4-AAPvstXltz6Jos-ZffZKhOhP1N6yvv-LZUwimlzksRT8j1mX3kMCPAKdfA0rsGSeo0pPHz5ZMC_QrFIbtIyD4cvWrlWQb4wCglLXpS9IUUjv8gQf7K-85jtiQ7xjJUQSsh-Pfnal3I4TGafgBGn_gFbQMVoaMdXBNtzTT-Zls9awJu9p7wKK12yNaEVejL9ztmJpaG-cI4A_IQFCcsIG-0kVJzyh-GqeETj9KvOXNHjvyUIriK8coPbXAVRqScHX9K7mP_wzVYOvpjlQDdO4CKMYNhQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>اجرای بازی کانتر استریک روی نرم افزار نقشه‌کشی اتوکد! یه نفر با یه پلاگین ۲۴ مگا…</title>
@@ -98,7 +113,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14275</guid>
       <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
       <description>اجرای بازی کانتر استریک روی نرم افزار نقشه‌کشی اتوکد! یه نفر با یه پلاگین ۲۴ مگابایتی، بازی CS1.6 رو با گرافیک خطی و مپ معروف Dust2 داخل خود AutoCAD اجرا کرده و ۵به۵ با بات‌ها بازی می‌کنه! کاربرد: رئیست فک میکنه مشغول کاری ولی تو داری یه دست کانتر میزنی https://github.com/mihonder/AutoCAD-CS @DevTwitter | &lt; Elsiom /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/T0tShVHoYbPd32Z10zXuuGpZg6voYvmM6Hjf7DFa3-Jk6xfiUtP-0cP2Zx2L9Kbbu1GeTut9hOYAnpYCGpUcpJ3gj0dApcEzQpVoDi0aqcFpmYRDETrcuVzzywuLCbpB9WGq9JCyFXKNkKoIWsVJ-abjaLafSbcxSZLPxgAcqfGpzpLfoF9TPuu34b88S3jsQwkn-USBngn97ugOwAj3WO4wmuzbuEgvmJPQsLxV1SXvWx1xWdPJQ0H3xQI8yNcrPd43q5gWsQn_edGJGJz504nXF1QboFSplHFEu1T7z26dPC75Jxml3jGCqpv4KZhE6oVoZHo1tYI0NqD4wCTThA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Y_OAIv2kXIxXtkadAWuenqoHQH-ALSUI4-d3fbukBaTmA3NBaTrJQdTzV3hWsZbQQ-bl-R5W0Gc_J8VkaIJVH6CnW_EXOAm5DPezOJLKWJIGNwQBUCAVCyQEYjGuiIUzLjJPNUjmP3odfrzGIoqSYmDRTtRQqAoDXBRsMed-ryJ99ng1Gn_hMqgWrhW7DJEGUaIDZH6YeoCvz6kA-s4H8MBVrVrzo1k0V2lQ2tGzR7PYi87huunR01GLQ9cjXpBKagbNGMBCEM9_FQs-0Rl7PWVZ4Pb2379GofQLIAjVQMaCb4F1l6WQ3qa5WnAWxMXOm_mqaNE5-JsmFxMTlUBeMw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🇩🇪 م هاجرت به آلمان و اتریش با ۱۷۴ میلیون تومان، در کمتر از یک سال! 🇦🇹 ✅ تحت…</title>
@@ -106,7 +121,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14274</guid>
       <pubDate>Wed, 09 Dec 2026 07:30:01 GMT</pubDate>
       <description>🇩🇪 م هاجرت به آلمان و اتریش با ۱۷۴ میلیون تومان، در کمتر از یک سال! 🇦🇹 ✅ تحت پوشش بیمه ایران ✅ برای مهاجرت به اروپا نگران هزینه‌های بالا، طولانی بودن مسیر یا اعتماد به مؤسسات مهاجرتی هستید؟ 🤔 👩🏼‍💻 در این وبینار تخصصی با حضور افروز جهانگیری بنیان‌گذار مجموعه جرمن ترم، با فرصت‌ها و مسیرهای مهاجرت به آلمان و اتریش در سال ۲۰۲۷ آشنا می‌شویم. 🎯 در این وبینار بررسی می‌کنیم: 🔹 چگونه با ۱۷۴ میلیون تومان برای مهاجرت اقدام کنیم؟ 🔹 نقشه راه مهاجرت در کمتر از یک سال 🔹 شرایط و مزایای پوشش بیمه ایران 🔹 بهترین مسیر مهاجرتی متناسب با شرایط شما 🔹 شرایط سنی، تحصیلی، شغلی و مدرک زبان موردنیاز 🔹 هزینه‌های واقعی و پنهان مهاجرت 🔹 پرسش و پاسخ مستقیم با افروز جهانگیری 🚀 اگر مهاجرت یکی از اهداف شما برای سال ۲۰۲۷ است، فرصت آشنایی با این طرح را از دست ندهید! 👤 مدرس: افروز جهانگیری 📆 دوشنبه ۲۳ آذر | ساعت ۲۰:۰۰ 👈 ثبت‌نام رایگان و آسان در وبینار از طریق لینک زیر: ➡️ https://t.me/Germantermbot?start=hashtag1 🚨 توجه: ظرفیت ثبت‌نام رایگان محدود است.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AV3_46FDmyq2R5mBhngeF7IEi8_yI6lsWxs1l9Xg26wfOmJXLZ9WQWeOs52KZhiyOmMELKwuYvTdcXGO-_h5G8M5i7IprlRdUZ76fAvYG-MxEk52eLYGoXOL6lh6O0Pm0CwxxLdks5Fy_IMxbtk625Zitq3jdPLz3BLKTetQbkTLx3HmfXEi3hpdIGMiiDUEFpsw7DxvWO0BLxLK11ipIYdIEDea-gFulBpnNFpki0BrD8EQz2TJQVfPP7CJWVFd9EYW1R3DjbWSAUDRUwignEfMjDLdbxEC6L_C9dNlVGrnF3WqhYGZpXb34vcLlNAO_QGr3KcOg7-VQfvrqHs7hg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/FzrcIWx8FkkTBg42WBz8xPNx6hiwKDEkViHE-fZIQVfWqBUpT0mIGr4XRUmkC9CZaVb5CEEHjaP06Lk5E70G0Vfz4bMUc_hAPQhqc38cy9rKscgT6f86kIhZMsjsVVX383eqIJ_mwwMKscfTbdqB7lLYTEeZoRt_xnJYUon8NnIfxNT8ArAZrokwL8IrlUhjeii_dvo-UVhwCttzYj5JmXGWEPuzLJRpMX7JQghvLtqthwaDKiTDJ1o1PO83-mTXz43FHToZ4z_dLduu0Zu3Dmyq_jIE-Tj_8BwWS57_Ty_67Xl9-WBZUnCkb_fsO-Vavbcw3pusMjikBVqlilVkKQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>چرا بعضی Agentها عملکرد ضعیفی دارن؟ کلاود در مقاله جدیدش به Anti-patternهای رایج…</title>
@@ -128,7 +143,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14271</guid>
       <pubDate>Wed, 09 Dec 2026 05:40:14 GMT</pubDate>
       <description>چیزی که PHP رو هنوز زنده نگهداشته چالش‌های تغییر تکنولوژی هست. همون بحث که وقتی چیزی خوب کار میکنه بهش دست نزن. @DevTwitter | &lt; Sefid /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/kUV9ySr49XJqhMPe0pDVTIrvtM2BSNjiRDcfDotFeN_XM489ywS3BeLHstZgXc3R2-Dl_ocHPg7Zgv-gN6gcBuTwHjikyXsUrPlNuuM_SZIGojD27iLins9zM5U4OS0ywMUPO0K-ooz-aqf37pzmpncsNMUy2doR6FPk0hm2qPbPmmRI7NZ64T7c82C3M0CnHmvWpS7Uq8PmqWwTu_DlOSf-oFTKcPM5BIld5VVn4HjuBd28IcD9Dj7lshKqHCZE-GA7LBYI2BDFAQpO1ZAToOG1yLr2BiHnUSCTcbEMgnv-uUgeXzlUGBUBJ-MzstHtO2KCapE3pAeiv5_apDCF6A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/iYPSg01em48_hfwm-7qSJAwzEJD7C_1La2IQZXUSZUODg6CSjy1v83UJkrUhzJQmifxlCGKH2iZjjiWvto9SlzgeCySN-5GvyTdAHC30ZiJ5210wr1YanrlmXEHHKURktG66id-ZyemEgedLDgi4xhuKToC8n8ljgsNMa6Q2j8iuQVNkA8SluK4rCQVPw_DiWGTeuVmhZpSb1Teee-ZzrpSSwseqO6ngYW0BsBwUQn-lvypvug85WsaqGQ-WMzZsGYOBZd7e3qCOgInKrt-q388LSPEb6bigp7RzPGZkRPMlBJ5-5MQ6TuWr5YtmPaNm3ZfDKO-V1SFVX0txzOCA0Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>۷۵ درصد تخفیف در جشنواره پاییزی لینگانو ! دوره جامع آموزش زبان لینگانو : ✅ بیش ا…</title>
@@ -144,22 +159,6 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14269</guid>
       <pubDate>Tue, 08 Dec 2026 17:51:02 GMT</pubDate>
       <description>اگه سیستم ویندوزی داری، پروژه متن‌باز xtool رو حتماً باید بشناسی! با ترکیب این ابزار و ایجنت‌های کدنویسی مثل Claude Code و Codex، می‌تونی ایده‌ت رو به یک اپلیکیشن واقعی iOS تبدیل کنی. وب‌سایت و آموزش نصب: https://xtool.sh سورس‌کد پروژه: https://github.com/xtool-org/xtool @DevTwitter | &lt; خانم_زاده /&gt;</description>
-    </item>
-    <item>
-      <title>تپه جدید یافتم! https://logisim.app همه پیشرفت کردن و در سطح های بالا llm استفاد…</title>
-      <link>https://t.me/devtwitter/14268</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14268</guid>
-      <pubDate>Tue, 08 Dec 2026 17:30:59 GMT</pubDate>
-      <description>تپه جدید یافتم! https://logisim.app همه پیشرفت کردن و در سطح های بالا llm استفاده میکنن من با پایین‌ترین سطح علاقمند شدم یعنی گیت‌های منطقی بریم گیت ببندیم ۲ تا عدد باینری رو جمع کنه @DevTwitter | &lt; Amir Motahari /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YHTIbVSZTbI06EeKEjuab7qGLGhAcb9EOIGOykV9YXXKOBT2iph61MszvGsmk1GRFE2JC5ycPp_9gwJ-6-zV9U0EX7AQkSYVWgKtM2YiQtK_ykQILTn16UKYLqeDIXIRKS2YeUYSyFc4ZrOlQZBpM2ooUhH9TrRdsF3Tp6a2Z5CfF1ws2Gnm3ypRbkZwvFHtpebI1SZUraRWj5dgQoFGyaDUBYOljPpagOUhO3Cg_l0R4Rwu22sXrim7GNHEFm-RGq1Wt6iSUr1DcCVgmfOkPX1onsnARbneFjM7d_CknVXvZehgIhbsP8IXIe4ME0KGrHf3DUcUKT-crpXR70ediw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً…</title>
-      <link>https://t.me/devtwitter/14267</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14267</guid>
-      <pubDate>Tue, 08 Dec 2026 15:34:15 GMT</pubDate>
-      <description>&amp;rlm; 😺 اشتراک قانونی ChatGPT Plus + Codex &amp;rlm; 🚀 &amp;rlm;⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ &amp;rlm;اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ &amp;rlm;فقط ۲,۳۹۹,۰۰۰ تومان⁩ 🆙 ‌‌&amp;rlm;⁧ ✔️ «گارانتی کامل» در برابر مسدودی! &amp;rlm; ⏳ تحویل در حداکثر پنج دقیقه! 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QRSfo5zgB6XEh8Y7nkS4mwYdPV-eC8lW47kpeq0oFyZ8T1Yncgoqev6eYwX8oDZIBX0S6-4ynA6RVE-voablR6t5FTAP9Hfq_swtH4JgFAbCwZOqQ5pPrDeDD9cTBCrU5s1euNStjiJrO03f0ltAQfAajv3gKZCyjCFXU9mtamWXFQIFMzD6eT7a_6SI6_nTLZGWuy-Y2i4_ZUmuPq4XOBKR2V-ko9peDmxm4CG3lFj1ayBVCPK3BtHmZFKtYgwwi4VT9JYBzeBlSQQ4LJ8EjMr9_VMnnJqosvvmXui_Br0Mg32z91010xAXpczQlwUmN9K-6nCrFg2R_llwBqCOhA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

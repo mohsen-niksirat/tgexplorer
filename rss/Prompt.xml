@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>⚖️ Nvidia&apos;s delayed 10-Q confirms the SEC, DOJ and Commerce are all investigatin…</title>
+      <link>https://t.me/Prompt/1267</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1267</guid>
+      <pubDate>Thu, 10 Dec 2026 08:17:29 GMT</pubDate>
+      <description>⚖️ Nvidia&apos;s delayed 10-Q confirms the SEC, DOJ and Commerce are all investigating The filing also names multiple state authorities, and the probes cover customer ties, export compliance and Huang&apos;s own conduct: • DOJ and Commerce are looking at &quot;matters…</description>
+    </item>
+    <item>
+      <title>🤖 A bipartisan House draft, the SAFE AI Act, could put limits on publishing ope…</title>
+      <link>https://t.me/Prompt/1266</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1266</guid>
+      <pubDate>Thu, 10 Dec 2026 05:16:29 GMT</pubDate>
+      <description>🤖 A bipartisan House draft, the SAFE AI Act, could put limits on publishing open-weight models Reps. Jacobs, Maloy and Beyer released a discussion draft aimed at the most capable frontier systems, with safety frameworks, incident reporting and independent evaluations. The open-weights angle is in the text, which also reaches foreign developers, and its definition of AI is broad enough to cover plenty of ordinary software. It&apos;s a draft with no sponsors beyond the three authors yet, so nothing is moving.</description>
+    </item>
+    <item>
+      <title>🚨 Nvidia is late with its 10-Q and admits material weaknesses in its financial …</title>
+      <link>https://t.me/Prompt/1265</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1265</guid>
+      <pubDate>Thu, 10 Dec 2026 02:15:29 GMT</pubDate>
+      <description>🚨 Nvidia is late with its 10-Q and admits material weaknesses in its financial controls In an NT 10-Q filing, the company says senior management set the wrong &quot;tone at the top.&quot; Executives also failed to report relationships as its Code of Conduct and conflict…</description>
+    </item>
+    <item>
+      <title>🚨 OpenAI claims a proof for half of the Yang-Mills mass gap problem, a $1M Clay…</title>
+      <link>https://t.me/Prompt/1264</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1264</guid>
+      <pubDate>Wed, 09 Dec 2026 23:14:29 GMT</pubDate>
+      <description>🚨 OpenAI claims a proof for half of the Yang-Mills mass gap problem, a $1M Clay prize question The 1,147-page manuscript comes with a Lean-verified proof, and an outside group of experts is now checking whether the definitions in the code match the actual…</description>
+    </item>
+    <item>
       <title>🚨 An AI-found IIS bug, NemesIIS, is already being exploited on Windows Server S…</title>
       <link>https://t.me/Prompt/1263</link>
       <guid isPermaLink="true">https://t.me/Prompt/1263</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1248</guid>
       <pubDate>Tue, 08 Dec 2026 01:12:29 GMT</pubDate>
       <description>🔌 Nvidia&apos;s secret Beijing deal may have helped DeepSeek get around chip export limits TechCrunch reports that China&apos;s approval of the $6.9B Mellanox buy came with nonpublic terms. • One term reportedly kept Mellanox&apos;s InfiniBand tech from moving to the US, where export rules could reach it • DeepSeek&apos;s V3 paper describes eight 400G InfiniBand NICs per node to make up for the H800&apos;s weak GPU-to-GPU bandwidth • Nvidia hasn&apos;t commented</description>
-    </item>
-    <item>
-      <title>🙋 California will let you demand a human instead of a chatbot starting in 2027 …</title>
-      <link>https://t.me/Prompt/1247</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1247</guid>
-      <pubDate>Mon, 07 Dec 2026 22:11:29 GMT</pubDate>
-      <description>🙋 California will let you demand a human instead of a chatbot starting in 2027 Companies with $500M+ in annual revenue must connect you to a real person within 15 minutes, or schedule a call within one business day. Bots can&apos;t pass as human and must clearly disclose they&apos;re AI. AB 1609 takes effect January 1, 2027, and local prosecutors can enforce it.</description>
-    </item>
-    <item>
-      <title>🤝 Nvidia, OpenAI and Microsoft are forming a consortium so AI agents can swap d…</title>
-      <link>https://t.me/Prompt/1246</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1246</guid>
-      <pubDate>Mon, 07 Dec 2026 19:10:29 GMT</pubDate>
-      <description>🤝 Nvidia, OpenAI and Microsoft are forming a consortium so AI agents can swap data Bloomberg reports the group, which also includes Notion, has sent a letter inviting others to join. It pledges to expand support for existing standards like Anthropic&apos;s MCP and Google&apos;s A2A rather than launch a new one, and software makers can stay compatible through an API without joining. Anthropic and Google aren&apos;t named as members.</description>
-    </item>
-    <item>
-      <title>🎙️ Cohere open-sources two speech-to-text models under Apache 2.0, and the smal…</title>
-      <link>https://t.me/Prompt/1245</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1245</guid>
-      <pubDate>Mon, 07 Dec 2026 16:09:29 GMT</pubDate>
-      <description>🎙️ Cohere open-sources two speech-to-text models under Apache 2.0, and the small one is 450M Cohere released Transcribe 2 (2B params) and Transcribe 2 Nano (450M), both covering 14 languages. They add word-level timestamps and automatic language detection, and can output verbatim or cleaned-up transcripts. Both can also work as forced aligners, and both are trained from scratch on a Conformer encoder-decoder.</description>
-    </item>
-    <item>
-      <title>💰 Anthropic just cut its first check to Harry Potter&apos;s publisher: £7.2M Bloomsb…</title>
-      <link>https://t.me/Prompt/1244</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1244</guid>
-      <pubDate>Mon, 07 Dec 2026 13:08:29 GMT</pubDate>
-      <description>💰 Anthropic just cut its first check to Harry Potter&apos;s publisher: £7.2M Bloomsbury received the money as the first payment from the Bartz v. Anthropic settlement. The case was about pirated books downloaded to build a central library. It&apos;s about $9.3M, and Bloomsbury says more payments could follow through the settlement process.</description>
     </item>
   </channel>
 </rss>
