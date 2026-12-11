@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/pitchfork.xml" rel="self" type="application/rss+xml"/>
     <description>Music reviews and news from Pitchfork</description>
     <language>en</language>
-    <item>
-      <title>New Music Releases and Upcoming Albums in 2026 and 2027 A regularly updated guid…</title>
-      <link>https://t.me/pitchfork/29798</link>
-      <guid isPermaLink="true">https://t.me/pitchfork/29798</guid>
-      <pubDate>Mon, 07 Dec 2026 14:39:09 GMT</pubDate>
-      <description>New Music Releases and Upcoming Albums in 2026 and 2027 A regularly updated guide to the new albums, EPs, mixtapes, and projects getting released in the coming weeks and months https://ift.tt/k7LCofT</description>
-    </item>
+
   </channel>
 </rss>

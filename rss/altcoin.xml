@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/altcoin.xml" rel="self" type="application/rss+xml"/>
     <description>Altcoin news and analysis</description>
     <language>en</language>
-
+    <item>
+      <title>Binance ends Cyber mainnet CYBER support after network wind-down https://crypton…</title>
+      <link>https://t.me/altcoin/111193</link>
+      <guid isPermaLink="true">https://t.me/altcoin/111193</guid>
+      <pubDate>Fri, 11 Dec 2026 03:03:46 GMT</pubDate>
+      <description>Binance ends Cyber mainnet CYBER support after network wind-down https://cryptonews.com/news/binance-cyber-mainnet-support-ends/ Binance has stopped CYBER deposits and withdrawals via the Cyber mainnet after the Cyber team decided to wind the network down. The post Binance ends Cyber mainnet CYBER support after network wind-down ( https://cryptonews.com/news/binance-cyber-mainnet-support-ends/ ) appeared first on Cryptonews ( https://cryptonews.com/ ).</description>
+    </item>
   </channel>
 </rss>

@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/wormgpt.xml" rel="self" type="application/rss+xml"/>
     <description>freedom</description>
     <language>en</language>
-
+    <item>
+      <title>WormGPT #1823</title>
+      <link>https://t.me/wormgpt/1823</link>
+      <guid isPermaLink="true">https://t.me/wormgpt/1823</guid>
+      <pubDate>Thu, 10 Dec 2026 14:06:00 GMT</pubDate>
+      <description></description>
+      <enclosure url="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iLTMwMCUiIHgyPSItMjAwJSIgeTE9IjAiIHkyPSIwIj48c3RvcCBvZmZzZXQ9Ii0xMCUiIHN0b3Atb3BhY2l0eT0iLjEiLz48c3RvcCBvZmZzZXQ9IjMwJSIgc3RvcC1vcGFjaXR5PSIuMDciLz48c3RvcCBvZmZzZXQ9IjcwJSIgc3RvcC1vcGFjaXR5PSIuMDciLz48c3RvcCBvZmZzZXQ9IjExMCUiIHN0b3Atb3BhY2l0eT0iLjEiLz48YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJ4MSIgZnJvbT0iLTMwMCUiIHRvPSIxMjAwJSIgZHVyPSIzcyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz48YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJ4MiIgZnJvbT0iLTIwMCUiIHRvPSIxMzAwJSIgZHVyPSIzcyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2cpIiBkPSJNMzMwLDQ2NWMtMTYsMC01NSwzLTYzLTE3LTYtMTUtOC0yMy0yOC0yNi05LTEtMTYsMTYtMjEsMjAtNSw0LTE3LDAtMjIsMS01LDAtNyw0LTExLDUtMjAsNi0xMjktMjYtMTQ2LTM5LTgtNi0xNy0xNS0yMC0yNC00LTE3LDIzLTE3LDIwLTMxLTEwLTU3LTI3LTkxLDEyLTEzOCw4LTEwLDgtMjUsMTUtMzYsMTgtMjYsNTQtMzcsNzEtNjMsMTYtMjQsMzMtNjQsMzUtOTIsMS0zLDEtMjQsMy0yNSwyMC04LDgwLDAsMTA0LDAsNjYsMCwxMzItMywxOTgsMCw3LDAtNywxMy0xMCwyMC00LDExLTksMjYtNSwzNyw3LDI2LDI5LDQzLDM0LDcwLDgsNDYtMjQsOTItNDgsMTI3LTcsMTAtMTgsMTYtMjYsMjUtMTIsMTQtOSw0My0xNiw1OS0xNCwzMy00MSw0NS02Myw3MC0xMSwxNCw5LDU0LTEzLDU3eiIvPjwvc3ZnPg==" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

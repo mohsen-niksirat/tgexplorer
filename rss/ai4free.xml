@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/ai4free.xml" rel="self" type="application/rss+xml"/>
     <description>بررسی نکات کاربردی در زمینه ی هوش مصنوعی. لینک گروه:https://t.me/ai_club0</description>
     <language>fa</language>
-
+    <item>
+      <title>&amp;rlm; 🎙 VoxCPM2؛ تبدیل متن به صدای طبیعی با هوش مصنوعی، همراه با طراحی و شبیه‌س…</title>
+      <link>https://t.me/ai4free/450</link>
+      <guid isPermaLink="true">https://t.me/ai4free/450</guid>
+      <pubDate>Thu, 10 Dec 2026 12:05:07 GMT</pubDate>
+      <description>&amp;rlm; 🎙 VoxCPM2؛ تبدیل متن به صدای طبیعی با هوش مصنوعی، همراه با طراحی و شبیه‌سازی صدا! اگر به ابزارهای تولید صدا با هوش مصنوعی علاقه دارید، حتماً با VoxCPM2 آشنا شوید. &amp;rlm;VoxCPM2 یک مدل متن‌باز (Open Source) برای تبدیل متن به گفتار (Text-to-Speech) است که توسط تیم OpenBMB توسعه داده شده و می‌تواند گفتاری طبیعی، روان و با احساس تولید کند. 🔥 قابلیت‌های جذاب VoxCPM2: 🔹 &amp;rlm; Text-to-Speech: تبدیل متن به گفتار با کیفیت بالا &amp;rlm; 🔹 Voice Cloning: شبیه‌سازی صدای افراد با استفاده از نمونه صوتی &amp;rlm; 🔹 Voice Design: ساخت صدای کاملاً جدید تنها با توصیف متنی؛ مثلاً صدای مردانه، زنانه، جوان، آرام، جدی یا احساسی! 🔹 کنترل لحن و احساس: امکان هدایت سرعت، لحن و حالت بیان صدا 🔹 پشتیبانی از ۳۰ زبان: تولید گفتار به زبان‌های مختلف 🔹 خروجی صوتی 48kHz: تولید صدای باکیفیت &amp;rlm; 🔹 Streaming: قابلیت تولید صوت به‌صورت جریانی 💡 چرا ارزش امتحان کردن دارد؟ چون فقط با تبدیل متن به صدا روبه‌رو نیستیم؛ می‌توانیم صدای جدید طراحی کنیم یا با ارائه نمونه صوتی، صدای موردنظرمان را شبیه‌سازی کنیم. از کاربردهای آن می‌توان به تولید محتوای صوتی، ساخت نریشن، دوبله، تولید پادکست و پروژه‌های مبتنی بر هوش مصنوعی اشاره کرد. 👨‍💻 از نظر فنی: دارای ۲ میلیارد پارامتر معماری Tokenizer-Free متن‌باز با مجوز Apache 2.0 امکان استفاده و اجرای مدل به‌صورت محلی امکان Fine-tuning با روش‌های SFT و LoRA 🔗 لینک‌های دسترسی: 🌐 وب‌سایت رسمی: https://voxcpm.com/ 📱 سورس‌کد و راهنمای نصب در GitHub: https://github.com/OpenBMB/VoxCPM 🤗 دریافت مدل VoxCPM2 از Hugging Face: https://huggingface.co/openbmb/VoxCPM2 @ai4free</description>
+    </item>
   </channel>
 </rss>

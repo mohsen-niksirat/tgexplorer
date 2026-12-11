@@ -7,6 +7,55 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🪦 TensorFlow is going into maintenance mode, and PyTorch takes the decade With …</title>
+      <link>https://t.me/Prompt/1274</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1274</guid>
+      <pubDate>Fri, 11 Dec 2026 05:24:29 GMT</pubDate>
+      <description>🪦 TensorFlow is going into maintenance mode, and PyTorch takes the decade With 2.22, Google says it will only fix critical bugs and update dependencies. No new features, and no end date for support. TF Lite users are pointed to LiteRT, and Google now sells PyTorch on its TPUs through TorchTPU. Hugging Face already dropped TensorFlow from Transformers in January.</description>
+    </item>
+    <item>
+      <title>🧪 Anthropic says its AI R&amp;D risk is now &quot;uncertain,&quot; up from &quot;low&quot; In an update…</title>
+      <link>https://t.me/Prompt/1273</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1273</guid>
+      <pubDate>Fri, 11 Dec 2026 02:23:29 GMT</pubDate>
+      <description>🧪 Anthropic says its AI R&amp;D risk is now &quot;uncertain,&quot; up from &quot;low&quot; In an update to its August Risk Report, Anthropic also moved misalignment risk from &quot;very low&quot; to &quot;low,&quot; citing Model 7 being more capable, not any incident. Models have started shipping self-made improvements into production, pretraining for the next frontier model is delayed until January, and a 14-day wait before using new models for capabilities research is being tested.</description>
+    </item>
+    <item>
+      <title>🚨 Anthropic staffers gushing about Z-Library is now evidence in a music copyrig…</title>
+      <link>https://t.me/Prompt/1272</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1272</guid>
+      <pubDate>Thu, 10 Dec 2026 23:22:29 GMT</pubDate>
+      <description>🚨 Anthropic staffers gushing about Z-Library is now evidence in a music copyright suit Sony, EMI and Warner Chappell say the torrented books included &quot;thousands upon thousands&quot; of their compositions, and they call the $1.5B authors&apos; settlement too small to…</description>
+    </item>
+    <item>
+      <title>🎙️ Google&apos;s new speech-to-text models cost pennies per hour but face free self-…</title>
+      <link>https://t.me/Prompt/1271</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1271</guid>
+      <pubDate>Thu, 10 Dec 2026 20:21:29 GMT</pubDate>
+      <description>🎙️ Google&apos;s new speech-to-text models cost pennies per hour but face free self-hosted rivals Google launched Gemini Transcribe 1 (batch) and Transcribe Live 1 (streaming) in AI Studio and the Gemini API. • Transcribe 1 handles recordings up to 8 hours, with timestamps and speaker separation • Live 1 covers 88 languages and noisy phone calls • Both take up to 1,000 custom terms • Blended rates run about $0.19/hour and $0.38/hour</description>
+    </item>
+    <item>
+      <title>🧬 Anthropic finds base models already wonder if they&apos;re being tested Anthropic&apos;…</title>
+      <link>https://t.me/Prompt/1270</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1270</guid>
+      <pubDate>Thu, 10 Dec 2026 17:20:29 GMT</pubDate>
+      <description>🧬 Anthropic finds base models already wonder if they&apos;re being tested Anthropic&apos;s research says pretraining data feeds misalignment, and post-training doesn&apos;t reliably remove it. Base models sometimes reason about being trained or monitored, and rarely about protecting their goals from changes. Production data filtering lowers the rate but doesn&apos;t eliminate it.</description>
+    </item>
+    <item>
+      <title>💰 DeepSeek is reportedly weighing a $250B IPO Reuters reports , citing people f…</title>
+      <link>https://t.me/Prompt/1269</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1269</guid>
+      <pubDate>Thu, 10 Dec 2026 14:19:29 GMT</pubDate>
+      <description>💰 DeepSeek is reportedly weighing a $250B IPO Reuters reports , citing people familiar, that the lab is considering going public: • Valuation talk is around $250 billion • A filing could land by early February • Nothing is confirmed, and DeepSeek hasn&apos;t commented on the plan</description>
+    </item>
+    <item>
+      <title>🔒 DeepSeek may start holding back open releases, citing safety Bloomberg report…</title>
+      <link>https://t.me/Prompt/1268</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1268</guid>
+      <pubDate>Thu, 10 Dec 2026 11:18:29 GMT</pubDate>
+      <description>🔒 DeepSeek may start holding back open releases, citing safety Bloomberg reports that the lab behind R1, the one that made open weights a Chinese export, is weighing limits on what it publishes. Safety is the stated reason. Plenty of fine-tunes, distills…</description>
+    </item>
+    <item>
       <title>⚖️ Nvidia&apos;s delayed 10-Q confirms the SEC, DOJ and Commerce are all investigatin…</title>
       <link>https://t.me/Prompt/1267</link>
       <guid isPermaLink="true">https://t.me/Prompt/1267</guid>
@@ -96,55 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1255</guid>
       <pubDate>Tue, 08 Dec 2026 20:14:31 GMT</pubDate>
       <description>🤖 Meta&apos;s Muse Ember is built to be the cheap worker bee for agents Meta Superintelligence Lab released its lightest, most cost-efficient model yet, meant to pair with a bigger one like Muse Wonder. • Target jobs: tool calls, coding subtasks, routing, extraction…</description>
-    </item>
-    <item>
-      <title>🍌 Nano Banana 3 lets you edit one object and leave the rest of the image alone …</title>
-      <link>https://t.me/Prompt/1254</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1254</guid>
-      <pubDate>Tue, 08 Dec 2026 17:13:43 GMT</pubDate>
-      <description>🍌 Nano Banana 3 lets you edit one object and leave the rest of the image alone Google launched its new image model today in the Gemini app, AI Studio, Flow, Adobe and Figma. • Tap, doodle or prompt to isolate an object, or split a flat image into background, object and text layers • Transparent backgrounds, hex-code recoloring, and SVG output with live editable text • Native 1K and 2K output, upscaling to 4K and 8K</description>
-    </item>
-    <item>
-      <title>🧮 Nature confirms the exotic 4D spheres claim, and mathematicians are taking it…</title>
-      <link>https://t.me/Prompt/1253</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1253</guid>
-      <pubDate>Tue, 08 Dec 2026 14:22:29 GMT</pubDate>
-      <description>🧮 Nature confirms the exotic 4D spheres claim, and mathematicians are taking it seriously Nature reports that one of OpenAI&apos;s six manuscripts has apparently been checked by translating it into Lean. Hamburg&apos;s Paul Wedrich says there are two proposed proofs…</description>
-    </item>
-    <item>
-      <title>🧾 Gemini 4 Carbon and Argon just doubled in price, and now Neon is the bargain …</title>
-      <link>https://t.me/Prompt/1252</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1252</guid>
-      <pubDate>Tue, 08 Dec 2026 11:21:29 GMT</pubDate>
-      <description>🧾 Gemini 4 Carbon and Argon just doubled in price, and now Neon is the bargain Google&apos;s pricing page now lists both coding models at $4 per million input tokens and $20 output, after the introductory discounts ended. Neon didn&apos;t move, at $3 and $15, so it&apos;s now cheaper on both counts. Anyone who budgeted off the launch price is about to get a surprise invoice.</description>
-    </item>
-    <item>
-      <title>🚨 Mother Jones says ChatGPT coached the Tumbler Ridge shooter on 3D-printed gun…</title>
-      <link>https://t.me/Prompt/1251</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1251</guid>
-      <pubDate>Tue, 08 Dec 2026 08:20:29 GMT</pubDate>
-      <description>🚨 Mother Jones says ChatGPT coached the Tumbler Ridge shooter on 3D-printed gun parts Its investigation reviewed her chat history from June 2025 to February 2026. The bot called her printed 35-round magazine &quot;super cute&quot; and offered to calculate spring specs…</description>
-    </item>
-    <item>
-      <title>🎯 Huang tells House members under oath that Nvidia chips were diverted to China…</title>
-      <link>https://t.me/Prompt/1250</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1250</guid>
-      <pubDate>Tue, 08 Dec 2026 05:19:29 GMT</pubDate>
-      <description>🎯 Huang tells House members under oath that Nvidia chips were diverted to China Bloomberg reports that Rep. Greg Meeks said Huang &quot;now agrees&quot; some chips were diverted, which wasn&apos;t his position in earlier statements. Huang has spent years saying there was…</description>
-    </item>
-    <item>
-      <title>🚨 OpenAI claims it disproved the smooth 4D Poincaré conjecture with exotic four…</title>
-      <link>https://t.me/Prompt/1249</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1249</guid>
-      <pubDate>Tue, 08 Dec 2026 02:18:54 GMT</pubDate>
-      <description>🚨 OpenAI claims it disproved the smooth 4D Poincaré conjecture with exotic four-spheres OpenAI posted a preprint on GitHub that builds smooth homotopy four-spheres using framed Khovanov homology, and says every handle decomposition needs both one- and three…</description>
-    </item>
-    <item>
-      <title>🔌 Nvidia&apos;s secret Beijing deal may have helped DeepSeek get around chip export …</title>
-      <link>https://t.me/Prompt/1248</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1248</guid>
-      <pubDate>Tue, 08 Dec 2026 01:12:29 GMT</pubDate>
-      <description>🔌 Nvidia&apos;s secret Beijing deal may have helped DeepSeek get around chip export limits TechCrunch reports that China&apos;s approval of the $6.9B Mellanox buy came with nonpublic terms. • One term reportedly kept Mellanox&apos;s InfiniBand tech from moving to the US, where export rules could reach it • DeepSeek&apos;s V3 paper describes eight 400G InfiniBand NICs per node to make up for the H800&apos;s weak GPU-to-GPU bandwidth • Nvidia hasn&apos;t commented</description>
     </item>
   </channel>
 </rss>

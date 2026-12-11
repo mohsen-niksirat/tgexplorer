@@ -6,13 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/manutd.xml" rel="self" type="application/rss+xml"/>
     <description>Manchester United news</description>
     <language>en</language>
-    <item>
-      <title>‍ Match day: UEFA Champions League TODAY - - Manchester United vs RB Leipzig</title>
-      <link>https://t.me/manutd/4850</link>
-      <guid isPermaLink="true">https://t.me/manutd/4850</guid>
-      <pubDate>Tue, 08 Dec 2026 02:00:08 GMT</pubDate>
-      <description>‍ Match day: UEFA Champions League TODAY - - Manchester United vs RB Leipzig</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qgIzY2znxBQygz07hUyIGtMXNvj_gEL_M2XH3bYh4u2FRX4W8IKqpiN7nsoXsCCxpuHzCfqF7UDbaUqLJPZosK-ZDs4gXLdjgAkZPqbovbKx9U29GU2hWId78wcJQLv1jzckht2ZR_6ze09HJbdSIMmVi1567aVn5kb8f0JRHPNAe5JRUeoZKrvDILYPAQYv007aUtSBbbbBPeQ8-k1zVcbpQC3A_wHlSzvusUkGw_Cxw-ZLRZdlNqpJHxqybtzk2Q9FZcjNdI1c4EOUkzdD2W8rhHBklKDdq1y1_0ZgF778CcPgCTFsXr7uicUiLJeIcZMsLRrbmRO5L1mb87SEIA.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>

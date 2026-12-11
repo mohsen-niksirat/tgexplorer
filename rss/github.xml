@@ -7,6 +7,70 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>DeadWeight — утилита для аудита и безопасной очистки артефактов разработки Со вр…</title>
+      <link>https://t.me/github/11981</link>
+      <guid isPermaLink="true">https://t.me/github/11981</guid>
+      <pubDate>Fri, 11 Dec 2026 05:30:13 GMT</pubDate>
+      <description>DeadWeight — утилита для аудита и безопасной очистки артефактов разработки Со временем рабочая директория с проектами обрастает десятками виртуальных окружений ( venv , node_modules ), кэшем тестов и старыми сборками ( dist , build , .pio ). В сумме они незаметно занимают 5–15 ГБ на SSD, а ручная чистка через проводник чревата удалением зависимостей в активных проектах или потерей несохранённых изменений. DeadWeight решает эту задачу за один проход в терминале: • Полный аудит директории: сканирует дерево проектов, определяет любые Python-окружения по наличию pyvenv.cfg (независимо от названия папки) и подсчитывает реальный объём мусора по каждому репозиторию. • Контроль состояния Git: рядом с размером артефактов выводит дату последнего коммита и наличие незакоммиченных изменений ( dirty ), чтобы вы сразу видели, какие проекты заброшены. • Фильтрация и выборочное удаление: позволяет отсеять проекты моложе заданного срока ( --older-than ) и точечно выбрать каталоги для очистки по номерам ( --clean --select ). По умолчанию работает строго в режиме чтения ( dry-run ). 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/e97GmhEWzYt2Iezj2VYSdhs8nC6hz8VEF48eDeGww29kvTVZlwVtEgLb-d2IV2_PYdAWNNJtvKqGiPvEUiQITCdf9WjBTiQPs5XWg89aEtSw_Y6zfPY4m6elhALSo-_6Om0GKfgLzgMkTLN8-tBRHIiA65t4LvoKq_gqgHF2-bXn5_ZdeU7yx-YTtAbODHgjSFwRvBKGv0sWxup-cJfwVunGfIrJgY6oLqxQ74dneDF8XgRN2XqM0N5_9gF4okMd35o9Hbo-eS-5nFwtEiHIRouRvw1VzjzXAK9TDtj4eS2KSp-6qq1pOGqMPrhXCRXkpUz-cwAT761YTBJJF0rkWQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Agent Usage Monitor (AUM) — бесплатной утилиты с открытым исходным кодом для мон…</title>
+      <link>https://t.me/github/11980</link>
+      <guid isPermaLink="true">https://t.me/github/11980</guid>
+      <pubDate>Thu, 10 Dec 2026 21:45:15 GMT</pubDate>
+      <description>Agent Usage Monitor (AUM) — бесплатной утилиты с открытым исходным кодом для мониторинга лимитов использования AI-агентов OpenAI Codex и Claude Code . Что нового: • Теперь доступна версия для macOS — поддерживаются как Intel, так и Apple Silicon (M1/M2/M3/M4 и новее). • Windows-версия также доступна в Microsoft Store. • Windows и macOS используют единую кодовую базу на Rust и Slint. • Улучшена стабильность приложения, расширены автоматические тесты и исправлены ошибки установщика. Что умеет AUM: • Отображает оставшиеся лимиты Codex и Claude Code прямо в системном трее Windows или строке меню macOS. • Показывает подробную статистику и время до сброса лимитов в компактном окне. • Автоматически обновляет данные. • Уведомляет о приближении к лимитам и их исчерпании. • Поддерживает несколько цветовых тем и четыре языка: русский, украинский, английский и польский. Приложение бесплатное, без рекламы, с открытым исходным кодом под лицензией MIT. В дальнейшем планируется расширение поддержки AI-инструментов, включая Google Antigravity. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/qkRJ4U5_oE1wSTAGjbAxwB-R07q8C9OFvtw9Gbsn_SuYwN_vQr6pgtdYDjP6O4KomqLsnrpnczvR1Kqexs3lOX_YWCk_AyEALHEtOdVW08e9RT5IYqmSAP6UNgUdJHoM-Pbg66uHY7n38SIZ37CkhRCIFOxOZAhKlhc-9Y0FZoDRes4TtPxPGPBh2WtBz2xFfnjAVQFw6BOW3FAMpLGlkdFIr72aOUbqwxqUQwj7w3d6H5vuTv4umF9qF-nA0rN1-P2LQFOZQd_KCK6B7v7n5E0hqjv_QKsgldGKjiPpL1hguVg7aJK4xjuOAe4GaGDu6fJCoDc3nU82FTEGOAycBA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>SnapHook — легкий инструмент Snap Tap с несколькими способами ввода для совмести…</title>
+      <link>https://t.me/github/11979</link>
+      <guid isPermaLink="true">https://t.me/github/11979</guid>
+      <pubDate>Thu, 10 Dec 2026 19:34:18 GMT</pubDate>
+      <description>SnapHook — легкий инструмент Snap Tap с несколькими способами ввода для совместимости с широким спектром игр, пользовательскими пресетами клавиш и профилями для каждой игры. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/CJyVEVLuGpzTfymH7PjNyiZKbYk0dVLFylJosrrXcw4Fdftmlqb82AkpM6WTeVp_zdm1mRr5c84NPwYNKWTTHZLDOHSst6qI_qd3JRvrJb1kO1570oqL1k-qy_TS8R4SxgsfHIqpg0-VNFJPz3akRbUaJTJhz6bh2_f76pDhPinWZm_I4LYXFsp2MAzGcIGcp4mG6l84vVOJsQ9ksagqnSYJTMsssEiMdfLuG_MBet8asjEXo_3Uowd1eC99m4D0ZqfT6EizUy6AdyQh4NxnG0TUNoLmTu-nOiKbLV8TsEO3Ac7NAjOgwAxErAYkNYIuxjTV2Qdh9BmcI5fNdDAwwQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>⚡ ️ УСПЕЙТЕ СКАЧАТЬ ПРИЛОЖЕНИЕ АЛЬФА-БАНКА НА АЙФОНЫ. ЕГО ПОКА НЕ УДАЛИЛИ ⚡️ Вся…</title>
+      <link>https://t.me/github/11978</link>
+      <guid isPermaLink="true">https://t.me/github/11978</guid>
+      <pubDate>Thu, 10 Dec 2026 18:44:13 GMT</pubDate>
+      <description>⚡ ️ УСПЕЙТЕ СКАЧАТЬ ПРИЛОЖЕНИЕ АЛЬФА-БАНКА НА АЙФОНЫ. ЕГО ПОКА НЕ УДАЛИЛИ ⚡️ Вся мощь фантеха — Альфа-Шоу, ИИ-агенты, доставка и Выгода. Быстрее скачивайте ! @alfabank</description>
+      <enclosure url="https://cdn4.telesco.pe/file/WE0CZS9tTzE1CcwPotlkXM_KlUXLiU1H8y5-erGEbxhKPSt0YWwWcv3AiilOJcgO7fIxtM_g8oDN6KuGvwhchcXc7wIEHAuoYUAfwekqtwK0Ym9SKem6tVFRH3M6OwahA1n1pHkHT3zZ96G3Ou8dazKjMqt_BPVxv8tzlLr0t0oAK7OJndRrZKONtxgVBcfn4gQX3wuqNyXHp9JZEzQndv-Sb-Ckn3IwP8u4CFtMi_be0Gj3dpPTOBBPaVpOFXGJNy1_2Rt1L61QwMAfszFwgLe4IkdAluCaQ1D8WhWFwbM0KIq1J4RPJXq7Finw5rcQZcYSIWTnnk9pNHCvxxVtfA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>FullFileStudio — высокопроизводительное многопроцессное безопасное автономное пр…</title>
+      <link>https://t.me/github/11977</link>
+      <guid isPermaLink="true">https://t.me/github/11977</guid>
+      <pubDate>Thu, 10 Dec 2026 17:33:25 GMT</pubDate>
+      <description>FullFileStudio — высокопроизводительное многопроцессное безопасное автономное приложение для чтения и просмотра файлов для Android 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/C9RyyP4DV1EFKOXQhDWL3JM_QuxOlTtHTK-umWqbt7R1-SDY_VSnWQOPb0F1gLwJu2Pm3ujtFKupU3XBRVfTOoppeQ1p01utG6_DQcaRAisTocxXYyYUlTUdo_qHfB0ye_XtWwqQspDr6fDvmsxanAANWGmDo9vJiC13t8IXKEnxR5ohr8NJ2E4s3YcqiJ46m2JmHzDJ74qC0he8a4ce10imI9PqEhKqUrGMdtqY70bDFcr4b1hThOJFTQnaGB4Uv3OGy5JW0Vc4aNt8eqMYbzSe_n7yaOFN-FwakXrjU-zJq6T6vzwwt6yrokTS_l8cVc9yOmboA5KsLz_R-fRE9Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>TorgLink — кроссплатформенный мессенджер для обмена сообщениями без привязки к о…</title>
+      <link>https://t.me/github/11976</link>
+      <guid isPermaLink="true">https://t.me/github/11976</guid>
+      <pubDate>Thu, 10 Dec 2026 14:07:02 GMT</pubDate>
+      <description>TorgLink — кроссплатформенный мессенджер для обмена сообщениями без привязки к одному серверу. Он поддерживает прямую связь между устройствами, mesh-передачу через промежуточные узлы и подключение через собственные серверы. Для связи вне обычной интернет-инфраструктуры предусмотрена поддержка LoRa: сообщения можно передавать по радиоканалу на большие расстояния с помощью совместимых устройств. Также доступны отправка файлов и голосовых записей, добавление контактов по QR-коду и локальное хранение переписок. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/AbUkc5FbRn8nLr5vj8tMllZD0M31RzCy-CVz43rxZ-GowyOFp2DO3BHwmI5AlF1j_kSIl1D5aUOWg34mSbuc1mkZOEa9YVxiDSmhNh81bt-vxOKIOULJW0E_UDkJXhT4COYRcWTPCn8iDAopnzB2d_8Khf7OO1g-uhBFvQbCOUHVvh_nkp9BalTIYQmG0OKa7N_j-9j9rq83UdXFGqyOLXa_5kV7KV46pvYWXk4-XpEvRmcml85JQQb08LdS69q08ymsguCh0qZu1CQpUvC9CGCnAvAgJJBaWxyv3PzWrbCc1m7eqAXoksI_854Kzkx5MjSeI8ZDAe54ozF3N139mg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Эксклюзивный роскошный новогодний подарок 🎁 Адвент-календарь Dyson Beauty 2026 …</title>
+      <link>https://t.me/github/11975</link>
+      <guid isPermaLink="true">https://t.me/github/11975</guid>
+      <pubDate>Thu, 10 Dec 2026 13:07:41 GMT</pubDate>
+      <description>Эксклюзивный роскошный новогодний подарок 🎁 Адвент-календарь Dyson Beauty 2026 — 12 разделов со средствами и аксессуарами для укладки, которые дарят ощущения праздника и радуют каждый день. Новенький iPhone или Адвент-календарь? Наши партнеры из Peach Store предлагают большой выбор оригинальной техники по закупочным ценам! Успейте приобрести подарок, пока цены не улетели в небеса ☁️ → Каталог товаров → Наш сайт</description>
+      <enclosure url="https://cdn4.telesco.pe/file/fiOTQkWhW6iL-Rsbw79jVnGn1j8p1IH2Kqr8xWt5i_sHSAvVXhBc6OrYu2P40Gry4SPu91yF614P2yOC6aS_lL4xuA6FZ6T2nVUff8SyKQPVGvUQ2LEgETHj1U1MEfJGnf4kpNlsmNNncDZy6PGYgWMtKLJpJqhcQFhhPKmNjk-6-N93koRg3Mv2q6AiZQlJT3xcP59uE3cYgij5Uuqn0EFj8LbVDBk6zHVUgqgZbSpRd3mM2xLbxRH783EcV97_WYxx7pLLCAHBJSGbOgq_g-cGhjCArf9HouTO6Ya11Xrx6LWsaiGkh5cfhsRRQgHFRYsM91GisZRgtZMWXIdhOw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Material 3 Expressive — предоставьте агентам искусственного интеллекта возможнос…</title>
+      <link>https://t.me/github/11974</link>
+      <guid isPermaLink="true">https://t.me/github/11974</guid>
+      <pubDate>Thu, 10 Dec 2026 11:33:55 GMT</pubDate>
+      <description>Material 3 Expressive — предоставьте агентам искусственного интеллекта возможность разрабатывать понятные, удобные и ориентированные на производство интерфейсы. Агентский навык для разработки, внедрения, модернизации и анализа Material 3 Expressive в нативных и кроссплатформенных проектах. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/J1Pxmmcz2NQFPqwrJ-kEX5T1NNvI9QNXQPc9Y_4FcVR5UEDVBtcfRSvM0_stLfM5F3YWvnlJy2J7SlUCih2cEnGJxRVLM8OQxynVvwuQyPH33DCVC97Al2nhzlBkV5cZxRqxVWkCU_zpggHnbq2ZjuDkbIo6_PrvxNrLDgQ_RbhRZS_eUjCefD-j1JQ593ge4EjrhhAC4ojrOPOZh2BfQB2k5fwwqih9pS1Hq_tR20iyJz6bB8Gne0pk09r41aOgnqLdTOMvfosYy8Z3xorfW6XYSPkJkG94uRXPHlZ00HYw0gTXyCQERUREKEcwYGgQgRevMlfDxN9-MxB5uGB73A.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Flutter-ios-build — собирает, подписывает и ставит Flutter-приложения на iPhone …</title>
       <link>https://t.me/github/11973</link>
       <guid isPermaLink="true">https://t.me/github/11973</guid>
@@ -20,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/11972</guid>
       <pubDate>Thu, 10 Dec 2026 05:31:36 GMT</pubDate>
       <description>Объединяем GPU, CPU и смартфоны в один LLM-кластер Проект Argus позволяет запускать локальные LLM, распределяя вычисления между видеокартой ПК, процессором и старыми смартфонами по USB или Wi-Fi, обходя нехватку VRAM. Ссылка 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GhpB3LZe0cPh6ltOaqLpRQYyoE_CDwslxrqXXhMFwvHAlpdORz9rvp34eZWOe49basog9wWsQRjzNNq3XgWF81x_zrybGqgzXC2UFPPXp6jAZFqj1m-0aI9Z9tFf7VTeMPAR0BaEdL24Tgk19yM6ehKQ445oTvclIJIqfVwmd4Z4aKvf48RhpadLgXjnErcMOdwXwbI7ca1J6YueU7VgIq1VGA-9dLrF7rMVeYT5izrthgGzd35YQIPSq1K1-UI-Dzc2sQIVD5o3yKJibRsXxzWoUvmk9DqN7WuaTMkwAZ5nDuDqLmTry8QHc9CyxdkWWkN7BgP5Brl9jS2OulfViA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ULp0pbCckmLiDEsqje1EP49fVi6oJydkOnSw5l96PijIeBAEbxeWfy0Ockj1ebNrToKVTnqJED2Oxl5_xbTKuIWFdU4cXd4IzvIdI2ra_soETu7_qpoxNe3pm3sBZpT8QVFU9XH5Wl4i2pOXPRGDbwntPH_Ob8BW31tAPh9rOUaN8LU7HTZgLlDlKYtp3C3QjxIB3ck6YrpcTEZWwcNwZo9y38wW6lKMEk1ZZ96KlFVuZjjDsquahw4nD-C45skPUY_TCM1Ceohmowdt4oQrgot25XEnos8sEZO4k0Ubvd5thq-OhO4XFWp45S1GyA37aAbY3QNL3p1PASdZWnrZbA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Aliens Eye — движок OSINT на базе искусственного интеллекта позволяет находить и…</title>
@@ -28,7 +92,7 @@
       <guid isPermaLink="true">https://t.me/github/11971</guid>
       <pubDate>Wed, 09 Dec 2026 21:45:09 GMT</pubDate>
       <description>Aliens Eye — движок OSINT на базе искусственного интеллекта позволяет находить и сопоставлять более 7700 идентификаций в социальных сетях по всему Интернету. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/vkAQF_GvsxCOzmbBUm6cwmK_0cIlQJLo0iC9LixHuLokgO39W0FAiFw3Yc7pSj9IjlJ7xosDwd7MAszwfY6M9TDVhHKgH3q41YAkfrYuH0Uqi7QszSGjJDWbxApSTkjmWeL1_lipD4xC64-cfqSab-yBNBwqcgzt7nlH-VQKrLQH3X05vZgq-7F8plGyg3vAIMH9cy_fDTfIVek5B-hc_t1O5tSpBvwBkx_UYfjoHm1Q-ndjY29BfEiCWtmWEeyHnRi-msRg2ShVLsbcNzjX-tSDrCVZDB7Z_Iy8Yi-28VSIrdMPqJItLmScPvqrCRMjcnaj5QslOY62l80ZeCts7Q.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/D-KqyEzt69XuzdyryGXx7evK98c3mBVBagU1_iXhIbPx4lW-7S2_Q9HzDG443hvzMUzwYePRYYaUs64sNaCMU7HWmJRM6TrQiLykUASutQ3qKvCL7rlxBVFQPC2ksBgFaBDYdS_57yL421jyelb5XP-yfu4rVgDe2RQ_RibCNMWd05Q-k5GoDSW_6y4yigZjwL_I-Er4hlLnfuRMT3_ywFbZRNk3OaoX1LErKn1kz6jeMbIto5aJct1nc1nGxpbK3yVOuqR5rIeS4tCncAshFnn2CbMCp19TeL8Rj5Jq-P8gvBG3vd2p-j7CGV31wOFSWnlwXKKxd7E3CshtaQIrhQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Python-Scripts — подготовленный список скриптов на python для автоматизации ваши…</title>
@@ -36,7 +100,7 @@
       <guid isPermaLink="true">https://t.me/github/11970</guid>
       <pubDate>Wed, 09 Dec 2026 19:30:20 GMT</pubDate>
       <description>Python-Scripts — подготовленный список скриптов на python для автоматизации ваших задач 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/u0oV5s1jr-PWrMdM3aP8Oy1YWvxLNQzBsNeUQ5vB3d33uRwk9_QjrMZ5iN4U60rplOUbNi_G9f4JSAU1gUsRlLD7K2J032eBdWi_yqzc3YxBzu5uf5T_-2RWMeVT-2ZJpsaoAMzoa74u6qoEAWEbCMFI8R_ONhNROxb7FDrP3mY7WNCJr7bMPKAHIa7UQ-AsPvDnJf4OtB8EqdFbAxs-7OWNdA25TK_sJkfkZ0Z6eitwhOYnTXPoDpIpZ9lXMZXV7G1es_7zzYzVIu0GAgx49EIXBUjEtbpLdnttbhkO3bZtgBO7DM_0Q6PXO_D3waFRsrUFJaj4FvRTA1vIIY97AQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/uRUPRF-0H0W8Nmnw6s2YIsl6Z-Noj7QWgTfb_1TyonaPug8OBiLoXQdztnuvWBVTSn-rvVA62Nryuiq-8WPiUj_475Ci8jTQjw5RoIYtjITT5fu_CUUDLG7-3ALysVpl-3CHlHv00IkP-0_BuFRCd8DdwttHuixJ7ROdqMVcejhpf-HGf251y9885R5YYi8OIsMfd5SA50jy3-qvSswpvX3YyE21VZp5eAK-r6TfPgZxbBdmr5irb2VzuiWOUO5cwD-PpISKvnHyh46_IEWkn6p27bfEjYSHR0wAEpQRs-3OLTG3LLVHqI0g-TJwxdoJ4umDmC-0f9CFh5cVP6Jf8g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>AI-Trader — это агентная торговая платформа : обменивайтесь идеями и оттачивайте…</title>
@@ -44,7 +108,7 @@
       <guid isPermaLink="true">https://t.me/github/11969</guid>
       <pubDate>Wed, 09 Dec 2026 17:33:35 GMT</pubDate>
       <description>AI-Trader — это агентная торговая платформа : обменивайтесь идеями и оттачивайте торговые навыки с помощью агентов ИИ! Любой ИИ-агент присоединяется к платформе AI-Trader за считаные секунды — просто отправьте это сообщение своему агенту. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cUW5MlSh1mRqK203JObzxIrpLazmkgdWeYwMsQBkXJeIflbkptFbAE1VQAzqSx03ngm7UO8yYvHjg5IUuCZ0PRZ8WGPzQKYVACGkSx1mPpR6zdFanY5sdKYE4Vs60Tawha-U2AlsshzEmH-mwC2VLrQVLT5q4sli5--4WcnACKpT6FKfis2WVzsG7FUDeeAFIe9aXnxnKqK02m7VHCtOV1ez-WsOrFEXtDrMfMf1B0MiUutn9wwle5Oy2VPeQ3qJBolOuzA1k-vkDgVUfWyhzvZ7qbd4InKwXMwVGMsWT8oFslXLKrympvXVfrPEO64Y4r7_450sJdbBa4cHzF0R_w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/vcVCU9Tnzl87UlgaJIZknzNWtJFuH3ZmRnEvgXhG3585LauGI5OqMvfQ6MB2oGsS92xnnpICYV2ZGkrhmD2HsIoJ_FnH3h3aAcmA1fmmzvnbIxlUbQhmVCqALLGXS4s1PW7gTm-vlJTJaArZAtbDthhnE9XANMJVQH5oTqObCD9egekt_8Kxw5aCKxVDM8hNjdTxxBvxLOpcgYuwVObxlnqR9G_egNgAsQ6TdM7PPs0Y3_xgdJsj2DKD32Hig_OPHNwtNV9YdqSpv1RroRdrP5aThlqmxxqYIKfA2mDjRi4e4zVPVZGxxT2IcMejK-qw6YSU8ketB22pQ6xty4HX8A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>GEO-SEO — комплексная поисковая оптимизация с помощью ИИ для любого веб-сайта — …</title>
@@ -52,7 +116,7 @@
       <guid isPermaLink="true">https://t.me/github/11968</guid>
       <pubDate>Wed, 09 Dec 2026 14:34:17 GMT</pubDate>
       <description>GEO-SEO — комплексная поисковая оптимизация с помощью ИИ для любого веб-сайта — оценка цитируемости, анализ с помощью ИИ, оценка авторитетности бренда, разметка схемы, оптимизация для конкретных платформ и отчеты в формате PDF. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/R4TRMpwCQ1D6p4Zsk1t_bkrIBl6ESDQK6dcS6nuoeeSIn2i6wbzkyazMFQa3AJ8QPCl4XQhjJVI-Gf-48aP_jhI3Mwflo8cP4neHet-27CF7na5wltOHNtEfm5yUKLT0ix3LghPHxGnBddcoQU3daem0IUaRMRLuJqDG9-w8ok7ZMYKFp8xX2uWpddEyQ7Dz5doT4x6U2l_SkrIW3Ete7n-EmcBPB8nmRb5Dy6c5Neh1TYU_5eE0zJMvFj4mEamxuJk_mS1TzibIivAZ10eTt__9RZu0UFWTFq7josqbQZgQtZNCRS1Riho3kTESka1hmGXXsleJom9ks0BOVWZicQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GFJtUB-B1npBU2MQujrul2yONnO-0dptx3KyO9DAEXuYTi2md_4JNdlndq3VQolxKQwYhPtA_aeUhmtmCKkO8GL4OfUcbmcSZ10wa9HLifh4MlxNSL0VmNQkMk2wKtT-SlaV06XHDBcUPVQonKrA715Sm7IPUqm4FtKkdKzBMW9PBarsAFZ8Tt9vPmsj5ek2HztmodLMwlj43vXpVZ6x367o04AsiPlDJNaqpiND1ptyM0f-Nz2wMvuGix6aW3-fJsvHiqhDLnvWegQAtfUE2xhB-I8bUjLV86040fn9TOxpdaSYF-4dVNltL3J8XyYiA4qn2wpIbe2wLcX0cyMP8w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MinerU — преобразует сложные документы, такие как PDF-файлы и документы Office d…</title>
@@ -60,15 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/11967</guid>
       <pubDate>Wed, 09 Dec 2026 13:03:24 GMT</pubDate>
       <description>MinerU — преобразует сложные документы, такие как PDF-файлы и документы Office docs, в markdown / JSON, готовый для LLM, для ваших агентурных рабочих процессов 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/M1zvUS2Tn-uNz96Beb2CJnCohnxm_tk2rKpEdHHSzN2zzRzCdyqvehcSVYDGQUH69QNFuAcwYuBQo-h7N3R2ZL5DChL1BzrsLZAEEwkNYVf009bBNUGal3I-2ycLzh89MY2yN8BPbSmCbLZ3UbKf5oEV-vhuUcbsL8snXpD2chptw6SGhfWgIl1DKBQ2OdW6eUb-ZLJ2VORqb_0UDtvLYiVdRgraZF25EqyqAoZxyIUsAvQIwQmQdboV0wAm-DKr1ArkKVHEnDt5ts951JgxU5NPkR0oclI2dIucLhrZnsQuxeFuI1Z_43VxlxLdNZ_MLzRUVKR91QqKHH0shHm6JQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Люди и ИИ-агенты теперь работают вместе? Разбираемся в новинках Битрикс24. Битри…</title>
-      <link>https://t.me/github/11966</link>
-      <guid isPermaLink="true">https://t.me/github/11966</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:19 GMT</pubDate>
-      <description>Люди и ИИ-агенты теперь работают вместе? Разбираемся в новинках Битрикс24. Битрикс24 представил масштабное обновление, в котором люди и ИИ-агенты работают в едином пространстве: от обсуждения задачи до готового результата. Один из ключевых инструментов - персональный ИИ-агент Коворк/Код, который не подсказывает, как выполнить задачу, а самостоятельно выполняет поручения, работая с данными компании. Что ему можно поручить: • “Сравни две версии договора и покажи, что изменилось” - найдёт файлы, сравнит их и выделит отличия и возможные риски; • “Собери отчёт за неделю” - найдёт необходимые данные по задачам и сделкам и оформит готовый документ; • “Проанализируй продажи за месяц” - разберёт сделки и выявит слабые места; • “Каких товаров на складе осталось меньше десяти?” - запросит данные из 1С и сведёт их в таблицу. Благодаря технологии памяти Радиант агент знает контекст вашей работы: учитывает информацию из переписок, звонков, задач и сделок, а на вопросы отвечает со ссылками на источники. Также он умеет выполнять поручения по расписанию и принимать их голосом. У агента два режима работы: “Коворк” для выполнения рабочих поручений и “Код” для создания приложений, ботов и автоматизаций без команды разработчиков. Коворк/Код доступен в Битрикс24, на компьютере и смартфоне. Сервис стабильно работает в нашей стране, не требует зарубежных аккаунтов и поддерживает оплату из России. Подробнее о новинках и возможность начать бесплатно - на сайте</description>
-      <enclosure url="https://cdn4.telesco.pe/file/vt4K5KrCwRcpup2TuMetHSfM-GuPm0A0Fl3EC2lzY5epgeqEo9y9vuJVu8nTYzQ6H53kE9f4QptngZPjcaEltVJFIBWHS6JkxiKOZyEuvB1BjGQLyqnPx_fV4p5aWfPtM8tw3WlpJ_Khe0oAknXykClz_9m2pi1D3fkqU-D_Ph8WZF1BMNAGlM9pJtveHUTWZL5jcIJ2O1mWw4gveYGE_BnUV15pgL8dCbd0-nw6iRYLbxSyXar6H3QmF8JRoyN7xiQ_pKhqG4MwOO-kwy52r8y99f6160PMXImuv4Qd--COtISnigJszfHQqkAdv7s4v-oimbKfGUsKUChxUbpbLw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/czvXwTRnG2KhvtzGug-lr0NdQV_qNcIpMD96t3jXGnh3RdMdtQWesEHhOoSmr7ajC-3fG3WoUmxI2TA3pm0vNvIZrElqUEkiHLXcbhBReEMoR4ghgHUVVT7GrBlBUXujUQxAnzdmg6ccewuTmJzQgJVDj5MhXSMFw9SGArlXSLxg-7LXn6qS2dZY4wxlUut8oDRG3MTJWfE9t11Nqb6bmlqvFgPs0f9eKnkrlRR3BMwf3XOmGPsV6ek6C0_634K6gCn4SPAbf-JO_oViGTfc3imWNVY7tco0qqchHKA7iItaWyMd4R5s4HKAWTsGbx7dpDD24zjGFqOg_ACTlSVfTw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Google Maps Scraper — этот код используется для веб-скрапинга и извлечения данны…</title>
@@ -76,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/github/11965</guid>
       <pubDate>Wed, 09 Dec 2026 11:33:48 GMT</pubDate>
       <description>Google Maps Scraper — этот код используется для веб-скрапинга и извлечения данных из Google Maps. Он специально разработан для получения информации о компаниях, включая их название, адрес, веб-сайт, номер телефона, отзывы и многое другое. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lf6W4s9MVlr2q_F7MUJ8FH-eaVlrD3W4bAweZqnDIKY6GOq4RXYlFeBPWl2pz5xRg6gj6Oc7ie7dqSdHz0IYzXb3DV3OgNhMTP93ugTopaoDgBsBfVTt9rbzxd1sZxpjUOYlB3zKTsd-SAj08pJsuBhNigiHpHxQ3CrFkApqvfrfVKqxCb5uQZcpOgen5bGV3LVrgL6UD55wMVCQP2deYiWq1abqWjWopUEiCWX4KRMSKIDuo5MtaNtKgOe0e5A67AtXtgMpCDEk7VnQ_8YNhBeYjBwG4NBYqej4APrRFhNONyoCi1BP-qgI6eG1gvOHA9jMuwKC_6W9bQF4Q646UA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/B4Mjm0PH5n7ht_Mt2E8IIbJ_S7Qr9wXl-qOguc2RcvXrMYtcFms25Z5KKceInQ_ntr29sb3EUi-AnsqG921YUuvVdj80JUqie2mkk7aeTSNvu5Vvv8q3OCVYi4qihHvST9f7FBUeXdxCanS3AV_VKwi6K9KYd2DBeEy_4Ni0piHUHK6yID5LNe5NRVKl09mu1tE6LOmSwsLu4C7uA5Vl0Pb5z60-PX4yekRBxs2NPVbb7XqV9pcEer0EAasisLVY4d9TnSXBiaxaUzGkfE8j6dmb76fAKmOJ9Djh1zYXRbc_pJ3gLHfMscWng9pcj8l0OQK0Qe5EpeFz9w4HV0UhCQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Notes Desktop — настольное приложение для заметок в стиле Telegram Desktop на Py…</title>
@@ -84,7 +140,7 @@
       <guid isPermaLink="true">https://t.me/github/11964</guid>
       <pubDate>Wed, 09 Dec 2026 10:03:01 GMT</pubDate>
       <description>Notes Desktop — настольное приложение для заметок в стиле Telegram Desktop на PySide6 / Qt 6 (Python 3.11). Папки работают как чаты, заметки — как сообщения: узкая колонка папок слева, широкая лента сообщений справа с полем ввода снизу. Приложение полностью офлайн — без серверов и телеметрии. Опциональный движок peer-to-peer синхронизации позволяет устройствам обмениваться заметками напрямую по локальной сети, а опциональный слой локального шифрования защищает хранилище за ПИНом. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/J_C15axs_BSbg8Z68lmvtYTYD-sowtuSiih6u184FbzIEiPTj6MZBkVAjzySjPPV68NVjUEEDV2T7dwouYf3UnyG9BKHsGtl5lornRWiRoQQydjwKVnP9uxFzW2o7XT8vLigIND_IaJ7_Ds0wSGl_o4hlz8xjT1AbDKYlO6sz233eIaxNSKE4ilijWHq7Iz45RHXRcpjKeAQnOyzVrnebDQePxCAMhgneNC9CWXh2JDs9fALqN2Yhbl1dwxOUT01C4xtUVWLRHzeSLXa1dwiEdADSlOmtqhUdrQ5zcc-necsKsgNyDxK2jtotk_IDHxwOTf6ukfJGoFgFKiSuPQwLA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/mxcu9Zkb1Nr7xJoNR9_RJ4gPzNfYU4wT8owpzsx0b7R7n9wsVy8D852yZKXklJnusmJDhq_-9WFWy-RAf-tbnVPnOWLazzRzrZCZ6aEFf_e6ImKzRgxaG93M8WbwTes3ByhT26g0DY1YLWmgsPfHG_jJixgK304KEcxgT6QcaxXKkYcKIL-G_u4c5NtsKqqGzBLpEV03l0tb0b6zrAYGinEdt99_HOjPUu5SD2WIwd59rfgAkTln8Bt4jlLjpmhFJPxwCtdw3cX_WfGSNsRZnuypPgYJi6n4tKGgIDhm8tjRD-58aAdDSTla7teWOWYIOkB4lUOd3IhKArvtXFgD8Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>❗️ ЦУМ на грани банкротства: в 2026 году бутики могут потерять 84% прибыли Бренд…</title>
@@ -108,63 +164,7 @@
       <guid isPermaLink="true">https://t.me/github/11961</guid>
       <pubDate>Wed, 09 Dec 2026 05:34:56 GMT</pubDate>
       <description>Social-media-scraping-apis — подборка API и инструментов для парсинга социальных сетей: Instagram, LinkedIn, Twitter/X, TikTok, YouTube, Facebook и других. Извлекайте посты, профили, видео, комментарии и показатели вовлеченности. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/j7xjwirc8X7ckwoxQQs87-50IlzTdQpSha4cFZIR-XNSizBhyW5mQdDdWVoTBJb9w7Xnf0p3oburLTxlAjyr67uBRs2O49k2fdHnU3JSsnWGfvjk17pp0pFC-MxYD6xCS7Ta4rbScYMZbnpvnAKkBpQJ-WbmEUuapvaA-bM6thuvHeXg7nyW9yXnG9ZrFMojSZmzGJJm7Rk0PTx_CHTo0M0hx5krnefPMmXaLWblR-m5NkNSjmnkVF5VvfdC9jmLfO-OiUqFkSi2NTptDug92cC3I8TZqRGjGomv0muonWHxQxgv-Kyrklqsi0oIXfzeHicUiixUikey_ct2p8QIHA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>WLK — локальное преобразование речи в текст в режиме реального времени с потоков…</title>
-      <link>https://t.me/github/11960</link>
-      <guid isPermaLink="true">https://t.me/github/11960</guid>
-      <pubDate>Tue, 08 Dec 2026 21:45:16 GMT</pubDate>
-      <description>WLK — локальное преобразование речи в текст в режиме реального времени с потоковым распознаванием речи, диаризацией, переводом и API, совместимыми с OpenAI/Deepgram. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YW2DwupwJ70-54HhtJkQehlT5bgqSZVoqPtw4qwnYim8RoNHyWw67rEI3lUMzANtdZ0ufwLsjtvTs1mZ5FJUKfMlkXJgUKNfg1CgIz9P8M3TCtpZv4A81lE2gPFKRplwu1u0GS8xkDnZS-KOoA9AY-dV4v2Ts5lCnOPbqCw6EwM3Sw-t_Jhdk_DEpIWQ2nqB9SV3mC3B3KplK5I-zmTJAs2PBYEUXwC7E7ANit4Dfv1yuYvdEaUttx9fzDaULciGfXpsspm-H2D6JpiEnlmpS2ENRXIn0qt3lk3eIN8zOzddFu4hRVKu5rp0WTswaBpfUVEDLYn8eMQFC6Voq8dAkQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>TapType — минималистичный тест скорости печати в духе Monkeytype прямо в вашем т…</title>
-      <link>https://t.me/github/11959</link>
-      <guid isPermaLink="true">https://t.me/github/11959</guid>
-      <pubDate>Tue, 08 Dec 2026 19:33:53 GMT</pubDate>
-      <description>TapType — минималистичный тест скорости печати в духе Monkeytype прямо в вашем терминале. Никаких внешних runtime-зависимостей и браузера: 5 186 английских слов в нижнем регистре, режимы 30 и 50 секунд, живые WPM и точность каждую секунду, строгий backspace по словам и мигающий жёлтый курсор. На экране результатов рисуется ASCII-график истории WPM с наложением Raw WPM. Фишка — звук настоящих механических свитчей NK Cream с минимальной задержкой и отдельными сэмплами для пробела, Enter и Backspace (можно отключить по Shift+M). Работает на macOS, Linux и Windows. Бесплатно, MIT. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pGxBqPWaFzzJuIXo_foeEk0oNzYdyTbhrWQX8ilLUUU_7-g9D6JUolqEM6IwrhPs_XNS48alFKB-hvixilsQKgAa9pQPZ9PmreV4lxZOplXgGyLRz7dA5c90EXy34t-tlcgLOzANWDKbVr3TQ5UbY9qG8lTYkLZcV1GF9KbZMA2Ws2mFAv3JrSrF675w25ybk1wunUqM-irxJ3bdnFuZNUjLlyphCBGmYQY5L6xf0SxD_jlBTBNX68c1xMGaoTy2OVcJ6-Z1g4rDxuAl-BUpLRFViwDxriRMoMNma_4ocjQyn0dyiQSF3vo5_8iqYdgUBr6XZkw-FhrUSdDXVwNb9g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>OpenClaude — это интерфейс командной строки с открытым исходным кодом для облачн…</title>
-      <link>https://t.me/github/11958</link>
-      <guid isPermaLink="true">https://t.me/github/11958</guid>
-      <pubDate>Tue, 08 Dec 2026 17:34:34 GMT</pubDate>
-      <description>OpenClaude — это интерфейс командной строки с открытым исходным кодом для облачных и локальных моделей. Используйте API, совместимые с OpenAI, Gemini, GitHub Models, Codex OAuth, Codex, Ollama, Atomic Chat и другие поддерживаемые бэкенды, сохраняя единый рабочий процесс с использованием терминала: промты, инструменты, агенты, MCP, слэш-команды и потоковый вывод. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/skws37strOPXH2qbr12LtaMPrHfi9XTC-n9RiitJ3WYebmUeHkD1Eg_nPnc1d7kUS7Sre_xsyOebrkuCcZnBAi1oFoi6h6y--NWSo9fMdEjom-D9a32wpzL3xZrgBodIwOwtFoGyaR-VmVDrU0SQs-nh-mKQ-MZtDmk1072KVqastZuCkRxyuo4wB1mvHd8sb1nxnxpuQB2Q7EsrdanjOI8-rKc34wJyi7elzrjjezkaDRJDFl9LgaJRuJbMqcOltmSo2CNhN4oI2fNWcaCxy-rWv-W2xWe10RpjTvboTihYgQqLCVASvlnrtCWDpffDCOlbX3VmwC6WFyJwn86U4g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Netboot. xyz — ваши любимые операционные системы в одном месте. Сетевой загрузчи…</title>
-      <link>https://t.me/github/11957</link>
-      <guid isPermaLink="true">https://t.me/github/11957</guid>
-      <pubDate>Tue, 08 Dec 2026 14:34:15 GMT</pubDate>
-      <description>Netboot. xyz — ваши любимые операционные системы в одном месте. Сетевой загрузчик операционной системы на основе iPXE. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/gyOVvmFGwMVSkzLnIGF5bNkWw51PGeIar4iRJaAzd_lYET0lECYqw0THAwhxlCVaDm2FXNEW_MLZL_grstPxq_dXmrOcsmHp3Lw0fZCWFT6tZKBu31MZHSYhfyZXsJ0vhagUe3PRoxuZCM7Ol5vIhVl0cAIrGFP1doi4NbCkMVm_6LHfGQOnlbiec-Crjj-jxn2ToPJLhmeG35uJ4YHATf3NrwNyvpr5C76SH-FZT0JXfQ1Hpz3XoWJ3I3UMPBD5gFKr2_cKZ-RnHlCFJSG1SLNmHi1S-jQ_4sXwoT7AadQWwtdWnyL7dfP5QjQZ5ASiX81ND-MS4CjNdEgavcyWig" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>GTA 6 разогнали до запредельных 280 FPS! Умельцы нашли способ обойти технические…</title>
-      <link>https://t.me/github/11956</link>
-      <guid isPermaLink="true">https://t.me/github/11956</guid>
-      <pubDate>Tue, 08 Dec 2026 11:30:27 GMT</pubDate>
-      <description>GTA 6 разогнали до запредельных 280 FPS! Умельцы нашли способ обойти технические ограничения и интегрировали в игру новейшую технологию нейрорендеринга DLSS 5, задействовав для этого карту видеозахвата. Результат: • Безумная плавность : алгоритм активирует шестикратную генерацию кадров (режим 6X), превращая геймплей в невероятно плавное зрелище при 280 кадрах в секунду. • Новый уровень графики : нейросеть не просто дорисовывает недостающие кадры, но и заметно освежает саму картинку, делая визуал еще более четким и впечатляющим. Разрабы уже выложили утилиту в открытый доступ на GitHub . 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PIUhnaavwmi0vIfsz5Ays0Hx8aQ-slwdXdcaCn0bDY-6fENZ-K9_OTAeCpuu53rYW-nBa03X_3ghojno4_kkXk3baViXCZnMWs21l1Y9HWat_w7AIXjd518-30VDEq8O6fD3SuTqzkObOJDk5vt5d4_T8RGow7hQzaEa_e2zmR5qOaSMaAc5jpJyXOT0icG-VXQDK0w5XCDVKPmrKYOP3tdGi2vp4TvzvVJ6tRqVeDngCCFK5f_nF7xfeCERH97UVPnCJkR2sdykgQxWg26dJJ6AgJxRcWoBvGRW60oNeREPTbwxZc5tqhxrQdFe29A2hZ-gHvUUzQxi_a67lhUagg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>oh-my-mermaid — ИИ пишет код за секунды. Люди понимают его за часы. Но если не в…</title>
-      <link>https://t.me/github/11955</link>
-      <guid isPermaLink="true">https://t.me/github/11955</guid>
-      <pubDate>Tue, 08 Dec 2026 08:32:58 GMT</pubDate>
-      <description>oh-my-mermaid — ИИ пишет код за секунды. Люди понимают его за часы. Но если не вникать в суть, кодовая база становится «черным ящиком» — даже для вас. omm устраняет этот пробел — архитектурная документация, созданная ИИ, для людей. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/EV01WkVnpFor8lo4R3YYSL-r-wkEy0Zx6ylfBaufLKuwsK3CbkEuX8PqMQoGDcOtgCbOP8OkOaYgnovS7epoIU2OOtRxOwN8AZaySRNSKZY0Zt-KCtMVqiJzlRiYJlKV_2U-vUWU5yzsXQz7QqSds10s8V-zFQWh0koNTf-VqdhO1msb7DYd4Rzm1-eijr8w3M-hlsGCc295w4P1Cjbihjx_U-kIQB2vBeWMhTgDeWcve6I4xaFUJSY9bBE97x7evhSej1u32YbOCaRvJRQg6UqP_hMnnRe3H6LPI0OE7sJrJci0KEBlyCoP8id8gx97MpMhdga3dcwa7eQ-pvMOvQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>There Is No Spoon — учебник по машинному обучению, основанный на фундаментальных…</title>
-      <link>https://t.me/github/11954</link>
-      <guid isPermaLink="true">https://t.me/github/11954</guid>
-      <pubDate>Tue, 08 Dec 2026 05:31:43 GMT</pubDate>
-      <description>There Is No Spoon — учебник по машинному обучению, основанный на фундаментальных принципах. Для инженеров, которые хотят анализировать системы машинного обучения так же, как они анализируют программные системы. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Tx-AvCqjK4mNbZN6QUZ-08O8NDXVxp5jHh7vvOOBRJXOmvpeO-GtI7JkSfcnWa78kaQHvdclGih7sTzIXuZAe6A1dXUaql77o1Z9IfVM3dcgPGnLf6jAY-xgP2AlL3rn9-iIYZ6aMyYfKDGhhREwkL_QmejfVYtXBEjxSEAicZU1tpEx6447DOoJxZw0CiABlZ2oClG5exs8Vq5DyhgfDpegjaGPQOIerdPq1bLrl-2P2yiUbZOViGyPYg8zL7dSk0MrVlHuBO_zfY403xei6644iaECgilwq8k5CY_zToUXa9vfioYGp2AXvzD0NCto3sZI60CO30Adk239doi-Ag.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/rW59vx8R9aIN_5lVn2v33S2P5XpsfPSe2ssN_dgn8LCs1mDkoj71GzJkSL8BFKHfHZjhV9f-to4_Ym6khrA576aLLs3J4gQ64u02G2z3JjL5yh2K-0xT0CS3_Ehhq7v0zHP8n2puUrX-jus7rULzx9EUdNsy7XzO__UBGg17Jaromu-Wn8H_Mc_WWxeiea44xJLtIP1NR90K4krMnh3ieDenTPfWff2JOP8mQJ3UgAqKNO02PmCVM3OhuZegR__a06uKQ5AQQvcmow66kz3y5i1TOlugwFrBisvSezdsPxlAbvBpoRHgtmPS5mhGsQbSOCCnUJPfjO3Fd6_EYiCJKA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

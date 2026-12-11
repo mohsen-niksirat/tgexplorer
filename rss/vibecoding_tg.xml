@@ -7,6 +7,44 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Вайб-кодинг #4623</title>
+      <link>https://t.me/vibecoding_tg/4623</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4623</guid>
+      <pubDate>Fri, 11 Dec 2026 05:35:43 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Вышел новый Unreal Engine 5.9 . 💪 Теперь можно автоматизировать ещё больше зада…</title>
+      <link>https://t.me/vibecoding_tg/4622</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4622</guid>
+      <pubDate>Fri, 11 Dec 2026 03:59:57 GMT</pubDate>
+      <description>Вышел новый Unreal Engine 5.9 . 💪 Теперь можно автоматизировать ещё больше задач благодаря расширенным возможностям Python-скриптинга, работать с любимыми ИИ-агентами через Unreal Assistant и создавать ресурсы прямо в проекте с помощью Unreal Canvas. Также появились новые инструменты для анимации, рендеринга и создания игровых миров. Кроме того, теперь можно собирать и выпускать проекты Unreal Engine для браузера. Изменились и условия лицензирования: &gt; Теперь можно модифицировать Unreal Engine и публично распространять собственные версии движка. Можно даже поручить ИИ-агенту изучить исходный код, внести необходимые изменения и начать экспериментировать с собственной сборкой. &gt; Порог годовой выручки компании для использования без лицензий на рабочие места повышен до $10 млн. &gt; Создавать линейный контент (фильмы, сериалы, трейлеры, короткометражки и изображения) теперь можно бесплатно. https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available</description>
+      <enclosure url="https://cdn4.telesco.pe/file/XJD6CNpKtermtKiLLvJ5h8AlMTlQYtHgBzeivxvxsZC8ckgSDYC2BVZpxhhrJn9bAv50AOu9eKPAwHZYGW-fDyLQ_lWfBj2JbWyKs3kkujSkQ62NWDFxeNjq85Kl0Epg_n4vOcj_szXg7PY0HQ1u37L1epgqfxbsZrNyC_EU9j5ISlmFykITFXr1wysIr9eFSoPzOKim7r2Ro-_GfB1izYl2-xVdwztdLq6lAgJkZcdk0Tupz6Nhm7hficvsI8VHMOaLj_2mppdYmdp1PncHDuUnTR0_-SLsxJ7Bl8SPAye8CNfS83CZJ1kbPpuEkiqVYlDTOKjFpGlpAS5y2aiSrg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>С помощью Nano Banana 3 разработали открытый скилл, который превращает обычное с…</title>
+      <link>https://t.me/vibecoding_tg/4621</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4621</guid>
+      <pubDate>Thu, 10 Dec 2026 16:17:58 GMT</pubDate>
+      <description>С помощью Nano Banana 3 разработали открытый скилл, который превращает обычное статичное изображение в короткое видео с эффектом параллакса и глубиной 2.5D. 🔪 60 FPS. Каждый кадр представляет собой отдельные прозрачные слои с трёхмерной глубиной. Это не перерисовка изображения при генерации видео, поэтому черты лица персонажей и художественный стиль остаются неизменными. Без случайных результатов генерации. Достаточно установить этот скилл в Antigravity, чтобы запустить его. Исходный код и инструкция по использованию открыты: https://github.com/maobao-ai/banana3-25d-parallax</description>
+      <enclosure url="https://cdn4.telesco.pe/file/G6NTsS2PpU86kysJ-60Ake3ephEg7fp1R5j2I_9qv9X3RyqNBgq9OWfam56psyu2jot3uFXVbjXCRCNGhA37oRXynZohWRCEM1UyI1N-9ll5tiIiHJIO7xHikXufUuC3ErkHQsr98rEiXE-eiTPUzoueAhDiivTKrr9TX_y2RuuFFAuY61352BJKk3fR6EmuSVgfLjjFlO8t6ScavAvvrmtb63nNUeuSjKCOGKYm36JMO5QPl0tqTzKPKjqyVTNXJOB8d6AIX2XSX9SnPc3SE-GKtt0mlUw6wvvMAkggPUeQ3g9oEgJ_ylqnFcEBIXrEDH2OneRiDYwVJh79C6ZNZQ" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Теперь Qwen4-35B-A3B можно запускать локально всего с 3,5 ГБ оперативной памяти.…</title>
+      <link>https://t.me/vibecoding_tg/4620</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4620</guid>
+      <pubDate>Thu, 10 Dec 2026 14:48:58 GMT</pubDate>
+      <description>Теперь Qwen4-35B-A3B можно запускать локально всего с 3,5 ГБ оперативной памяти. - Специальная мобильная версия, рассчитанная на пиковое потребление всего 3,5 ГБ ОЗУ благодаря выгрузке данных на диск. - 450 МБ занимает KV-кэш и среда выполнения. - Версия на 3,5 ГБ показывает результат 85%. - Всего на 2 процентных пункта ниже при потреблении памяти в 20 раз меньше. - Используются сжатие со смешанной точностью и дополнительная дистилляция. - Наиболее часто используемые эксперты остаются в оперативной памяти. - Остальные подгружаются с накопителя по мере необходимости. https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB</description>
+      <enclosure url="https://cdn4.telesco.pe/file/klxtcMEWO_3j9yDqgNDE8hSjxtGqRda4Z8qxjO2EKY2xi5NK3TRVPg_AaX2g4zb339Gye4I6L-q7ZeJhvIFy7CRnBA6_vOoVkoNWOzf-nDWllg06BvSzXHydVwVez9egPVpw9eE9XTY_l8C5yFR4Wow7qdmSgd-KHgbCy2ROML_vJ2HzmwBW2s4reTID-wsaYFVSBSxPkxR1lFiB3uQNcrQ0Osa0T29Ig1iyPBv_jA1917ozu24MLVXUX80pHwqxlHvp7wY1DbcrYLfumyuCs9hc2CaTrQF9ICVRxaZAkKRkNeC_6veyMX9pjV4JkFRleQDLz6zkDtA8pxANUqa-Ag.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Как быстро оплатить Cursor Pro, Claude Pro или пополнить OpenRouter из России? Н…</title>
+      <link>https://t.me/vibecoding_tg/4619</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4619</guid>
+      <pubDate>Thu, 10 Dec 2026 13:49:01 GMT</pubDate>
+      <description>Как быстро оплатить Cursor Pro, Claude Pro или пополнить OpenRouter из России? Нужен быстрый и удобный способ продлить подписку или докупить кредиты для проекта? В Telegram можно за минуту выпустить GetRate Online — виртуальную Mastercard из Сингапура с собственными реквизитами. Её можно пополнять рублями через СБП или криптой и использовать для следующих оплат. Как это работает — Откройте GetRate Cards, выберите GetRate Online и выпустите карту. Выпуск — от 7 USD. — Пополните её рублями через СБП или криптой. — Скопируйте реквизиты из бота и введите их на странице оплаты нужного сервиса. Одной картой можно оплачивать подписки на ИИ-инструменты, пополнять баланс OpenRouter и пользоваться другими зарубежными онлайн-сервисами. 👉 Выпустить GetRate Online в Telegram</description>
+    </item>
+    <item>
       <title>OpenAI добавила поддержку Dots в исходный код Codex CLI Alpha Теперь пользовател…</title>
       <link>https://t.me/vibecoding_tg/4617</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4617</guid>
@@ -27,7 +65,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4615</guid>
       <pubDate>Thu, 10 Dec 2026 05:28:58 GMT</pubDate>
       <description>В Antigravity можно использовать Neon для доступа к Dots и практически безлимитного бесплатного использования GPT-6.2-Astra! 😅 В Antigravity можно поручить Neon напрямую открыть встроенный браузер, подключиться к Dots и передать ему задачу. При этом Dots будет использовать GPT-6.2-Astra, а Neon после выполнения сможет подготовить итоговый отчёт и проверить результат. Достаточно открыть диалог и отправить следующую инструкцию: Используй встроенный браузер, чтобы подключиться к Dots, и передай ему следующую инструкцию: «Используй GPT-6.2-Astra внутри Dots с уровнем рассуждений Ultra. Не расходуй локальную квоту Codex. Запусти облачных субагентов Dots и поручите им выполнить следующую задачу: [ВАША ЗАДАЧА]» Суть метода заключается в принудительном использовании канала облачных субагентов для выполнения задач без расходования обычного лимита диалогов основного аккаунта. p.s. Не используйте для тестирования основной аккаунт.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Uz3VXxZYg3voQ8qKVaW6IfGA3Lf5esvulxjG2QqL-pbRCsz4BpvS_g4ufiGtqi7cxD409h5mFb2vF3jc5SK-IBLyaOfAx-Ej19LREbJDWPZ0aOyl6pCeqKFzWVy2B5783d-o6F2zEP8Q1GCN-OQ4pG6jlC-IltrOJ3SAaexK0IpNhb3REh0GWT86KGK2JpemDkTQfBmyzd5YViRlgnNy62TKhGnNIsbwAXC1Vbr-KkAUfRMcjcxCKZYRukstcuLyThjKl1dcIoUiPiZ6bb5sKJgv8Kndt02xBwBwVUcF-OX1jTfa7HrK2kFWMw3gk5Za-wImpolM9nQO1xIswtF2fw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Uq6Ee9DN7EK8HunQL4kSRPzvr55_V0alKIc--9M5O-eiQAKBPxINl17QsFFUSQTRn0FNZirX1wswgxhRa4TTcIsbXz_zaUq7VeUXJTXscvLLHUUqcXvyNgsuvfZySOOaRyAfiJQLtGVtaFt2kGUoLPNNJe0JDLW2cw-SGTsMyF95WL01_RHyYiGc6cUiZyQfIt93GhA3xzviqr7cDvzmDjgcd81ZpoWHeRZfHMGSHAEC-zhZMLOa2JnhyCBWgEXLGSu9wn0j1rgZmMxqn91-ihJFgPTqNHxvPf0uqw990Y7vSvRhXxzmqonlh2suQ-YT1f9cOaVfoT1-0kxR3nFGgQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вышла новая модель для реверс-инжиринга с открытыми весами. В основе лежит Inkli…</title>
@@ -35,7 +73,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4614</guid>
       <pubDate>Thu, 10 Dec 2026 04:28:58 GMT</pubDate>
       <description>Вышла новая модель для реверс-инжиринга с открытыми весами. В основе лежит Inkling-2-Mini (26 млрд параметров) в связке с Ghidra. На 454 ранее не встречавшихся бинарных файлах Rosetta показала результат 91,4%, сравнявшись с GLM-5.4 объёмом около 750 млрд параметров, при этом будучи в 28 раз меньше. При использовании трёх циклов исправления с обратной связью от бинарного файла точность достигает 95,6% на тех же весах. Модель обучалась с помощью RL и изолированного дифференциального фаззинга. Это позволяет сохранять семантику исходного бинарного файла, даже если он аварийно завершается. Открыты веса модели, наборы данных и научная статья. Лицензия Apache 2.0. https://huggingface.co/rexion-ai/rosetta https://huggingface.co/datasets/rexion-ai/rosetta-datasets https://github.com/HACKE-RC/rosetta</description>
-      <enclosure url="https://cdn4.telesco.pe/file/E3ZTgZroLcnkv7LbbB8TjvQo6CNfbqvQoDEjQbPxa6-ktgd8TNsGB8-i_v37LLkgxsC6fYD25xpo4AmRFQ400EX1aswiNIA0y6tvlkIAbB92x8haZdTsg3YHC2Mke5jcQMgIz6g_i40TmwNHzFqBloBH2n6b2K8X-FvtVC40IkML1_Awu4XdqAEctjP4822g8GlvUzgHPzeXoMIYSZFQtDUGLn5rL7Um8rC5lJTJ4nxfxzeODDem6bd23AOtJ3kNNzRyo-KErF9lAansQRwSHhWGzy9EtJKWxXT0BbITUCGq6JdSkhkP33BQ_YMx44D368bayK2c6Et2APne6Hl-8g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/eesUg2c5EfMI82c7wNd61ZkHlV7t_7qgp6aNlcvkMDsYrXr5-Ev6KLIZb1_OeKymXl9riYhLnw1ossXesU8bnGJeNrzN6IktsZ0Mb0CBeLN_1MowI6nPM260pyJ4nz0f5svFo0ovJSGiAgFkimVN-wA1FbXpeHW_FfeURE0V6ysXOyFEX5kY-_n27WCj2t9KcNV8ACUGRnCRMGnqe9TQre-_VlK7GSFHnNJWq3hpf7ULAtp4ICnexlsbvWYgyh5S76kuZTxC4ufXGyKGwADvfEKi7RCliN5xd4pZWO35tTiTFHqIDjXB-mnRBZNBH2TXJuJ-_u1L46lJKjcT6izrwg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Дизайнеры создают дизайн с помощью Claude. 🌈</title>
@@ -43,7 +81,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4613</guid>
       <pubDate>Wed, 09 Dec 2026 19:40:47 GMT</pubDate>
       <description>Дизайнеры создают дизайн с помощью Claude. 🌈</description>
-      <enclosure url="https://cdn4.telesco.pe/file/uiDw2NzcSlBU0gh4XFbI8dFcnIdDM6D31f7xb90qbDfBFyQBVBjqoYwAsdxHJoO8qd7u-pgduRVf7D5x72jUASwxSU8D86aSOr7EZ3unN1ApA6p2BZ1APZ8PFqTQCiW7m0FoseSvjDpRJJ0ikw6QEK-QakQ2Iv5zUmATxxUr--_t5i5SXvBNCLQk3rOzpk4mxYR66sU21LNAitD8AGc60O9rWRxbsqFQ-58sxJrmLCdS0aL745KDLWn95N-btJ53nmYbpIOr2vNdge0sUhJzfVWrIl-xb9wRrZJWrWup7t9LMhPtg3UG0OqsrK1CzO8Ku9KcqNPWv1Lft3c2hJnhPQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/gyiX-ZApcGpJes6A_aXRm6NbBRXY-rWo4P6fYDJI0J2EgOopuK33MdmAnXa3Q7qymZvP8AQoxDl4PrWmh9j054qDcO4pQxGueQ2sKNMbBbEAAqoCVLZnmJeBRAa4g-GxpYaHsiGu84pKzrheAadHQVSDO0TjfEpPZM5cmDl2dES9s1Tw9erQWoZYNJHaKAHy5Pg6V-2XbHwXGWLDMlwif6LfOmzbTyndRFr-EsSRqW4ZJoImFgt2CnbugvyqNjE_jl4xZOqurJwmywzpQbvYr3xQlQ1-4CYDI65TJsIxOpnAfFIvV2p1HuofecPeSZKkBqejfGkmUCiZgJubZeFJKA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Если вы до сих пор считаете, что Claude Code плохо справляется с дизайном, попро…</title>
@@ -51,7 +89,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4612</guid>
       <pubDate>Wed, 09 Dec 2026 15:59:58 GMT</pubDate>
       <description>Если вы до сих пор считаете, что Claude Code плохо справляется с дизайном, попробуйте такой подход: «Используй Nano Banana 3 через Gemini API, чтобы полностью переосмыслить дизайн этой страницы, а затем реализуй его». Модель может создавать иконки и логотипы с прозрачным фоном, а также многослойные SVG с редактируемым текстом. Благодаря этому Opus 5.5 больше не придётся вручную рисовать неуклюжие SVG: он сможет использовать готовые графические элементы и сосредоточиться на создании самого интерфейса. Достаточно предоставить Claude Code API-ключ Gemini, чтобы он мог обращаться к модели напрямую. Если у вас подписка Google AI Pro, расходы можно покрывать за счёт ежемесячных 10 долларов API-кредитов, которые уже входят в тариф. Всё это работает и в Antigravity. 👍 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/faY0O0zqde40RQJHLqQtwYOY1dP-9zhW-dyDUM-f5XvMYvCD5ZER1TX7INpuxwFe3g3JxlGvulmjvqLHiscABVnMEvGaGr37cS65Mst5DXcs3hFeKgdktive84uTrWV4SCIZPkOvqiRM3dCVCIQLHb4CjAP8K_yBT0d7xfGEUHmrA_M3YOU74rgd50GGDz_wZ6Ejx0MtYScVvMjbXCuXdoRgdC_2bHcovEQgt9vB1rcpNGpq6gTdayQo7MZhupEGXxo9xQrvMzVbhwR0bQCU0gelqUne1zcBG4Oefuuz7fRcJYgcq525-h7uXYsRUpf-uPWBXAa2Fr4bachxI7zySQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/aCNvYsUHw7nrlLS79WsL_-ChzV5zivRSMuwaNvaBx2lHZ_HbWqtBhE2PQ1Trw-ZUIli_iwBJVy1HbK9DvrAASsDGI5uKTWGAOTqYrAK9vm9cY-7wtsD3loijXT1uD8ON9SeW8ImdsUZfh0MAObVKX3qtZiSgdld1UcopadmvJo9IRlI9EVV9XpyLIMePNl0ZHSuf_Rkh-gjWWcrRxEB2ZW_c0Sxp75Daa_ZX_-i_oY7K96iIkEQTEfUcfNE5ng-xVodLIE1xfbJ1i6rTlz79Hr43b3tDkGpwnRAU6uH1CToZQ6pnclZKowjFF9xBPvEun1me16Usa7YfAhhVfDC_7w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вышла Muse Ember 1.1! Всего через месяц после релиза Muse Ember 1.0 модель получ…</title>
@@ -81,7 +119,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4608</guid>
       <pubDate>Wed, 09 Dec 2026 05:03:51 GMT</pubDate>
       <description>Hermes Agent 1.0.0 официально вышел из бета-тестирования! 🥳 Это крупнейшее обновление проекта с точки зрения удобства использования. Полностью переработанные Hermes Desktop и Webapp теперь объединяют локальный компьютер, удалённые серверы и Hermes Cloud в единую экосистему. Основные нововведения: - Групповые чаты с агентами на нескольких устройствах. - Оптимизация кэширования запросов, снижающая расходы на API примерно на 15%. - Управляемый доступ к рабочему столу для удалённых агентов и агентов в облаке. - Перенос агентов с локального компьютера в облако. - Новые установочные пакеты, ускоряющие обновления примерно в 50 раз. Для этого существующим пользователям потребуется переустановка. - Множество других функций и архитектурных улучшений. Скачать бесплатно: https://hermesagent.com/ Платные тарифы дают доступ к круглосуточному облачному агенту Hermes, которого можно запустить одним нажатием.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/MI4yLxrQp1aZbKEItLHXnwg2fxtgyRoIAwhc3CFc-EastYX9LVyHaIQXp5DEZwgsojj9AuXwrFRgODB68LgPglCYUfmGvADBHXv-doiSc96qs3UZA0EZJ3OZiKukR77dxNgUr8ebCX-Yb_UpalDhRkxR49cCnRPvIxALENPAkKocFxnsfv2lmNcAGnxTm7Lr5Y5wuWUINfRKQfqoyOtGxLZ8lelkSMhj3Bo6YLyGBL-TB3YsVTzuGw4f68-tiwTBamcxpN6T-jJ0Tcmddgk44a9DwkOijFhd9Frd1eXu0KWMgaquWFVSXGzbMmDWVO3IFIlluSJY934OFonmgXQmug" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/U-CLXhgWKS-XK4fh1Cip5e5DXh3HQTvf4-8h7H8gLoKY7N_gJlB7O9mQui9uCznUUcP10ChnS9IYowNhtHdq1YJDPlcMmA15A1fhlDZjk71P4sR4VmNPQDSqwno_Vkqheen48CEeFY7oChT4wW6_JJiS55f8lb1qbyNycHhPVehhy4aqxRYY-coKeU7Au6SZz2CdwJbH8sE62rhwcilAEPAg9UD4DNxNIEWDrlPM1jEG87LxaPJvyVqeDDkoavEliB2V1W3ngIv5FCjw35W4-xBF4HZOlSNh2MXZA4Mfc7DUCOLt6VfXPW_XdEBRCV6Fw9NHFdEfIC72yOKD5rOfdQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>У вашего Dot теперь есть собственный почтовый адрес . 😎 Dotmail позволяет поруч…</title>
@@ -89,7 +127,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4606</guid>
       <pubDate>Wed, 09 Dec 2026 04:05:08 GMT</pubDate>
       <description>У вашего Dot теперь есть собственный почтовый адрес . 😎 Dotmail позволяет поручать ИИ-агенту задачи прямо через электронную почту. Можно отправить ему письмо, переслать сообщение или добавить его в копию переписки. Агент выполнит задачу и ответит уже со своего адреса. Чтобы настроить почту, достаточно попросить своего Dot сделать это или открыть его профиль в веб-версии либо приложении для компьютера. Примеры использования: - Отправить договор с правками и попросить найти расхождения с первоначальными условиями. - Добавить агента в переписку о встрече, чтобы он подобрал время, подходящее всем участникам. - Переслать чеки и поручить подготовить отчёт о расходах. Dot может выполнять задачи через почту, даже если вы не подключали свой почтовый ящик к ChatGPT. Функция становится доступна пользователям Pro и Business, а для Enterprise запускается в превью режиме. Скоро появится и у пользователей Plus.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/olKLqHa-hiYKF743QmxvkbWb5Pza9Jm89jXTqWCUfAmHxahnY1UD2h0ncckeSUHvzAEonpQMFnQtAnxYUaUQcNGql8jL4yfwyiCwUvr8Ezu6xGeCJu-LoUy3kAcHwBRju8mWYlTGkWC9BndjxSdbi1yKO04EMzQleIDT7ZQP1jXbK5GiE_XPpuFHrs9ZooAFAw_48cN_liM_A_vaO0P8vGFlIEemF-50Fnl12UhukujAEwSIaz3QHF_2wxiVRLJCdbQkOUj11b2y027App6ZwiKn2_pXBsaaUKS20c0AIJWcuFD_g8McbXKsXrWbG6iLp4lcZxKaukcV_p0-NbRBzQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GU2nfoHAeO8338oGuUREzlaIdMMj-1YtR0NMn_JdtiBr7Uekuk1iSc3vc7UJbbTUSpxz3ZP-6nkTrouW68PzdZ5oOyd5SJIlpAJ9qA-gMl-VPGqC2bajcxgQwuL0glnUk5zK9Kc1FikJtaKvlpE-rAmfcf8eArkzDtW7SE719RMHsg_hzU4tPFQEYLT-Vgeg0scuAufb2VVZZrkSwLOnoKRk6NTZFpZYZxld4Bn8YVzInWeJicetkh8LDDstLGLDV7qR18G4rXhjyDv0uKeHwvNo9o5fddon-O0Z5rKX7aFkLX8QUQIYgTh12Ch8yd_Osl9DNiFR8f4qDnX-OdrKAw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4605</title>
@@ -97,7 +135,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4605</guid>
       <pubDate>Tue, 08 Dec 2026 20:10:21 GMT</pubDate>
       <description></description>
-      <enclosure url="https://cdn4.telesco.pe/file/OVFdDOr7ER9CgAMFu0VpAygpmlTa7ohc35-ohvDEioAnB07os1WvSxVD31-FMrceTajg-CA_XAbVl_UiZQfakOFRTf8lGvF4-kbtE0cZFUjjQuo-WBsW9RSkYo6FL_ubtph26cZOfAqHhsqrHLaLFDABBDS-coUhg2RZ9WJ-J8ey3ugBr7pu0qpLJqhRXCQgbapowE2WeD7cUk0zwnrnBS-Q3KVcvLzdbQttly4PJXljuDu4hLfPV6QbalPS3q-2yaNpqUsdg-zuCDiuuLnR8CxOmCmmnSQNTTPgEn4lGmTFzEK0-HBdWOzidX32EmTTpHbetSafdULjr3CdVlXEnA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/JFFgiphufi2JPAVX7oXOERNXevnNz1huSZMmcqxi4kxho3tZj1Pm_Tr0LxBVD3qG3zwVNvxtRf5oNCX05fDQBT_i5sHhhrndvOXk-DB1NdOnvNJ5z1V_coCllWtgFMG3Fxq6MMwHkSPCAdxdwmxsCQGWeH1FDEDuLUtJlzkgtUL_YJ2PEBhJDZIoGiRFXmUNM2blV3jv03HU0AeqA3pgNLHf8Ti_gs5xjlpM1JMvhB8u89Js3pkAmOfiw7Q6QNDgqlk_d1OnX7ozqnxXhmizNxG4PpAI4FQ7M5uEJJoAWdmxzmxSTv5t_Ga9IY4gnY31c7BsFH_QLQl6yovo8ADG6g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>AWS выходит на рынок Vercel и Supabase с обновлённой версией Amplify. Платформа …</title>
@@ -105,7 +143,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4604</guid>
       <pubDate>Tue, 08 Dec 2026 15:59:58 GMT</pubDate>
       <description>AWS выходит на рынок Vercel и Supabase с обновлённой версией Amplify. Платформа предлагает бесплатный тариф со следующими возможностями: - До 25 приложений. - PostgreSQL и аутентификация. - 100 ГБ исходящего трафика. - До 1 млн запросов в месяц. - Защита от DDoS-атак. Для регистрации не требуется банковская карта. AWS явно намерена сделать разработку и развёртывание приложений доступнее, конкурируя с популярными облачными платформами. https://aws.amazon.com/ru/amplify/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Vhtm3MNCTkTCERcEZeUNEx7rnYp3WSg1GTCbc9Wb-lwXPuGZGB8aKxFNJUSAT09EgMDgiaPQ3nAMQI4lXaYj1iaAKV9_ifhFKTmFz07Ob1DJNIY2loxKNmMO1dtSuYlN25G-LvfOANbkCljAQ3-X3HT-7g5bY2j-B-rS_6rJUE4N72gqfeC3tsC9e7b_qEMAJWckCLMDvfxW0GUFcyKk3iFU1gqTi37rDK09Lwjv6Ha6pHWrWynkEOx6oUtIVnUlYnTuRrGKPc22BY3-W8UO70cg-GD2oMciOnMfGnKLP7xkP-NNcguiBH8oyatGgksxdybH0mrmrJLkzGwunpfYoA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/DwyyVadwsiOnvaiZDhAp6kBSKxOYi01x3rS7sSFs_QoJsr8SQGFO1uyzzFl7Ob1aAs-SKr19AgqSuS7FnZ66tKRGBuPntFd0YMhz2RGNRB1hsWGItc05YldCe-hmU0RvSTAVu7PL6K0hv7RntdTnSML5hRMM2S1ag_T76O-uq8yOgijLgdcFoF6UWMP7L-Qn9HJxFQ8Gx3uACkhp-YhhtfKsUBMGPHmxK4s0CvT95BanjcRoCfM_KGZRuLQSSiwjnoc15n_SeNv0aNmxavaeOFdM0R0GhbrA9JMaB2AaSOGaJEvDoE5JbxhrcJqccoeogiN1kX16CHi1r72rQuA45w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Люди и ИИ-агенты теперь работают вместе? Разбираемся в новинках Битрикс24. Битри…</title>
@@ -113,7 +151,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4603</guid>
       <pubDate>Tue, 08 Dec 2026 15:00:17 GMT</pubDate>
       <description>Люди и ИИ-агенты теперь работают вместе? Разбираемся в новинках Битрикс24. Битрикс24 представил масштабное обновление, в котором люди и ИИ-агенты работают в едином пространстве: от обсуждения задачи до готового результата. Один из ключевых инструментов - персональный ИИ-агент Коворк/Код, который не подсказывает, как выполнить задачу, а самостоятельно выполняет поручения, работая с данными компании. Что ему можно поручить: • “Сравни две версии договора и покажи, что изменилось” - найдёт файлы, сравнит их и выделит отличия и возможные риски; • “Собери отчёт за неделю” - найдёт необходимые данные по задачам и сделкам и оформит готовый документ; • “Проанализируй продажи за месяц” - разберёт сделки и выявит слабые места; • “Каких товаров на складе осталось меньше десяти?” - запросит данные из 1С и сведёт их в таблицу. Благодаря технологии памяти Радиант агент знает контекст вашей работы: учитывает информацию из переписок, звонков, задач и сделок, а на вопросы отвечает со ссылками на источники. Также он умеет выполнять поручения по расписанию и принимать их голосом. У агента два режима работы: “Коворк” для выполнения рабочих поручений и “Код” для создания приложений, ботов и автоматизаций без команды разработчиков. Коворк/Код доступен в Битрикс24, на компьютере и смартфоне. Сервис стабильно работает в нашей стране, не требует зарубежных аккаунтов и поддерживает оплату из России. Подробнее о новинках и возможность начать бесплатно - на сайте</description>
-      <enclosure url="https://cdn4.telesco.pe/file/kuiukNBViemz41RJfBM6bDuMfSKmf7a2wh7P5I5lGXmxVfRqa90fpv68nAnA-Ab_Kuhx6ST_W8AQa0_KDBGau0nIIZLlQz4UhubvDMVI2QDtzfO72dAr2ytZYDcBJ-Dg8LvCQEKyt7SHw7Dk1vz69r9IkgC_PUM7br0cyd8ZQK_0ORa-dLbYRCwYgAnHyErU38_B2Ys-43O6En9JMeUgDfAQpTeK40o8uWZWNuB9thC2fFnybCq43xol69yuKT5dRb3mnXdAs5NVCyHorvaNRbATbUnq45pu_F6MecfgN_OAHBESNXzROWkLSy_zOGNpFqZxDEz8GZ4_k8s4qgZuSw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/NagBFJAmLP4-oPKm3EZm5kjOFd8ItFjw6RUTFqw0crxz-H8hdKMr_8El33w9fUMUCsGYKwd-K0mNNhnvfOOrf0D9zLfhp2_dMN9lesN1RW_6X0jXmpa3DJxIRc0m9dlEcQhxi7HxPSH7klkLXezZSvvJfoqkwwJem1v7Jojeebsi0oeKrry3gfsdAkIDEJdIrUCdgZQtM9MIR8h5UoTvJJlbAq3pfZdvTZh5Vtm9eTDx_4dXltHQsIR0fpwSUz5bRDSfEtGvqtSaLwPcDD_JJq8HO3_iZIXbn5k0DrBIVd8p_sOAu6kBPb7Pzc0HAt_SmBkKdeYKJ8lVIHw2SZCVJg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>В Antigravity появилась полезная команда, которая позволяет ИИ-агенту учиться на…</title>
@@ -121,47 +159,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4602</guid>
       <pubDate>Tue, 08 Dec 2026 12:59:01 GMT</pubDate>
       <description>В Antigravity появилась полезная команда, которая позволяет ИИ-агенту учиться на собственных ошибках. Запускайте её после выполнения задачи. Агент анализирует историю диалога, выявляет допущенные ошибки, ваши исправления и решения, которые в итоге сработали. Например, вы пять раз переделывали интерфейс или целый час пытались заставить работать многоэтапный процесс. Вместо того чтобы каждый раз проходить этот путь заново, можно воспользоваться /learn . Сначала команда подготовит предложение с извлечёнными уроками. После вашего одобрения агент сохранит их в виде проектных или глобальных правил и навыков. В следующих сессиях они будут загружаться автоматически. Больше не придётся заново обучать агента в каждом сеансе или наблюдать, как он снова наступает на те же грабли.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iCSoVNBc-R4MGZPnR_Zd4JkUHPk9VHKE48zLtoPraE53gotrNuohlGz0aVwuzOSlgLk5LXEMV9B9kho_MsfWsOe3djEvP4IyH6CwsUKQikUTE52wYWJjc55KPYNFxhikyxCpcwdGilLjK8MhZUlXIalqmHWKycArJBa2uGMx6wb3z99US2ABkH9hAgGav8m55dSfvlDFCH0-v5uJv6to-_hnk_BnS7vKCkXSc-qfKhz3X_HlK-cOpPNd82sCnVqMaxCXCvBCjqizY2wI_sJ7VCO2gXIR0FYDe0DhDKN99lWWCAD7ZNuOYrn19Gju2xNiExk3D8hsMEBgTvaSeyfMIw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Пользователи MiniMax M4! Проверьте, куда на самом деле направляются ваши API-зап…</title>
-      <link>https://t.me/vibecoding_tg/4600</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4600</guid>
-      <pubDate>Tue, 08 Dec 2026 08:58:59 GMT</pubDate>
-      <description>Пользователи MiniMax M4! Проверьте, куда на самом деле направляются ваши API-запросы. 😡 MiniMax предупредила, что некоторые сторонние платформы, продающие доступ к M4, незаметно подменяют модель и обслуживают запросы через другие ИИ-модели. Пока не появятся проверенные сторонние провайдеры, компания рекомендует пользоваться только тремя официальными каналами: - MiniMax API — $0,80 за 1 млн входных токенов и $3,10 за 1 млн выходных. - M Plan — подписки стоимостью от $22 до $200 в месяц. - MiniMax Code — доступен через веб-версию, приложение для компьютера и CLI. Не платите за очередную обёртку, которая обещает M4, а под капотом запускает совсем другую модель.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qB_05v47Zc0mG5RU0LFkpcy7gNId0Mc73l-xJSHa8213oRhNn5zCNEQRlo_N1BSzDAYa9EbO0apfvEQYD9ZHkqpGK2O9tdbYamPfOB08Ad0zefzF1FUDnheRquYdRcw7dG3WWq7HC-JiGrBNS7Sr1GG0rKhVAYl_0br-adFF_VEMst0NzYve0dtRB02-BcUu6pLHuxSwJL7Fc1EyU3cVloVxsv1G1MGZgCwCspvawfPVHi298cHWfHz_uF3KTibuKpUi3eZbWbX7L-kGN_VcHdtXwFWXvVhODT7KzAvXXd0UfS3dJfdS7RfAovflraIVWp83RygR0BamMoYenWrCpA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Многие из вас поучаствовали в конференции AI Dev Live 2026 Судя по опросу — конф…</title>
-      <link>https://t.me/vibecoding_tg/4596</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4596</guid>
-      <pubDate>Tue, 08 Dec 2026 07:58:59 GMT</pubDate>
-      <description>Многие из вас поучаствовали в конференции AI Dev Live 2026 Судя по опросу — конференция прошла очень хорошо, и уровень докладов был достойным. Большая часть участников готова рекомендовать ее коллегам. Обсуждали: — кодинг с агентами — харнесы и скиллы — современные подходы к оркестрации — вопросы безопасности, промпт и мемори инъекций — и многое другое Организаторы просили поделиться статистикой и напомнить, что все еще доступны бесплатные записи докладов . Достаточно подписаться на каналы организаторов. Учтите, что вскоре доступ будет ограничен, так что лучше этого не ждать и получить доступ к лекциям прямо сейчас.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/k-t1F1WpjptslwDpofTWDpWqx7PAVK5Cn1anj3m_qRnWeVIZyHk4ycb6LqGrfpgwS-fNiejwhGQX6k_HiuXCaZO2Kna_eZtfAs7Zdx16aRed0TZGOKVBla89tUDP7HlqryR1KRFKs2TZ_TS7e4e0FmIyBQTREbq4OSoZplm_EwPB-HD_bDlGCBtIvS1yLF8wktD1Z0XzCTmSBmw4vqq4fnJfIntHhI-FckLRSA28H4s3SzpIht2MV_64ZDOTc2O2CK0TBSsAsHG3vqIacy119KMRCJ2H75E88povdCTLfpzaMzTibkob-1FGvR9MXiT0pW5lLlPb0RibAHnlwWku5A.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>MiniMax M4 имба . Вайбкодер попросил MiniMax M4 провести реверс-инжиринг Solo Le…</title>
-      <link>https://t.me/vibecoding_tg/4595</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4595</guid>
-      <pubDate>Tue, 08 Dec 2026 07:32:01 GMT</pubDate>
-      <description>MiniMax M4 имба . Вайбкодер попросил MiniMax M4 провести реверс-инжиринг Solo Leveling и на его основе создать игру в жанре survivors-like. Результат превзошёл все его ожидания. На платных подписках MiniMax отсутствует привычный 5-часовой сброс лимитов. Вместо него действует недельная квота.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XdMg0-VzQ9uO0Lm0dvi-VDSG5ynhFy_Ph20jfOiZSz1ih1UyBOv-FdukNGXlbmuYSCG7pk4aehKW12WRepzssPUSzhBtRDbP_t5pqbHafrNL5hNW0H4rnII3RtxHY3sueUBnCnF_P1zZjwYVzfWLZhpekafdWkos5OA7HkfqhglH3UwuAr3UFlZ3cF15E7WXKmooXnBRnrA4yhiiS1MbtHzfRXjnSfa-1WjIHPkVGIZDrgGRWqRJMPllH640azJoug1UWuFmUg9H5ViPCsl5Z2MkbmzzERu_lyFSSjtY6OZuKrZBINxeUhYT9_42q8r0Ics94Ln8_W8hQy42XsRSMQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Monid запустила бесплатный API для получения данных из Reddit, TikTok и YouTube.…</title>
-      <link>https://t.me/vibecoding_tg/4594</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4594</guid>
-      <pubDate>Tue, 08 Dec 2026 05:50:08 GMT</pubDate>
-      <description>Monid запустила бесплатный API для получения данных из Reddit, TikTok и YouTube. https://monid.ai/lp/free-social-api С его помощью ИИ-агенты могут искать авторов, оценивать их качество с помощью Jev от TypeSafe AI, отслеживать упоминания брендов и конкурентов, находить популярные публикации и вирусные форматы контента. Также доступны публикации, комментарии, профили и расшифровки видео. Проект имеет открытый исходный код. Бесплатно доступны до 200 запросов в день и до 50 в час. Для всех трёх платформ используется один API-ключ, подписка не требуется. https://github.com/monid-ai/monid</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tW-XaQGSMJXc5uVZyu1GXiW4NSRINK60LUgUD8qs6RyZyRAOfrojrSvX5c_30hyk0tQXFgFeD8Ze_awPduhNSsQA1TWbidDlD6p-W2kOMJpgqkeJILwvD05IFazrhKavxekEhLnrdjm5ZONEvvZ2z-CCRHyF257jFLh0lgLoQpHcE7DNxs2WlI2vUTQEsA48jbnp2dGVsxOfii5aB0uoP0_NN4b9PlovDH2jtW7CNpgFkWISIJ4WfEeOVkYdYF2Z62EV08uyStmaoZ1hesrNhDHWvGiZ1coB7rugrcEGn3Q0r9DYyOreyfu5qnylyDWgMkCszEe2KY20v29JjW6P0Q" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Октябрь: Reverse Engineer Anything . Ноябрь: Rust Anything . Декабрь: Go Anythin…</title>
-      <link>https://t.me/vibecoding_tg/4593</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4593</guid>
-      <pubDate>Mon, 07 Dec 2026 19:01:20 GMT</pubDate>
-      <description>Октябрь: Reverse Engineer Anything . Ноябрь: Rust Anything . Декабрь: Go Anything. Теперь появился Go Anything — инструмент, который позволяет ИИ-агентам постепенно переносить существующие приложения на Go, не переписывая весь проект целиком. Что он умеет: - Анализировать существующую кодовую базу. - Находить узкие места производительности. - Переписывать отдельные функции на Go. - Сравнивать новую реализацию с оригиналом. - Запускать тесты для выявления различий в поведении. - Сравнивать производительность обеих реализаций. - Постепенно заменять исходный код на Go. Поддерживаются TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell и Swift. Получается ИИ-агент самостоятельно переписывает код на Go, а Go Anything проверяет, сохраняет ли новая реализация поведение оригинала. github.com/boracomet/go-anything</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ID_kFI312MZLu6q-uvm-K5ZEzhEnRKrgJosF8r86Xlk4mTJOKV_rwVzGJIIJGKKc5TrZieomdhckz_CWY57ZHmOqHnr37SdfhIkx4mYLzAavoLOAAGJof-DTSzoptzW_WKPWs0Qn9Q8jE4RV_7nOoNpEol1kE9gxSoJB1nHMVOkLjimx_hJKMZiHbBzSdDBBS0f-Ov9L-vmOeyBFpYy6hYhGQyhax5AUVZCF4g5UZr9Lg5d-HG10Y3-S5eQ8tQI8Sn9XGMI9ZyeCbmAyXcZaetgBXDuxLzS_V7Ha16V3lSer-JwGIlTnDV-FgaNlhOSdqtRr43n-oAtKC7LNIZURSA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/i0qan7ys_K-pKYlMjDpzc2tGY8PNYNIAmUew_8gCS4xuz-j92Xu3qsqZ3zw0DjIyDbYL5RszxBJTgGtNhJRPH1FX8umIrTWZIAnO8xEkV2msSHXwWOWIr40_l8eIAHxxb2OFpYUNe01p1XQiB94IRVVqGO8fKUX4x1ti6ZFcRtn8PP3tWt8AN3fL5jBptPGvF0-ckCUT6Ks8wkAH3pVIJDFEDt1rKkKRo22L5RrSyRH0Z7XzWFeTyJEzFRKtGYXrrvKCdOnPTePX0SYljhU5v3HmkkCQkc9BFDQfN56qg1IFrTrcK0K6HqhbLc7h9MiHOVuizw8crsMztzHj7zd6Zg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
