@@ -158,7 +158,8 @@
     "conn_static": "Catálogo local",
     "conn_unavailable": "Servicio en vivo no disponible",
     "conn_offline": "Sin conexión",
-    "filter_lang": "Idioma"
+    "filter_lang": "Idioma",
+    "last_refresh": "Última actualización"
   },
   "ui": {
     "all": "Todo",

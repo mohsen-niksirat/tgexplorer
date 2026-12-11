@@ -3878,6 +3878,7 @@ async function loadSummariesMap(){
     const r=await fetch('summaries.json');
     if(r.ok){
       const d=await r.json();
+      if(d&&d.updated)window.__SUMMARIES_UPDATED__=d.updated;
       if(d&&d.channels)return (_summariesCache=d.channels);
     }
   }catch(e){}
@@ -4083,15 +4084,16 @@ async function renderChannelProfile(username){
   const activeDays=activity.filter(d=>d.posts>0).length;
   const perDay=(total/days).toFixed(1);
   const lastPost=posts.length?posts[0].date:null;
-  const sumMap=await loadSummariesMap().catch(()=>({}));
-  const refreshedAt=(sumMap&&sumMap[username]&&sumMap[username].latestDate)||lastPost;
+  await loadSummariesMap().catch(()=>({}));
+  const crawlRefreshedAt=window.__SUMMARIES_UPDATED__||(arch&&arch.updated)||null;
 
   if(statsEl){
     const cards=[
       {v:hasArchiveData?perDay:`~${perDay}`,l:t('posts_per_day')},
       {v:hasArchiveData?String(total):`${posts.length} (sample)`,l:t('total_posts')},
       {v:activeDays+'/'+days,l:t('active_days')},
-      {v:formatPostDate(refreshedAt),l:t('last_post')},
+      {v:formatPostDate(lastPost),l:t('last_post')},
+      {v:crawlRefreshedAt?formatPostDate(crawlRefreshedAt):t('never'),l:t('last_refresh')},
     ];
     statsEl.innerHTML=cards.map(c=>'<div class="stat-card"><div class="stat-value">'+escHtml(c.v)+'</div><div class="stat-label">'+escHtml(c.l)+'</div></div>').join('');
     statsEl.style.display='';

@@ -158,7 +158,8 @@
     "conn_static": "الفهرس المحلي",
     "conn_unavailable": "الخدمة الحية غير متاحة",
     "conn_offline": "غير متصل",
-    "filter_lang": "اللغة"
+    "filter_lang": "اللغة",
+    "last_refresh": "آخر تحديث"
   },
   "ui": {
     "all": "الكل",

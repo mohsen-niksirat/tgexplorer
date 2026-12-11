@@ -158,7 +158,8 @@
     "conn_static": "Локальный каталог",
     "conn_unavailable": "Сервис недоступен",
     "conn_offline": "Офлайн",
-    "filter_lang": "Язык"
+    "filter_lang": "Язык",
+    "last_refresh": "Обновлено"
   },
   "ui": {
     "all": "Все",

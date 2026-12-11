@@ -158,7 +158,8 @@
     "conn_static": "本地目录",
     "conn_unavailable": "实时服务不可用",
     "conn_offline": "离线",
-    "filter_lang": "语言"
+    "filter_lang": "语言",
+    "last_refresh": "上次更新"
   },
   "ui": {
     "all": "全部",

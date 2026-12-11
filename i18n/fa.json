@@ -158,7 +158,8 @@
     "conn_static": "کاتالوگ محلی",
     "conn_unavailable": "سرویس زنده در دسترس نیست",
     "conn_offline": "آفلاین",
-    "filter_lang": "زبان"
+    "filter_lang": "زبان",
+    "last_refresh": "آخرین به‌روزرسانی"
   },
   "ui": {
     "all": "همه",

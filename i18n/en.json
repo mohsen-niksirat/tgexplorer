@@ -158,7 +158,8 @@
     "conn_static": "Static catalog",
     "conn_unavailable": "Live unavailable",
     "conn_offline": "Offline",
-    "filter_lang": "Language"
+    "filter_lang": "Language",
+    "last_refresh": "Last refresh"
   },
   "ui": {
     "all": "All",
