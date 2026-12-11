@@ -159,7 +159,12 @@
     "conn_unavailable": "سرویس زنده در دسترس نیست",
     "conn_offline": "آفلاین",
     "filter_lang": "زبان",
-    "last_refresh": "آخرین به‌روزرسانی"
+    "last_refresh": "آخرین به‌روزرسانی",
+    "last_refresh_archive": "آخرین به‌روزرسانی (آرشیو)",
+    "unknown": "نامشخص",
+    "coverage_fresh": "نمونه ایندکس‌شده ({0} روز) · به‌روز",
+    "coverage_retained": "نمونه ایندکس‌شده ({0} روز) · حفظ‌شده پس از خطای کرال",
+    "coverage_unknown": "نمونه ایندکس‌شده ({0} روز) · پوشش نامشخص"
   },
   "ui": {
     "all": "همه",

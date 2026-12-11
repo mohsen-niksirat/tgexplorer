@@ -159,7 +159,12 @@
     "conn_unavailable": "Servicio en vivo no disponible",
     "conn_offline": "Sin conexión",
     "filter_lang": "Idioma",
-    "last_refresh": "Última actualización"
+    "last_refresh": "Última actualización",
+    "last_refresh_archive": "Última actualización (archivo)",
+    "unknown": "Desconocido",
+    "coverage_fresh": "Muestra indexada ({0}d) · Al día",
+    "coverage_retained": "Muestra indexada ({0}d) · Retenida tras fallo",
+    "coverage_unknown": "Muestra indexada ({0}d) · Cobertura desconocida"
   },
   "ui": {
     "all": "Todo",

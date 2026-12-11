@@ -159,7 +159,12 @@
     "conn_unavailable": "Service en direct indisponible",
     "conn_offline": "Hors ligne",
     "filter_lang": "Langue",
-    "last_refresh": "Dernière mise à jour"
+    "last_refresh": "Dernière mise à jour",
+    "last_refresh_archive": "Dernière mise à jour (archive)",
+    "unknown": "Inconnu",
+    "coverage_fresh": "Échantillon indexé ({0}j) · À jour",
+    "coverage_retained": "Échantillon indexé ({0}j) · Conservé après échec",
+    "coverage_unknown": "Échantillon indexé ({0}j) · Couverture inconnue"
   },
   "ui": {
     "all": "Tout",

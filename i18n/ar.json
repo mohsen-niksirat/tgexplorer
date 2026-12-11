@@ -159,7 +159,12 @@
     "conn_unavailable": "الخدمة الحية غير متاحة",
     "conn_offline": "غير متصل",
     "filter_lang": "اللغة",
-    "last_refresh": "آخر تحديث"
+    "last_refresh": "آخر تحديث",
+    "last_refresh_archive": "آخر تحديث (الأرشيف)",
+    "unknown": "غير معروف",
+    "coverage_fresh": "عينة مفهرسة ({0} يوم) · محدّثة",
+    "coverage_retained": "عينة مفهرسة ({0} يوم) · محتفظ بها بعد فشل الزحف",
+    "coverage_unknown": "عينة مفهرسة ({0} يوم) · التغطية غير معروفة"
   },
   "ui": {
     "all": "الكل",

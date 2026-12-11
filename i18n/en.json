@@ -159,7 +159,12 @@
     "conn_unavailable": "Live unavailable",
     "conn_offline": "Offline",
     "filter_lang": "Language",
-    "last_refresh": "Last refresh"
+    "last_refresh": "Last refresh",
+    "last_refresh_archive": "Last refresh (archive)",
+    "unknown": "Unknown",
+    "coverage_fresh": "Indexed sample ({0}d) · Up to date",
+    "coverage_retained": "Indexed sample ({0}d) · Retained after failed crawl",
+    "coverage_unknown": "Indexed sample ({0}d) · Coverage unknown"
   },
   "ui": {
     "all": "All",

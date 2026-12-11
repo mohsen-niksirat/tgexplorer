@@ -2423,7 +2423,6 @@ body { overflow-x: clip; }
       });
     }
     </script>
-<script src="posts.js" defer></script>
 <script src="channels.js" defer></script>
 <script src="avatars.js" defer></script>
 <script type="module">
@@ -3031,7 +3030,7 @@ async function retryNetwork(){
   else{setNetBanner('fallback',t('net_fallback'));toast(' '+t('net_still_down'))}
 }
 
-async function doSearch(){const query=document.getElementById('searchInput').value.trim();if(!query)return;state.searchQuery=query;state.currentTab='search';document.querySelectorAll('.nav-tab').forEach(el=>el.classList.toggle('active',el.dataset.tab==='search'));document.getElementById('categoriesBar').style.display='none';document.getElementById('resultsHeader').style.display='flex';if(postSearchMode==='posts'){doPostSearch(query);return}document.getElementById('content').innerHTML=renderSkeletons(6);let results=[];let live=false;if(state.workerUrl&&!isOffline()){const data=await fetchWorker(`/api/search?q=${encodeURIComponent(query)}&lang=${state.lang}`);if(data&&data.results){results=data.results;live=true}else{setNetBanner('fallback',t('net_fallback'));results=searchLocal(query)}}else{results=searchLocal(query);if(isOffline())setNetBanner('offline',t('net_offline'))}state.searchResults=results;document.getElementById('resultsCount').textContent=`${live?t('search_live'):t('search_local')} — ${results.length} ${t('results_for')} "${query}"`;renderResults()}
+async function doSearch(){const query=document.getElementById('searchInput').value.trim();if(!query)return;state.searchQuery=query;state.searchSortExplicit=false;state.currentTab='search';document.querySelectorAll('.nav-tab').forEach(el=>el.classList.toggle('active',el.dataset.tab==='search'));document.getElementById('categoriesBar').style.display='none';document.getElementById('resultsHeader').style.display='flex';if(postSearchMode==='posts'){doPostSearch(query);return}document.getElementById('content').innerHTML=renderSkeletons(6);let results=[];let live=false;if(state.workerUrl&&!isOffline()){const data=await fetchWorker(`/api/search?q=${encodeURIComponent(query)}&lang=${state.lang}`);if(data&&data.results){results=data.results;live=true}else{setNetBanner('fallback',t('net_fallback'));results=searchLocal(query)}}else{results=searchLocal(query);if(isOffline())setNetBanner('offline',t('net_offline'))}state.searchResults=results;document.getElementById('resultsCount').textContent=`${live?t('search_live'):t('search_local')} — ${results.length} ${t('results_for')} "${query}"`;renderResults()}
 function normalizeText(x){
   return String(x||'')
     .toLowerCase()
@@ -3123,6 +3122,20 @@ const BILINGUAL_SYNONYMS={
   'بازی':['gaming','game'],
   'زبان انگلیسی':['english','learningenglish','grammar','vocabulary','duolingo'],
 };
+const SPECIFIC_TOPIC_EVIDENCE={
+  'پایتون':['پایتون','python'],
+  'python':['پایتون','python'],
+  'جاوااسکریپت':['جاوااسکریپت','javascript'],
+  'javascript':['جاوااسکریپت','javascript'],
+  'لینوکس':['لینوکس','linux'],
+  'linux':['لینوکس','linux'],
+  'گولنگ':['گولنگ','golang'],
+  'golang':['گولنگ','golang'],
+  'فیگما':['فیگما','figma'],
+  'figma':['فیگما','figma'],
+  'داکر':['داکر','docker'],
+  'docker':['داکر','docker'],
+};
 function searchLocal(q){
   q=(q||'').trim();
   if(!q)return[];
@@ -3131,6 +3144,17 @@ function searchLocal(q){
   if(f.langs.length)base=base.filter(ch=>f.langs.includes(ch.lang||'en'));
   const nq=normalizeText(q).replace(/^@/,'');
   if(!nq)return[];
+  const requiredEvidence=[];
+  for(const [k,ev] of Object.entries(SPECIFIC_TOPIC_EVIDENCE)){
+    if(nq.includes(k))requiredEvidence.push(ev);
+  }
+  if(requiredEvidence.length){
+    base=base.filter(ch=>{
+      const hay=normalizeText([ch.username,ch.title,(ch.tags||[]).join(' '),ch.description].join(' '));
+      return requiredEvidence.every(evList=>evList.some(tok=>hay.includes(tok)));
+    });
+    if(!base.length)return[];
+  }
   const skipGenericBarnameh=nq.includes('برنامه نویس');
   const qTokens=nq.split(/\s+/).filter(w=>w.length>=2&&!(skipGenericBarnameh&&w==='برنامه'));
   const expandedSyns=[];
@@ -3525,7 +3549,7 @@ async function loadFullChannelPosts(username){
 }
 function renderExploreView(container,items){
   const colors=['#0088cc','#e91e63','#9c27b0','#ff9800','#4caf50','#00bcd4','#795548','#607d8b','#f44336','#3f51b5'];
-  let filtered=sortExplore(items);
+  let filtered=(state.currentTab==='search'&&state.searchQuery&&!state.searchSortExplicit)?items.slice():sortExplore(items);
   // The instant list search has to look at every channel, not just the
   // ones already on screen — otherwise a match beyond the first page is
   // invisible.
@@ -3956,11 +3980,12 @@ function updateModalFav(u){const btn=document.getElementById('modalFavBtn');btn.
 let archiveCache=null;
 async function loadArchives(){
   if(archiveCache)return archiveCache;
-  const out={channels:{},months:[]};
+  const out={channels:{},months:[],updated:null};
   try{
     const idx=await fetch('archive/index.json').then(r=>r.ok?r.json():null);
     if(!idx||!idx.months||!idx.months.length)return (archiveCache=out);
     out.months=idx.months;
+    if(idx.updated&&!isNaN(Date.parse(idx.updated)))out.updated=idx.updated;
     for(const month of idx.months.slice(-4)){
       const res=await fetch('archive/'+month+'.json.gz');
       if(!res.ok)continue;
@@ -4085,7 +4110,13 @@ async function renderChannelProfile(username){
   const perDay=(total/days).toFixed(1);
   const lastPost=posts.length?posts[0].date:null;
   await loadSummariesMap().catch(()=>({}));
-  const crawlRefreshedAt=window.__SUMMARIES_UPDATED__||(arch&&arch.updated)||null;
+  const sumUpdated=window.__SUMMARIES_UPDATED__&&!isNaN(Date.parse(window.__SUMMARIES_UPDATED__))?window.__SUMMARIES_UPDATED__:null;
+  const archUpdated=arch&&arch.updated&&!isNaN(Date.parse(arch.updated))?arch.updated:null;
+  const refreshVal=sumUpdated?formatPostDate(sumUpdated):(archUpdated?formatPostDate(archUpdated):t('unknown'));
+  const refreshLabel=sumUpdated?t('last_refresh'):(archUpdated?t('last_refresh_archive'):t('last_refresh'));
+  const cStatus=(window.__CRAWL_STATUS__&&window.__CRAWL_STATUS__.channels&&window.__CRAWL_STATUS__.channels[username])||null;
+  const covKey=(cStatus&&cStatus.status==='failed')?'coverage_retained':(hasArchiveData||sumUpdated||archUpdated?'coverage_fresh':'coverage_unknown');
+  const covText=t(covKey).replace('{0}',String(days));
 
   if(statsEl){
     const cards=[
@@ -4093,9 +4124,10 @@ async function renderChannelProfile(username){
       {v:hasArchiveData?String(total):`${posts.length} (sample)`,l:t('total_posts')},
       {v:activeDays+'/'+days,l:t('active_days')},
       {v:formatPostDate(lastPost),l:t('last_post')},
-      {v:crawlRefreshedAt?formatPostDate(crawlRefreshedAt):t('never'),l:t('last_refresh')},
+      {v:refreshVal,l:refreshLabel},
     ];
-    statsEl.innerHTML=cards.map(c=>'<div class="stat-card"><div class="stat-value">'+escHtml(c.v)+'</div><div class="stat-label">'+escHtml(c.l)+'</div></div>').join('');
+    statsEl.innerHTML=cards.map(c=>'<div class="stat-card"><div class="stat-value">'+escHtml(c.v)+'</div><div class="stat-label">'+escHtml(c.l)+'</div></div>').join('')+
+      '<div id="modalCoverageNote" style="grid-column:1/-1;font-size:11.5px;color:var(--text-tertiary);text-align:center;padding-top:2px">'+escHtml(covText)+'</div>';
     statsEl.style.display='';
   }
 
@@ -4445,7 +4477,7 @@ function sortPosts(list){
   else if(s==='type')arr.sort((a,b)=>((b.hasVideo?2:(b.image?1:0))-((a.hasVideo?2:(a.image?1:0)))));
   return arr;
 }
-function setExploreSort(v){state.exploreSort=v;localStorage.setItem('tgexp_esort',v);syncUrlFilters(true);resetExplorePage();renderResults()}
+function setExploreSort(v){if(state.currentTab==='search'&&state.searchQuery){state.searchSortExplicit=true}else{state.searchSortExplicit=false}state.exploreSort=v;localStorage.setItem('tgexp_esort',v);syncUrlFilters(true);resetExplorePage();renderResults()}
 // ============================================================
 // ADVANCED EXPLORE FILTERS
 // ------------------------------------------------------------
@@ -4960,7 +4992,7 @@ function renderFavorites(){
   if(state.openFolder){
     const f=state.folders.find(x=>x.id===state.openFolder);
     if(!f){state.openFolder='';return renderFavorites()}
-    let html=toggleHtml+'<div><button class="folder-back" onclick="state.openFolder=\'\';renderFavorites()">← بازگشت</button><div class="folder-detail-head"><button class="folder-icon-btn" title="تغییر آیکون" onclick="cycleFolderIcon(\''+f.id+'\')"><span style="font-size:26px">'+f.icon+'</span></button><span class="folder-detail-name" id="folderName_'+f.id+'">'+escHtml(f.name)+'</span><button class="folder-del" title="تغییر نام فولدر" onclick="editFolder(\''+f.id+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5l3 3L7 16H4v-3l9.5-9.5z"/></svg></button><span class="folder-picker-count">'+f.items.length+' آیتم</span><button class="folder-del" title="حذف فولدر" onclick="deleteFolder(\''+f.id+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M8 6V4h4v2M6 6v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6"/></svg></button><button class="folder-del" title="اشتراک‌گذاری فولدر" onclick="shareFolder(\''+f.id+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 11.5l3-3M7 13l-1.5 1.5a2.5 2.5 0 0 1-3.5-3.5L3.5 9.5a2.5 2.5 0 0 1 3.5 0M13 7l1.5-1.5a2.5 2.5 0 0 1 3.5 3.5L16.5 10.5a2.5 2.5 0 0 1-3.5 0"/></svg></button></div><div class="folder-export-row"><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="folderExportTxt(\''+f.id+'\')"> فایل متنی</button><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="folderExportPdf(\''+f.id+'\')"> خروجی PDF</button><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="folderExportJson(\''+f.id+'\')"> JSON</button></div><div class="folder-add-channel"><input id="folderAddChannel" placeholder="لینک کانال (t.me/username)..." onkeydown="if(event.key==\'Enter\')addChannelToFolder(\''+f.id+'\')"><button class="modal-btn modal-btn-primary" style="max-width:130px;padding:10px" onclick="addChannelToFolder(\''+f.id+'\')"> افزودن</button></div>';
+    let html=toggleHtml+'<div><button class="folder-back" onclick="state.openFolder=\'\';renderFavorites()">← بازگشت</button><div class="folder-detail-head"><button class="folder-icon-btn" title="تغییر آیکون" onclick="cycleFolderIcon(\''+f.id+'\')"><span style="font-size:26px">'+f.icon+'</span></button><span class="folder-detail-name" id="folderName_'+f.id+'">'+escHtml(f.name)+'</span><button class="folder-del" title="تغییر نام فولدر" onclick="editFolder(\''+f.id+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5l3 3L7 16H4v-3l9.5-9.5z"/></svg></button><span class="folder-picker-count">'+f.items.length+' آیتم</span><button class="folder-del" title="حذف فولدر" onclick="deleteFolder(\''+f.id+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M8 6V4h4v2M6 6v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6"/></svg></button><button class="folder-del" title="اشتراک‌گذاری فولدر" onclick="shareFolder(\''+f.id+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 11.5l3-3M7 13l-1.5 1.5a2.5 2.5 0 0 1-3.5-3.5L3.5 9.5a2.5 2.5 0 0 1 3.5 0M13 7l1.5-1.5a2.5 2.5 0 0 1 3.5 3.5L16.5 10.5a2.5 2.5 0 0 1-3.5 0"/></svg></button></div><div class="folder-export-row"><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="folderExportTxt(\''+f.id+'\')"> فایل متنی</button><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="folderExportJson(\''+f.id+'\')"> JSON</button></div><div class="folder-add-channel"><input id="folderAddChannel" placeholder="لینک کانال (t.me/username)..." onkeydown="if(event.key==\'Enter\')addChannelToFolder(\''+f.id+'\')"><button class="modal-btn modal-btn-primary" style="max-width:130px;padding:10px" onclick="addChannelToFolder(\''+f.id+'\')"> افزودن</button></div>';
 html+='<div class="folder-rule"><div class="folder-rule-head"> فیلتر خودکار — کانال‌ها طبق قانون اضافه می‌شوند</div><div class="folder-rule-row"><select id="folderRuleCat" class="sug-field" style="flex:1;margin-bottom:0">'+FOLDER_CATS.map(c=>'<option value="'+c[0]+'"'+(f.rule&&f.rule.cat===c[0]?' selected':'')+'>'+c[1]+'</option>').join('')+'</select><select id="folderRuleLang" class="sug-field" style="flex:1;margin-bottom:0"><option value="all"'+(f.rule&&f.rule.lang==='all'?' selected':'')+'> همه زبان‌ها</option><option value="fa"'+(f.rule&&f.rule.lang==='fa'?' selected':'')+'> فارسی</option><option value="en"'+(f.rule&&f.rule.lang==='en'?' selected':'')+'> English</option></select><button class="modal-btn modal-btn-secondary" style="flex:0 0 auto;padding:10px 14px;font-size:13px" onclick="saveFolderRule(\''+f.id+'\')"> فعال‌سازی</button>'+(f.rule?'<button class="modal-btn modal-btn-secondary" style="flex:0 0 auto;padding:10px 14px;font-size:13px" onclick="clearFolderRule(\''+f.id+'\')"></button>':'')+'</div></div>';
 
     if(!f.items.length&&!f.rule){content.innerHTML=html+renderEmpty('','این فولدر خالی است');return}
@@ -5015,7 +5047,7 @@ html+='<div class="folder-rule"><div class="folder-rule-head"> فیلتر خود
     const pfList=sortPosts(state.postFavs.filter(pf=>state.favPostType==='all'||favTypeOf(pf)===state.favPostType));
     if(!pfList.length){content.innerHTML=toggleHtml+favStatsHtml()+favPostTypeHtml()+renderEmpty('','پستی با این فیلتر یافت نشد');return}
     const pfHtml=(state.exploreView==='list'?'<div class="explore-list">'+pfList.map(savedPostRowHtml).join('')+'</div>':'<div class="explore-grid">'+pfList.map(savedPostTileHtml).join('')+'</div>');
-    content.innerHTML=toggleHtml+favStatsHtml()+favPostTypeHtml()+favSortHtml('post')+'<div class="folder-export-row"><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="exportPostsTxt()"> فایل متنی</button><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="exportPostsPdf()"> خروجی PDF</button></div><div style="display:flex;justify-content:flex-end;margin-bottom:10px">'+viewToggleHtml()+'</div>'+pfHtml;
+    content.innerHTML=toggleHtml+favStatsHtml()+favPostTypeHtml()+favSortHtml('post')+'<div class="folder-export-row"><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="exportPostsTxt()"> فایل متنی</button></div><div style="display:flex;justify-content:flex-end;margin-bottom:10px">'+viewToggleHtml()+'</div>'+pfHtml;
     return;
   }
   if(!state.favorites.length){content.innerHTML=toggleHtml+renderEmpty(t('no_favorites'),t('no_favorites_desc'));return}
@@ -5513,6 +5545,7 @@ let deferredPrompt=null;
 // sync can show a local notification when one of them posts something new.
 async function syncWatchList(){
   if(!('serviceWorker' in navigator)||!(state.favorites||[]).length)return;
+  await ensurePostsLoaded();
   try{
     const reg=await navigator.serviceWorker.ready;
     const channels=(state.favorites||[]).map(f=>f.username).filter(Boolean);
@@ -5791,6 +5824,7 @@ Object.assign(window, {
   setFeedSort,
   parseWorkerUrls,
   getPrimaryWorkerUrl,
+  ensurePostsLoaded,
   updateConnBadge,
   setNetBanner,
   scrollToSimilarChannels,

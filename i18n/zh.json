@@ -159,7 +159,12 @@
     "conn_unavailable": "实时服务不可用",
     "conn_offline": "离线",
     "filter_lang": "语言",
-    "last_refresh": "上次更新"
+    "last_refresh": "上次更新",
+    "last_refresh_archive": "上次更新（归档）",
+    "unknown": "未知",
+    "coverage_fresh": "索引样本（{0}天）· 已更新",
+    "coverage_retained": "索引样本（{0}天）· 抓取失败后保留",
+    "coverage_unknown": "索引样本（{0}天）· 覆盖未知"
   },
   "ui": {
     "all": "全部",

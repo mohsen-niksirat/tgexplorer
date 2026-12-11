@@ -135,7 +135,8 @@ test.describe('Telegram Explorer - e2e', () => {
     await expect(page.locator('.search-mode-btn[data-mode="posts"]')).toHaveClass(/active/);
 
     // Use a word that really occurs in the local archive.
-    const word = await page.evaluate(() => {
+    const word = await page.evaluate(async () => {
+      if (typeof window.ensurePostsLoaded === 'function') await window.ensurePostsLoaded();
       for (const u in CHANNEL_POSTS) {
         for (const p of CHANNEL_POSTS[u] || []) {
           const m = (p.text || '').match(/[\p{L}]{6,}/u);
@@ -591,8 +592,8 @@ test.describe('Telegram Explorer - e2e', () => {
         ['duolingo', 'duolingo', 'exact'],
         ['BBC', 'bbcpersian', 'exact_prefix'],
         ['BBC Persian', 'bbcpersian', 'exact_title'],
-        ['برنامه نویسی پایتون', 'devtwitter', 'topic_fa'],
-        ['برنامه‌نویسی پایتون', 'devtwitter', 'halfspace'],
+        ['برنامه نویسی پایتون', 'pythony', 'topic_fa'],
+        ['برنامه‌نویسی پایتون', 'pythony', 'halfspace'],
         ['برنامه نويسي', 'devtwitter', 'script_variant'],
         ['كردستان', null, 'arabic_kaf_norm'],
         ['هوش مصنوعی', 'ai_tv', 'topic_fa'],
@@ -628,8 +629,14 @@ test.describe('Telegram Explorer - e2e', () => {
       }
     }
     const pyHits = res.find(r => r.q === 'برنامه نویسی پایتون').hits;
+    expect(pyHits[0]).toBe('pythony');
     expect(pyHits).not.toContain('apkclub');
     expect(pyHits).not.toContain('radiofarda');
+
+    // Rendered search cards default to Relevance (pythony first, not A-Z ApkClub)
+    await page.fill('#searchInput', 'برنامه نویسی پایتون');
+    await page.press('#searchInput', 'Enter');
+    await expect(page.locator('#content .explore-item, #content .channel-card, #content .list-item').first()).toHaveAttribute('onclick', /openChannel\('pythony'\)/);
   });
 
   test('activity and freshness: 7-day archive shows 7/7 even when 6-post preview is from one day, and 24h uses fixed clock', async ({ page }) => {
@@ -684,6 +691,36 @@ test.describe('Telegram Explorer - e2e', () => {
 
     await page.evaluate(() => { setNetBanner('offline', 'offline'); });
     await expect(page.locator('#connBadgeText')).toHaveText(/Offline|آفلاین/);
+
+    // Broken PDF export buttons are hidden; Text & JSON exports remain available
+    await expect(page.locator('button[onclick*="folderExportPdf"], button[onclick*="exportPostsPdf"]')).toHaveCount(0);
+  });
+
+  test('Explore defers posts.js on initial load, while Posts and direct channel links load post data', async ({ page }) => {
+    const pageRequests = [];
+    page.on('request', req => {
+      if (req.url().endsWith('/posts.js')) pageRequests.push(req.url());
+    });
+    await page.goto('/');
+    await expect(page.locator('#content .explore-item, #content .channel-card').first()).toBeVisible();
+    expect(pageRequests).toEqual([]);
+
+    // Opening a post modal loads posts.js on demand
+    await page.evaluate(() => window.openPostModal('bbcpersian', 0));
+    await expect(page.locator('#postOverlay')).toHaveClass(/open/);
+    expect(pageRequests.length).toBeGreaterThanOrEqual(1);
+  });
+
+  test('channel detail shows indexed sample coverage status in EN and FA', async ({ page }) => {
+    await page.evaluate(() => {
+      window.__CRAWL_STATUS__ = { channels: { bbcpersian: { status: 'failed' } } };
+      window.openChannel('bbcpersian');
+    });
+    await expect(page.locator('#modalCoverageNote')).toContainText(/Retained after failed crawl/i);
+
+    await page.selectOption('#langSelect', 'fa');
+    await page.evaluate(() => window.openChannel('bbcpersian'));
+    await expect(page.locator('#modalCoverageNote')).toContainText(/حفظ‌شده پس از خطای کرال/);
   });
 });
 

@@ -250,6 +250,16 @@ function classifyChannelTier(ch, prevPosts) {
   let fetchFailed = 0;
   let nextIdx = 0;
   let doneCount = 0;
+  const prevStatusPath = path.join(__dirname, 'crawl_status.json');
+  let prevStatusChannels = {};
+  if (fs.existsSync(prevStatusPath)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(prevStatusPath, 'utf8'));
+      if (parsed && parsed.channels) prevStatusChannels = parsed.channels;
+    } catch (e) {}
+  }
+  const channelStatus = {};
+  const runIso = new Date().toISOString();
 
   async function worker() {
     while (true) {
@@ -272,22 +282,52 @@ function classifyChannelTier(ch, prevPosts) {
         const res = await fetchPosts(ch);
         liveFetched++;
         if (res.meta) metaMap.set(String(ch.username).toLowerCase(), res.meta);
+        const prevEntry = prevStatusChannels[ch.username] || {};
         if (!res.ok) {
           fetchFailed++;
           statusLabel = 'failed';
           posts = prev;
+          channelStatus[ch.username] = {
+            status: 'failed',
+            lastAttempt: runIso,
+            lastSuccess: prevEntry.lastSuccess || null,
+            postsCount: posts.length,
+            errorCategory: 'network_or_http_error',
+          };
         } else if (res.posts && res.posts.length) {
           freshSuccess++;
           statusLabel = 'fresh';
           posts = res.posts;
+          channelStatus[ch.username] = {
+            status: 'fresh',
+            lastAttempt: runIso,
+            lastSuccess: runIso,
+            postsCount: posts.length,
+            errorCategory: null,
+          };
         } else {
           validEmpty++;
           statusLabel = 'empty';
           posts = prev;
+          channelStatus[ch.username] = {
+            status: 'empty',
+            lastAttempt: runIso,
+            lastSuccess: runIso,
+            postsCount: posts.length,
+            errorCategory: null,
+          };
         }
       } else {
         posts = prev;
         cacheReused++;
+        const prevEntry = prevStatusChannels[ch.username] || {};
+        channelStatus[ch.username] = {
+          status: 'cached',
+          lastAttempt: prevEntry.lastAttempt || null,
+          lastSuccess: prevEntry.lastSuccess || null,
+          postsCount: posts.length,
+          errorCategory: null,
+        };
       }
       if (posts.length) {
         archive[ch.username] = posts;
@@ -395,6 +435,11 @@ function classifyChannelTier(ch, prevPosts) {
   fs.writeFileSync(path.join(__dirname, 'posts.js'), data);
   console.log('\n\nDone: ' + withPosts + '/' + db.length + ' channels (live=' + liveFetched + ', cached=' + cacheReused + '), ' + total + ' archived posts (' + dropped + ' dropped by ' + RETENTION_DAYS + '-day retention), ' + seedTotal + ' seeded -> posts.js (' + Math.round(data.length / 1024) + ' KB)');
   updateChannelsMetadata(metaMap);
+  fs.writeFileSync(prevStatusPath, JSON.stringify({
+    updated: runIso,
+    summary: { total: db.length, fresh: freshSuccess, empty: validEmpty, cached: cacheReused, failed: fetchFailed },
+    channels: channelStatus,
+  }), 'utf8');
   try { require('./scripts/generate-rss.js').generateAllRss(); } catch (e) { console.error('RSS generation warning:', e.message); }
   try { require('./scripts/generate-summaries.js').generateSummaries(); } catch (e) { console.error('Summary generation warning:', e.message); }
 })();

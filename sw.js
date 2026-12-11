@@ -113,7 +113,7 @@ self.addEventListener('fetch', event => {
   // stale-while-revalidate in separate DATA_CACHE so crawls never invalidate
   // the shell cache and repeat visits don't block on data downloads.
   if (url.pathname.endsWith('/posts.js') || url.pathname.endsWith('/channels.js') || url.pathname.endsWith('/avatars.js')
-    || url.pathname.endsWith('/summaries.json')
+    || url.pathname.endsWith('/summaries.json') || url.pathname.endsWith('/crawl_status.json')
     || (url.pathname.includes('/rss/') && url.pathname.endsWith('.xml'))
     || (url.pathname.includes('/posts/') && url.pathname.endsWith('.json'))) {
     staleWhileRevalidate(event, DATA_CACHE);
