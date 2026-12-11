@@ -5,11 +5,10 @@ Search and discover public Telegram channels and groups — like Instagram Explo
 [![Tests](https://github.com/mohsen-niksirat/tgexplorer/actions/workflows/test.yml/badge.svg)](https://github.com/mohsen-niksirat/tgexplorer/actions/workflows/test.yml)
 [![Crawl Channel Posts](https://github.com/mohsen-niksirat/tgexplorer/actions/workflows/crawl.yml/badge.svg)](https://github.com/mohsen-niksirat/tgexplorer/actions/workflows/crawl.yml)
 [![Refresh Channel Avatars](https://github.com/mohsen-niksirat/tgexplorer/actions/workflows/avatars.yml/badge.svg)](https://github.com/mohsen-niksirat/tgexplorer/actions/workflows/avatars.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-0088cc.svg)](LICENSE)
 [![PWA](https://img.shields.io/badge/PWA-installable-0088cc.svg)](manifest.json)
 [![Telegram Bot](https://img.shields.io/badge/Bot-@telgexplorerbot-0088cc.svg)](https://t.me/telgexplorerbot)
 [![Languages](https://img.shields.io/badge/languages-7-0088cc.svg)](#-supported-languages)
-[![No tracking](https://img.shields.io/badge/no%20tracking-48bb78.svg)](#-privacy)
+[![No cookies](https://img.shields.io/badge/cookies-none-48bb78.svg)](#-privacy)
 
 ![The Explore grid](docs/grid.png)
 
@@ -555,9 +554,7 @@ server and no tracking:
 | Search queries and opened channels | your own Worker (if you set one up) | you, and the Worker operator |
 | Page views | Cloudflare Web Analytics (only if the site is hosted there) | the site operator, no cookies |
 
-There are **no cookies, no fingerprinting and no third-party trackers**. The
-app never writes anything outside your browser unless you explicitly connect
-a Worker. The same information is in the Settings dialog.
+There are **no cookies, no user accounts, and no ad trackers**. Third-party network requests made by the static frontend are limited to: `telegram.org` (Telegram WebApp SDK), `cdn4.telesco.pe` & `wsrv.nl` (channel/post media & thumbnails), `r.jina.ai` (optional live-post fallback when no Worker is configured), and Cloudflare Web Analytics (`static.cloudflareinsights.com` on non-localhost hosts). The same information is in the Settings dialog.
 
 ## 🌐 Deploy to GitHub Pages
 
@@ -613,7 +610,7 @@ a Worker. The same information is in the Settings dialog.
 
 ## 📄 License
 
-MIT — use it however you want.
+No `LICENSE` file is currently tracked in this repository.
 
 ## 🙏 Credits
 

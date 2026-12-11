@@ -2661,7 +2661,28 @@ function getPrimaryWorkerUrl(){
 }
 async function testConnection(){const input=document.getElementById('workerUrlInput');const btn=document.getElementById('testBtn');const result=document.getElementById('testResult');const urls=parseWorkerUrls(input.value);if(!urls.length){input.focus();return}const normalized=urls.join(', ');input.value=normalized;btn.disabled=true;document.getElementById('testBtnIcon').textContent='';document.getElementById('testBtnText').textContent=t('testing');result.className='test-result';result.style.display='none';try{let anyOk=false;for(const u of urls){try{const resp=await fetch(`${u}/api/ping`,{signal:AbortSignal.timeout(10000)});const data=await resp.json();if(data&&data.ok){anyOk=true;break}}catch(e){}}if(anyOk){result.className='test-result success show';result.innerHTML=t('test_ok');state.workerUrl=normalized;localStorage.setItem('tgexp_worker',normalized);updateConnBadge();setTimeout(()=>showApp(),1200)}else throw 0}catch{result.className='test-result error show';result.innerHTML=t('test_fail')}finally{btn.disabled=false;document.getElementById('testBtnIcon').textContent='';document.getElementById('testBtnText').textContent=t('test_connection')}}
 async function testFromSettings(){const input=document.getElementById('settingsWorkerUrl');const result=document.getElementById('settingsTestResult');const urls=parseWorkerUrls(input.value);if(!urls.length)return;input.value=urls.join(', ');result.className='test-result';result.style.display='none';try{let anyOk=false;for(const u of urls){try{const resp=await fetch(`${u}/api/ping`,{signal:AbortSignal.timeout(10000)});const data=await resp.json();if(data&&data.ok){anyOk=true;break}}catch(e){}}if(anyOk){result.className='test-result success show';result.innerHTML=t('test_ok')}else throw 0}catch{result.className='test-result error show';result.innerHTML=t('test_fail')}}
-function updateConnBadge(){const badge=document.getElementById('connBadge');const text=document.getElementById('connBadgeText');if(state.workerUrl){badge.className='conn-badge connected';text.textContent=t('connected')}else if(!badge.classList.contains('disconnected')){badge.className='conn-badge disconnected';text.textContent=t('disconnected')}}
+function updateConnBadge(mode){
+  const badge=document.getElementById('connBadge');
+  const text=document.getElementById('connBadgeText');
+  if(!badge||!text)return;
+  if(mode==='offline'||(typeof navigator!=='undefined'&&navigator.onLine===false)){
+    badge.className='conn-badge disconnected';
+    text.textContent=t('conn_offline');
+    return;
+  }
+  if(mode==='fallback'){
+    badge.className='conn-badge disconnected';
+    text.textContent=t('conn_unavailable');
+    return;
+  }
+  if(state.workerUrl){
+    badge.className='conn-badge connected';
+    text.textContent=t('connected');
+    return;
+  }
+  badge.className='conn-badge connected';
+  text.textContent=t('conn_static');
+}
 
 // ============================================================
 // SETTINGS
@@ -2781,12 +2802,7 @@ function filterAndSortPostHits(hits){
   const sort=state.postSort||'newest';
   let list=(hits||[]).slice();
   if(range==='24h'||range==='7d'){
-    let maxT=0;
-    for(const h of list){
-      const t=h.post&&h.post.date?Date.parse(h.post.date):0;
-      if(t>maxT)maxT=t;
-    }
-    const refNow=maxT||Date.now();
+    const refNow=window.__NOW__||Date.now();
     const windowMs=range==='24h'?864e5:7*864e5;
     const cutoff=refNow-windowMs;
     list=list.filter(h=>{
@@ -2977,7 +2993,8 @@ function setNetBanner(mode,msg){
   const icon=document.getElementById('netBannerIcon');
   const action=document.getElementById('netBannerAction');
   if(!banner)return;
-  if(mode==='ok'){if(banner.classList.contains('show'))banner.classList.remove('show','info');return}
+  if(mode==='ok'){if(banner.classList.contains('show'))banner.classList.remove('show','info');updateConnBadge('ok');return}
+  updateConnBadge(mode);
   banner.classList.add('show');
   banner.classList.toggle('info',mode==='fallback');
   icon.innerHTML='<svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5a10 10 0 0 1 14 0M5.5 10.5a6.5 6.5 0 0 1 9 0M8 13.5a3 3 0 0 1 4 0"/><circle cx="10" cy="16" r="0.8"/></svg>';
@@ -3015,8 +3032,55 @@ async function retryNetwork(){
 }
 
 async function doSearch(){const query=document.getElementById('searchInput').value.trim();if(!query)return;state.searchQuery=query;state.currentTab='search';document.querySelectorAll('.nav-tab').forEach(el=>el.classList.toggle('active',el.dataset.tab==='search'));document.getElementById('categoriesBar').style.display='none';document.getElementById('resultsHeader').style.display='flex';if(postSearchMode==='posts'){doPostSearch(query);return}document.getElementById('content').innerHTML=renderSkeletons(6);let results=[];let live=false;if(state.workerUrl&&!isOffline()){const data=await fetchWorker(`/api/search?q=${encodeURIComponent(query)}&lang=${state.lang}`);if(data&&data.results){results=data.results;live=true}else{setNetBanner('fallback',t('net_fallback'));results=searchLocal(query)}}else{results=searchLocal(query);if(isOffline())setNetBanner('offline',t('net_offline'))}state.searchResults=results;document.getElementById('resultsCount').textContent=`${live?t('search_live'):t('search_local')} — ${results.length} ${t('results_for')} "${query}"`;renderResults()}
-function normalizeText(x){return (x||'').toLowerCase().replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/[‌​]/g,' ').replace(/\s+/g,' ').trim()}
-function fuzzyScore(q,t){if(!q||!t)return 0;if(t===q)return 100;if(t.indexOf(q)===0)return 90;if(t.indexOf(q)>-1)return 80;let score=0,ti=0,m=0;for(const ch of q){const idx=t.indexOf(ch,ti);if(idx===-1){if(m===0)return 0;break}score+=10;m++;ti=idx+1}return m>=2?score:0}
+function normalizeText(x){
+  return String(x||'')
+    .toLowerCase()
+    .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g,'')
+    .replace(/ي/g,'ی')
+    .replace(/ك/g,'ک')
+    .replace(/[أإآ]/g,'ا')
+    .replace(/ة/g,'ه')
+    .replace(/[\u200c\u200b]+/g,' ')
+    .replace(/\s+/g,' ')
+    .trim();
+}
+function editDist(a,b){
+  const m=a.length,n=b.length;
+  if(Math.abs(m-n)>2)return 3;
+  const dp=Array.from({length:m+1},(_,i)=>i);
+  for(let j=1;j<=n;j++){
+    let prev=dp[0];
+    dp[0]=j;
+    for(let i=1;i<=m;i++){
+      const tmp=dp[i];
+      dp[i]=a[i-1]===b[j-1]?prev:1+Math.min(prev,dp[i],dp[i-1]);
+      prev=tmp;
+    }
+  }
+  return dp[m];
+}
+function fuzzyScore(q,t){
+  const nq=normalizeText(q);
+  const nt=normalizeText(t);
+  if(!nq||!nt||nq.length<3)return 0;
+  if(nt===nq)return 100;
+  const words=nt.split(/[^a-z0-9\u0600-\u06FF_]+/).filter(w=>w.length>=3);
+  const qTokens=nq.split(/\s+/).filter(w=>w.length>=3);
+  if(!qTokens.length)return 0;
+  let best=0;
+  for(const qt of qTokens){
+    if(qt.length<4)continue;
+    const maxD=qt.length>=6?2:1;
+    for(const w of words){
+      if(Math.abs(w.length-qt.length)>maxD)continue;
+      const d=editDist(qt,w);
+      if(d<=maxD&&(d<=1||qt[0]===w[0])){
+        best=Math.max(best,d===1?70:45);
+      }
+    }
+  }
+  return best;
+}
 const SEMANTIC_CLUSTERS=[
   ['programming','coding','developer','software','code','dev','python','javascript','golang','linux','github','api','frontend','backend','webdev','برنامه نویسی','برنامه‌نویسی','کدنویسی','توسعه نرم افزار','توسعه‌دهنده','پایتون','جاوااسکریپت','لینوکس','گیت هاب','سورس کد','فرانت','بک اند','مهندسی نرم افزار'],
   ['ai','artificial intelligence','chatgpt','gpt','llm','openai','claude','gemini','prompt','machine learning','deep learning','neural','huggingface','bot','هوش مصنوعی','چت جی پی تی','مدل زبانی','یادگیری ماشین','پرامپت','ربات هوشمند','دیپ لرنینگ'],
@@ -3036,7 +3100,7 @@ function semanticScore(nq,hay){
   const qWords=nq.split(/\s+/).filter(w=>w.length>=2);
   let total=0;
   for(const cluster of SEMANTIC_CLUSTERS){
-    const qMatched=cluster.some(term=>nq.includes(term)||(qWords.length&&qWords.some(w=>w.length>=3&&term.includes(w))));
+    const qMatched=cluster.some(term=>(term.length>=4?nq.includes(term):qWords.includes(term))||(qWords.length&&qWords.some(w=>w.length>=3&&term.includes(w))));
     if(!qMatched)continue;
     let hits=0;
     for(const term of cluster){
@@ -3046,19 +3110,78 @@ function semanticScore(nq,hay){
   }
   return total;
 }
+const BILINGUAL_SYNONYMS={
+  'پایتون':['python'],
+  'برنامه نویسی':['programming','coding','developer','dev','software'],
+  'کدنویسی':['coding','programming','developer'],
+  'هوش مصنوعی':['ai','artificial intelligence','llm','gpt'],
+  'ارز دیجیتال':['crypto','cryptocurrency','bitcoin','blockchain'],
+  'فوتبال':['football','soccer'],
+  'اخبار':['news','breaking'],
+  'فیلم':['movie','movies','film','cinema'],
+  'علمی':['science','physics','astronomy'],
+  'بازی':['gaming','game'],
+  'زبان انگلیسی':['english','learningenglish','grammar','vocabulary','duolingo'],
+};
 function searchLocal(q){
   q=(q||'').trim();
   if(!q)return[];
   const f=filterState();
   let base=getAllChannels();
   if(f.langs.length)base=base.filter(ch=>f.langs.includes(ch.lang||'en'));
-  const nq=normalizeText(q);
+  const nq=normalizeText(q).replace(/^@/,'');
+  if(!nq)return[];
+  const skipGenericBarnameh=nq.includes('برنامه نویس');
+  const qTokens=nq.split(/\s+/).filter(w=>w.length>=2&&!(skipGenericBarnameh&&w==='برنامه'));
+  const expandedSyns=[];
+  for(const [k,vals] of Object.entries(BILINGUAL_SYNONYMS)){
+    if(nq.includes(k))expandedSyns.push(...vals);
+  }
   const scored=base.map(ch=>{
-    const postSample=(typeof CHANNEL_POSTS!=='undefined'&&CHANNEL_POSTS[ch.username])?CHANNEL_POSTS[ch.username].slice(0,3).map(p=>p.text||'').join(' ').slice(0,240):'';
-    const hay=normalizeText([ch.title,ch.username,ch.description,(ch.tags||[]).join(' '),postSample].join(' '));
-    const fz=fuzzyScore(nq,hay);
+    const uNorm=normalizeText(ch.username);
+    const tNorm=normalizeText(ch.title);
+    const dNorm=normalizeText(ch.description);
+    const tagList=(ch.tags||[]).map(normalizeText).filter(Boolean);
+    const tagStr=tagList.join(' ');
+    let score=0;
+    if(uNorm===nq)score+=5000;
+    else if(tNorm===nq)score+=3000;
+    else if(uNorm.startsWith(nq)&&nq.length>=2)score+=850;
+    else if(tNorm.startsWith(nq)&&nq.length>=2)score+=800;
+
+    if(tNorm.includes(nq)&&nq.length>=2)score+=300;
+    if(tagList.some(tg=>tg===nq))score+=260;
+    if(dNorm.includes(nq)&&nq.length>=3)score+=160;
+
+    let tokenHits=0;
+    const tWords=new Set(tNorm.split(/[^a-z0-9\u0600-\u06FF_]+/).filter(Boolean));
+    const dWords=new Set(dNorm.split(/[^a-z0-9\u0600-\u06FF_]+/).filter(Boolean));
+    for(const tok of qTokens){
+      let matched=false;
+      if(tWords.has(tok)){score+=120;matched=true;}
+      else if(tok.length>=3&&tNorm.includes(tok)){score+=60;matched=true;}
+      if(tagList.includes(tok)){score+=90;matched=true;}
+      if(uNorm===tok||(tok.length>=3&&uNorm.includes(tok))){score+=80;matched=true;}
+      if(dWords.has(tok)){score+=50;matched=true;}
+      else if(tok.length>=3&&dNorm.includes(tok)){score+=25;matched=true;}
+      if(matched)tokenHits++;
+    }
+    if(qTokens.length>1&&tokenHits===qTokens.length)score+=140;
+
+    for(const syn of expandedSyns){
+      if(uNorm.includes(syn)||tNorm.includes(syn))score+=130;
+      else if(tagList.includes(syn)||dNorm.includes(syn))score+=70;
+    }
+
+    const hay=[tNorm,uNorm,tagStr,dNorm].filter(Boolean).join(' ');
+    if(score===0){
+      const fz=fuzzyScore(nq,tNorm+' '+uNorm+' '+tagStr);
+      if(fz>0)score+=fz;
+    }
     const sem=semanticScore(nq,hay);
-    return{ch,score:Math.max(fz,sem)+(fz>0&&sem>0?20:0)};
+    if(sem>0)score+=Math.min(80,sem);
+
+    return{ch,score};
   }).filter(x=>x.score>0);
   scored.sort((a,b)=>b.score-a.score);
   return scored.map(x=>x.ch);
@@ -3153,12 +3276,7 @@ function filterFeedByType(posts){
   const sort=state.feedSort||'default';
   let list=types.length?posts.filter(p=>types.includes(feedPostType(p))):posts.slice();
   if(range==='24h'||range==='7d'){
-    let maxT=0;
-    for(const p of list){
-      const t=p&&p.date?Date.parse(p.date):0;
-      if(t>maxT)maxT=t;
-    }
-    const refNow=maxT||Date.now();
+    const refNow=window.__NOW__||Date.now();
     const windowMs=range==='24h'?864e5:7*864e5;
     const cutoff=refNow-windowMs;
     list=list.filter(p=>{
@@ -3895,20 +4013,29 @@ let chartRange=7;
 let chartUsername='';
 
 // Post count per day for the last `days` days (UTC buckets).
-function channelActivity(username,days){
+function channelActivity(username,days,arch){
   const posts=getChannelPosts(username);
   const buckets=new Map();
-  const today=new Date();
+  const today=new Date(window.__NOW__||Date.now());
   today.setUTCHours(0,0,0,0);
   for(let i=days-1;i>=0;i--){
     const d=new Date(today.getTime()-i*86400000);
     buckets.set(d.toISOString().slice(0,10),{date:d.toISOString().slice(0,10),posts:0});
   }
+  const archMap=(arch&&arch.channels&&arch.channels[username])||{};
+  for(const [dayKey,cnt] of Object.entries(archMap)){
+    const b=buckets.get(dayKey);
+    if(b)b.posts=Math.max(b.posts,Number(cnt)||0);
+  }
+  const seedCounts=new Map();
   for(const p of posts){
     if(!p.date)continue;
     const key=String(p.date).slice(0,10);
+    seedCounts.set(key,(seedCounts.get(key)||0)+1);
+  }
+  for(const [key,cnt] of seedCounts.entries()){
     const b=buckets.get(key);
-    if(b)b.posts++;
+    if(b)b.posts=Math.max(b.posts,cnt);
   }
   return [...buckets.values()];
 }
@@ -3940,26 +4067,31 @@ function formatPostDate(iso){
 }
 
 // Fill the stats grid, the activity chart and the content tags.
-function renderChannelProfile(username){
+async function renderChannelProfile(username){
   chartUsername=username;
   const posts=getChannelPosts(username);
   const statsEl=document.getElementById('modalStats');
   const chartEl=document.getElementById('modalChart');
   const tagsEl=document.getElementById('modalTags');
+  const arch=window.__ARCHIVE_CACHE__||archiveCache||await loadArchives();
+  if(chartUsername!==username)return;
 
   const days=chartRange;
-  const activity=channelActivity(username,days);
+  const activity=channelActivity(username,days,arch);
+  const hasArchiveData=!!(arch&&arch.channels&&arch.channels[username]&&Object.keys(arch.channels[username]).length);
   const total=activity.reduce((s,d)=>s+d.posts,0);
   const activeDays=activity.filter(d=>d.posts>0).length;
   const perDay=(total/days).toFixed(1);
   const lastPost=posts.length?posts[0].date:null;
+  const sumMap=await loadSummariesMap().catch(()=>({}));
+  const refreshedAt=(sumMap&&sumMap[username]&&sumMap[username].latestDate)||lastPost;
 
   if(statsEl){
     const cards=[
-      {v:perDay,l:t('posts_per_day')},
-      {v:String(posts.length),l:t('total_posts')},
+      {v:hasArchiveData?perDay:`~${perDay}`,l:t('posts_per_day')},
+      {v:hasArchiveData?String(total):`${posts.length} (sample)`,l:t('total_posts')},
       {v:activeDays+'/'+days,l:t('active_days')},
-      {v:formatPostDate(lastPost),l:t('last_post')},
+      {v:formatPostDate(refreshedAt),l:t('last_post')},
     ];
     statsEl.innerHTML=cards.map(c=>'<div class="stat-card"><div class="stat-value">'+escHtml(c.v)+'</div><div class="stat-label">'+escHtml(c.l)+'</div></div>').join('');
     statsEl.style.display='';
@@ -5332,8 +5464,9 @@ function renderFilterBar(){
   if(barBadge)barBadge.textContent=parts.length?String(parts.length):'';
   const visible=state.currentTab==='explore'||state.currentTab==='search';
   bar.classList.toggle('show',parts.length>0&&visible);
+  const stripTags=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
   const summary=document.getElementById('filterSummary');
-  if(summary)summary.textContent=parts.length?parts.join(' · '):t('filter_none');
+  if(summary)summary.textContent=parts.length?parts.map(stripTags).filter(Boolean).join(' · '):t('filter_none');
   const clearBtn=document.getElementById('clearFiltersBtn');
   if(clearBtn)clearBtn.textContent=t('clear_filters');
   const shareBtn=document.getElementById('shareFiltersBtn');
@@ -5358,7 +5491,7 @@ function renderFiltersSheet(){
   const s=state.exploreSort||'name';
   const sortOpts='<option value="newest"'+(s==='newest'?' selected':'')+'>'+t('by_activity')+'</option>'+'<option value="oldest"'+(s==='oldest'?' selected':'')+'>'+t('oldest')+'</option>'+'<option value="name"'+(s==='name'?' selected':'')+'>'+t('by_name')+'</option>'+'<option value="name-desc"'+(s==='name-desc'?' selected':'')+'>'+t('by_name_desc')+'</option>'+'<option value="posts"'+(s==='posts'?' selected':'')+'>'+t('by_posts')+'</option>';
   body.innerHTML=
-    '<div class="filter-sheet-sec"><div class="filter-sheet-lbl">Language</div><div class="filter-sheet-chips">'+
+    '<div class="filter-sheet-sec"><div class="filter-sheet-lbl">'+escHtml(t('filter_lang'))+'</div><div class="filter-sheet-chips">'+
     langs.map(l=>'<button class="lang-chip '+((l[0]==='all'&&!f.langs.length)||f.langs.includes(l[0])?'active':'')+'" onclick="'+(l[0]==='all'?'state.filterLangs=[];saveFilters();syncUrlFilters(true);renderFilterBar();renderFilterChips();applyFiltersToView()':'toggleFilter(\'langs\',\''+l[0]+'\')')+'">'+escHtml(l[1])+'</button>').join('')+
     '</div></div>'+
     '<div class="filter-sheet-sec"><div class="filter-sheet-lbl">'+escHtml(t('by_type'))+'</div><div class="filter-sheet-chips">'+
@@ -5656,6 +5789,8 @@ Object.assign(window, {
   setFeedSort,
   parseWorkerUrls,
   getPrimaryWorkerUrl,
+  updateConnBadge,
+  setNetBanner,
   scrollToSimilarChannels,
   copySharedFolderLink,
   clearFolderRule,

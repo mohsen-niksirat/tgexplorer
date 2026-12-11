@@ -154,7 +154,11 @@
     "rss_feed": "RSS Feed",
     "find_similar": "Find similar",
     "channel_digest": "Latest digest",
-    "copy_list_link": "Copy list link"
+    "copy_list_link": "Copy list link",
+    "conn_static": "Static catalog",
+    "conn_unavailable": "Live unavailable",
+    "conn_offline": "Offline",
+    "filter_lang": "Language"
   },
   "ui": {
     "all": "All",

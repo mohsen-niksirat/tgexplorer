@@ -154,7 +154,11 @@
     "rss_feed": "Canal RSS",
     "find_similar": "Canales similares",
     "channel_digest": "Resumen reciente",
-    "copy_list_link": "Copiar enlace de lista"
+    "copy_list_link": "Copiar enlace de lista",
+    "conn_static": "Catálogo local",
+    "conn_unavailable": "Servicio en vivo no disponible",
+    "conn_offline": "Sin conexión",
+    "filter_lang": "Idioma"
   },
   "ui": {
     "all": "Todo",

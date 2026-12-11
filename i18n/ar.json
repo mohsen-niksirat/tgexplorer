@@ -154,7 +154,11 @@
     "rss_feed": "خلاصة RSS",
     "find_similar": "قنوات مشابهة",
     "channel_digest": "ملخص أحدث المنشورات",
-    "copy_list_link": "نسخ رابط القائمة"
+    "copy_list_link": "نسخ رابط القائمة",
+    "conn_static": "الفهرس المحلي",
+    "conn_unavailable": "الخدمة الحية غير متاحة",
+    "conn_offline": "غير متصل",
+    "filter_lang": "اللغة"
   },
   "ui": {
     "all": "الكل",

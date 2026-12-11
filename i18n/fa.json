@@ -154,7 +154,11 @@
     "rss_feed": "فید RSS",
     "find_similar": "کانال‌های مشابه",
     "channel_digest": "خلاصهٔ آخرین پست‌ها",
-    "copy_list_link": "کپی لینک لیست"
+    "copy_list_link": "کپی لینک لیست",
+    "conn_static": "کاتالوگ محلی",
+    "conn_unavailable": "سرویس زنده در دسترس نیست",
+    "conn_offline": "آفلاین",
+    "filter_lang": "زبان"
   },
   "ui": {
     "all": "همه",

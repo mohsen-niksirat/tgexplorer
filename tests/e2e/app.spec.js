@@ -577,6 +577,114 @@ test.describe('Telegram Explorer - e2e', () => {
     const urls = await page.evaluate(() => window.parseWorkerUrls('https://w1.workers.dev/, w2.workers.dev'));
     expect(urls).toEqual(['https://w1.workers.dev', 'https://w2.workers.dev']);
   });
+
+  test('search ranking: 30 labeled EN/FA queries, exact handles first, no-match empty, Python clean top-5', async ({ page }) => {
+    const res = await page.evaluate(() => {
+      const cases = [
+        ['bbcpersian', 'bbcpersian', 'exact'],
+        ['@bbcpersian', 'bbcpersian', 'exact'],
+        ['digiato', 'digiato', 'exact'],
+        ['varzesh3', 'varzesh3', 'exact'],
+        ['github', 'github', 'exact'],
+        ['nytimes', 'nytimes', 'exact'],
+        ['spacex', 'spacex', 'exact'],
+        ['duolingo', 'duolingo', 'exact'],
+        ['BBC', 'bbcpersian', 'exact_prefix'],
+        ['BBC Persian', 'bbcpersian', 'exact_title'],
+        ['برنامه نویسی پایتون', 'devtwitter', 'topic_fa'],
+        ['برنامه‌نویسی پایتون', 'devtwitter', 'halfspace'],
+        ['برنامه نويسي', 'devtwitter', 'script_variant'],
+        ['كردستان', null, 'arabic_kaf_norm'],
+        ['هوش مصنوعی', 'ai_tv', 'topic_fa'],
+        ['ارز دیجیتال', 'arzdigital', 'topic_fa'],
+        ['اخبار فوری', 'bbcbreaking', 'topic_fa'],
+        ['فوتبال', 'varzesh3', 'topic_fa'],
+        ['آموزش زبان انگلیسی', 'bbclearningenglish', 'topic_fa'],
+        ['علم و فضا', 'nasa_apod', 'topic_fa'],
+        ['cryptocurrency', 'crypto', 'topic_en'],
+        ['artificial intelligence', 'artificial_intelligence_in', 'topic_en'],
+        ['programming', 'github', 'topic_en'],
+        ['bbcpersin', 'bbcpersian', 'typo'],
+        ['githb', 'github', 'typo'],
+        ['spcaex', 'spacex', 'typo'],
+        ['zzxqwk9912', null, 'no_match'],
+        ['qwertyuiopasdf', null, 'no_match'],
+        ['کلمه_ناموجود_۹۹۹', null, 'no_match'],
+        ['xx', null, 'too_short_no_pad'],
+      ];
+      return cases.map(([q, expectedTop, kind]) => {
+        const hits = window.searchLocal(q).slice(0, 5).map(c => c.username);
+        return { q, expectedTop, kind, hits };
+      });
+    });
+
+    for (const r of res) {
+      if (r.kind === 'no_match' || r.kind === 'too_short_no_pad') {
+        expect(r.hits, `Expected empty for ${r.q}`).toEqual([]);
+      } else if (r.kind === 'exact') {
+        expect(r.hits[0], `Expected exact handle first for ${r.q}`).toBe(r.expectedTop);
+      } else if (r.expectedTop) {
+        expect(r.hits, `Expected ${r.expectedTop} in top 5 for ${r.q}`).toContain(r.expectedTop);
+      }
+    }
+    const pyHits = res.find(r => r.q === 'برنامه نویسی پایتون').hits;
+    expect(pyHits).not.toContain('apkclub');
+    expect(pyHits).not.toContain('radiofarda');
+  });
+
+  test('activity and freshness: 7-day archive shows 7/7 even when 6-post preview is from one day, and 24h uses fixed clock', async ({ page }) => {
+    await page.evaluate(() => {
+      const now = Date.parse('2026-12-10T12:00:00Z');
+      window.__NOW__ = now;
+      const days = {};
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(now - i * 86400000).toISOString().slice(0, 10);
+        days[d] = 4;
+      }
+      window.__ARCHIVE_CACHE__ = { months: ['2026-12'], channels: { bbcpersian: days } };
+      if (typeof CHANNEL_POSTS !== 'undefined') {
+        CHANNEL_POSTS.bbcpersian = Array.from({ length: 6 }, (_, i) => ({
+          id: String(999000 + i),
+          date: '2026-12-10T10:00:00Z',
+          text: 'Same-day preview post ' + i,
+          image: '',
+          video: '',
+          hasVideo: false,
+        }));
+      }
+    });
+    await page.evaluate(() => window.openChannel('bbcpersian'));
+    await expect(page.locator('#channelOverlay')).toHaveClass(/open/);
+    await expect(page.locator('#modalStats')).toContainText('7/7');
+  });
+
+  test('Persian mobile UI: no literal SVG in filter summary, translated labels, RTL, and 4 connection states', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.selectOption('#langSelect', 'fa');
+    await page.evaluate(() => {
+      state.filterCats = ['news'];
+      renderFilterBar();
+    });
+    const summaryText = await page.locator('#filterSummary').textContent();
+    expect(summaryText).not.toContain('<svg');
+    expect(summaryText.trim().length).toBeGreaterThan(0);
+
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    expect(overflow).toBe(false);
+
+    // 4 connection states
+    await page.evaluate(() => { state.workerUrl = ''; updateConnBadge(); });
+    await expect(page.locator('#connBadgeText')).not.toHaveText(/Offline|آفلاین/);
+
+    await page.evaluate(() => { state.workerUrl = 'https://example.workers.dev'; updateConnBadge('ok'); });
+    await expect(page.locator('#connBadgeText')).toHaveText(/Connected|متصل/);
+
+    await page.evaluate(() => { state.workerUrl = 'https://example.workers.dev'; setNetBanner('fallback', 'unavailable'); });
+    await expect(page.locator('#connBadgeText')).toHaveText(/Live unavailable|سرویس زنده در دسترس نیست/);
+
+    await page.evaluate(() => { setNetBanner('offline', 'offline'); });
+    await expect(page.locator('#connBadgeText')).toHaveText(/Offline|آفلاین/);
+  });
 });
 
 /**

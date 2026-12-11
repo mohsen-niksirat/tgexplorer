@@ -244,7 +244,10 @@ function classifyChannelTier(ch, prevPosts) {
   const metaMap = new Map();
   let withPosts = 0;
   let liveFetched = 0;
+  let freshSuccess = 0;
+  let validEmpty = 0;
   let cacheReused = 0;
+  let fetchFailed = 0;
   let nextIdx = 0;
   let doneCount = 0;
 
@@ -264,11 +267,24 @@ function classifyChannelTier(ch, prevPosts) {
       const tier = classifyChannelTier(ch, prev);
       const shouldFetch = forceAll || tier === 1 || (tier === 2 && ((i + slot) % 2 === 0)) || (tier === 3 && ((i + slot) % 4 === 0));
       let posts = [];
+      let statusLabel = 'cached';
       if (shouldFetch) {
         const res = await fetchPosts(ch);
         liveFetched++;
         if (res.meta) metaMap.set(String(ch.username).toLowerCase(), res.meta);
-        posts = res.posts && res.posts.length ? res.posts : prev;
+        if (!res.ok) {
+          fetchFailed++;
+          statusLabel = 'failed';
+          posts = prev;
+        } else if (res.posts && res.posts.length) {
+          freshSuccess++;
+          statusLabel = 'fresh';
+          posts = res.posts;
+        } else {
+          validEmpty++;
+          statusLabel = 'empty';
+          posts = prev;
+        }
       } else {
         posts = prev;
         cacheReused++;
@@ -279,13 +295,13 @@ function classifyChannelTier(ch, prevPosts) {
         withPosts++;
       }
       doneCount++;
-      process.stdout.write('\r  [' + doneCount + '/' + db.length + '] ' + ch.username + ' (T' + tier + (shouldFetch ? '' : ':cached') + ') -> ' + posts.length + ' posts      ');
+      process.stdout.write('\r  [' + doneCount + '/' + db.length + '] ' + ch.username + ' (T' + tier + ':' + statusLabel + ') -> ' + posts.length + ' posts      ');
     }
   }
 
   await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
-  if (withPosts < 10) {
-    console.log('Too few channels fetched (' + withPosts + ') - keeping existing posts.js, exit 1');
+  if (withPosts < 10 || (liveFetched > 0 && freshSuccess === 0 && fetchFailed === liveFetched)) {
+    console.log('Crawl failed (withPosts=' + withPosts + ', fresh=' + freshSuccess + ', failed=' + fetchFailed + ') - keeping existing artifacts, exit 1');
     process.exit(1);
   }
   // --- Retention: keep the archive within a rolling RETENTION_DAYS window ---

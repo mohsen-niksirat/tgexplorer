@@ -154,7 +154,11 @@
     "rss_feed": "Flux RSS",
     "find_similar": "Chaînes similaires",
     "channel_digest": "Résumé récent",
-    "copy_list_link": "Copier le lien de la liste"
+    "copy_list_link": "Copier le lien de la liste",
+    "conn_static": "Catalogue local",
+    "conn_unavailable": "Service en direct indisponible",
+    "conn_offline": "Hors ligne",
+    "filter_lang": "Langue"
   },
   "ui": {
     "all": "Tout",
