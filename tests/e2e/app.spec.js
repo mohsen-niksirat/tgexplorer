@@ -108,9 +108,9 @@ test.describe('Telegram Explorer - e2e', () => {
     await page.evaluate(() => window.openChannel('bbcpersian'));
     await expect(page.locator('#channelOverlay')).toHaveClass(/open/);
 
-    // Four stat cards: posts per day, total posts, active days, last post.
+    // Five stat cards: posts per day, total posts, active days, last post, last refresh.
     const stats = page.locator('#modalStats .stat-card');
-    await expect(stats).toHaveCount(4);
+    await expect(stats).toHaveCount(5);
     await expect(page.locator('#modalStats')).toBeVisible();
 
     // The activity chart is drawn on a canvas and can switch between the
