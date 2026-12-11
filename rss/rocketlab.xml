@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/rocketlab.xml" rel="self" type="application/rss+xml"/>
     <description>We build rockets and spacecraft that open access to space</description>
     <language>en</language>
-
+    <item>
+      <title>Modern missile threats move fast, but HASTE moves even faster. We&apos;ve been select…</title>
+      <link>https://t.me/rocketlab/545</link>
+      <guid isPermaLink="true">https://t.me/rocketlab/545</guid>
+      <pubDate>Thu, 10 Dec 2026 21:16:08 GMT</pubDate>
+      <description>Modern missile threats move fast, but HASTE moves even faster. We&apos;ve been selected by LockheedMartin for a HASTE launch to demonstrate new missile defense technology to intercept long-range threats before they can re-enter Earth&apos;s atmosphere. More info: https://t.co/X4QZp0B2Ah</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Zkl-uLemmzxOa_CKNypp4MnV8blhw0nnldZgaxJfAih5OiWSIDXrJkINS12flOUrETAX7VD9XUdL8qCCLrfE2V-WBhRj9nPnPS4btG8wrErKqP8edFc8IXQ_hNTNOVMcHBfP0O7YWAb-yZ8Fs_bFKPcj6XhToekW-WjmeuRzLRp7mf50ck6hIN-4OPD8t4T5O-1hqQuiQNRf2Fz-B77w1qwsG874HZuYbiorZFTUAfYc_pbpl32WqOp0cPUzfocYrZX1lYzHZrhc6GMNy-t4pXCrWFteoOmNCw3-G0s0U8dIksnOHZ5riLO7CvGZR4a2fr87HXke8c11JnKnkGUZmg.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

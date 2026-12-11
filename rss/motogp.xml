@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/motogp.xml" rel="self" type="application/rss+xml"/>
     <description>The official Telegram channel of MotoGP</description>
     <language>en</language>
-
+    <item>
+      <title>Check out all the details about the 2027 calendar and start times here 📰 https:…</title>
+      <link>https://t.me/motogp/1035</link>
+      <guid isPermaLink="true">https://t.me/motogp/1035</guid>
+      <pubDate>Fri, 11 Dec 2026 18:34:28 GMT</pubDate>
+      <description>Check out all the details about the 2027 calendar and start times here 📰 https://motogp.io/4AgPaKc</description>
+      <enclosure url="https://cdn4.telesco.pe/file/hWWu0UgBR8qHjUWBTqqHQVusTFORJqSVKClNR1n-n9-bkiV4LMR-PcDtzToyI4lfiCP2mfr70MqOOq9HQy8ztmbT21vL3YPVy5elHXY19BdDfkl7rSL1zqz7IdRqi8EqNF0_scKuaw8YVNLRvdBsKK7p1QLk3pbt7qvTmbMRUuZO2S6N7NZjrMJUdaZz1ygQRjkVBDFk6zgfZnCcxAhAwIQuE7Pe_lArz_NhfTlEcdyJnpSoQM0lnk8RkKh_S_H_TIi4mK62ucMOOlB4E7hNbwQGtadJagMQ58j5dMGx9bhNLewv3gFq3oUmTjX0ZK6XhcucMNrmE3XUpoj6hghr3Q.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

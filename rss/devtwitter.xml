@@ -7,6 +7,58 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>۹۹ درصد تخفیف روی مینی دوره فرندز! 🎁 مینی‌دور ه آموزش زبان انگلیسی با سریال فرن…</title>
+      <link>https://t.me/devtwitter/14304</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14304</guid>
+      <pubDate>Fri, 11 Dec 2026 19:30:00 GMT</pubDate>
+      <description>۹۹ درصد تخفیف روی مینی دوره فرندز! 🎁 مینی‌دور ه آموزش زبان انگلیسی با سریال فرند (Friends) لینگانو با ۹۹٪ تخفیف فقط برای کاربران تلگرام 🤩️ ️️️️️ ✅ ۴۰ جلسه آموزشی با دیالوگ‌های سریال فرندز ✅ آموزش کاربردی لغات، گرامر، تلفظ و اصطلاحات ✅ تقویت همزمان هر ۴ مهارت ✅ یادگیری مکالمات طبیعی و اصطلاحات پرکاربرد انگلیسی ✅ دسترسی مادام‌العمر به دوره ✅ پشتیبانی نامحدود و ۲۴ ساعته اساتید لینگانو همین الان می‌تونین با پرداخت فقط ۸۵ هزار تومان ، مینی‌دوره آموزش زبان با سریال فرندز رو از طریق لینک زیر تهیه کنین. 🔥 👇🏼 🔗 خرید مینی دوره فرندز فقط با ۸۵ هزارتومان</description>
+      <enclosure url="https://cdn4.telesco.pe/file/LwZcdFNGO2lOY_eOWNdKaI3KgWkLiDTzD7GGVFyLDH7KR0niggN8ZtahOzXB5gzQ9MtQD4Pf5FwoBwd-YUMWHwj-Sbdd75fEsKwYlM4gctio79r9Njw1mBfUEheIkkNRcM16m6X0X3dTmOajZvYBuMivzAQAn1PoktpGAuAc696XCVnl77OoABoUKi09P8aagAo5zU3B69GLkp3kRNLl_EUdYzNqSpGUMYnhUyarSaOYfG7YJWw8k2QAeyIMLGnwsv45ad8eFB4YeqyT3rDpcS8FIl2YjLO32iuQ9acpI1ynsq2IwoNmf9gDyPrmIKGIAG9GjipkuklrRZgCzxOx1w.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>چطوری یه تسک که چند ساعت طول میکشه رو به یک agent بسپاریم؟ راه حلش استفاده از یک…</title>
+      <link>https://t.me/devtwitter/14303</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14303</guid>
+      <pubDate>Fri, 11 Dec 2026 19:15:00 GMT</pubDate>
+      <description>چطوری یه تسک که چند ساعت طول میکشه رو به یک agent بسپاریم؟ راه حلش استفاده از یک prompt طولانی تر نیست. برای چنین تسکی دو تا مشکل ممکنه پیش بیاد مشکل اول context anxiety: وقتی که context window پر میشه، ایجنت سررشته کاری که داشت میکرد رو از دست میده و بعضی از مدل ها کارها را ناقص و سرسری تموم می کنند. مشکل دوم اینه که اگر از یک agent بخواهیم که به کار خودش امتیاز بده به یک خروجی متوسط امتیاز عالی میده. حالا چطور harness ای بسازیم که بتونه یه تسک چند ساعته رو بدون نظارت انجام بده؟ ۱. استفاده از Planner یک پرامت چند جمله ای رو به یک spec کامل برای محصول تبدیل می کنیم. و سطح رو در حد product نگه میداریم چون یک جزئیات غلط فنی در اینجا به همه sprint ها سرایت می کند. ۲. قرارداد sprint قبل از نوشتن کد، ایجنتی که قراره کد بزنه یعنی generator و ایجنتی که قراره ارزیابی کنه یعنی evaluator با هم سر اینکه done به چه معنی هست توافق می کنند و در فایلی definition of done رو می نویسند. ۳. وارد عمل شدن Generator حالا ایجنتی که قراره کد بزنه یکی یکی feature ها رو میسازه ۴. وارد عمل شدن Evaluator یعنی QA حالا ایجنت تستر اپلیکیشن رو با playwright مانند یک کاربر عادی اجرا می کنند و با توجه به معیارهایی که اول توافق شده بود امتیاز می دهد. اگر یک معیار کمتر از threshold باشد آن sprint رو fail شده حساب می کنیم. برای مثال با یک پرامت خواستیم یک بازی دو بعدی بسازیم یک agent که بخواد به تنهایی از اول همه چیز رو بسازه: ۲۰ دقیقه، ۹ دلار توکن و خروجی که اصلا اجرا نمیشد. اما یک harness به این شکل: ۶ ساعت، ۲۰۰ دلار توکن مصرف شد و ۱۶ فیچر پیاده سازی شد، ۱۰ اسپرینت چرخه اجرا شد، و در نهایت خروجی یک بازی قابل استفاده بود. بعد وقتی که یک مدل جدید و بهتر اومد، sprint ها رو حذف کردیم ولی planner رو نگه داشتیم و ایجنت QA رو به پایان هر دفعه build انتقال دادیم و ساخت یک برنامه آهنگ سازی حرفه ای در browser حدود ۳ ساعت و ۵۰ دقیقه طول کشید و ۱۲۴ دلار توکن مصرف کرد. هر چیزی که به harness اضافه می کنیم در واقع فرضی هست که مدل خودش به تنهایی نمی تواند انجام بدهد. وقتی مدل های جدید تر میایند تک تک مولفه های harness رو حذف می کنیم تا ببینیم که کدوم هنوز نیازه. @DevTwitter | &lt;Pouria Jahandideh/&gt;</description>
+    </item>
+    <item>
+      <title>نسخه‌های بدون سانسور Qwen4-35B-A3B فقط توی ۵ روز بیشتر از ۱۷ میلیون بار دانلود ش…</title>
+      <link>https://t.me/devtwitter/14302</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14302</guid>
+      <pubDate>Fri, 11 Dec 2026 18:45:33 GMT</pubDate>
+      <description>نسخه‌های بدون سانسور Qwen4-35B-A3B فقط توی ۵ روز بیشتر از ۱۷ میلیون بار دانلود شدن! ۳۵ میلیارد پارامتر، ۳ میلیارد فعال درک تصویر در مدل پایه کانتکست تا یک میلیون توکن در مدل پایه اجرای رایگان، محلی و آفلاین https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF @DevTwitter | &lt; Miss AI /&gt;</description>
+    </item>
+    <item>
+      <title>کامپوننت‌های بسیار زیبای liquid glass رو می‌تونید اینجا ببینید https://liquidgla…</title>
+      <link>https://t.me/devtwitter/14301</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14301</guid>
+      <pubDate>Fri, 11 Dec 2026 09:31:00 GMT</pubDate>
+      <description>کامپوننت‌های بسیار زیبای liquid glass رو می‌تونید اینجا ببینید https://liquidglass.onemorethink.dev/docs @DevTwitter</description>
+    </item>
+    <item>
+      <title>خب حقیقتا پشمام :))) مدل ۳۵ میلیارد پارامتری qwen4 رو به‌قدری فشرده کردن که فقط …</title>
+      <link>https://t.me/devtwitter/14300</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14300</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 GMT</pubDate>
+      <description>خب حقیقتا پشمام :))) مدل ۳۵ میلیارد پارامتری qwen4 رو به‌قدری فشرده کردن که فقط ۳.۵ گیگ رم لازم داره! اونم تازه با حفظ ۸۵٪ عملکرد مدل اصلی :| یعنی یه مدل لوکال هیولا، که رو یه گوشی ساده‌ام بالا میاد! واقعا رقابت جذابی رو بِین شرکتای بزرگ شاهدیم :) @DevTwitter | &lt; Arsham /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/M92RNa4Yliv64r3bH0vRlJX4l_PlXn8wRPLzfkHcF2hqyk-r-c0L29xDlVUS45U0HHroS6XuMuJTQm9afuBmG3exUM5bEArg7lwo80Ssxuxzm1pBY-Naysz6Jmx9hIlPQLCN86-p5CrwiztDSrRAMHONZW3SY5dlw0YCRQNXO-w4ejS5RvfkkT2d1PZpD-elPC0lbjbFSHHGRx785PdOVA4-2hcVD-y1G9ky3eXigsvQ1z7mMe2Fzc3TWvkLyKFGjjFV0rwLLeq5IiLFCGOc87Ao2xV94FUhe9d1dxmBYpRgYqgZ1qMuJw2h1D8PuYakrbSr-hqzeYfQ6HoKXefqzA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>دوره جامع پایتون: مقدماتی تا پیشرفته 🗓 شروع دوره:28 آذر 🎁 تخفیف ویژه برای دانش…</title>
+      <link>https://t.me/devtwitter/14298</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14298</guid>
+      <pubDate>Fri, 11 Dec 2026 08:32:07 GMT</pubDate>
+      <description>دوره جامع پایتون: مقدماتی تا پیشرفته 🗓 شروع دوره:28 آذر 🎁 تخفیف ویژه برای دانشجویان، فرصتی بی‌نظیر برای شما! 🔥 آموزشی که شما را به برنامه‌نویس حرفه‌ای تبدیل می‌کند و در بازار کار به شما رقابت‌پذیری بیشتری می‌دهد. همچنین برای اپلای‌های شغلی و تحصیلی شما را برتر می‌کند و به راه‌اندازی استارت‌آپ‌های شگفت‌انگیز کمک می‌کند. ⏰ 140 ساعت آموزش مجازی، با بیش از 25 پروژه و مینی‌پروژه برای تسلط کامل! 🌟 سرفصل‌های دوره شامل: 💻 تسلط بر کدنویسی پایتون 💻 علوم داده با پایتون 💻 محاسبات علمی با پایتون 💻 یادگیری ماشین با پایتون 💻 طراحی بازی و اپلیکیشن با پایتون 💻 ساخت بلاک‌چین و ارز دیجیتال با پایتون 💻 هک و امنیت با پایتون 💻 طراحی سایت با پایتون 🎁 همراه با هدایای ویژه، از جمله پکیج کسب درآمد از پایتون! همین حالا شروع کنید و بهترین نسخه خود را با ما کشف کنید! 💥 🚀 🔥 🌟 به دوستان خود نیز اطلاع دهید تا این فرصت را از دست ندهند! 🌟 👨‍🏫 برگزارکننده: شرکت آتی پژوهش امیرکبیر @kargah2018 👩‍🎓 جهت ثبت نام و کسب اطلاعات بیشتر @apa_admin12</description>
+    </item>
+    <item>
+      <title>تو این آدرس میتونید با ویندوز xp رو کاملا واقعی کار کنید: https://winxp.si/ @Dev…</title>
+      <link>https://t.me/devtwitter/14297</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14297</guid>
+      <pubDate>Fri, 11 Dec 2026 07:41:00 GMT</pubDate>
+      <description>تو این آدرس میتونید با ویندوز xp رو کاملا واقعی کار کنید: https://winxp.si/ @DevTwitter | &lt;باگ نویس قرن ۲۱/&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/dFy_jPeSsRHACyiYEUXTijyN_sA0zbcapyuEyyd35ZkY0ICcUqzWXmjI88g-IdMb1ayq99uVv5dFR2-grJLnSmzzWvODCDD4FS1KPa3rF-c5-vq8EeABlAuvJWDmhZ8FquhAIOrP1-45g093AuBiMQ8WCMPUVm3GyZCKdcj_WBfbyvISjwr9W0Uumdzv87TEAdRP3y5JLdYeR37SaGNmWu2WY-3cwFGYmMbfJHzM4IjIQ2gIq9CGugjzkTHMxRvqkMtQyKERuWQH_bkZ2aT0HmDR9jzydmYe2DLX-K-mUwejtrnGLEqYAx4pIDXlTiLW_tVUL-P9G3CNIpc-VKoMZw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>بازکردن پوشه‌های حتی بزرگ با سرعت عالی، پیش‌نمایش فایل‌ها با Space، جستجوی روان …</title>
       <link>https://t.me/devtwitter/14296</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14296</guid>
@@ -20,7 +72,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14295</guid>
       <pubDate>Thu, 10 Dec 2026 19:33:06 GMT</pubDate>
       <description>💻 اشتراک های مخصوص برنامه نویسی Antigravity - Codex - Claude Code 🚀 🔑 دریافت مستقیم API و استفاده در اپ رسمی Claude Code ⚙️ سازگاری کامل با هارنس های استاندارد (کلاود کد و کدکس و…) 🧠 دسترسی به تمامی مدل های کلاود ( Fable 5.2 - Opus 5.5 - Sonnet 5.5) 🔄 پشتیبانی از درخواست های موازی ♾️ بدون محدودیت زمانی و سقف درخواست ⚡️ اتصال مستقیم و بدون نیاز به VPN 🌐 مجهز به جستجوی وب 💎 پشتیبانی VIP و مشاوره فنی 🛒 خرید و مشاهده پلن‌ها: https://ParsGPT.ai 🎁 کد تخفیف %30 به مدت محدود : dev-twitter 🔥</description>
-      <enclosure url="https://cdn4.telesco.pe/file/JEDPw65BtD7s7mSJV8U_6tQshDYyRWIZQ2BLhMu05mqANSROYXX5fINgH1UUpwp_q3nzdkVf874LBaR6Y74x4IaA_fSZcxrrgoP6w_50NKNtjB94kpiczF2pkZDw5wxVEDgiS9a-XA7qHtkNQN9aRqVK_I364omFfRF6Zh_WOnKuP5VD-K_zsV_BxvHIIUoRtiHmYI0tqnNlEuoSl6HBNYnRfs4VZDL45eW0Ser_DmLiVJ34oM7vVZixPO-wdAIUF7jShmQSZN9Dw842WP4SNXBcDwK0DQMZKsYo3puaemZJp9gofwbn_1KGgg_HGZ-eteCN70Fors7ed6wKHEQXkA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/NT8GJk7loYCYNK8giL0KEmOA93WJL0KATiIFGpSAvUv_W1W-qyEfhBuyVKPiBW0aO5fajC19h5E2WDiFvsWVFaGN6Np-gYVyAdxQTXn0ArKltqktqkrUnk3o8goKrKPc-vcuycEn1yteg0Stjxm2G-fzLxDhiR_gj7EKT73Nz-N6sGn0_p-yeojR7wwVkOFL3TRkoigmeAVLEZ_pF9IqsaJDe26d3gwHMEvdybbOaUtoAie3LehH15xALtyXhliVDnajaw--mvEtkeJmsu3EbBGJSXLmnKefdN7djf_K6j3kPAWgXQQiLFgG2zCiqH-1ix5bOyZMrt4hynN6CiaZNg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>مبارکه! iOS 27 روی اندروید اجرا شد. یک برنامه‌نویس (وایب‌کدر) پورت نیتیو iDroid …</title>
@@ -35,7 +87,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14293</guid>
       <pubDate>Thu, 10 Dec 2026 13:47:01 GMT</pubDate>
       <description>از اول سال 2026 بیشتر از 225,000 نفر که تو حوزه تک کار میکردن لی‌آف شدن. نگه داشتن امید به آینده این شغل تخمی کار سختیه @DevTwitter | &lt; Amir /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/HD8erzV7XM-uHnHbmLd81fqYbI881CpxybMP33Ld_1mGdQj1KxYfb1nkbCuX-JYc-bkofoHPqULc579hg1jy81DNFsyc5zmtYIBMclO1SK6PKsLYpwZDM1L6xk3XfmzjlwpcFeFGjT5vtQfA0_g8oGLmufNEFDcOmU8oC4pNXgpSDAFDVbNC7G0I3pLsSOCjSO0M-0FmQQkwLM7VF1FUl2HCB4Vf6-mYhAVr2TAPNEiQozs9iSezuMIvBHDsL44SzxGArYQC1UChP8QWBsyQHAIOJXCeiC_vTuQ2PGaPyyHI5B4BVmSaC-xZ9amYI9UftdFdcsERo3v1_0_FlBxxoQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/D4AQq3BGi6V0Xm9pnFAmf62sQD6oVVR6s3M436Tp8o4ZCqD7pDZTGLVsBuIeHsKMjiJMV0zWO6WFX-GnDssfvDAqiYhlP7Bl4aUojAO_Azx7vEbASgU4UPG_59Z4XImdkh6QbtTwnLVVR9xpW5_PGt8wPmxdFt8S772oVk-uCRVQOLP2ElI794yQ84RzY3MxkeD24A0iLlzx0rCiVrd_Nf-JH7VJR3pnKZ5AoEqM6Sjw9pCR6I4AQBZ3dp4D67S0Pjw6q43cfvvEyonyf3TLbJWvhMxSPzZN1U9G5sBLzX1SUnZ5iYg5UMKPrjb7SeyozzB0jmX8cm2iqP1QI52eAw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>دوره‌های رایگان کلاد کسایی که دوست دارن AI رو از پایه یادبگیرن کلاد چند تا دوره …</title>
@@ -57,7 +109,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14290</guid>
       <pubDate>Thu, 10 Dec 2026 07:41:00 GMT</pubDate>
       <description>پروژه Immich؛ جایگزین متن‌باز (AGPL-3.0) برای Google Photos که روی سرور خودت نصب می‌شه پشتیبان‌گیری خودکار عکس و ویدیو از گوشی، جست‌وجو بر اساس اشیا و چهره، آلبوم مشترک، چندکاربره، نقشه و خاطرات روز https://github.com/immich-app/immich @DevTwitter | &lt; جاده خدا /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/EHHdZ2_x61mTd571TTKI6_uvPQQgXtqlShOzNj3dQkYVwoUeJyTaE6rmuEkIwaZhLk64-1lAt64A_--uCVWwA0J--mkYFV0aJGnl63TavVLznkksJb_Zm8NKy5de4Tyeq8d6pB-Qp7KF4ecSAenr7kBGHZuotfd_5TR9eivN0aEN7hSgrUmDx3jX636CgRtmvTsVeDJ-jeBklF7BfuaVS8UlywtQXOKLcPPyuFkOI3ux_9u3DHrTzSNIsKvbrmIuevlqIVCoJs3dNch88rY11dL61mdFkl7IrqkcVdpeYyiRqJGwmUVj4sLvwUqQwRiLSdEvHtdF4oZePu0kIDnYMA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tpuFixDwNtwek0akUx14x0z57-wzgGm1EEQ3Lo1wgS_SQZlQD8hgMV7cGv9PfR7TXn3BwD_PgFYYocooQdx_7bCddp9z2HhUwUM8Z3i_2OUiPEV7SHfuXfcPf3fqsEf09KZpQEHvLniAiC0NccDYlsUKLX3TXrTfHqLEUyX8s3ZIgQts0rthQuWtHstj9z1sd8f1i4AP1hMguLQ5kfWpxnJnV5khJgo-LU7HCO0m6d3zxy67ehiAwb0C2sgUgPsxki0G8nXxHlweCLwrhVcHXoxC0p_Sv2LrBQV0nOJ_WwlZCrS-tiEiX3geYdBym7QzQX7jpjjikCY4vYbmwuLrOg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>️ اوپن‌ای‌آی یه پروژه Open Source جالب به اسم mcpfs منتشر کرده که رویکرد استفاده…</title>
@@ -72,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14288</guid>
       <pubDate>Wed, 09 Dec 2026 19:30:00 GMT</pubDate>
       <description>۷۵ درصد تخفیف در جشنواره پاییزی لینگانو ! دوره جامع آموزش زبان لینگانو : ✅ بیش از ۷۲ ساعت آموزش = ۱۴۶ جلسه ✅ مناسب همه افراد، از مبتدی تا پیشرفته ✅ همراه با جزوه، تمرین و آزمون اختصاصی برای هر درس و ۳ هدیه ویژه برای شما 😍️ ️️️️️ 🎁 ✨ مینی‌دوره « یادگیری زبان با سریال فرندز » ✨ مینی‌دوره « آموزش زبان با موزیک » ✨ ۱ سال اشتراک رایگان هوش‌مصنوعی لینگانو (دستیار هوش مصنوعی اختصاصی لینگانو) برای دریافت جزئیات و خرید دوره با ۷۵ درصد تخفیف، کافیه کلمه‌ی «دوره» رو به آیدی زیر بفرستین: 👇🏼 🔵 @Lingano_support</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dLsXvFi8Y7djx285M_n8JZKBAEYsTwMUJrTlNvZZn5FWD7yldEUmSDlyAq60t_G3MOYeZRI71xKpSCnJeXRL2NoWDhp12JmRmV0d0WAzzn-oqV6P-InglPrrveJ1WEdNH35nypkWfqWKaCjWnMDSfboUchCF5K4CwC5xeAzJDK4WWFdL3zTCD-P5L2PnQgBVbzYFa0AFrKbQEDCPdubGYawqatdbOhNVWnyKuqip39naSjXZsr1iIIZbwnlyl2o33zDfGkXJiit9IVnHdvocltpWxZuNhmE9q1XJXMQxaGA2N8nJ1qRYuMOjyh8_-UHgQFVp5fw4fhEqvZLYwJnr8Q.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tHT9yoKiNU9uKKRWU4no9nE6iwEix387yLOz7NQ74rTZR0BlsX2OVJOQBMcyD0Pw6VIXGnfsTgi3ndZQqVoHGIs_rnrk6pZTO2vEJ-gBSSa7d1lIz3U7LGlJyKr2RrYzL9ZwkgB3y1rN2I9LxBr75B28HG-yufTRPIJYpYsetAzP6-6K3yBCp0qkZPM0cnqAUrPo8hLMXknsseZ6SEGT6mQk2THWjK-4FTzdUOoZGClakLPO-KoO_MKwBx2jUH8v_Qe2xFE9ZDDPa2IV7np3ixnVDC_gxgurfvcIDESw_7ggfUxb49Z2himQibKqi6tXr69wu9_Ra9TVy8ERh2ZwfQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>#میم_شبانگاهی وقتی ریدم به کل شبکه شرکت @DevTwitter | &lt;Hossein/&gt;</title>
@@ -80,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14287</guid>
       <pubDate>Wed, 09 Dec 2026 18:30:00 GMT</pubDate>
       <description>#میم_شبانگاهی وقتی ریدم به کل شبکه شرکت @DevTwitter | &lt;Hossein/&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/SFpL8BU98VmehLNZj90T_upuRWm0a6ZIROqxCgNKf3l0kcW_BsQyST0voYLbS203PdPYJqLASbuSK1g601Ir3_if4wpGg7FWxRHxcSHtZ_vg5458qeSGyLkC-9Pbur97VtPVsThDIoUMCwBXrOxnXY3Zm3chHXon2gFRxSoocQNzbl_pg7zSaFYsq2DnxX8IeMtGlgHbtxWuEDiBaZTXqWd5_c46mT1F9wx0wfVHa3zG-3e_RxF37tnc6eedvpSz7tZyplUekuxR9zU0VLUNVuJTSBXlz86ZftaVLwAOxwHDjJjyx3fRuwCfYzSlsVf1AN6azaV1IKuNQeqpe4uEuA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/TmrngGB9Twb1srTT71AC8rff2Aj5rNh_pPq--Rf0yzXCne3ekyiHlawwvhljyDMIKMfBdNSAFMaCvkxilF4IOWOIqfTZMfrrsJQq2pO3SKaeBOYzBLxCbPY17EDm7sTnEkscn3dSu6iiEd3RqRhbTpLddpjvkQPBAuSPWC2GyHlh9oD4f2oraKragr7p4D-aKaAMEyRgDbDY39TKTb64ZcoLIGhwEjQkmbmwmTDJjkDt-FYUjIOqevcMo4yhYxXgrMkt6w1saL1oVoAAREUgp6YbOiCAly2Q08eim20RpcS96NJCz2_fuw11YHyHbFc6HPFdTpDmkTHga0Q_69LuNA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>وقتی پروژه بزرگ می‌شه، فهمیدن معماری کد گاهی از نوشتن خود کد سخت‌تره! مخصوصاً وق…</title>
@@ -95,7 +147,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14285</guid>
       <pubDate>Wed, 09 Dec 2026 16:32:02 GMT</pubDate>
       <description>بخدا دیگه شورشو در آوردید این دیگه چه شاهکاریه https://souranyp-stack.github.io/lost-at-sea/ @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AxX69xiXUzWUJoQuwLWJA3Hc66HqxyslYxSHHMtp4xgpmAq1YSZ7QSFN1VrHjtODvHzhUY67734Lk5_AkHa1o-dqnaDmxrdPq5PFkgY5hQIxA8LvF3W9S_hZMrbch-aYJz4jtk50mcKvuf_BtX3MDX6NsXS8LBW8pem8QkhBC871WTg-mEJs2UEJSkb_whel34TQaBEmw0wYmYTe8rXIIPEk4YciSynWW-OWigaZD5-eHQvOPbjj0NB7rc48vW0P0fGFFuGNiPhmCcyJKy5wPYKCKaRzrJEkA1jbSGuwEqp9wgkxQ7p6fN3dpBCV4K8t2TRJmeaVE04MoDqJM5Y8yw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/hQPqlIhSkIIb8cEutcIV7qu80WzjRqrHA1B0D7-ZIaYk9Q5_SKLXyYtwEiV2Lc8AW2IRee9KE8CQhI-pOcy9hODPnscZHxEH8YoUKlmKfH46BXywCcdFxF2jBzwsGzj6qVuEAR01t8RJOMy0n6XLsXUphM0-NkL8gP5mWlAMEgA5vWXcRFINJ9Xb-BOU8bDj0d3RQefO_Dl-c7gMvUqiP2BKLbNMsAEQwwReF-PRdeMpEpmm5n_FlPTST7LIN9qDnsDVNen7c4oulGpWBbrsZyeBmD5Zyu8eJc06ybTdiwAma16J7SlrUaUwympYDEf6GSMTb10PibIzFNni2SorMg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>💻 اشتراک های مخصوص برنامه نویسی Antigravity - Codex - Claude Code 🚀 🔑 دریافت …</title>
@@ -103,62 +155,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14284</guid>
       <pubDate>Wed, 09 Dec 2026 15:34:22 GMT</pubDate>
       <description>💻 اشتراک های مخصوص برنامه نویسی Antigravity - Codex - Claude Code 🚀 🔑 دریافت مستقیم API و استفاده در اپ رسمی Claude Code ⚙️ سازگاری کامل با هارنس های استاندارد (کلاود کد و کدکس و…) 🧠 دسترسی به تمامی مدل های کلاود ( Fable 5.2 - Opus 5.5 - Sonnet 5.5) 🔄 پشتیبانی از درخواست های موازی ♾️ بدون محدودیت زمانی و سقف درخواست ⚡️ اتصال مستقیم و بدون نیاز به VPN 🌐 مجهز به جستجوی وب 💎 پشتیبانی VIP و مشاوره فنی 🛒 خرید و مشاهده پلن‌ها: https://ParsGPT.ai 🎁 کد تخفیف %30 به مدت محدود : dev-twitter 🔥</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eIVeloFMu0oJBJ2Sz1ITvXKdpUCAuHUlTw_9TN7jLT0FJRE-kjtooH_cHXpYNsUwFD_L9qeNx-h1iRDVIN2eSJIUY5HOkwUThZTNlyk9IBGx8CG6eMzt21FHtQndhShPjunI_kvGs-DHi4mgQhgx6aE0tfGCDvWcS67efC-P4Wie--FvZ6BXO_MiJ-tsj1rHwKqoUTVz-0DOMDKt8FOGVFg2BS6qBtvo2NSqY8ynv4qi5nbRo0SrRvabINE7F-mCqBIhQTrg_gwwo_HZQCz4GEy9JDFDz-5khLJWnz7lgZWe6XRA7F_2JTehRluQMTJ_XfN1JzxsIDe7JeVKctHgAA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یه خانوم با الهام از بازی GTA 6 یه اپ ساخته که کارهای روزمره رو برای پارتنرش تبد…</title>
-      <link>https://t.me/devtwitter/14282</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14282</guid>
-      <pubDate>Wed, 09 Dec 2026 15:05:10 GMT</pubDate>
-      <description>یه خانوم با الهام از بازی GTA 6 یه اپ ساخته که کارهای روزمره رو برای پارتنرش تبدیل به مأموریت‌های بازی می‌کنه. تو این اپ، کارهایی مثل خرید گل، خرید خونه، قهوه گرفتن یا تحویل گرفتن لباس از خشکشویی روی نقشه میاد و هر مأموریت، بسته به نوع کار، بین یک تا 3 تا قلب صورتی امتیاز داره https://dangertesting.com/apps/gta-6-missions @DevTwitter | &lt; Elsiom /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QcN-1MWCvedRI6X8dLMTgmQaRBoNPeewXDRYAZkdg2rlmWWTAUhHj_b9Je65OA-lzSz6UWbKPGYsefu0Shj2AbNUhssMUygRaF6eIjcgKP9FnmsOeRArUxmdWBt2ojgSECu31oLzdoFZsDi805qA3J5lkravXwn5GiydTDuGnxbIeWI17uNcvi86giV-oYNGnWxqo3Flgq4HENor1nP585q4lbjlMhkMTo68213sAzfpFuyHujcfI0WGO7p923dkmBhi_OE1ccA-XeDIBIoua99msYsqYXDAtFXwaCbGFjd5SHbgqig7M9umGmUGhrg57ecQFPDJ61IgfjqVcn8bcQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اجازه بدید نپذیرم @DevTwitter</title>
-      <link>https://t.me/devtwitter/14281</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14281</guid>
-      <pubDate>Wed, 09 Dec 2026 13:47:00 GMT</pubDate>
-      <description>اجازه بدید نپذیرم @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Ry7hqXB5LrTofgcc7COFz6PTkCa4787YDouoxoU_6eHDXWBhvlMXXl6OaGu0BWDBy901whWp_gMWrd_9c27uuyz9rhjn9eMu9XV8z3DGabRyRi4aNE8gz_pOQyzimx2slv3tDVcxwc1GB_h9gvLwSNqay4ObpTxk14ou7WMWEbKFwJ75V17fG2G13BKDCUJVTB60aMtQKM-W2ltXtA6ljt1mogo08LA9AJUkhJGIdAdm530mhd4_pGzHVzGuxuewonXpLiSybQImpRiKnYI7Wa7NtY9Kvjy1thbZP_Nh-7IBOp9McWXRHnk-3xhYhwEcuFlp_yKjXyKpDueVTIinnQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اولین پروژه‌م روی گیت‌هاب منتشر شد! ایده xrad-agent یا «دستیار خردمند» از همون ن…</title>
-      <link>https://t.me/devtwitter/14280</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14280</guid>
-      <pubDate>Wed, 09 Dec 2026 13:00:22 GMT</pubDate>
-      <description>اولین پروژه‌م روی گیت‌هاب منتشر شد! ایده xrad-agent یا «دستیار خردمند» از همون نیازی اومد که قبلاً گفته بودم: به‌جای اینکه همه‌چیز رو بندازیم گردن مدل‌های گرون، هر مدل رو بذاریم سر کاری که واقعاً بهتر انجام می‌ده. باهاش می‌تونی برای OpenCode، Claude Code، Codex و بقیه Harnessها، مدل‌ها رو تو این پنج نقش بچینی: • مدل PRIMARY برای اجرای workflow و کارهای روزمره در نظر گرفته می‌شه. • مدل CREATIVE مخصوص ایده‌پردازی و کارهای بصریه. • مدل TECHNICAL برای reviewهای فنی و hardening استفاده می‌شه. • مدل SUPERVISOR یک final review مستقل از خانواده‌ای متفاوت انجام می‌ده. • مدل ECO کار رو بدون delegation به agentهای دیگه پیش می‌بره. فرق اصلیش با ابزارهای چندعاملی و orchestrator رایج اینه که خودش agent اجرا نمی‌کنه و کارها رو بینشون جابه‌جا نمی‌کنه. فقط مشخص می‌کنه هر نقش رو کدوم مدل بگیره، هزینه‌ش چقدر می‌شه و بعد تنظیمات مناسب همون ابزاری که استفاده می‌کنی رو برات می‌سازه. یعنی لازم نیست یک چارچوب یا فرایند جدید به کارهات اضافه کنی. مدل‌های موجود رو بررسی می‌کنه، قیمت، توانایی و تنوع خانواده‌هاشون رو توی پیشنهادها در نظر می‌گیره و برای هر ابزار خروجی جدا می‌سازه. پروژه بدون وابستگی اضافه نوشته شده و یک مسیر قطعی هم داره که بدون فراخوانی مدل زبانی، پیشنهادها رو تولید می‌کنه. تو یک سناریوی مشخص با تعداد و اندازهٔ توکن یکسان، این ترکیب حدود ۸۶٪ کم‌هزینه‌تر از سپردن همهٔ کارها به یک مدل گرونه. (هزینهٔ واقعی به مدل‌ها و قیمت سرویس‌دهندهٔ خودت بستگی داره.) خوشحال می‌شم استفاده کنید، نظرتون رو بگید و اگر دوست داشتید بهش Star بدید و توی بهتر کردنش مشارکت کنید: https://github.com/CallMeDiegoJr/xrad-agent/ @DevTwitter | &lt; Diego Jr /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/q6UDAz1tE0K6eQ4A74ERb79wjdoFU2B_gLlH-rOtr-5AYv3k2g9omyNv1J9_LQamS232GvR_TQ0EELAabP8udJuuS6Q7Gp3RL7uzuYzozGTsbyf6wdog6E9vXn0g8Y4kJHw1_ZaX-uEExCMlLiPnAEbbLv2EzsAPJTKxYkCiHCW7TNUDV_BzAg6Zdh3QDsytQvy2XBhz0wE294XG8P9BqLW2lF4aBoX3rSDn6WpIcYiEWR0eAgoc125j3jU5Nw7V7a3kgzpCEFj_v1egj83itLMLeR2VzS_c8UrU_Fd08jpPyaAdYBf9tlSV3qYLG-DyM8ysBjs4Fwnc9j7wGEtlAw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اگه فقط کلاود رو به خاطر هارنس و محیطی که بهتون می‌ده دوست دارید، نمی‌خواد ریسک …</title>
-      <link>https://t.me/devtwitter/14279</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14279</guid>
-      <pubDate>Wed, 09 Dec 2026 12:05:00 GMT</pubDate>
-      <description>اگه فقط کلاود رو به خاطر هارنس و محیطی که بهتون می‌ده دوست دارید، نمی‌خواد ریسک بن شدن رو بپذیرید. Open claw رو نصب کنید و هر اشتراک هوش مصنوعی‌ای که دارید رو بهش وصل کنید و از محیطی که بهتون می‌ده لذت ببرید. از محیط کلاود بسیار امکانات بیشتری داره. https://openclaw.ai/ @DevTwitter | &lt; نویدشون /&gt;</description>
-    </item>
-    <item>
-      <title>در عصر AI، وقتی کدنویسی رو به ابزارهایی مثل Claude Code می‌سپاریم، نقش ما به‌عنو…</title>
-      <link>https://t.me/devtwitter/14278</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14278</guid>
-      <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
-      <description>در عصر AI، وقتی کدنویسی رو به ابزارهایی مثل Claude Code می‌سپاریم، نقش ما به‌عنوان برنامه‌نویس چیه؟ قراره صرفاً تماشاچی باشیم؟ قطعاً نه! برنامه‌نویس حرفه‌ای فقط کدنویس نیست؛ بلکه یک تحلیلگر، تصمیم‌گیرنده و معمار نرم‌افزاره. رسیدن به این سطح، بدون دانش عمیق و یادگیری مستمر ممکن نیست. ما این بستر رو برای تو آماده کردیم. با پلتفرم CardDev دانش عمیق‌تری بساز و برای نقش‌های جدی‌تر در دنیای جدید نرم‌افزار آماده شو. 🌐 https://aiflashcard.dev سه فصل اول تمام کتاب‌ها رایگان و بدون نیاز به اشتراک! چنل ما در تلگرام https://t.me/aiflashcarddev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/K1AxOaVeAs9XhLQI_oEX-v5SHz4vbr2A3XlD2HlH3kdr0qqZbAdBYJYxBWVJYQUwuKRg_P5jFDEqCdQaltU99jaoLXNvGfp6CyTDeFdiGFMaxD6uIonJnnV-YlI_E1jLqJFGOmLD587d9kleMY8C42kkE2AmRez_8FoSKHtp-QxLINSd0D2wH6rR0thfhNiSHfY7I0mk81NFGsug6R6vBc3g0wv8JX5Tzh6LYCSpTa662zomekrSvWyROvsWlI2R85EbHtm9G21HMBJp7tX1nSnsHy5fUU_HeP8U0zWzI8m-pylNEp0HTdLWrbQe1HRdFN0iuAdBOdZY4un5Qv8LmQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>تازگیا روی یه ریپو کار می‌کنم که Skillهای موردنیازم رو توش می‌ذارم. مثلاً این کا…</title>
-      <link>https://t.me/devtwitter/14277</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14277</guid>
-      <pubDate>Wed, 09 Dec 2026 09:43:00 GMT</pubDate>
-      <description>تازگیا روی یه ریپو کار می‌کنم که Skillهای موردنیازم رو توش می‌ذارم. مثلاً این کاور رو می‌شه مستقیماً از روی کد جنریت کرد؛ با تغییرات دقیق، خروجی قابل پیش‌بینی و امکان ورژن‌کنترل، برخلاف Image Generation. میتونین از اینجا نصب کنین. ممنون میشم استار بدین https://github.com/vahidvdn/skills @DevTwitter | &lt; Vahid /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mOXnKQBpAZ1oHGoiZMB7DyfeVlpKTBK0BntyT6fk4OZdAAmmd6KGOTANK4-AAPvstXltz6Jos-ZffZKhOhP1N6yvv-LZUwimlzksRT8j1mX3kMCPAKdfA0rsGSeo0pPHz5ZMC_QrFIbtIyD4cvWrlWQb4wCglLXpS9IUUjv8gQf7K-85jtiQ7xjJUQSsh-Pfnal3I4TGafgBGn_gFbQMVoaMdXBNtzTT-Zls9awJu9p7wKK12yNaEVejL9ztmJpaG-cI4A_IQFCcsIG-0kVJzyh-GqeETj9KvOXNHjvyUIriK8coPbXAVRqScHX9K7mP_wzVYOvpjlQDdO4CKMYNhQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اجرای بازی کانتر استریک روی نرم افزار نقشه‌کشی اتوکد! یه نفر با یه پلاگین ۲۴ مگا…</title>
-      <link>https://t.me/devtwitter/14275</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14275</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
-      <description>اجرای بازی کانتر استریک روی نرم افزار نقشه‌کشی اتوکد! یه نفر با یه پلاگین ۲۴ مگابایتی، بازی CS1.6 رو با گرافیک خطی و مپ معروف Dust2 داخل خود AutoCAD اجرا کرده و ۵به۵ با بات‌ها بازی می‌کنه! کاربرد: رئیست فک میکنه مشغول کاری ولی تو داری یه دست کانتر میزنی https://github.com/mihonder/AutoCAD-CS @DevTwitter | &lt; Elsiom /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Y_OAIv2kXIxXtkadAWuenqoHQH-ALSUI4-d3fbukBaTmA3NBaTrJQdTzV3hWsZbQQ-bl-R5W0Gc_J8VkaIJVH6CnW_EXOAm5DPezOJLKWJIGNwQBUCAVCyQEYjGuiIUzLjJPNUjmP3odfrzGIoqSYmDRTtRQqAoDXBRsMed-ryJ99ng1Gn_hMqgWrhW7DJEGUaIDZH6YeoCvz6kA-s4H8MBVrVrzo1k0V2lQ2tGzR7PYi87huunR01GLQ9cjXpBKagbNGMBCEM9_FQs-0Rl7PWVZ4Pb2379GofQLIAjVQMaCb4F1l6WQ3qa5WnAWxMXOm_mqaNE5-JsmFxMTlUBeMw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/uyZYnrqbWN9FTmm-x9HOVq80_32bGX0BiD6k2WwfJGoOsPOkORvwHamKZqaeAh-b_JvJvOO7oDrCrbd2BAmwXISLUGnE8LwtdJb-G4s0BqOllUf2K7Irz-1rtYs7eoYTCKTDYXe-4HXodV79h7DeoBdaUFtSfsPHeHzYZnTUUOVqh8u3_bRcjSYDuqyf2fBj-nQHfcbHSVlD0ghUinGbb5HlknE5JJrSuf9jgN8Yd86QHy4LpFmA9NsqXBXvH0tvUxFlCBcJieCBSD6earff2biitMTXwHforhzMwH6vG_7fOStwy9UzICi71WtNdjmlLUS-nK_AJVUHkg1GDNpw7A.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
