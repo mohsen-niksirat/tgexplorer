@@ -7,6 +7,83 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响 Mozilla 通报日本 CA 运营商 SECOM Trust Systems 的部分签发环境以启…</title>
+      <link>https://t.me/zaihuapd/45735</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45735</guid>
+      <pubDate>Sat, 12 Dec 2026 13:39:45 GMT</pubDate>
+      <description>日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响 Mozilla 通报日本 CA 运营商 SECOM Trust Systems 的部分签发环境以启动时间作为随机数生成器的种子来生成证书序列号，导致序列号不够随机、可被复现。 问题由第三方研究者发现，Mozilla 于 2026 年 10 月 30 日在 bugzilla 通报；SECOM 于 11 月 5 日更换生成器并移除时间依赖种子，此后签发的证书不受影响。截至 11 月 30 日，仍有 143,179 张受影响证书有效。 Mozilla 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>听说 6.3 Astra 又让人惊到瘫坐，想收集一下真实用例——你们用它做了哪些事？ 🌸 科技圈 · 茶馆 · 投稿</title>
+      <link>https://t.me/zaihuapd/45734</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45734</guid>
+      <pubDate>Sat, 12 Dec 2026 11:16:38 GMT</pubDate>
+      <description>听说 6.3 Astra 又让人惊到瘫坐，想收集一下真实用例——你们用它做了哪些事？ 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>微软呼吁美国明年上半年立法，禁止发布破解加密等危险 AI 能力 微软总裁布拉德·史密斯 12 月 8 日发文称，美国应在明年上半年通过两党立法，禁止企业发布危险…</title>
+      <link>https://t.me/zaihuapd/45733</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45733</guid>
+      <pubDate>Sat, 12 Dec 2026 10:29:50 GMT</pubDate>
+      <description>微软呼吁美国明年上半年立法，禁止发布破解加密等危险 AI 能力 微软总裁布拉德·史密斯 12 月 8 日发文称，美国应在明年上半年通过两党立法，禁止企业发布危险的 AI 能力。史密斯当天将与国会议员会面。 微软的五点方案包括禁止用于破解加密的 AI，禁止前沿模型在缺乏有效人类监督下自主改进，并对最先进模型实施政府监管、要求核验用户身份。 CNN 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 DeepSeek 开源华为昇腾平台生产级推理代码 DeepSeek 开源面向华为昇腾平台的 DeepInfer 生产级推理代码，优化涵盖核心算子、通信与内…</title>
+      <link>https://t.me/zaihuapd/45732</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45732</guid>
+      <pubDate>Sat, 12 Dec 2026 09:07:19 GMT</pubDate>
+      <description>🤖 DeepSeek 开源华为昇腾平台生产级推理代码 DeepSeek 开源面向华为昇腾平台的 DeepInfer 生产级推理代码，优化涵盖核心算子、通信与内存管理、推理流程及任务调度。该系统已承接 DeepSeek V4.1 Flash 的大规模线上流量。 在昇腾 950DT-PC16 UBL128 机型上，模型线上平均输入长度为 98K Tokens，P50 首字时延为 277 ms，单流输出速度达 138 Tokens/s。按闲时价格折算，单卡每小时收入为 118 元。 DeepSeek 🌸 …</description>
+    </item>
+    <item>
+      <title>Tibo 称 GPT-6.3 Astra 能较好响应带时间限制的指令 Tibo 12 月 12 日在 X 上发文称，GPT-6.3 Astra 对带时间限制的指…</title>
+      <link>https://t.me/zaihuapd/45731</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45731</guid>
+      <pubDate>Sat, 12 Dec 2026 07:37:59 GMT</pubDate>
+      <description>Tibo 称 GPT-6.3 Astra 能较好响应带时间限制的指令 Tibo 12 月 12 日在 X 上发文称，GPT-6.3 Astra 对带时间限制的指令响应良好。他建议用户试着告诉模型“快，我 2 分钟内就要”，或者“可以花 20 分钟，这事不急，我更希望结果打磨得精细”。 Tibo 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>📱 徐直军称华为 2026 年营收有望首次突破 1 万亿元，昇腾发货量已超百万 据华为心声社区消息，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称…</title>
+      <link>https://t.me/zaihuapd/45730</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45730</guid>
+      <pubDate>Sat, 12 Dec 2026 06:17:41 GMT</pubDate>
+      <description>📱 徐直军称华为 2026 年营收有望首次突破 1 万亿元，昇腾发货量已超百万 据华为心声社区消息，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称，公司 2026 年营收有望首次突破 1 万亿元人民币，整体表现好于预期。 徐直军说，2026 年昇腾发货量已突破百万，超出年初预期。他预计，未来 5 年昇腾有望实现 10 倍增长，昇腾芯片将接近每年更新一代，每代算力翻倍。 新浪财经 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 与 🤖 OpenAI 称发现互联网加密弱点，后量子密码迁移提前至 2027 年上半年 Anthropic 与 OpenAI 于 12…</title>
+      <link>https://t.me/zaihuapd/45729</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45729</guid>
+      <pubDate>Sat, 12 Dec 2026 05:23:30 GMT</pubDate>
+      <description>🤖 Anthropic 与 🤖 OpenAI 称发现互联网加密弱点，后量子密码迁移提前至 2027 年上半年 Anthropic 与 OpenAI 于 12 月 5 日发表联合声明称，两家公司研究人员在测试未发布模型时各自发现，保护互联网的部分加密存在数学弱点，这些弱点一直存在，不影响 NIST 后量子标准，对公众不构成迫在眉睫的威胁。两家公司称已向美国政府报告，并把自身系统迁移到后量子密码的时间提前至 2027 年上半年，关键系统更早完成，且不公开发现方法和时间表。 Anthropic 🌸 科技圈·…</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI 第四季度营收不及预期，GPT-6.2 表现不佳或为罪魁祸首 据《华尔街日报》报道，OpenAI 在 2026 年第四季度的营收增长慢于内部目…</title>
+      <link>https://t.me/zaihuapd/45728</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45728</guid>
+      <pubDate>Sat, 12 Dec 2026 02:49:45 GMT</pubDate>
+      <description>🤖 OpenAI 第四季度营收不及预期，GPT-6.2 表现不佳或为罪魁祸首 据《华尔街日报》报道，OpenAI 在 2026 年第四季度的营收增长慢于内部目标要求的速度。知情人士称，按一种口径计算，公司 11 月底的年化营收为 500 亿美元，与 9 月底基本持平。 据知情人士称，新模型 GPT-6.2 推出后市场反响平淡，是这段时间营收公司增长乏力的主要原因。OpenAI 发言人称，公司才刚开始发掘人工智能的经济潜力，广告业务正在快速扩张。 华尔街日报 | @faststocknewss</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天…</title>
+      <link>https://t.me/zaihuapd/45727</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45727</guid>
+      <pubDate>Sat, 12 Dec 2026 02:23:31 GMT</pubDate>
+      <description>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天起向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户及 API 开放，API 价格不变，每百万 token 输入 8 美元、输出 40 美元。 新模型首次可直接理解音频和视频。Plus、Pro、Business 用户用量提高到上一代的 3 倍，API 速度提升 25%。新增持久模式（Persistent…</description>
+    </item>
+    <item>
+      <title>OpenFreeMap 称 GitHub 搞反赞助分成比例抽走大头 OpenFreeMap 于 12 月 10 日称，自 2024 年 9 月收到首笔一次性赞助…</title>
+      <link>https://t.me/zaihuapd/45726</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45726</guid>
+      <pubDate>Sat, 12 Dec 2026 02:04:45 GMT</pubDate>
+      <description>OpenFreeMap 称 GitHub 搞反赞助分成比例抽走大头 OpenFreeMap 于 12 月 10 日称，自 2024 年 9 月收到首笔一次性赞助以来，GitHub Sponsors 将约 5400 美元赞助款计为手续费。个人赞助逾 4200 美元，因0%抽成搞反为100%抽成分文未到账；一笔 1000 美元的机构赞助仅到账 60 美元，恰好等于额外收取的6%手续费。 OpenFreeMap 已提交支持工单，并建议用户在问题解决前改用月度赞助。 Hyperknot 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🍏 iOS 27.2 沙盒逃逸漏洞被公开（含 27.3 beta） forcequitOS 于 11 月 8 日发布零日沙盒逃逸 PoC worse_quer…</title>
+      <link>https://t.me/zaihuapd/45725</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45725</guid>
+      <pubDate>Sat, 12 Dec 2026 01:13:38 GMT</pubDate>
+      <description>🍏 iOS 27.2 沙盒逃逸漏洞被公开（含 27.3 beta） forcequitOS 于 11 月 8 日发布零日沙盒逃逸 PoC worse_query，支持 iOS 26.0–26.7.2 及 27.2（含 27.3 beta），可访问系统路径并修改应用数据。该漏洞为 bad_query 继任者，需配置 App Group，作者强调仅供开发研究，与越狱无关。 虽然已提交苹果审核，但尚未封堵。社区迅速跟进，出现 GestaltX 等基于此的工具。请用户注意安全风险。 @forcequitOS…</description>
+    </item>
+    <item>
       <title>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天…</title>
       <link>https://t.me/zaihuapd/45724</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45724</guid>
@@ -68,83 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45716</guid>
       <pubDate>Fri, 11 Dec 2026 08:16:14 GMT</pubDate>
       <description>特朗普签署行政令，推动各州严打暴力犯罪 美国总统特朗普在 FBI 局长卡什·帕特尔和司法部长托德·布兰奇陪同下签署行政令，责成司法部与愿意参与的州长和州议会建立打击暴力犯罪全国协定，联邦政府将优先向落实协定的州提供拨款、执法支援和培训。协定要点包括： ⦁ 对驾车枪击、持械抢劫、持械劫车、持械入室侵犯、谋杀未遂以及暴力人身或性侵犯，推动判处最低 30 年至终身监禁，或不得假释的终身监禁 ⦁ 对惯犯和帮派成员实施审前羁押 ⦁ 支持各州立法根除境内所有犯罪帮派 ⦁ 对过度宽纵累犯的法官和官员，以及明知庇护应被遣返的外国籍罪犯的政客，处以民事处罚 ⦁ 犯有严重暴力罪行的未成年人按成年人起诉 ⦁ 联邦政府优先向落实协定的州提供拨款、执法支援和培训 ⦁ 对杀害警察者判处死刑 The White House 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>123 网盘停止免费用户上传和下载文件 123 网盘调整免费用户政策，免费账号无法上传或下载任何文件，自己网盘里保存的文件也不例外。蓝点网登录测试后确认，上传文…</title>
-      <link>https://t.me/zaihuapd/45715</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45715</guid>
-      <pubDate>Fri, 11 Dec 2026 07:52:01 GMT</pubDate>
-      <description>123 网盘停止免费用户上传和下载文件 123 网盘调整免费用户政策，免费账号无法上传或下载任何文件，自己网盘里保存的文件也不例外。蓝点网登录测试后确认，上传文件时提示“当前无可用上传流量额度”；下载一个 5.5 GB 文件时，页面显示剩余下载流量为 0B。 想继续使用，用户需要开通会员或按次付费。截图显示，VIP 连续包月首月 6 元，到期后按每月 18 元自动续费；连续包年 88 元，原价 198 元。也可以只为单次下载付费，示例中 5.5 GB 文件的价格是 1 元，但不包含会员权益。123 网盘没有公布这次调整的原因。…</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI在华首家实体公司落地上海 人民财讯12月11日电，近日，奥链（上海）供应链管理有限公司成立，注册资本50万元，经营范围包含：供应链管理服务；软…</title>
-      <link>https://t.me/zaihuapd/45714</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45714</guid>
-      <pubDate>Fri, 11 Dec 2026 07:15:52 GMT</pubDate>
-      <description>🤖 OpenAI在华首家实体公司落地上海 人民财讯12月11日电，近日，奥链（上海）供应链管理有限公司成立，注册资本50万元，经营范围包含：供应链管理服务；软件开发；货物进出口等。企查查股权穿透显示，该公司由OAI International, Inc.全资持股。 据媒体报道，美国AI公司OpenAI近期在中国注册成立全资子公司，布局在华供应链管理、软件开发及电子硬件销售等相关业务。这是OpenAI在华落地的首家实体公司。 基本概况 ：该公司于2026年10月12日注册成立，认缴资本50万元，由美国 OAI International, Inc.（OpenAI Group PBC旗下）全资持股，法定代表人为 OpenAI 税务与贸易事务副总裁 Stephen Anthony Bonovich。 证券时报 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🌙 Kimi Work 接入 30 多款办公插件，上线技能录制功能 12 月 9 日，Kimi 宣布 Kimi Work 接入 30 多款办公插件，涵盖飞书、…</title>
-      <link>https://t.me/zaihuapd/45713</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45713</guid>
-      <pubDate>Fri, 11 Dec 2026 07:03:23 GMT</pubDate>
-      <description>🌙 Kimi Work 接入 30 多款办公插件，上线技能录制功能 12 月 9 日，Kimi 宣布 Kimi Work 接入 30 多款办公插件，涵盖飞书、钉钉、企业微信、腾讯会议和 WPS云文档等。用户连接并授权后，Kimi 可在授权范围内调用这些工具，协助处理跨软件任务。 本次更新还上线了「技能录制」功能，目前仅支持 macOS 桌面端。用户演示一次操作，Kimi 就能将流程整理成可重复使用的技能。 Kimi 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 千问 App 上线“千问大小姐”主题，国内首个获官方认领的网友共创 IP 千问 App 上线“千问大小姐”主题，用户点击侧边栏上方的“扇子”标志，或在聊天…</title>
-      <link>https://t.me/zaihuapd/45712</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45712</guid>
-      <pubDate>Fri, 11 Dec 2026 06:12:03 GMT</pubDate>
-      <description>🤖 千问 App 上线“千问大小姐”主题，国内首个获官方认领的网友共创 IP 千问 App 上线“千问大小姐”主题，用户点击侧边栏上方的“扇子”标志，或在聊天框发送“召唤大小姐”，即可与这一形象聊天互动。据 IT之家报道，这是千问首个由网友共创、获官方认领并入驻的 IP 形象。 官方称，“千问大小姐”此前在网上走红，围绕她的二创作品不断出现。网友给她的设定是“出身豪门却天天打工”。 IT之家 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>内地与香港快速支付系统互联进展顺利，部分服务预计最快年中推出 据报道，中国人民银行与香港金融管理局正积极推动两地快速支付系统的互联互通项目，目前进展顺利。该项目…</title>
-      <link>https://t.me/zaihuapd/45711</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45711</guid>
-      <pubDate>Fri, 11 Dec 2026 05:12:06 GMT</pubDate>
-      <description>内地与香港快速支付系统互联进展顺利，部分服务预计最快年中推出 据报道，中国人民银行与香港金融管理局正积极推动两地快速支付系统的互联互通项目，目前进展顺利。该项目旨在为两地居民和经贸活动提供更高效便捷的跨境支付服务，部分服务预计最快将在2025年年中推出。 此互联服务将提供全天候（7×24）实时到账功能。届时，两地居民仅需输入收款方的手机号或账户号，即可进行即时小额跨境汇款。该项目是深化内地与香港金融合作的重要举措之一，其技术对接测试已于去年底完成。 IT之家 📮 投稿 ☘️ 频道</description>
-    </item>
-    <item>
-      <title>GTA 6 斩获包括年度游戏在内的 7 项 TGA 大奖 2026 TGA 年度游戏：《侠盗猎车手 6》（Grand Theft Auto VI） 🌸 科技圈…</title>
-      <link>https://t.me/zaihuapd/45710</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45710</guid>
-      <pubDate>Fri, 11 Dec 2026 04:19:04 GMT</pubDate>
-      <description>GTA 6 斩获包括年度游戏在内的 7 项 TGA 大奖 2026 TGA 年度游戏：《侠盗猎车手 6》（Grand Theft Auto VI） 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic CEO Amodei 回忆百度经历：简历险被筛掉，后因与吴恩达分歧离职 Anthropic 首席执行官 Dario Amodei 在《…</title>
-      <link>https://t.me/zaihuapd/45709</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45709</guid>
-      <pubDate>Fri, 11 Dec 2026 03:58:55 GMT</pubDate>
-      <description>🤖 Anthropic CEO Amodei 回忆百度经历：简历险被筛掉，后因与吴恩达分歧离职 Anthropic 首席执行官 Dario Amodei 在《时代》专访中回忆，2014 年申请百度旧金山 AI 实验室时简历几乎被弃，招聘经理 Greg Diamos 因其在斯坦福癌症研究期间合著的论文邀他面试。他在百度的研究显示模型规模与语音识别表现直接相关，成为 AI “Scaling Law”的早期探索依据。 他称自己常通宵工作，后与实验室首席科学家吴恩达在商业化与基础研究方向上产生分歧，争论后收到离职邮件离开百度。吴恩达对此拒绝置评。 Big Technology 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>《影之刃零》获 TGA2026 最佳动作游戏 12 月 11 日，2026 年游戏大奖（TGA 2026）公布，《影之刃零》（Phantom Blade Zer…</title>
-      <link>https://t.me/zaihuapd/45707</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45707</guid>
-      <pubDate>Fri, 11 Dec 2026 03:13:04 GMT</pubDate>
-      <description>《影之刃零》获 TGA2026 最佳动作游戏 12 月 11 日，2026 年游戏大奖（TGA 2026）公布，《影之刃零》（Phantom Blade Zero）获得最佳动作游戏。 游民星空 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Grok Bot 登陆 Apple Watch Grok Bot 于 12 月 10 日宣布登陆 Apple Watch。随帖发布的视频展示了手表上的对话…</title>
-      <link>https://t.me/zaihuapd/45706</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45706</guid>
-      <pubDate>Fri, 11 Dec 2026 02:15:41 GMT</pubDate>
-      <description>🤖 Grok Bot 登陆 Apple Watch Grok Bot 于 12 月 10 日宣布登陆 Apple Watch。随帖发布的视频展示了手表上的对话界面，助手以语音问候用户，屏幕同步显示文字。 Grok Bot 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>👁️ 英伟达拟保留部分海外客户所用 AI 芯片的所有权以防走私 12 月 10 日，英伟达首席执行官黄仁勋在美国众议院闭门听证会上说，公司计划保留向部分海外云…</title>
-      <link>https://t.me/zaihuapd/45705</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45705</guid>
-      <pubDate>Fri, 11 Dec 2026 01:56:32 GMT</pubDate>
-      <description>👁️ 英伟达拟保留部分海外客户所用 AI 芯片的所有权以防走私 12 月 10 日，英伟达首席执行官黄仁勋在美国众议院闭门听证会上说，公司计划保留向部分海外云服务商交付的 AI 芯片的所有权，并定期检查，以防芯片被转运至中国。 美国和新加坡有关部门正调查英伟达前客户 Megaspeed 是否涉嫌向中国走私先进芯片。众议院情报委员会民主党领袖吉姆·海姆斯认为，英伟达的新措施来得太迟，力度也不够。 路透社 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 调查显示全球受访者最希望 AI 更安全，低收入国家最希望更容易用上 AI Anthropic 公布的调查显示，被问及公司应作出哪些改变…</title>
-      <link>https://t.me/zaihuapd/45704</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45704</guid>
-      <pubDate>Fri, 11 Dec 2026 01:34:26 GMT</pubDate>
-      <description>🤖 Anthropic 调查显示全球受访者最希望 AI 更安全，低收入国家最希望更容易用上 AI Anthropic 公布的调查显示，被问及公司应作出哪些改变时，全球受访者最主要的诉求是让 AI 更安全，低收入国家受访者则最希望更容易用上 AI。 诉求因地区而异。北美、欧洲和东亚首选更安全的 AI，受访者担心 AI 超出人类控制或被滥用；非洲和拉丁美洲首选扩大使用机会，撒哈拉以南非洲受访者说 AI 太贵的可能性是北美受访者的四倍。 AnthropicAI 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,41 @@
     <description>آموزش ساخت اتومیشین با N8N و سایر ابزارهای هوش مصنوعی دریافت سفارش ساخت اتومیشن یا ورکلفلو سفارشی 👇 @ghanbari_88 هاست رایگان n8n👇 n8nhosting.ir</description>
     <language>fa</language>
     <item>
+      <title>ورک فلو مانیتورینگ ریسک ریزش مشتریان Zendesk و ارسال هشدار در Slack شناسایی تیکت…</title>
+      <link>https://t.me/n8n_files/3010</link>
+      <guid isPermaLink="true">https://t.me/n8n_files/3010</guid>
+      <pubDate>Sat, 12 Dec 2026 11:30:33 GMT</pubDate>
+      <description>ورک فلو مانیتورینگ ریسک ریزش مشتریان Zendesk و ارسال هشدار در Slack شناسایی تیکت‌های Zendesk با رضایت پایین، ثبت در Google Sheets و ارسال هشدار فوری به Slack برای جلوگیری از ریزش مشتریان. ⏬ Download 🆔 @n8n_files</description>
+    </item>
+    <item>
+      <title>ورک فلو همگام‌سازی پیشرفته تیکت‌های Zendesk با Google Sheets همگام‌سازی تیکت‌های…</title>
+      <link>https://t.me/n8n_files/3009</link>
+      <guid isPermaLink="true">https://t.me/n8n_files/3009</guid>
+      <pubDate>Sat, 12 Dec 2026 11:30:32 GMT</pubDate>
+      <description>ورک فلو همگام‌سازی پیشرفته تیکت‌های Zendesk با Google Sheets همگام‌سازی تیکت‌های Zendesk با گوگل شیت، تحلیل SLA، ایجاد داشبورد آماری و ارسال هشدار تیکت‌های فوری به Slack. ⏬ Download 🆔 @n8n_files</description>
+    </item>
+    <item>
+      <title>ورک فلو اتوماسیون پاسخ به تیکت‌های Zendesk با GPT-4o-mini اتوماسیون پاسخ به تیکت…</title>
+      <link>https://t.me/n8n_files/3008</link>
+      <guid isPermaLink="true">https://t.me/n8n_files/3008</guid>
+      <pubDate>Sat, 12 Dec 2026 11:30:32 GMT</pubDate>
+      <description>ورک فلو اتوماسیون پاسخ به تیکت‌های Zendesk با GPT-4o-mini اتوماسیون پاسخ به تیکت‌های Zendesk با استفاده از هوش مصنوعی GPT-4o-mini و داده‌های Google Sheets جهت ارسال پاسخ خودکار via Gmail. ⏬ Download 🆔 @n8n_files</description>
+    </item>
+    <item>
+      <title>ورک فلو سیستم پیگیری خودکار تیکت‌های معلق Zendesk اتوماسیون پیگیری تیکت‌های معلق…</title>
+      <link>https://t.me/n8n_files/3007</link>
+      <guid isPermaLink="true">https://t.me/n8n_files/3007</guid>
+      <pubDate>Sat, 12 Dec 2026 11:30:32 GMT</pubDate>
+      <description>ورک فلو سیستم پیگیری خودکار تیکت‌های معلق Zendesk اتوماسیون پیگیری تیکت‌های معلق Zendesk با ثبت در گوگل شیت، ارسال ایمیل Gmail و ایجاد تسک در ClickUp. ⏬ Download 🆔 @n8n_files</description>
+    </item>
+    <item>
+      <title>ورک فلو اتوماسیون ارسال فایل‌های حجیم با TransferNow سیستمی برای دریافت فایل از …</title>
+      <link>https://t.me/n8n_files/3006</link>
+      <guid isPermaLink="true">https://t.me/n8n_files/3006</guid>
+      <pubDate>Sat, 12 Dec 2026 11:30:32 GMT</pubDate>
+      <description>ورک فلو اتوماسیون ارسال فایل‌های حجیم با TransferNow سیستمی برای دریافت فایل از طریق فرم وب و ارسال خودکار فایل‌های حجیم تا ۵ گیگابایت با استفاده از API سرویس TransferNow. ⏬ Download 🆔 @n8n_files</description>
+    </item>
+    <item>
       <title>ورک فلو خلاصه‌ساز خودکار اخبار روزانه با Gemini AI و Slack اتوماسیون جمع‌آوری اخ…</title>
       <link>https://t.me/n8n_files/3005</link>
       <guid isPermaLink="true">https://t.me/n8n_files/3005</guid>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://t.me/n8n_files/2991</guid>
       <pubDate>Thu, 10 Dec 2026 18:30:52 GMT</pubDate>
       <description>ورک فلو سیستم تایید هویت دو مرحله‌ای با تماس صوتی و ایمیل اتوماسیون تایید هویت دو مرحله‌ای شامل ارسال کد تایید از طریق تماس صوتی ClickSend و ایمیل برای اعتبارسنجی کاربران. ⏬ Download 🆔 @n8n_files</description>
-    </item>
-    <item>
-      <title>ورک فلو همگام‌سازی داده‌های جذب کمک مالی از گوگل شیت به SinergiaCRM انتقال خودکا…</title>
-      <link>https://t.me/n8n_files/2990</link>
-      <guid isPermaLink="true">https://t.me/n8n_files/2990</guid>
-      <pubDate>Thu, 10 Dec 2026 18:30:52 GMT</pubDate>
-      <description>ورک فلو همگام‌سازی داده‌های جذب کمک مالی از گوگل شیت به SinergiaCRM انتقال خودکار داده‌های اهداکنندگان از Google Sheets به SinergiaCRM، شامل ایجاد مخاطب و ثبت تعهدات پرداخت برای کمپین‌های جذب حضوری. ⏬ Download 🆔 @n8n_files</description>
-    </item>
-    <item>
-      <title>ورک فلو تبدیل خودکار پست‌های تلگرام به محصولات ووکامرس اتوماسیون انتقال پست‌های …</title>
-      <link>https://t.me/n8n_files/2989</link>
-      <guid isPermaLink="true">https://t.me/n8n_files/2989</guid>
-      <pubDate>Thu, 10 Dec 2026 18:30:51 GMT</pubDate>
-      <description>ورک فلو تبدیل خودکار پست‌های تلگرام به محصولات ووکامرس اتوماسیون انتقال پست‌های کانال تلگرام و تبدیل آن‌ها به محصولات در فروشگاه ووکامرس به همراه مدیریت تصاویر و دسته‌بندی‌ها. ⏬ Download 🆔 @n8n_files</description>
-    </item>
-    <item>
-      <title>ورک فلو ساخت ویدیوهای هوشمند از تصاویر و انتشار در یوتیوب و تیک‌تاک اتوماسیون تب…</title>
-      <link>https://t.me/n8n_files/2988</link>
-      <guid isPermaLink="true">https://t.me/n8n_files/2988</guid>
-      <pubDate>Thu, 10 Dec 2026 18:30:51 GMT</pubDate>
-      <description>ورک فلو ساخت ویدیوهای هوشمند از تصاویر و انتشار در یوتیوب و تیک‌تاک اتوماسیون تبدیل تصاویر به ویدیو با مدل Vidu، تولید عنوان سئو شده توسط AI و انتشار خودکار در یوتیوب و تیک‌تاک. ⏬ Download 🆔 @n8n_files</description>
-    </item>
-    <item>
-      <title>ورک فلو ثبت خودکار داوطلبان در SinergiaCRM اتوماسیون ثبت داوطلبان در SinergiaCRM…</title>
-      <link>https://t.me/n8n_files/2987</link>
-      <guid isPermaLink="true">https://t.me/n8n_files/2987</guid>
-      <pubDate>Thu, 10 Dec 2026 11:31:08 GMT</pubDate>
-      <description>ورک فلو ثبت خودکار داوطلبان در SinergiaCRM اتوماسیون ثبت داوطلبان در SinergiaCRM از طریق فرم، مدیریت مخاطبان بر اساس NIF و ارسال اعلان ایمیلی به تیم. ⏬ Download 🆔 @n8n_files</description>
-    </item>
-    <item>
-      <title>ورک فلو خزش نقشه سایت و ذخیره در پایگاه داده برداری برای RAG استخراج خودکار لینک…</title>
-      <link>https://t.me/n8n_files/2986</link>
-      <guid isPermaLink="true">https://t.me/n8n_files/2986</guid>
-      <pubDate>Thu, 10 Dec 2026 11:31:08 GMT</pubDate>
-      <description>ورک فلو خزش نقشه سایت و ذخیره در پایگاه داده برداری برای RAG استخراج خودکار لینک‌ها از نقشه سایت، خزش محتوا با Crawl4AI و ذخیره‌سازی متون پاک‌سازی شده در پایگاه داده برداری Supabase برای کاربردهای RAG. ⏬ Download 🆔 @n8n_files</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,62 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>От одной фотографии до полноценного лица, способного улыбаться и выражать эмоции…</title>
+      <link>https://t.me/vibecoding_tg/4640</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4640</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:53 GMT</pubDate>
+      <description>От одной фотографии до полноценного лица, способного улыбаться и выражать эмоции. Чувак менее чем за два часа превратил один ИИ-портрет в полноценного MetaHuman с ригом, татуировками и работающей мимикой. Вот что он делал: 1. Референсы. Начал с одного ИИ-портрета моряка, созданного в Nano Banana 3, а затем попросил модель сгенерировать ещё четыре ракурса того же лица. 2. Планирование. Передал Claude Code своё краткое описание традиционного процесса создания MetaHuman и несколько обучающих видео с YouTube. Классический процесс выглядит так: сначала создаётся скульпт или скан головы, затем в Blender под него подгоняется шаблонная сетка MetaHuman, текстуры кожи запекаются на UV-развёртку шаблона, после чего готовая модель переносится в Unreal Engine. 3. Исходная голова. Вместо ручного скульптинга использовал Meshy 7.5 с режимами Multi-View и 4K Ultra. Сервис обрабатывает все четыре ракурса за одну генерацию, благодаря чему сохраняет пропорции лица с разных сторон. Даже после запекания текстур мелкие морщины остались различимыми. 4. Подгонка модели. Claude Code через MCP подогнал шаблон MetaHuman под полученную голову в Blender 5.2, а затем перенёс её в Unreal Engine 5.8.4. 5. Текстуры кожи. Полученную базовую цветовую карту пропустил через Nano Banana 3, чтобы выровнять освещение. На втором этапе обработал карту нормалей, чтобы сделать детали кожи более выраженными при освещении в Unreal Engine. Весь процесс управлялся текстовыми запросами прямо из терминала. 6. Татуировки. Всего один запрос: Nano Banana 3 создала изображения татуировок на белом фоне, а Claude Code добавил каждую из них в виде отдельного декаля. Теперь каждую татуировку можно независимо перемещать и изменять её размер. 7. Лицо и риг. Ещё несколько запросов помогли приблизить форму лица к исходному референсу. Растительность на лице добавил из встроенной библиотеки MetaHuman в Unreal Engine, после чего настроил лицевой риг и анимации. Всё это объединил Comfy Router: один API-ключ в Claude Code обеспечивает доступ к Nano Banana и Meshy без необходимости переключаться между сервисами. Что ещё предстоит доработать: улучшить запекание текстур кожи, исправить швы на затылке и доработать нависшие веки. Это только первая часть. Если процесс покажет хорошие результаты на других лицах, автор подготовит его в виде готового инструмента, который можно будет запускать на собственных фотографиях.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/sXyxiY4xGVESbWuU-8stwhx4RaMSATDCMCPTITv8AFD-7dy9nUd5yyT9iGCVCXK6QsXeKiO_ccaYhCVqi16Pxt-pyW1hQHwlzY9hg-cKacaVH3d2k7eY7tnfA_PIwwITGgOw509tfSfxOs4McjEhVlasgwulFmkNgzvQXdHZmWx3bkX4upHoEEJb8TppidJAI7Wjod51622DsutN3yMeRCF7Wi2jgxfO7vn0RnEeu4cZcPJzzi00X6K-0CiHBEz2_6lVFAn-N4ywg347jGl22ceS6gvimw6oXH_2p6-Pr1cAbfoHRhhLwpIH9xGsJ9NA1PDmuNs5HrMFLZJMNXIDgA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Команда Fireworks AI дообучила DeepSeek V4.1 Flash и создала Forge-cyber-1 — мод…</title>
+      <link>https://t.me/vibecoding_tg/4638</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4638</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:01 GMT</pubDate>
+      <description>Команда Fireworks AI дообучила DeepSeek V4.1 Flash и создала Forge-cyber-1 — модель, специализирующуюся на поиске и устранении уязвимостей в ПО. Результаты на 100 открытых задачах CWE-bench v2: - 70,1% pass@1 по их оценкам. Это на 11,9 процентного пункта выше базовой модели. - Результат сопоставим с Claude Opus 5.5 (67,3%) и находится между показателями Gemini 4 Hydrogen (69,5%) и Gemini 4 Carbon (70,5%). - Все три официальных результата попадают в их 95-процентный доверительный интервал, поэтому показатели считаются сопоставимыми. - Стоимость использования примерно в 25 раз ниже, чем у Claude Opus 5.5. https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair</description>
+      <enclosure url="https://cdn4.telesco.pe/file/K1rs8_ukPSR2gRKsR4xAfXauUMhcgMQM8dlUS4jnXxZ8VPp9H5cmTibJfWLkA35F5YLuzv9AKCNoslIE_SNrWVNq5rIUmBpsu01a3ycRI6ZXOdjJ3IzRPCWyq6ouq4tDE58v1NNWWiJY2dmUws5tkLvmig8gQqgfZLbyEF2esDPm08X4Aa53lbKbcJmvwjvfQgENRjNy8OEXA459aYcjwDPQFzGc8CtqrbYotW6jU1qfE4EIqQysMR2kr6rbhOmGzH0wvQ90ulGXYPbuENzThh9w3FwaZDt3c8JjeSr2McUZbNn3BJ328mdDTsT9_eF0JCFSn2B-iarO5PpSrV1KmA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra Max заняла первое место в Code Arena: WebDev. Модель набрала 1829 …</title>
+      <link>https://t.me/vibecoding_tg/4637</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4637</guid>
+      <pubDate>Sat, 12 Dec 2026 07:41:01 GMT</pubDate>
+      <description>GPT-6.3 Astra Max заняла первое место в Code Arena: WebDev. Модель набрала 1829 баллов, став лидером рейтинга. OpenAI также вернулась на первое место среди лабораторий, опередив Anthropic на 12 баллов.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/sItB5Qdx-V9pbpEaIiIUmvhXPIC6TIT55k0QopudRRUlSEtZRtt4FYuoKju8mvTinNXlwbFpNuNkq8CT9tmIcfFiHbK_djtCiRoiMRhiKLBQeywpEUrYaj9BJJgd7SeVzDA_PQIKBdAzC2q2-TZTnlYBmE1vmwUK7NqUQZS0w6GDBznhcIEmogmw77EDfHKz2JklPKzt7z5rw-i5fm5uOK5PRD3mMFfurPS6FO94j0Z3PfUiFck_fSgoHSY8QA9Ju_-Ynhp4HdcADvrmaQGdtjipjsXR1jI8J-pdtmnxpu4OwaWYPQr9ezBjDCLiBI_TgqzFjVLrzjosyGzHpHFzxg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>WeChat открыла исходный код WeMM-Embedding-Omni. https://github.com/Tencent/WeMM…</title>
+      <link>https://t.me/vibecoding_tg/4636</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4636</guid>
+      <pubDate>Sat, 12 Dec 2026 07:01:01 GMT</pubDate>
+      <description>WeChat открыла исходный код WeMM-Embedding-Omni. https://github.com/Tencent/WeMM-Embedding Модель доступна в пяти вариантах: 0,9B, 3B, 5B, 9B и 35B. По заявлению разработчиков, все версии превосходят ранее выпущенную Google модель Gemini Embedding 2. Одна модель способна одновременно обрабатывать текст, изображения, визуальные документы, аудио и видео, преобразуя их в единое векторное пространство. Благодаря этому на этапе поиска больше не нужно объединять несколько специализированных моделей для работы с разными форматами данных. Поиск поддерживает чередование разных типов данных в одном запросе. Модель также умеет одновременно кодировать видеокадры и звуковую дорожку, сохраняя связи между ними. Основные сценарии применения: - Мультимодальные RAG-системы. - Семантический поиск по разным форматам: поиск изображений, видео и аудиозаписей по текстовому запросу. - Кластеризация данных. - Создание мультимодальных баз знаний. Версия на 0,9 млрд параметров подходит для создания персональной мультимодальной базы знаний непосредственно на локальном устройстве. https://huggingface.co/collections/tencent/wemm-embedding</description>
+      <enclosure url="https://cdn4.telesco.pe/file/OnBhSQwaLQSeqWhZeXG9RmEKQWTRYkfn9TfzMm6lrOEJzpEG_IBd5KHarSqfZmM7-No3B8s8dpBJl10e3d-RkQ8tzy8WKovdZXkEXFfHOg_jA4JmFr4SrFD1n1DQ_Q4U52DDFL9ABSpHECWkbIE8FjWW_kjMJnY0uJvh6BsRYgr5Ur0CddO5QsM4pDc-VTnz-yHjq6nSICsc0qlPJhjaZ1cla0OpzJRFR6TI3uBhWRXEJdpV8XsJY2uvunBeZgbKH6fuk6fv5ewzWUk7vPZKTP0YS_IRrLC6vNrHrubgVAEPDV01dN1NjOyscs8Skjk05WulCSuAPB-ugQe4zABHjA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Google представила Gemini Transcribe 1 и Gemini Transcribe Live 1 — две модели п…</title>
+      <link>https://t.me/vibecoding_tg/4635</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4635</guid>
+      <pubDate>Sat, 12 Dec 2026 06:01:01 GMT</pubDate>
+      <description>Google представила Gemini Transcribe 1 и Gemini Transcribe Live 1 — две модели преобразования речи в текст, предназначенные для голосовых ИИ-агентов и обработки длинных аудиозаписей в режиме реального времени. Gemini Transcribe Live 1 заняла первое место в Voice Arena среди моделей потокового распознавания речи. Она сохраняет высокую точность даже при наличии акцентов и посторонних разговоров на фоне. Gemini Transcribe 1 поддерживает обработку аудиозаписей продолжительностью до 8 часов и формирует временные метки для каждого слова. Обе модели позволяют разработчикам добавлять до 1 000 пользовательских терминов, что помогает точнее распознавать узкоспециализированную лексику и сложную техническую терминологию. Начиная с сегодняшнего дня модели постепенно становятся доступны в приложении Gemini и на YouTube, где будут использоваться для автоматического создания субтитров, в том числе для Shorts. Также они доступны в Google AI Studio, через Gemini API и в Gemini для бизнеса. В ближайшее время поддержка появится в Chrome и Antigravity. Бесплатная транскрибация аудио уже доступна: → gemini-transcribe-1: 300 запросов в день, 30 запросов в минуту, 100 000 токенов в минуту. → gemini-transcribe-live-1: 50 000 токенов в минуту для транскрибации аудио в реальном времени. → Данные аудио на бесплатном тарифе используются для улучшения продуктов Google. → На платном тарифе данные не используются для этих целей. Стоимость — около $0,19 за час записанного аудио и $0,38 за час транскрибации в реальном времени. Для обработки конфиденциальных записей используйте платный тариф. https://aistudio.google.com/docs/rate-limits</description>
+      <enclosure url="https://cdn4.telesco.pe/file/aVimieZ30IEYSmrRZhfz4BdAt1hR2e8HIRK93lLECMt9mF5yAORsO-7Gk-Lg66BbaS_NSHkeKJnbhSDCCoKZafc_fSutnE71RrhkXYRiaKDe2M3nDueT66BoeJ6nN4Et_yfLSf-4k5ssplkOMke75xW5e2fKTZv7XS3K1Tz-yp2I0ORDT8s_6AOeoRDOd-S82TSh9sacsUbxlENsFyiMK7Xx8P9o7Vaiah8_mxsIW1Tq1JvHvu7OIhwrqVIZsr3AGfMigldkeNdVzlnxln_Iz3OOeWZKuCVHhxKyKXuLbz5uY1b9xqn0QN7kd0Y6Bsq5ZqIEXG_-juJJ0GTxfzrCdA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Чувак собрал в одном месте 630 готовых стилей для создания 3D-анимаций с помощью…</title>
+      <link>https://t.me/vibecoding_tg/4634</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4634</guid>
+      <pubDate>Sat, 12 Dec 2026 05:32:01 GMT</pubDate>
+      <description>Чувак собрал в одном месте 630 готовых стилей для создания 3D-анимаций с помощью GPT-6.3 Astra 🤩 Каждый стиль сопровождается шестисекундным роликом, исходным кодом на C++ и готовым промптом с подробным описанием геометрии, текстур, освещения и движения камеры. Вы можете выбрать понравившийся вариант, скопировать промпт и передать его своему ИИ-агенту. Дальше можно свободно экспериментировать и менять результат под свои задачи. Сайт: https://cpp-3d-styles.petergostev.chatgpt.site/ GitHub: https://github.com/petergpt/cpp-3d-styles</description>
+      <enclosure url="https://cdn4.telesco.pe/file/hX9dIu_oEHJlrdHJ09RvaN9JAZYJcwzEZ-htQ3eX_FJu8Z0aZTDi-NO_MCR9g_tKtr9lFN2Qm9xX1g4qLQQ6nJ16B7c4yS1vuZYrioBqo1n8P0p2EDiqztqz0GhBLPWmRgD3pN7_L2F7luUo8hbYewEqh68lJ9zedtRgtRhPeAm422Hd8BHLuv-hqdP96tL9gsobKKkwFvEkue7C5xNDnG_veRPAjgDDxxqpRMFCuYRbU-aA6d3XF43I6GEZ3LNAm07PCnORCNLl2noIskvaJDL_a6a4LWA0GhhE1EsQF3U6RF5HHvklMUWTD5sgwEZ3mH1sQbKG8ATMd5gIuXZd6w" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вышла GPT-6.3 Astra ! После долгого ожидания OpenAI наконец выпустила новую моде…</title>
+      <link>https://t.me/vibecoding_tg/4631</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4631</guid>
+      <pubDate>Sat, 12 Dec 2026 03:32:01 GMT</pubDate>
+      <description>Вышла GPT-6.3 Astra ! После долгого ожидания OpenAI наконец выпустила новую модель. Главное: - Улучшенные возможности программирования и создания интерфейсов. - Впервые появилась встроенная поддержка понимания движения и звука. - Генерация через API стала на 25% быстрее в режимах Standard и Fast. - В 3 раза увеличены лимиты использования для пользователей Plus, Pro и Business. - Новый режим рассуждения Persistent позволяет модели самостоятельно работать часами. Astra способна работать над сложными задачами до 24 часов подряд, например переносом кода на другую платформу, разработкой игр или мониторингом длительных процессов. - Стоимость API осталась такой же, как у GPT-6.2 Astra. Также cегодня ожидается сброс лимитов. Так что самое время израсходовать оставшийся лимит.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/OtUp_Tqx0D08_rJK1gWcmBfXYy1mg2V4mvDJVOWjkhdH1yCdU0dk79Fj0GbKrIz4uzOSZ_PiX2p6QKlYUFGfJD-mkaSSW-dwJfdWz8xxnhZvRM0OXIR5_PnpvQOEB_zV_uTsg9VGSf-boj4SdN1WlkOEKsUQ4LAaWvMNeM2RSoTbi953_-w91FxfHvGAr8vY8Bg83YozWVhvWPSEQbFijkSO1qRyPIy2nj9nwCuP4f-hK0fCuPNYQXqyNDowszY18lKuNZiBXrtxWwGwmJ_BI0SzzpnAfP00lEDvfiQbdutBlti48Ezve84SPSxDytLB9_tVoaZ39tRIFDUOgTcrlQ" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Вайб-кодинг #4630</title>
       <link>https://t.me/vibecoding_tg/4630</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4630</guid>
@@ -26,7 +82,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4628</guid>
       <pubDate>Fri, 11 Dec 2026 07:59:57 GMT</pubDate>
       <description>Claude Duet вышел из стадии превью. 🦀 Это проактивный ИИ-агент для работы, который подключается к вашим инструментам, например электронной почте и календарю, самостоятельно находит задачи и приступает к их выполнению, не дожидаясь отдельных поручений. Claude Duet предоставляет некоторым пользователям тарифов Pro, Max, Ultra и Team кредиты на сумму $500 в неделю. Предложение действует до 8 января. Но сначала стоит ознакомиться с ограничениями: - Суточный лимит может составлять $75 за 24 часа. - Неиспользованные кредиты сгорают при еженедельном обновлении лимита. - Сессии Claude Code, Cowork, режим Fast и Fable на тарифе Pro по-прежнему расходуют лимиты подписки, даже при использовании Claude Duet. Перед началом работы проверьте раздел Settings → Usage, чтобы не столкнуться с неожиданными ограничениями. https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer</description>
-      <enclosure url="https://cdn4.telesco.pe/file/vw6ZiGBQwkl1g0l8omxd4yClVDErmYz9wFZ9n5CPQV1nrATls9QncXj3md5MGmQbPWO6VyDDQk45TwZR2_o_dQh9C_dR4iCgsgub_lINOY15CWIa4bRNWozxu6jxBc2hF8SflO7GYpJ1JqA7YY283drfE8WLh-B13TPdpnEb0MYGv0lWimZ_Zq3wAoRdw6LQL_iL0shCKtWakW_xwhJkVGbly5LFUkoxUS3mOmN9UH1ZwE5jK6zAL0OmIdElycreTUF3f3lJjaWb1zNGBQwiuENC_y-Sekk1YYKtGRKz_RW9a9OqNRCsZzJwEfw3CXF0WcuXksXZ4N-yye7wSvorWA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/nkvTM0plCr5f6h_qB9epJpdLr9S9-y3QMm8Vbakf5SpG5Dq4mz31jFGq4z7PBLt8lvOOo0GF3E_U7BqU9DaFmWZbstMdOlxvXAWIC91wqnRdxCmIUnViDWiavrb_rAJM3ZCZ6Ex2slSAOVIiXjVJ82Sg0rXeSDoUQW5Zhxf1uzv-irwwgGef-Pek32ovQLIefZuu_0tr8mxdbHooloVgsKgo9ViI43T-LRaBdrdRfwo8ReLn7HOVygB50ne1tGqbKQ8iXT-ZJxtnPg0nLt3vbw5iIEX1FbRU5-F_1CHuCWekmHwLUYERPv2JDkavG27nyDUohBNXW7BWcfSFWN-Phw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Джаксен, инженер-дизайнер интерфейсов, выложил в открытый доступ собственный нав…</title>
@@ -34,7 +90,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4627</guid>
       <pubDate>Fri, 11 Dec 2026 07:05:19 GMT</pubDate>
       <description>Джаксен, инженер-дизайнер интерфейсов, выложил в открытый доступ собственный навык для создания иконок. Один навык для Claude Code, Codex и Cursor. Он позволяет подбирать иконки в соответствии со стилем приложения или создавать с нуля собственные наборы чётких и качественных иконок. https://github.com/Jaksenc/icon-design</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cSUyzI4ajAUAHMSRYmPv4ULbJ_QMliSg7YclHyVkZJwde9dfKyxNHIbh9iEeQJVGqksPUK8BdRrDUk7FErRFPKas_R9z8prLAMyt_a9PCHcm0M_rPJ1_BEzXxOK6tiwywYZwGZgfKCK571FDLfKsWKExzUB0e33q__jQb8hHyHE9vd821bwKeR7N-VfZBMhO89kHmp4SxyOyW7-I_K0h35ewts7ablKEJ9jMEY0ZKLEZazu-e6F_fz-IDm97SOeuMlD7oURBzCd29WOEkvHHO8YzHt7atIfCPBmSgDKrtJjLH0EjaqyhI8QsNLwy1pvp4SvLYRtd07AR6go1NlEprw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/HfjAanIcYuTF2lHjYRFsOm7TyZxMkxiysutUHYGn0czwvY1mnNa65YsjsBhs4eVkdZckF02nVJfm2gAPqwGXRpJrZT8GVbZtMKOf19iECGXxGYEAQfpson8P1_j7kIFUfRIpKwA4Mmay4kkznh3XDS7s227OWnU2ch8pj3xhx_ha9QoB6XyGdv8gQEbXlAPSGJshWaiejuF8Md7vSd6ykiuxmr7vHNkeWybW2Dsplw0SeBzAzD1QJZCs_bFrIyxf0bDNO747CpHhmo596vu9xI-jaIQ2HYUoT0EdLppKbjLgiF6WXyUZbcAGLnNjbu5GxV10byFXPMAzL2e__6Wwqw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вышла модель с открытыми весами для управления компьютером и работы в браузере. …</title>
@@ -42,7 +98,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4624</guid>
       <pubDate>Fri, 11 Dec 2026 06:14:57 GMT</pubDate>
       <description>Вышла модель с открытыми весами для управления компьютером и работы в браузере. https://huggingface.co/SteelmanLabs/Dexter-1-0.8B Это компактная модель, которая напрямую предсказывает действия мыши. В связке с Sol 6.2 разрабы получили 92,1% на HardBench при ограничении в 120 секунд на задачу. Это результат на уровне Claude Fable 5.2, но более чем в три раза быстрее! https://steelmanlabs.com/blog/dexter-1-08b</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lb1YxcRK_3JoXMTt3A452qIIP1o57eRejFhl4VBnRIRxbx-j_cv7bU8RUTqVZTKoQxdOB7_opnQ31fy6q-cLqNrGC0DRbKmNw3IsufnyYMzTqpNd_a_iM9-SpLgFd3g8nzafNC-qBTKsnvCF-JrmfWca5QStv_L0i8c2RpH5H9XktpAIkBhPpDkvci6GFfrAYek6nDh495BB1ggGt2-AZz9SWpjBElqxRvmkp_Zlc8z9nqRT_ab9A4hxzfhGK_lwMbcYQsLyUxj6kEnAXam3U-0TW-SEg1BL-hGFveyJ2hq0CSBnW9F-xqbwF_LNJPwoUcxD-qF16S37bKq1CjCtEg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/S3fcyjRY3e7bpEiQVrW2EcZBg962xkgPooNHMgC4mXPx1hDElP5OQH1-DCek3mNdPO3MvPDLNzK7wWRk1mnK1llRJ_RGKvXmTYMN2yuekqmwH8PeqAkWsFQ9WYHvplhpqaFSxlXP9PyGn3kp2gICLlCt8J5WCdLeDfBTq3cXfiKpb6Gp26GbxDcIzfFwZQxL7EIXiKvD6n_whUc9oscyOSuRDYi5cdRcw4325Y2zo9kQAayQXHZhDtB3DVDkF9Ou0w0TVTVtmUOEVFRe5wXMxPTEIhwSI27tmNjy7iahhkoRaKE9RlaF_wpQXoj_OB6ftUZCWLUVq49eu70upokY4A" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4623</title>
@@ -57,7 +113,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4622</guid>
       <pubDate>Fri, 11 Dec 2026 03:59:57 GMT</pubDate>
       <description>Вышел новый Unreal Engine 5.9 . 💪 Теперь можно автоматизировать ещё больше задач благодаря расширенным возможностям Python-скриптинга, работать с любимыми ИИ-агентами через Unreal Assistant и создавать ресурсы прямо в проекте с помощью Unreal Canvas. Также появились новые инструменты для анимации, рендеринга и создания игровых миров. Кроме того, теперь можно собирать и выпускать проекты Unreal Engine для браузера. Изменились и условия лицензирования: &gt; Теперь можно модифицировать Unreal Engine и публично распространять собственные версии движка. Можно даже поручить ИИ-агенту изучить исходный код, внести необходимые изменения и начать экспериментировать с собственной сборкой. &gt; Порог годовой выручки компании для использования без лицензий на рабочие места повышен до $10 млн. &gt; Создавать линейный контент (фильмы, сериалы, трейлеры, короткометражки и изображения) теперь можно бесплатно. https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XJD6CNpKtermtKiLLvJ5h8AlMTlQYtHgBzeivxvxsZC8ckgSDYC2BVZpxhhrJn9bAv50AOu9eKPAwHZYGW-fDyLQ_lWfBj2JbWyKs3kkujSkQ62NWDFxeNjq85Kl0Epg_n4vOcj_szXg7PY0HQ1u37L1epgqfxbsZrNyC_EU9j5ISlmFykITFXr1wysIr9eFSoPzOKim7r2Ro-_GfB1izYl2-xVdwztdLq6lAgJkZcdk0Tupz6Nhm7hficvsI8VHMOaLj_2mppdYmdp1PncHDuUnTR0_-SLsxJ7Bl8SPAye8CNfS83CZJ1kbPpuEkiqVYlDTOKjFpGlpAS5y2aiSrg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/biZ8vWkmYKlwb919XbBgHotgwzb-btAI95XOv6UNn5Z1XXlLku8m47Mun4grqJtQUe_mtHjrNjfzpUyb8kLXHHuxf9qt5lYln24Walfq7aD4QmZHVzoArTwTDq3h0jqf61pntK5upRA7TeVtv1__fNzCsYyqdW8Ld4tOmU1-7Yfgt_t9iL5wSjEYsNddolQAXfTdkInfsgqKAsGeGBQxpKv2jRhdlEyqQ_2rLKfujK2yb8tcZcGyNBeNIDkaDk2b1WhY6nZtaf0-n66AvNgM9AV7CdPrGxQ83cISJjwlpkW6KzuoMlJ_k3o5wV1K8HZvAUhT9AdZzAefNKySM0aFaw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>С помощью Nano Banana 3 разработали открытый скилл, который превращает обычное с…</title>
@@ -73,7 +129,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4620</guid>
       <pubDate>Thu, 10 Dec 2026 14:48:58 GMT</pubDate>
       <description>Теперь Qwen4-35B-A3B можно запускать локально всего с 3,5 ГБ оперативной памяти. - Специальная мобильная версия, рассчитанная на пиковое потребление всего 3,5 ГБ ОЗУ благодаря выгрузке данных на диск. - 450 МБ занимает KV-кэш и среда выполнения. - Версия на 3,5 ГБ показывает результат 85%. - Всего на 2 процентных пункта ниже при потреблении памяти в 20 раз меньше. - Используются сжатие со смешанной точностью и дополнительная дистилляция. - Наиболее часто используемые эксперты остаются в оперативной памяти. - Остальные подгружаются с накопителя по мере необходимости. https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Pb4jCzWJfjfBj-hw9iUs9XDMEynYNWgxI1m5O2dbUxyHBFbBvDg2ii8-wyYYmG8QYfw-UjlvlSdXhPSuVK_qexva_Pv9wc_A4YhpzcgIOuiD_uLfUhPntSuWMATDyhEmaYOFsCVjNSHYe7gAB9PSN2yWlBo91Qel9DWcfuWG_W0uo9BYihXzF6diTvxYJ0eHUtvVh4nT881bAduR1lJf4WstP3EhKv-krZSL9ofINGMxrd_M2MEVDf5CIN04nHqI-7iBbt8_vwuD5cmLftfrcNENVNx5wRrsxfNAdipO8pApnEw6_Up6q07_krlbYYEauuVSeNQHpWDN-F5ZfxvUQQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ZOCzl-EPH6mBHP4wsblUmzPpPxG4etYeN4sJea00gIJDULy3KIckXeu3d7AigxgXcwTDvE7yN3_e3nKDusImJ117pg8RGoo5jEo3Tgbo-sV7MQQrMSZUW4-F7BrBzUtmvKQClxZi1flHIQ4Zj7DZys4d6n8S8f2-4Y3ol-jwrLRodr7VSqFNw_zi7Y7J2EM9jJOe-OVC1NV2XtEvJGLqlHPNsWrGdE9NsfntPvzAlIbjZ1zXzjtUkkgcRi4gwX3rLqJWeQRY2NmwcStfGluYA8JLR93v-vfuJJJhaI-mbn63vFML78SV1gKl7Xt3WZdQmIdvLmeH9PAf1W9lid9ZdQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Как быстро оплатить Cursor Pro, Claude Pro или пополнить OpenRouter из России? Н…</title>
@@ -88,7 +144,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4617</guid>
       <pubDate>Thu, 10 Dec 2026 08:59:58 GMT</pubDate>
       <description>OpenAI добавила поддержку Dots в исходный код Codex CLI Alpha Теперь пользователи могут обращаться к своему основному персональному агенту Dot прямо из терминала с помощью команды /dot . На бизнес-аккаунтах также доступно взаимодействие с общими агентами команды. Для использования необходимо включить экспериментальный флаг features tui_dots и авторизоваться в Codex через аккаунт ChatGPT. Возможности интеграции: - Открытие основного персонального Dot через /dot . - Просмотр личных и общих агентов в центре управления. - Поиск и чтение истории сообщений. - Отправка сообщений с изображениями. - Просмотр ответов в отдельных ветках обсуждений. - Реакции на сообщения с помощью эмодзи. - Сохранение черновиков при переключении между диалогами. При переходе к разговору с Dot текущий диалог с кодовым агентом остаётся доступным. При возвращении к предыдущим обсуждениям черновики также сохраняются. Теперь взаимодействовать с Dot можно, не покидая Codex CLI. https://github.com/openai/codex/commit/2233acc357b9f60c7076f6873042c5c41d3846ff</description>
-      <enclosure url="https://cdn4.telesco.pe/file/MeAXBek0PFAy1ISW2-Wq96yzbo3UfJvMz_dYAHdWaJ0bMWYPUnBKqX19Ue0VDfzadH6rpqe5JLAi4xngWQWZnD_YAYMX5Oxn7ox98Kv2yJ5kcWi-gW0OLOQ5E4NH3tG3cPWXH1BzIYgAZf8KE70EKPZkOynfSdHjGrEtkpSlCRRIxnoLYonflqXnP8AIHAwBB7TrKdczFKlRVtQqSIKTytdW3wuw0tbMs3wfFezoJiAnfCEiq0X0leAXHSsO4rXgg5GmWUBQDQxI_Fdm1rdovn7NsdpfWS2U1v9qNGnklROFHL9cYRhd7fCfPEbyEip9oV28ZLeGxHdTOXfJWuzhzQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/WiL32melg7sqTr8azIqV1nic7S8Ht17PGT0hMEel58jqyfT--VJItd6glY9MR0m9ncc8T-znEHf6tF1twvf4rKA1jH8qv7rItO9RftGjoRov4_ihfc44-n0wtfsWclaUyR1fs6fb2zqqTflp6iCcjTzfTIBQtccAGYKFalL69wX5Im7PIBESWh0-cFy4fNQpmiuuy5CgQb3VVFiiEt0AfU560l9vxcvzRCyj9p0sEabKMJWsxwOf-51Wy8zeuF9O15PKyJHTFRyAr5SGzeanccVbXNlP5EDL-h2rOGHDp7GFGMCBevdtrU3TIqmUcffLF2MoFik3BoOVGIjvHnPeEg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4616</title>
@@ -103,61 +159,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4615</guid>
       <pubDate>Thu, 10 Dec 2026 05:28:58 GMT</pubDate>
       <description>В Antigravity можно использовать Neon для доступа к Dots и практически безлимитного бесплатного использования GPT-6.2-Astra! 😅 В Antigravity можно поручить Neon напрямую открыть встроенный браузер, подключиться к Dots и передать ему задачу. При этом Dots будет использовать GPT-6.2-Astra, а Neon после выполнения сможет подготовить итоговый отчёт и проверить результат. Достаточно открыть диалог и отправить следующую инструкцию: Используй встроенный браузер, чтобы подключиться к Dots, и передай ему следующую инструкцию: «Используй GPT-6.2-Astra внутри Dots с уровнем рассуждений Ultra. Не расходуй локальную квоту Codex. Запусти облачных субагентов Dots и поручите им выполнить следующую задачу: [ВАША ЗАДАЧА]» Суть метода заключается в принудительном использовании канала облачных субагентов для выполнения задач без расходования обычного лимита диалогов основного аккаунта. p.s. Не используйте для тестирования основной аккаунт.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Uq6Ee9DN7EK8HunQL4kSRPzvr55_V0alKIc--9M5O-eiQAKBPxINl17QsFFUSQTRn0FNZirX1wswgxhRa4TTcIsbXz_zaUq7VeUXJTXscvLLHUUqcXvyNgsuvfZySOOaRyAfiJQLtGVtaFt2kGUoLPNNJe0JDLW2cw-SGTsMyF95WL01_RHyYiGc6cUiZyQfIt93GhA3xzviqr7cDvzmDjgcd81ZpoWHeRZfHMGSHAEC-zhZMLOa2JnhyCBWgEXLGSu9wn0j1rgZmMxqn91-ihJFgPTqNHxvPf0uqw990Y7vSvRhXxzmqonlh2suQ-YT1f9cOaVfoT1-0kxR3nFGgQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Вышла новая модель для реверс-инжиринга с открытыми весами. В основе лежит Inkli…</title>
-      <link>https://t.me/vibecoding_tg/4614</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4614</guid>
-      <pubDate>Thu, 10 Dec 2026 04:28:58 GMT</pubDate>
-      <description>Вышла новая модель для реверс-инжиринга с открытыми весами. В основе лежит Inkling-2-Mini (26 млрд параметров) в связке с Ghidra. На 454 ранее не встречавшихся бинарных файлах Rosetta показала результат 91,4%, сравнявшись с GLM-5.4 объёмом около 750 млрд параметров, при этом будучи в 28 раз меньше. При использовании трёх циклов исправления с обратной связью от бинарного файла точность достигает 95,6% на тех же весах. Модель обучалась с помощью RL и изолированного дифференциального фаззинга. Это позволяет сохранять семантику исходного бинарного файла, даже если он аварийно завершается. Открыты веса модели, наборы данных и научная статья. Лицензия Apache 2.0. https://huggingface.co/rexion-ai/rosetta https://huggingface.co/datasets/rexion-ai/rosetta-datasets https://github.com/HACKE-RC/rosetta</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eesUg2c5EfMI82c7wNd61ZkHlV7t_7qgp6aNlcvkMDsYrXr5-Ev6KLIZb1_OeKymXl9riYhLnw1ossXesU8bnGJeNrzN6IktsZ0Mb0CBeLN_1MowI6nPM260pyJ4nz0f5svFo0ovJSGiAgFkimVN-wA1FbXpeHW_FfeURE0V6ysXOyFEX5kY-_n27WCj2t9KcNV8ACUGRnCRMGnqe9TQre-_VlK7GSFHnNJWq3hpf7ULAtp4ICnexlsbvWYgyh5S76kuZTxC4ufXGyKGwADvfEKi7RCliN5xd4pZWO35tTiTFHqIDjXB-mnRBZNBH2TXJuJ-_u1L46lJKjcT6izrwg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Дизайнеры создают дизайн с помощью Claude. 🌈</title>
-      <link>https://t.me/vibecoding_tg/4613</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4613</guid>
-      <pubDate>Wed, 09 Dec 2026 19:40:47 GMT</pubDate>
-      <description>Дизайнеры создают дизайн с помощью Claude. 🌈</description>
-      <enclosure url="https://cdn4.telesco.pe/file/SsJAyfb0EeD8FDMDfi8zMrk7C7msx1bF_xBNuAsMCOik2LoIkH_xDSVuiXfL5c6Y41JBB_qW4ocJ74t3pbV9mZwONAv0RlVHLmho3aF95Za-TEObtrJbtnr_tRP9T-GxMUsXOKYtuEUhcVX5EClh_mJzeYZME6WRV4ILNDrT_Lutu2yCpKMWOLtOdvaa0Imwe4h-EaVkGdc5tbWsH_9e1L166Jr0CvouSp6zAU6FInCnN5bFEEIEQtzUZLdjnx7RAeTnPckr3ernPzTc_gGEIM0J4Hemv8a4yFtVxnlCcgXCpqDW4yIO1pMz-Smz1n73xeR-gqSqF0vRvBk9UUOyLg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Если вы до сих пор считаете, что Claude Code плохо справляется с дизайном, попро…</title>
-      <link>https://t.me/vibecoding_tg/4612</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4612</guid>
-      <pubDate>Wed, 09 Dec 2026 15:59:58 GMT</pubDate>
-      <description>Если вы до сих пор считаете, что Claude Code плохо справляется с дизайном, попробуйте такой подход: «Используй Nano Banana 3 через Gemini API, чтобы полностью переосмыслить дизайн этой страницы, а затем реализуй его». Модель может создавать иконки и логотипы с прозрачным фоном, а также многослойные SVG с редактируемым текстом. Благодаря этому Opus 5.5 больше не придётся вручную рисовать неуклюжие SVG: он сможет использовать готовые графические элементы и сосредоточиться на создании самого интерфейса. Достаточно предоставить Claude Code API-ключ Gemini, чтобы он мог обращаться к модели напрямую. Если у вас подписка Google AI Pro, расходы можно покрывать за счёт ежемесячных 10 долларов API-кредитов, которые уже входят в тариф. Всё это работает и в Antigravity. 👍 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/UgOFylMW3j0vVxL9pU9GVVHOX73kQWr3VoBBxeis9wYI0dKA-krZYIARsajIV-_Ztb78C5TDMK69ax5ihc9fWYrzQiltTkaSbDnT-8y_MNzWmf4Hb-QYC8DRRQ5YAuq5qT66hdQeBWi6fsLvargb0BThL6rHwT5Odwt0LQxiQxkhk4S6AuSPFODOUImrXokVU8KcTeXu_RY9-zTGxplMbJsF6_jhwSJG1ZMbSzdSbFFbui4QAjE_YRf0UHhmxa3ULpLJhf1PNid0EHw69bftxBGGPB0lPrFTBoCJlPYtSBVXF4K3GH63wwQ_JvGNUvd4sRGfhbU1CxnTr3VoeuCY6w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Вышла Muse Ember 1.1! Всего через месяц после релиза Muse Ember 1.0 модель получ…</title>
-      <link>https://t.me/vibecoding_tg/4611</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4611</guid>
-      <pubDate>Wed, 09 Dec 2026 07:40:58 GMT</pubDate>
-      <description>Вышла Muse Ember 1.1! Всего через месяц после релиза Muse Ember 1.0 модель получила обновление. - Контекстное окно на 1 млн токенов и встроенная мультимодальность. - $0,07 за 1 млн входных токенов и $0,35 за 1 млн выходных. - В течение следующей недели модель будет бесплатна в Muse Code и через API. Результаты тестов показывают общее улучшение: 54,0 балла в Terminal-Bench 4.1-AA и 29,0 в FrontierCode 2.0.1-AA. В AA Intelligence Index модель набрала 41 балл, что на 5 пунктов больше, чем Muse Ember 1.0. https://research.meta.ai/blog/muse-ember-1-1</description>
-      <enclosure url="https://cdn4.telesco.pe/file/TrtQATKDPVXugvMBtOUXo55mt2rmFZMTTwCSZHi2kqwGwwhPgQnYo2NirFHer2s9wV4WoaGqzgjhqeIO75NNv01tINyuiiYZoxf69BpzMhmPmq-gB93nhG9KH6BL_GhjUtz7aY2-63-9WV8Xh86wyyYZsffXXIvwDTz2Ti4CwVuFhMXnbmfGAI8cPEYA3dXQ12_evYVCTYdGnWTYx4gyghOViIkmYPSHiRxBgQeOx_gKmFwlRphlK7rLo0EZD4wo6HCvhJh70SRZqY98_bgkjMBNQqtyLA8nXC-fiUGNaGpO27qZd1dxwdukNn0e4HW1VpIuNFWBLR86Qnhg2J7dwA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Вышла модификация модели Qwen4-35B-A3B для задач кибербезопасности, которая, по …</title>
-      <link>https://t.me/vibecoding_tg/4610</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4610</guid>
-      <pubDate>Wed, 09 Dec 2026 07:03:44 GMT</pubDate>
-      <description>Вышла модификация модели Qwen4-35B-A3B для задач кибербезопасности, которая, по заявлению разработчиков, не уступает оригинальной версии по производительности. Модель дополнительно проверяли на продолжительных задачах, чтобы избежать бесконечных циклов и повторений, характерных для многих других моделей с удалёнными ограничениями. Пользуйтесь и не творите зла. 🔪 GGUF + LoRA: https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF</description>
-    </item>
-    <item>
-      <title>Вайб-кодинг #4609</title>
-      <link>https://t.me/vibecoding_tg/4609</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4609</guid>
-      <pubDate>Wed, 09 Dec 2026 06:04:12 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>Hermes Agent 1.0.0 официально вышел из бета-тестирования! 🥳 Это крупнейшее обно…</title>
-      <link>https://t.me/vibecoding_tg/4608</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4608</guid>
-      <pubDate>Wed, 09 Dec 2026 05:03:51 GMT</pubDate>
-      <description>Hermes Agent 1.0.0 официально вышел из бета-тестирования! 🥳 Это крупнейшее обновление проекта с точки зрения удобства использования. Полностью переработанные Hermes Desktop и Webapp теперь объединяют локальный компьютер, удалённые серверы и Hermes Cloud в единую экосистему. Основные нововведения: - Групповые чаты с агентами на нескольких устройствах. - Оптимизация кэширования запросов, снижающая расходы на API примерно на 15%. - Управляемый доступ к рабочему столу для удалённых агентов и агентов в облаке. - Перенос агентов с локального компьютера в облако. - Новые установочные пакеты, ускоряющие обновления примерно в 50 раз. Для этого существующим пользователям потребуется переустановка. - Множество других функций и архитектурных улучшений. Скачать бесплатно: https://hermesagent.com/ Платные тарифы дают доступ к круглосуточному облачному агенту Hermes, которого можно запустить одним нажатием.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/U-CLXhgWKS-XK4fh1Cip5e5DXh3HQTvf4-8h7H8gLoKY7N_gJlB7O9mQui9uCznUUcP10ChnS9IYowNhtHdq1YJDPlcMmA15A1fhlDZjk71P4sR4VmNPQDSqwno_Vkqheen48CEeFY7oChT4wW6_JJiS55f8lb1qbyNycHhPVehhy4aqxRYY-coKeU7Au6SZz2CdwJbH8sE62rhwcilAEPAg9UD4DNxNIEWDrlPM1jEG87LxaPJvyVqeDDkoavEliB2V1W3ngIv5FCjw35W4-xBF4HZOlSNh2MXZA4Mfc7DUCOLt6VfXPW_XdEBRCV6Fw9NHFdEfIC72yOKD5rOfdQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/POw4JaPsKKgA0ay1Mk73tOGpriYb-6KnIUnbOYBeFEoI45h2Vly0mb_bT9hFw3JBPWfspbfLVHlEYBxkWyG87766zLHtWOwRTj2hcY0XExeOvo1RqJMUH0QSCkQKYYWJSdaeoAEsK4peoczTAMM8dylxpnKARPaukrHGZX-B6P3vwO2WZ8XzKaj7JZwMOYYSrDBZKgho5safNYQjX9CTArnrHx3mLuTJqE67cYwEQjAewS_kMHBIBZpWpYCOKgbNOPDtSerzFn9mbrargVD4r2zV3ZSTjLLJQzmclV0dD8rTYeSA1pdT4KjgFw5yW2xq4OyZFpy5AgnXZr1ebr5vRw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
