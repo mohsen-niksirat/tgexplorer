@@ -7,6 +7,29 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Перед вами, пожалуй, самая впечатляющая демонстрация возможностей GPT-6.3 Astra,…</title>
+      <link>https://t.me/vibecoding_tg/4643</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4643</guid>
+      <pubDate>Sun, 13 Dec 2026 04:04:50 GMT</pubDate>
+      <description>Перед вами, пожалуй, самая впечатляющая демонстрация возможностей GPT-6.3 Astra, которую можно опробовать прямо в браузере. https://afterlight-piscine-des-ormes.openai.chatgpt.site/ Добро пожаловать в Afterlight! 🔪</description>
+      <enclosure url="https://cdn4.telesco.pe/file/iPcrpkEWmRlKJEw6EY4lXKTro_MS2ddOQROD7VEezLay1PfQpBCc4d9z4JVZm1RwupXVKRX2eBWbzKlvu4Kz-nTnDNWJPwU6ZUwuVAShCSxI42nJUIZG-UPvnopvF77fPUDaDosm8w58H715DXlQAk7bJNghYAA6aEvJc5BFwc6MQ0Cm6jnyBGgCUIYO5QFLZpzuXwJgNh_XIhPYkD60o08_gGFT2Viw4Aj3A0Fa_rEjjzp8UxthaZXDaAipbT9IatRV7iDz0VxCyziB5c_5MhPbNw9qJCl6VwvWR_twfQpSy4-EvmLyHB5d5XdYy1-pZ11h0UvlUCaip0sXYiRalA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вайб-кодинг #4642</title>
+      <link>https://t.me/vibecoding_tg/4642</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4642</guid>
+      <pubDate>Sat, 12 Dec 2026 20:11:01 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Турецкий разработчик создал решение для проблемы, которая расходует больше всего…</title>
+      <link>https://t.me/vibecoding_tg/4641</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4641</guid>
+      <pubDate>Sat, 12 Dec 2026 17:02:28 GMT</pubDate>
+      <description>Турецкий разработчик создал решение для проблемы, которая расходует больше всего лимитов в Claude Code. Инструмент называется Context Mode, его автор — Мерт Кёсеоглу. Проект набрал 35 000 звёзд на GitHub и более 1,1 млн загрузок в npm. Когда агент читает файл, выполняет команду или открывает страницу, весь полученный результат попадает в контекст. Длинные логи, результаты тестов и большие JSON-файлы перечитываются при каждом новом ходе, расходуя лимиты. Context Mode хранит эти данные отдельно, прямо на компьютере пользователя, и передаёт агенту только ту часть информации, которая ему действительно нужна. По собственным замерам разработчика, целая сессия отладки потребовала всего 817 токенов вместо примерно 70 000. На выборке из 36 тестов с большими объёмами вывода медианная экономия составила 99,4%. Плагин бесплатный, а данные пользователя никогда не покидают его компьютер. Помимо Claude Code, он поддерживает Codex, Gemini CLI, Copilot CLI и VS Code. Установка в Claude Code: claude plugin marketplace add mksglu/context-mode claude plugin install context-mode@context-mode</description>
+      <enclosure url="https://cdn4.telesco.pe/file/vZ4odGJb5T6wCYU_WjQ94c-avx8pLQ4i0X6-3dq7P7vmRsggieHg-NQodfMMJ9Fn-3veQJWa3cBQ2Ac1eXWCsakvjGIkibKTeiyU96s-fgxJWLIJ2ldJzyWV4M7HJhRW2bLSUkIPGzMyR22k26d5OXXLbEy4nyv7AHy6JVyeyD0I_FHbHCe02b7Rx8vPQxaLmwBx_YLKeNPCPgKg1HaEZ3moY-HsmcKu3x9m-DKcwvsP2I_eTmqdZ6gGJMfzvOYBADkOhKxoGnEQiPyHvMNHLQZFn-2qF7R0oFekF_OFXJsQoZthzALkGa4dGwJFki74sLcOvLjN0p4qhUuukDslIA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>От одной фотографии до полноценного лица, способного улыбаться и выражать эмоции…</title>
       <link>https://t.me/vibecoding_tg/4640</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4640</guid>
@@ -44,7 +67,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4635</guid>
       <pubDate>Sat, 12 Dec 2026 06:01:01 GMT</pubDate>
       <description>Google представила Gemini Transcribe 1 и Gemini Transcribe Live 1 — две модели преобразования речи в текст, предназначенные для голосовых ИИ-агентов и обработки длинных аудиозаписей в режиме реального времени. Gemini Transcribe Live 1 заняла первое место в Voice Arena среди моделей потокового распознавания речи. Она сохраняет высокую точность даже при наличии акцентов и посторонних разговоров на фоне. Gemini Transcribe 1 поддерживает обработку аудиозаписей продолжительностью до 8 часов и формирует временные метки для каждого слова. Обе модели позволяют разработчикам добавлять до 1 000 пользовательских терминов, что помогает точнее распознавать узкоспециализированную лексику и сложную техническую терминологию. Начиная с сегодняшнего дня модели постепенно становятся доступны в приложении Gemini и на YouTube, где будут использоваться для автоматического создания субтитров, в том числе для Shorts. Также они доступны в Google AI Studio, через Gemini API и в Gemini для бизнеса. В ближайшее время поддержка появится в Chrome и Antigravity. Бесплатная транскрибация аудио уже доступна: → gemini-transcribe-1: 300 запросов в день, 30 запросов в минуту, 100 000 токенов в минуту. → gemini-transcribe-live-1: 50 000 токенов в минуту для транскрибации аудио в реальном времени. → Данные аудио на бесплатном тарифе используются для улучшения продуктов Google. → На платном тарифе данные не используются для этих целей. Стоимость — около $0,19 за час записанного аудио и $0,38 за час транскрибации в реальном времени. Для обработки конфиденциальных записей используйте платный тариф. https://aistudio.google.com/docs/rate-limits</description>
-      <enclosure url="https://cdn4.telesco.pe/file/aVimieZ30IEYSmrRZhfz4BdAt1hR2e8HIRK93lLECMt9mF5yAORsO-7Gk-Lg66BbaS_NSHkeKJnbhSDCCoKZafc_fSutnE71RrhkXYRiaKDe2M3nDueT66BoeJ6nN4Et_yfLSf-4k5ssplkOMke75xW5e2fKTZv7XS3K1Tz-yp2I0ORDT8s_6AOeoRDOd-S82TSh9sacsUbxlENsFyiMK7Xx8P9o7Vaiah8_mxsIW1Tq1JvHvu7OIhwrqVIZsr3AGfMigldkeNdVzlnxln_Iz3OOeWZKuCVHhxKyKXuLbz5uY1b9xqn0QN7kd0Y6Bsq5ZqIEXG_-juJJ0GTxfzrCdA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/beTwMTEgNdw7hVG682TzD4QQ3781LQHAN7CgWpGKXl8sEJIFljTy6UpGiyc1DZGumvilzHIWgLN2qLHF3iQEnIIdJWHKP9uPu05P46faq_nd53S-fEUwrHJjS8ts0pWA_T0B7y3_mDtJV7_gQuGME1ACnLDo0U8uxqUGs_OTsZMbF63c_PDYZByStUEvEeC4fCVPCr4bOkFzyZ2PGKf8C-kTHjPo5Y1dJaLU62YmQCvN2XlkxEmqTrrzo-3iY-SqmR2bIk-ipKh7kvxd0iUIsAUGyKHIOtY9Mwc0E1yzOOye1DSPrZnKlzF9L467r5wtA1yNlAf7fIad-d86bsmxxQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Чувак собрал в одном месте 630 готовых стилей для создания 3D-анимаций с помощью…</title>
@@ -52,7 +75,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4634</guid>
       <pubDate>Sat, 12 Dec 2026 05:32:01 GMT</pubDate>
       <description>Чувак собрал в одном месте 630 готовых стилей для создания 3D-анимаций с помощью GPT-6.3 Astra 🤩 Каждый стиль сопровождается шестисекундным роликом, исходным кодом на C++ и готовым промптом с подробным описанием геометрии, текстур, освещения и движения камеры. Вы можете выбрать понравившийся вариант, скопировать промпт и передать его своему ИИ-агенту. Дальше можно свободно экспериментировать и менять результат под свои задачи. Сайт: https://cpp-3d-styles.petergostev.chatgpt.site/ GitHub: https://github.com/petergpt/cpp-3d-styles</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hX9dIu_oEHJlrdHJ09RvaN9JAZYJcwzEZ-htQ3eX_FJu8Z0aZTDi-NO_MCR9g_tKtr9lFN2Qm9xX1g4qLQQ6nJ16B7c4yS1vuZYrioBqo1n8P0p2EDiqztqz0GhBLPWmRgD3pN7_L2F7luUo8hbYewEqh68lJ9zedtRgtRhPeAm422Hd8BHLuv-hqdP96tL9gsobKKkwFvEkue7C5xNDnG_veRPAjgDDxxqpRMFCuYRbU-aA6d3XF43I6GEZ3LNAm07PCnORCNLl2noIskvaJDL_a6a4LWA0GhhE1EsQF3U6RF5HHvklMUWTD5sgwEZ3mH1sQbKG8ATMd5gIuXZd6w" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/FCXSHwxqAhts13Q7yXnvPF18ftq38HqL6SxsvbcmhCYWNp8_J8ksVsCfYhh4bdPnOZgaeROySbjF2IdIT8JOpvF_yCiRhf0BX_Nq1O6i_k_9P7r13wipupiPvISu_yLqQczYeCUUn3TE2HAp4uzECtHQpoIH2QU9tddFM4ykcNClMEPZOnz8H0IhUEm11orwrTUu3avhCTIqTARdLbMqaa38fdYSoRLrftznD4BDtrdS6629uRop3mT6_GmMuTg9nlyd-SgI6NoQ9ZcoPcmZzI1GJLmagpY57K7vFBYy8v9GhGiihSuCmCV7a4-4_IsQD0aeDySvu_9yi6T_yALPqg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вышла GPT-6.3 Astra ! После долгого ожидания OpenAI наконец выпустила новую моде…</title>
@@ -60,7 +83,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4631</guid>
       <pubDate>Sat, 12 Dec 2026 03:32:01 GMT</pubDate>
       <description>Вышла GPT-6.3 Astra ! После долгого ожидания OpenAI наконец выпустила новую модель. Главное: - Улучшенные возможности программирования и создания интерфейсов. - Впервые появилась встроенная поддержка понимания движения и звука. - Генерация через API стала на 25% быстрее в режимах Standard и Fast. - В 3 раза увеличены лимиты использования для пользователей Plus, Pro и Business. - Новый режим рассуждения Persistent позволяет модели самостоятельно работать часами. Astra способна работать над сложными задачами до 24 часов подряд, например переносом кода на другую платформу, разработкой игр или мониторингом длительных процессов. - Стоимость API осталась такой же, как у GPT-6.2 Astra. Также cегодня ожидается сброс лимитов. Так что самое время израсходовать оставшийся лимит.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/OtUp_Tqx0D08_rJK1gWcmBfXYy1mg2V4mvDJVOWjkhdH1yCdU0dk79Fj0GbKrIz4uzOSZ_PiX2p6QKlYUFGfJD-mkaSSW-dwJfdWz8xxnhZvRM0OXIR5_PnpvQOEB_zV_uTsg9VGSf-boj4SdN1WlkOEKsUQ4LAaWvMNeM2RSoTbi953_-w91FxfHvGAr8vY8Bg83YozWVhvWPSEQbFijkSO1qRyPIy2nj9nwCuP4f-hK0fCuPNYQXqyNDowszY18lKuNZiBXrtxWwGwmJ_BI0SzzpnAfP00lEDvfiQbdutBlti48Ezve84SPSxDytLB9_tVoaZ39tRIFDUOgTcrlQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/V1LmskzRMB1eMxjJIqOmpvq0d2mJSW5usdP9Tn3da4zSQoh23d0ylmklJxlJxO5UFFsUjKc_9G07tmXHSQLujUEc7wNGVx-CzmH0p21YonPw-6iZTuIKB0nUxLKOAHly4VNKVKk3XyPqYLQERbP2NQRKl1kNEyJHCyRYjhvhcnog9wmu_DWhzxwVAvk1H_4TIPOTt4CgHFBqOvhC-lbtQTx4hnr6eoSf6tLs-lLzRkToFWrR92GW6YwO8UBMH8MTuNwX7EO3NNH1VHMOWWiBfjaMzuslTOezpgXDm9pNiNIjRXMaMb6K4j4-sFFvc44B3tmnjOt6kNZHUkcXKY91fQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4630</title>
@@ -98,7 +121,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4624</guid>
       <pubDate>Fri, 11 Dec 2026 06:14:57 GMT</pubDate>
       <description>Вышла модель с открытыми весами для управления компьютером и работы в браузере. https://huggingface.co/SteelmanLabs/Dexter-1-0.8B Это компактная модель, которая напрямую предсказывает действия мыши. В связке с Sol 6.2 разрабы получили 92,1% на HardBench при ограничении в 120 секунд на задачу. Это результат на уровне Claude Fable 5.2, но более чем в три раза быстрее! https://steelmanlabs.com/blog/dexter-1-08b</description>
-      <enclosure url="https://cdn4.telesco.pe/file/S3fcyjRY3e7bpEiQVrW2EcZBg962xkgPooNHMgC4mXPx1hDElP5OQH1-DCek3mNdPO3MvPDLNzK7wWRk1mnK1llRJ_RGKvXmTYMN2yuekqmwH8PeqAkWsFQ9WYHvplhpqaFSxlXP9PyGn3kp2gICLlCt8J5WCdLeDfBTq3cXfiKpb6Gp26GbxDcIzfFwZQxL7EIXiKvD6n_whUc9oscyOSuRDYi5cdRcw4325Y2zo9kQAayQXHZhDtB3DVDkF9Ou0w0TVTVtmUOEVFRe5wXMxPTEIhwSI27tmNjy7iahhkoRaKE9RlaF_wpQXoj_OB6ftUZCWLUVq49eu70upokY4A" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/WT0wAxY7JjH_pEqPFERNEnSeo8wIcn5CDdCQPu8SxMTxkgNFEjDT0-u7m379JgPrCCzb_haGOnM7PJUI5nJMsjMMHeEzhgGKyzwujGMApuG6XyKSus-VFtXX9cC6sDSty41v0Ms89tNQmLxyxNANfOajdw1mo0dwkBspkzKw7k56iA6qSsWfdbJ3MvGLFZG70rayJyFZsGWiVMiOS_eg5f1vtdsW8w0AudXz9EyfUfL_HDqmuDlwNn3h1DOWwy7GiI7J-iWEgkqR1yXue2WFwxtoRqWeNP2rndqqOkyz0daI2yIzPZEAqO0ic3qyC4lhXvv_DUaWDatPOLAwRY-Glg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4623</title>
@@ -113,7 +136,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4622</guid>
       <pubDate>Fri, 11 Dec 2026 03:59:57 GMT</pubDate>
       <description>Вышел новый Unreal Engine 5.9 . 💪 Теперь можно автоматизировать ещё больше задач благодаря расширенным возможностям Python-скриптинга, работать с любимыми ИИ-агентами через Unreal Assistant и создавать ресурсы прямо в проекте с помощью Unreal Canvas. Также появились новые инструменты для анимации, рендеринга и создания игровых миров. Кроме того, теперь можно собирать и выпускать проекты Unreal Engine для браузера. Изменились и условия лицензирования: &gt; Теперь можно модифицировать Unreal Engine и публично распространять собственные версии движка. Можно даже поручить ИИ-агенту изучить исходный код, внести необходимые изменения и начать экспериментировать с собственной сборкой. &gt; Порог годовой выручки компании для использования без лицензий на рабочие места повышен до $10 млн. &gt; Создавать линейный контент (фильмы, сериалы, трейлеры, короткометражки и изображения) теперь можно бесплатно. https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available</description>
-      <enclosure url="https://cdn4.telesco.pe/file/biZ8vWkmYKlwb919XbBgHotgwzb-btAI95XOv6UNn5Z1XXlLku8m47Mun4grqJtQUe_mtHjrNjfzpUyb8kLXHHuxf9qt5lYln24Walfq7aD4QmZHVzoArTwTDq3h0jqf61pntK5upRA7TeVtv1__fNzCsYyqdW8Ld4tOmU1-7Yfgt_t9iL5wSjEYsNddolQAXfTdkInfsgqKAsGeGBQxpKv2jRhdlEyqQ_2rLKfujK2yb8tcZcGyNBeNIDkaDk2b1WhY6nZtaf0-n66AvNgM9AV7CdPrGxQ83cISJjwlpkW6KzuoMlJ_k3o5wV1K8HZvAUhT9AdZzAefNKySM0aFaw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/meX4HgkjOa9QL2ZaopyY2RSgpa9VbnPsMEnJAjRtR2e28V4pGU4Cp64AUGTmBvs03wv1OZn2J_ozDOe-TgVGzKXZMnszhCqSPPPaM7ofVmXVyIOR9W_7BgMQLHb4i26qHPi76_UmqaiPFN0HdQC6IQSWqFLHZj7LmNamTvMYtOr2td-QJxAu0nf3EF7LQ4ad2mIY50PtVDW-Uc8giAvOxDrVcOVMoMVVuDQVSRdfpw91J0ZjMfo2u8ZyiLTUYq0L4X1bC6J0FG-_93kFeC_ps1Upfj0IeFqE9Bgj1cYZQ4okdJPcmCJYclDeZjHpplzQHtf0klp01lwRmjFHLtajsg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>С помощью Nano Banana 3 разработали открытый скилл, который превращает обычное с…</title>
@@ -121,7 +144,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4621</guid>
       <pubDate>Thu, 10 Dec 2026 16:17:58 GMT</pubDate>
       <description>С помощью Nano Banana 3 разработали открытый скилл, который превращает обычное статичное изображение в короткое видео с эффектом параллакса и глубиной 2.5D. 🔪 60 FPS. Каждый кадр представляет собой отдельные прозрачные слои с трёхмерной глубиной. Это не перерисовка изображения при генерации видео, поэтому черты лица персонажей и художественный стиль остаются неизменными. Без случайных результатов генерации. Достаточно установить этот скилл в Antigravity, чтобы запустить его. Исходный код и инструкция по использованию открыты: https://github.com/maobao-ai/banana3-25d-parallax</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mxuaLwmsgv3nUkceOWnb8beu6xAVzksQbL_U_N5J685_jmAfnKq98qSL2_kYDPHZDATqwIrSaZAee_24O0HmlNr23q9TQMrCcw4vjFLH7LSud46UioPJVMkL7BrfneRQB0nqJ7mK7GKxkpBFzPBHr0mvHgczKLhaPIu0BXI_0z1dGM47sLjKs7FvbutsJmBncyeUWAjbtIxH6yc6A6pYs4LGVSqTfbSEucpbbU2ioRgAHdJ77mrrA3AtPhP134Cbv8rQVgfMJYbjrs9DT7u0JkCYPnh77GFkrjctlQEO7dQEJcJESf70GsgKevwEbpYDB-r9CavZYYtrdmX8ftq0zw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/r5IEEPRb4JAtmdBPzEU58MfdnQgMGgTQS48u-ikOmaqFYgQZnbXc6nucvWlceGwHDrbXJ7KJPmcLuzHf3pkPu1aM5SX2cm8903kN8eL4A6cEHTE2oOGApVTrgYFu-pso1D7m2Z4QY-o4eYQyRULWpXQmBoyyoMmcfqH1-Flt8Vber763SEA9sQOSGf_cc_VA4E06dEli4e2CiQ30WREZLEQhd66gPt7_IcEZ_Rmnlb5Rip1oGE3mijmMJdqdhk43qMG3hj4haJ8AxKTG15QLeOxWmr_OSVWXlaI7tC4jrprtMjqCUjsJwzQAjyaLJdqRA7R_5gkB3decNo7uSjC3aQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Теперь Qwen4-35B-A3B можно запускать локально всего с 3,5 ГБ оперативной памяти.…</title>
@@ -137,29 +160,6 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4619</guid>
       <pubDate>Thu, 10 Dec 2026 13:49:01 GMT</pubDate>
       <description>Как быстро оплатить Cursor Pro, Claude Pro или пополнить OpenRouter из России? Нужен быстрый и удобный способ продлить подписку или докупить кредиты для проекта? В Telegram можно за минуту выпустить GetRate Online — виртуальную Mastercard из Сингапура с собственными реквизитами. Её можно пополнять рублями через СБП или криптой и использовать для следующих оплат. Как это работает — Откройте GetRate Cards, выберите GetRate Online и выпустите карту. Выпуск — от 7 USD. — Пополните её рублями через СБП или криптой. — Скопируйте реквизиты из бота и введите их на странице оплаты нужного сервиса. Одной картой можно оплачивать подписки на ИИ-инструменты, пополнять баланс OpenRouter и пользоваться другими зарубежными онлайн-сервисами. 👉 Выпустить GetRate Online в Telegram</description>
-    </item>
-    <item>
-      <title>OpenAI добавила поддержку Dots в исходный код Codex CLI Alpha Теперь пользовател…</title>
-      <link>https://t.me/vibecoding_tg/4617</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4617</guid>
-      <pubDate>Thu, 10 Dec 2026 08:59:58 GMT</pubDate>
-      <description>OpenAI добавила поддержку Dots в исходный код Codex CLI Alpha Теперь пользователи могут обращаться к своему основному персональному агенту Dot прямо из терминала с помощью команды /dot . На бизнес-аккаунтах также доступно взаимодействие с общими агентами команды. Для использования необходимо включить экспериментальный флаг features tui_dots и авторизоваться в Codex через аккаунт ChatGPT. Возможности интеграции: - Открытие основного персонального Dot через /dot . - Просмотр личных и общих агентов в центре управления. - Поиск и чтение истории сообщений. - Отправка сообщений с изображениями. - Просмотр ответов в отдельных ветках обсуждений. - Реакции на сообщения с помощью эмодзи. - Сохранение черновиков при переключении между диалогами. При переходе к разговору с Dot текущий диалог с кодовым агентом остаётся доступным. При возвращении к предыдущим обсуждениям черновики также сохраняются. Теперь взаимодействовать с Dot можно, не покидая Codex CLI. https://github.com/openai/codex/commit/2233acc357b9f60c7076f6873042c5c41d3846ff</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WiL32melg7sqTr8azIqV1nic7S8Ht17PGT0hMEel58jqyfT--VJItd6glY9MR0m9ncc8T-znEHf6tF1twvf4rKA1jH8qv7rItO9RftGjoRov4_ihfc44-n0wtfsWclaUyR1fs6fb2zqqTflp6iCcjTzfTIBQtccAGYKFalL69wX5Im7PIBESWh0-cFy4fNQpmiuuy5CgQb3VVFiiEt0AfU560l9vxcvzRCyj9p0sEabKMJWsxwOf-51Wy8zeuF9O15PKyJHTFRyAr5SGzeanccVbXNlP5EDL-h2rOGHDp7GFGMCBevdtrU3TIqmUcffLF2MoFik3BoOVGIjvHnPeEg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Вайб-кодинг #4616</title>
-      <link>https://t.me/vibecoding_tg/4616</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4616</guid>
-      <pubDate>Thu, 10 Dec 2026 06:28:58 GMT</pubDate>
-      <description></description>
-    </item>
-    <item>
-      <title>В Antigravity можно использовать Neon для доступа к Dots и практически безлимитн…</title>
-      <link>https://t.me/vibecoding_tg/4615</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4615</guid>
-      <pubDate>Thu, 10 Dec 2026 05:28:58 GMT</pubDate>
-      <description>В Antigravity можно использовать Neon для доступа к Dots и практически безлимитного бесплатного использования GPT-6.2-Astra! 😅 В Antigravity можно поручить Neon напрямую открыть встроенный браузер, подключиться к Dots и передать ему задачу. При этом Dots будет использовать GPT-6.2-Astra, а Neon после выполнения сможет подготовить итоговый отчёт и проверить результат. Достаточно открыть диалог и отправить следующую инструкцию: Используй встроенный браузер, чтобы подключиться к Dots, и передай ему следующую инструкцию: «Используй GPT-6.2-Astra внутри Dots с уровнем рассуждений Ultra. Не расходуй локальную квоту Codex. Запусти облачных субагентов Dots и поручите им выполнить следующую задачу: [ВАША ЗАДАЧА]» Суть метода заключается в принудительном использовании канала облачных субагентов для выполнения задач без расходования обычного лимита диалогов основного аккаунта. p.s. Не используйте для тестирования основной аккаунт.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/POw4JaPsKKgA0ay1Mk73tOGpriYb-6KnIUnbOYBeFEoI45h2Vly0mb_bT9hFw3JBPWfspbfLVHlEYBxkWyG87766zLHtWOwRTj2hcY0XExeOvo1RqJMUH0QSCkQKYYWJSdaeoAEsK4peoczTAMM8dylxpnKARPaukrHGZX-B6P3vwO2WZ8XzKaj7JZwMOYYSrDBZKgho5safNYQjX9CTArnrHx3mLuTJqE67cYwEQjAewS_kMHBIBZpWpYCOKgbNOPDtSerzFn9mbrargVD4r2zV3ZSTjLLJQzmclV0dD8rTYeSA1pdT4KjgFw5yW2xq4OyZFpy5AgnXZr1ebr5vRw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

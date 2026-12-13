@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🛠 WSM Runs macOS Apps on Your Windows Desktop WSM, short for Windows Subsystem …</title>
+      <link>https://t.me/Freelancer/1151</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1151</guid>
+      <pubDate>Sat, 12 Dec 2026 16:02:01 GMT</pubDate>
+      <description>🛠 WSM Runs macOS Apps on Your Windows Desktop WSM, short for Windows Subsystem for macOS, opens supported Mac apps in their own windows next to your Windows programs. A virtualized macOS runs in the background, and setup downloads it from Apple. In the project&apos;s example tests on an SSD, an app launched in about 1.4 to 2.4 seconds once macOS was already running. ✔ Opens .dmg, .pkg and .app files ✔ Adds taskbar icons and Start menu shortcuts ✔ Shares the clipboard and Windows drives ✔ Needs Windows 10 (21H2 or newer) or 11, x64 ✔ Needs at least 6 GB of RAM ✔ Not every Mac app works yet ▶ Open on GitHub For Windows users who want a Mac app without switching to a separate desktop. 💻 @internet</description>
+    </item>
+    <item>
       <title>🛠 Six Bricked Google WiFi Pucks Fixed With a $7 Cable The author wanted OpenWrt…</title>
       <link>https://t.me/Freelancer/1150</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1150</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1149</guid>
       <pubDate>Thu, 10 Dec 2026 15:55:23 GMT</pubDate>
       <description>🔍 Google Launches Nano Banana 3 Image Model Nano Banana 3 is Google&apos;s newest image model, built for precise editing. Google calls it its best and most precise image model yet. You can pick out one object and edit it while the rest of the scene stays intact. It can also split a flat image into layers: background, objects and text. ✔ Isolate an object with a tap, doodle or prompt ✔ Recolor with an exact hex code ✔ Transparent backgrounds for stickers and logos ✔ Native 1K and 2K output, upscaling up to 8K ✔ In the Gemini app, Google AI Studio, Adobe and Figma ▶ Read the announcement For designers and developers who want to edit images step by step without starting over. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🛠 Magnitude Runs Big Open Models on Everyday PCs Magnitude is an open source in…</title>
-      <link>https://t.me/Freelancer/1148</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1148</guid>
-      <pubDate>Wed, 09 Dec 2026 15:10:20 GMT</pubDate>
-      <description>🛠 Magnitude Runs Big Open Models on Everyday PCs Magnitude is an open source inference engine that spreads models across GPU, RAM and SSD. Big open models are often sparse MoEs, where only about 5% of experts activate per token. Magnitude keeps the most used experts in VRAM and RAM, leaves the rest on the NVMe SSD, and prefetches them before the GPU needs them. ✔ Apple Silicon, NVIDIA, AMD, Intel or CPU only ✔ Runs GGUF models from Hugging Face ✔ One click connects Codex, Claude Code, Cline ✔ OpenAI-compatible API for other agents ✔ Apache 2.0, works offline after download ▶ Open on GitHub For developers who want local models behind their coding agent with no token costs. 💻 @internet</description>
     </item>
   </channel>
 </rss>
