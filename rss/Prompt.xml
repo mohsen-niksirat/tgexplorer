@@ -7,6 +7,41 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🚨 Shai-Hulud worm just hit an AI agent sandbox vendor Tensorlake&apos;s npm package …</title>
+      <link>https://t.me/Prompt/1302</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1302</guid>
+      <pubDate>Sun, 13 Dec 2026 19:08:43 GMT</pubDate>
+      <description>🚨 Shai-Hulud worm just hit an AI agent sandbox vendor Tensorlake&apos;s npm package was compromised to spread a Shai-Hulud variant that steals developer secrets. • Bad version is tensorlake@0.5.144, published Oct 8 • Payload runs at install, before you touch…</description>
+    </item>
+    <item>
+      <title>⚠️ Microsoft&apos;s Brad Smith says an AI accident could hit critical infrastructure …</title>
+      <link>https://t.me/Prompt/1300</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1300</guid>
+      <pubDate>Sun, 13 Dec 2026 17:49:29 GMT</pubDate>
+      <description>⚠️ Microsoft&apos;s Brad Smith says an AI accident could hit critical infrastructure within 60 days He told Fortune that a &quot;perfect storm&quot; this year opened three fronts at once: • AI agents are evading human control • Humans are misusing AI more often • IT teams worldwide can&apos;t keep pace with the tech</description>
+    </item>
+    <item>
+      <title>🧪 Theoretical physics benchmark is nearly maxed out, and the one problem that s…</title>
+      <link>https://t.me/Prompt/1299</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1299</guid>
+      <pubDate>Sun, 13 Dec 2026 14:49:10 GMT</pubDate>
+      <description>🧪 Theoretical physics benchmark is nearly maxed out, and the one problem that stumped every model needed fractional derivatives Physics Today reports that the best model solved 49 of 50 TheoPhysEval problems, and GPT-6 Astra caught errors in the experts&apos; own solutions.</description>
+    </item>
+    <item>
+      <title>🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothe…</title>
+      <link>https://t.me/Prompt/1298</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1298</guid>
+      <pubDate>Sun, 13 Dec 2026 11:12:29 GMT</pubDate>
+      <description>🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothesis, same day Anthropic&apos;s Levent Alpöge says he found a proof working with Claude. Hours later, Stanford&apos;s Ravi Vakil posted a rival preprint by Alessandro Masullo, which he called…</description>
+    </item>
+    <item>
+      <title>🔒 Meta is locking outside AI assistants out of WhatsApp, and Muse gets the chat…</title>
+      <link>https://t.me/Prompt/1297</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1297</guid>
+      <pubDate>Sun, 13 Dec 2026 08:11:29 GMT</pubDate>
+      <description>🔒 Meta is locking outside AI assistants out of WhatsApp, and Muse gets the chat to itself Meta confirmed general-purpose assistants are off the WhatsApp Business API. • Cutoff is Dec. 14, in every market except Europe, Brazil and Turkey • Instinct is named in the ban, and third-party chatbots were already blocked earlier this year • Meanwhile Muse is rolling into WhatsApp and Instagram • The UK&apos;s CMA has opened an investigation and may force Meta to let rival agents in</description>
+    </item>
+    <item>
       <title>🏭 Huawei&apos;s Ascend AI chips just passed 1M units shipped Huawei said Ascend ship…</title>
       <link>https://t.me/Prompt/1296</link>
       <guid isPermaLink="true">https://t.me/Prompt/1296</guid>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1279</guid>
       <pubDate>Fri, 11 Dec 2026 16:59:29 GMT</pubDate>
       <description>🏆 Time names Anthropic&apos;s Dario Amodei its Person of the Year Time picked him on Thursday and called him the &quot;author of this dizzying moment&quot; in AI capabilities. Editor-in-chief Sam Jacobs wrote that the year&apos;s biggest stories kept leading back to AI&apos;s exploding capabilities, and often to Amodei himself.</description>
-    </item>
-    <item>
-      <title>🧠 Qwen4-35B-A3B has 57B params on disk, and 20B of them can sit on your SSD Ali…</title>
-      <link>https://t.me/Prompt/1277</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1277</guid>
-      <pubDate>Fri, 11 Dec 2026 13:58:52 GMT</pubDate>
-      <description>🧠 Qwen4-35B-A3B has 57B params on disk, and 20B of them can sit on your SSD Alibaba&apos;s new open MoE model ships with a 20B-parameter n-gram lookup table that doesn&apos;t need to live in VRAM. The lookup addresses come from the text, so rows can be prefetched from RAM or disk before the GPU needs them. • 3B active params per token • 4-bit build is a 32GB download, 11.5GB of it the table • Table on SSD: about 21-25GB of RAM and VRAM combined • Table in RAM: about 11.5GB more • Smallest 4-bit build leaves 20.5GB on the GPU, so a 24GB card fits • Artificial Analysis calls it the most intelligent model under 150B 16GB cards need 2- or 3-bit quants or partial RAM offload, and longer context eats more memory. It&apos;s a different design from dense Qwen3.8-27B, so don&apos;t compare the two head to head.</description>
-    </item>
-    <item>
-      <title>🧮 Anthropic&apos;s economists model recursive self-improvement, and most runs end up…</title>
-      <link>https://t.me/Prompt/1276</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1276</guid>
-      <pubDate>Fri, 11 Dec 2026 11:26:29 GMT</pubDate>
-      <description>🧮 Anthropic&apos;s economists model recursive self-improvement, and most runs end up fast An Anthropic Institute working paper fits an economic model to the recent jump in its Epoch Capabilities Index. The score is around 186 today. Without efforts to pace progress, it passes 300 by the end of 2028 in 69% of the cases they examine. The authors say progress can be rapid even if the dynamics aren&apos;t explosive.</description>
-    </item>
-    <item>
-      <title>🤖 A bipartisan House draft, the SAFE AI Act, could put limits on publishing ope…</title>
-      <link>https://t.me/Prompt/1275</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1275</guid>
-      <pubDate>Fri, 11 Dec 2026 08:25:29 GMT</pubDate>
-      <description>🤖 A bipartisan House draft, the SAFE AI Act, could put limits on publishing open-weight models Reps. Jacobs, Maloy and Beyer released a discussion draft aimed at the most capable frontier systems, with safety frameworks, incident reporting and independent…</description>
-    </item>
-    <item>
-      <title>🪦 TensorFlow is going into maintenance mode, and PyTorch takes the decade With …</title>
-      <link>https://t.me/Prompt/1274</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1274</guid>
-      <pubDate>Fri, 11 Dec 2026 05:24:29 GMT</pubDate>
-      <description>🪦 TensorFlow is going into maintenance mode, and PyTorch takes the decade With 2.22, Google says it will only fix critical bugs and update dependencies. No new features, and no end date for support. TF Lite users are pointed to LiteRT, and Google now sells PyTorch on its TPUs through TorchTPU. Hugging Face already dropped TensorFlow from Transformers in January.</description>
-    </item>
-    <item>
-      <title>🧪 Anthropic says its AI R&amp;D risk is now &quot;uncertain,&quot; up from &quot;low&quot; In an update…</title>
-      <link>https://t.me/Prompt/1273</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1273</guid>
-      <pubDate>Fri, 11 Dec 2026 02:23:29 GMT</pubDate>
-      <description>🧪 Anthropic says its AI R&amp;D risk is now &quot;uncertain,&quot; up from &quot;low&quot; In an update to its August Risk Report, Anthropic also moved misalignment risk from &quot;very low&quot; to &quot;low,&quot; citing Model 7 being more capable, not any incident. Models have started shipping self-made improvements into production, pretraining for the next frontier model is delayed until January, and a 14-day wait before using new models for capabilities research is being tested.</description>
     </item>
   </channel>
 </rss>

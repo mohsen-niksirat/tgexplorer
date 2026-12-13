@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🤖 Most-Starred New AI Agent Repos This Month The list covers agent harnesses, M…</title>
+      <link>https://t.me/Freelancer/1152</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1152</guid>
+      <pubDate>Sun, 13 Dec 2026 15:35:22 GMT</pubDate>
+      <description>🤖 Most-Starred New AI Agent Repos This Month The list covers agent harnesses, MCP tools, and skills for coding agents. ✔ wrong-nebula/sculta : a pure-Rust 3D modeling engine for AI agents, built as an alternative to headless Blender, with a CLI and an MCP server. +21.2K stars since Dec 2 ✔ microsoft/FreeHand : an agent harness with one bash tool, a ~200-word prompt, self-managed context, and a meter for context, cost and time. +11.1K stars since Nov 17 ✔ pierridotite/mobile-agent-testers : 20 Claude Code agents test a mobile app on 20 iOS and Android phones in parallel on GitHub Actions. +4.4K stars since Nov 16 ✔ openai/mcpfs : exposes MCP servers as a read-only filesystem. The README calls it a developer demo and says to use it only with trusted servers. +3.9K stars since Dec 1 ✔ sybil-solutions/inference-optimisation-skill : an agent skill for speeding up local LLM serving on any hardware and quantization. +3.4K stars since Nov 16 💻 @internet</description>
+    </item>
+    <item>
       <title>🛠 WSM Runs macOS Apps on Your Windows Desktop WSM, short for Windows Subsystem …</title>
       <link>https://t.me/Freelancer/1151</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1151</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1150</guid>
       <pubDate>Fri, 11 Dec 2026 15:45:23 GMT</pubDate>
       <description>🛠 Six Bricked Google WiFi Pucks Fixed With a $7 Cable The author wanted OpenWrt on six discontinued Google WiFi pucks (AC-1304). The first flashed in twenty minutes. The other five looped on a purple LED. Forums and Claude both pointed to a $30 SPI programmer and an older coreboot nobody publishes. The real cause was simpler. The auto-updated firmware has no flashrom, so the script that sets the unlock flag silently does nothing. ✔ Pull the write-protect screw next to the H1 chip ✔ Connect a $7.32 SuzyQ debug cable ✔ Log into the chronos shell over debug UART ✔ Run enable_dev_usb_boot ✔ Then the standard OpenWrt guide works ▶ Read the announcement The first puck took an afternoon. After that, ten minutes each. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🔍 Google Launches Nano Banana 3 Image Model Nano Banana 3 is Google&apos;s newest im…</title>
-      <link>https://t.me/Freelancer/1149</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1149</guid>
-      <pubDate>Thu, 10 Dec 2026 15:55:23 GMT</pubDate>
-      <description>🔍 Google Launches Nano Banana 3 Image Model Nano Banana 3 is Google&apos;s newest image model, built for precise editing. Google calls it its best and most precise image model yet. You can pick out one object and edit it while the rest of the scene stays intact. It can also split a flat image into layers: background, objects and text. ✔ Isolate an object with a tap, doodle or prompt ✔ Recolor with an exact hex code ✔ Transparent backgrounds for stickers and logos ✔ Native 1K and 2K output, upscaling up to 8K ✔ In the Gemini app, Google AI Studio, Adobe and Figma ▶ Read the announcement For designers and developers who want to edit images step by step without starting over. 💻 @internet</description>
     </item>
   </channel>
 </rss>

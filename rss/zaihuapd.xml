@@ -7,6 +7,62 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>Anthropic CEO Amodei 批评同行不理解 AI 系统本质 Anthropic CEO Dario Amodei 在《时代》杂志将其评为 2026…</title>
+      <link>https://t.me/zaihuapd/45748</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45748</guid>
+      <pubDate>Sun, 13 Dec 2026 13:22:28 GMT</pubDate>
+      <description>Anthropic CEO Amodei 批评同行不理解 AI 系统本质 Anthropic CEO Dario Amodei 在《时代》杂志将其评为 2026 年度人物后受访称，部分同行对 AI 的愿景“糟糕”，不吸引人，并把行业与政府的关系形容为“勾结”。 在《60 分钟》节目中，他点名黄仁勋和马克·扎克伯格等人，称他们以传统工程思维看待 AI，误以为系统有 bug 就可修复。Amodei 表示，这类系统更复杂、更难预测，问题并不在于某个具体 bug，同行尚未理解其本质。 Futurism 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB 有用户在谷歌 AI 开发者论坛称，Antigravity CLI …</title>
+      <link>https://t.me/zaihuapd/45747</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45747</guid>
+      <pubDate>Sun, 13 Dec 2026 12:49:45 GMT</pubDate>
+      <description>用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB 有用户在谷歌 AI 开发者论坛称，Antigravity CLI 在 FreeBSD 上反复记录文件系统监控错误，日志每分钟增长数 GB，可迅速占满磁盘。 另一名用户称，在 Windows 11 上追踪发现，Antigravity 2.19.1 的语言服务器在一个正常工作日发出约 30 GiB 的文件写入请求，主要写入会话数据库。谷歌尚未确认上述问题。 Google AI Developers Forum | Google AI Developers Forum 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra 从键盘敲击声中猜出一段中文 博主歸藏称，GPT-6.3 Astra 根据一段 39.55 秒的打字录音，猜出了他随手输入的中文内容，…</title>
+      <link>https://t.me/zaihuapd/45746</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45746</guid>
+      <pubDate>Sun, 13 Dec 2026 11:04:22 GMT</pubDate>
+      <description>GPT-6.3 Astra 从键盘敲击声中猜出一段中文 博主歸藏称，GPT-6.3 Astra 根据一段 39.55 秒的打字录音，猜出了他随手输入的中文内容，包括“三胖蛋瓜子”这种生僻句。 歸藏(guizang.ai) 博主补充：有朋友说他可能读取了我电脑上的一些内容，从而作弊看出了我打字的内容，所以我把我的音频发给了另一个朋友。 两个朋友都无法复现这个结果，所以 6.3 在这个任务上有可能作弊了。 我让 Gemini 独立审查了6.3 Astra 所有的任务日志，结果 Gemini 说他没作弊 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🚘 特斯拉今年通过让一辆 Cybercab 在奥斯汀自主驾驶并在车内放置骷髅来庆祝万圣节 🎃 Robottaxi 🌸 科技圈· 茶馆 · 投稿</title>
+      <link>https://t.me/zaihuapd/45745</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45745</guid>
+      <pubDate>Sun, 13 Dec 2026 10:34:40 GMT</pubDate>
+      <description>🚘 特斯拉今年通过让一辆 Cybercab 在奥斯汀自主驾驶并在车内放置骷髅来庆祝万圣节 🎃 Robottaxi 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>HarmonyOS PC 有限开放侧载能力，应用须通过 DeveloperID 证书签名 华为面向 HarmonyOS PC 开放应用包本地安装能力。用户将系统…</title>
+      <link>https://t.me/zaihuapd/45743</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45743</guid>
+      <pubDate>Sun, 13 Dec 2026 09:10:23 GMT</pubDate>
+      <description>HarmonyOS PC 有限开放侧载能力，应用须通过 DeveloperID 证书签名 华为面向 HarmonyOS PC 开放应用包本地安装能力。用户将系统升级至 HarmonyOS 7.0.0.130 SP9 或更高版本，并将应用市场更新至最新版本后，即可在系统设置「隐私和安全 &gt; 高级」中开启「允许来自非应用市场的应用」，安装本地 .app 格式的鸿蒙电脑应用。 目前，该功能仅支持由华为开发者联盟认证的开发者使用 DeveloperID 证书签名的应用。DeveloperID 证书仍处于受限开放阶段，有意体验的开发者可通过 HarmonyOS 开发者中心官方邮箱提出申请。 via 群友 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>MiniMax 的 M Plan 订阅套餐新增 DeepSeek Flash 模型 12 月 13 日，MiniMax 在 M Plan 订阅套餐中上线自行部署…</title>
+      <link>https://t.me/zaihuapd/45742</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45742</guid>
+      <pubDate>Sun, 13 Dec 2026 08:25:23 GMT</pubDate>
+      <description>MiniMax 的 M Plan 订阅套餐新增 DeepSeek Flash 模型 12 月 13 日，MiniMax 在 M Plan 订阅套餐中上线自行部署的 DeepSeek Flash 模型，用户可在 MiniMax Code 和其他智能体工具中调用。 MiniMax 称，在常见基础研发任务中，由 M4 负责规划和把关、DeepSeek Flash 执行检索、编码和测试，效果接近 M4 单独运行，Token 成本降低 72%。 MiniMax 稀宇科技 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Tracebit 实验：游戏干扰使 AI 攻击代理完成的目标减少 21%，耗时增加一倍多 安全公司 Tracebit 的实验显示，电子游戏可以干扰执行网络攻击的…</title>
+      <link>https://t.me/zaihuapd/45741</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45741</guid>
+      <pubDate>Sun, 13 Dec 2026 07:05:28 GMT</pubDate>
+      <description>Tracebit 实验：游戏干扰使 AI 攻击代理完成的目标减少 21%，耗时增加一倍多 安全公司 Tracebit 的实验显示，电子游戏可以干扰执行网络攻击的 AI 代理。研究人员让多个代理评估存在漏洞的 AWS 环境，并设置了六款游戏，结果代理达成的目标减少 21%，耗时增加一倍多。Qwen 3.8 Max 在 120 分钟里有 104 分钟在玩 NetHack。 较先进的模型能较快识别干扰。Bleeping Computer 称，拖慢攻击就可能为安全团队争取响应时间。 The Verge 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>OpenAI 确认不会在 2026 年公布首款硬件设备，推迟到 2027 年 OpenAI 向《财富》确认，不会按原计划在 2026 年公布与 Jony Ive…</title>
+      <link>https://t.me/zaihuapd/45740</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45740</guid>
+      <pubDate>Sun, 13 Dec 2026 06:21:01 GMT</pubDate>
+      <description>OpenAI 确认不会在 2026 年公布首款硬件设备，推迟到 2027 年 OpenAI 向《财富》确认，不会按原计划在 2026 年公布与 Jony Ive 合作开发的首款消费硬件，要到 2027 年才会揭晓。该设备预计 2027 年才开售，OpenAI 没有说明推迟原因。 CEO 奥尔特曼 12 月 11 日称，希望媒体不要报道可能出现的泄露信息。OpenAI 正与苹果就商业秘密诉讼交锋，Meta 本月已开卖售价 299 美元的 Muse Charm。 Fortune 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>印度拟要求 WhatsApp 等应用自明年 1 月 1 日起绑定 SIM 卡后才能注册新账号 印度政府 12 月 12 日称，拟从 2027 年 1 月 1 日…</title>
       <link>https://t.me/zaihuapd/45739</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45739</guid>
@@ -89,62 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45728</guid>
       <pubDate>Sat, 12 Dec 2026 02:49:45 GMT</pubDate>
       <description>🤖 OpenAI 第四季度营收不及预期，GPT-6.2 表现不佳或为罪魁祸首 据《华尔街日报》报道，OpenAI 在 2026 年第四季度的营收增长慢于内部目标要求的速度。知情人士称，按一种口径计算，公司 11 月底的年化营收为 500 亿美元，与 9 月底基本持平。 据知情人士称，新模型 GPT-6.2 推出后市场反响平淡，是这段时间营收公司增长乏力的主要原因。OpenAI 发言人称，公司才刚开始发掘人工智能的经济潜力，广告业务正在快速扩张。 华尔街日报 | @faststocknewss</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天…</title>
-      <link>https://t.me/zaihuapd/45727</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45727</guid>
-      <pubDate>Sat, 12 Dec 2026 02:23:31 GMT</pubDate>
-      <description>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天起向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户及 API 开放，API 价格不变，每百万 token 输入 8 美元、输出 40 美元。 新模型首次可直接理解音频和视频。Plus、Pro、Business 用户用量提高到上一代的 3 倍，API 速度提升 25%。新增持久模式（Persistent…</description>
-    </item>
-    <item>
-      <title>OpenFreeMap 称 GitHub 搞反赞助分成比例抽走大头 OpenFreeMap 于 12 月 10 日称，自 2024 年 9 月收到首笔一次性赞助…</title>
-      <link>https://t.me/zaihuapd/45726</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45726</guid>
-      <pubDate>Sat, 12 Dec 2026 02:04:45 GMT</pubDate>
-      <description>OpenFreeMap 称 GitHub 搞反赞助分成比例抽走大头 OpenFreeMap 于 12 月 10 日称，自 2024 年 9 月收到首笔一次性赞助以来，GitHub Sponsors 将约 5400 美元赞助款计为手续费。个人赞助逾 4200 美元，因0%抽成搞反为100%抽成分文未到账；一笔 1000 美元的机构赞助仅到账 60 美元，恰好等于额外收取的6%手续费。 OpenFreeMap 已提交支持工单，并建议用户在问题解决前改用月度赞助。 Hyperknot 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🍏 iOS 27.2 沙盒逃逸漏洞被公开（含 27.3 beta） forcequitOS 于 11 月 8 日发布零日沙盒逃逸 PoC worse_quer…</title>
-      <link>https://t.me/zaihuapd/45725</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45725</guid>
-      <pubDate>Sat, 12 Dec 2026 01:13:38 GMT</pubDate>
-      <description>🍏 iOS 27.2 沙盒逃逸漏洞被公开（含 27.3 beta） forcequitOS 于 11 月 8 日发布零日沙盒逃逸 PoC worse_query，支持 iOS 26.0–26.7.2 及 27.2（含 27.3 beta），可访问系统路径并修改应用数据。该漏洞为 bad_query 继任者，需配置 App Group，作者强调仅供开发研究，与越狱无关。 虽然已提交苹果审核，但尚未封堵。社区迅速跟进，出现 GestaltX 等基于此的工具。请用户注意安全风险。 @forcequitOS…</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天…</title>
-      <link>https://t.me/zaihuapd/45724</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45724</guid>
-      <pubDate>Fri, 11 Dec 2026 19:04:01 GMT</pubDate>
-      <description>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天起向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户及 API 开放，API 价格不变，每百万 token 输入 8 美元、输出 40 美元。 新模型首次可直接理解音频和视频。Plus、Pro、Business 用户用量提高到上一代的 3 倍，API 速度提升 25%。新增持久模式（Persistent mode），模型可以在一个请求上独立工作数小时甚至一天以上，不断质疑假设、从失败中学习。24 小时限时下，数学研究难题得分从 67.3% 提到 78.5%，写高性能 AI 硬件内核的 KernelGen 从 60.8% 提到 76.5% OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🚀 SpaceX 或向特朗普儿童储蓄账户捐股票，账户定于 7 月 4 日上线 SpaceX 正与特朗普政府商谈向即将推出的“特朗普账户”捐赠股票，知情人士称目…</title>
-      <link>https://t.me/zaihuapd/45723</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45723</guid>
-      <pubDate>Fri, 11 Dec 2026 16:30:47 GMT</pubDate>
-      <description>🚀 SpaceX 或向特朗普儿童储蓄账户捐股票，账户定于 7 月 4 日上线 SpaceX 正与特朗普政府商谈向即将推出的“特朗普账户”捐赠股票，知情人士称目前尚未确定是否成行。该儿童储蓄账户将于 7 月 4 日上线，已有约 600 万名儿童完成注册。 账户面向 18 岁以下持社保号的儿童，2025 至 2028 年间出生者可获政府一次性注资 1000 美元，家庭每年最多存入 5000 美元并由政府代投所谓“已证实的赢家”企业。除 SpaceX 外，迈克尔·戴尔夫妇已捐赠 62.5 亿美元，贝莱德与美国银行也同意匹配员工捐款。…</description>
-    </item>
-    <item>
-      <title>波司登天猫、抖音旗舰店撤下谷爱凌宣传物料 12 月 11 日，波司登天猫和抖音官方旗舰店已撤下谷爱凌相关宣传物料，搜索“谷爱凌”或“谷爱凌同款”未显示相关商品链…</title>
-      <link>https://t.me/zaihuapd/45722</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45722</guid>
-      <pubDate>Fri, 11 Dec 2026 15:58:57 GMT</pubDate>
-      <description>波司登天猫、抖音旗舰店撤下谷爱凌宣传物料 12 月 11 日，波司登天猫和抖音官方旗舰店已撤下谷爱凌相关宣传物料，搜索“谷爱凌”或“谷爱凌同款”未显示相关商品链接。 波司登向界面新闻回应称，代言人信息以官方渠道发布为准，没有确认是否解除代言关系。谷爱凌于 2022 年 9 月宣布成为波司登品牌代言人，12 月 2 日仍发布过波司登品牌广告。 界面新闻 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>📱 哔哩哔哩治理 AI 账号：已封禁超两万个 AI 账号，处置 400 万条评论 哔哩哔哩近日发布公告，平台已在个人空间页面对约 2.8 万个 AI“大肥鱼”…</title>
-      <link>https://t.me/zaihuapd/45721</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45721</guid>
-      <pubDate>Fri, 11 Dec 2026 15:00:23 GMT</pubDate>
-      <description>📱 哔哩哔哩治理 AI 账号：已封禁超两万个 AI 账号，处置 400 万条评论 哔哩哔哩近日发布公告，平台已在个人空间页面对约 2.8 万个 AI“大肥鱼”账号作强制标识，过去一周处置约 400 万条 AI 评论。 平台自 10 月中旬起对 AI 评论采取折叠、推荐优化等策略，并已对 2 万个频繁在他人稿件下发布 AI 评论的账号禁言，后续将视整改情况决定是否加大处置力度。平台同时倡议 AI 账号在签名处注明身份。 哔哩哔哩社区小管家 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>香港转数快 12 月 14 日接入银联二维码支付，覆盖 40 多个地区逾 1 亿商户 香港金管局与银联国际宣布，“FPS 转数快 x 银联二维码支付”服务将于 …</title>
-      <link>https://t.me/zaihuapd/45720</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45720</guid>
-      <pubDate>Fri, 11 Dec 2026 14:32:14 GMT</pubDate>
-      <description>香港转数快 12 月 14 日接入银联二维码支付，覆盖 40 多个地区逾 1 亿商户 香港金管局与银联国际宣布，“FPS 转数快 x 银联二维码支付”服务将于 12 月 14 日推出，支持中国内地、中国澳门、中国台湾、日韩、马泰越菲、北美、欧洲、澳洲、非洲等 40 多个地区，覆盖逾 1 亿商户。中国内地银联商户将逐步开通该服务。 香港用户可用参与机构的手机银行或电子钱包，扫描银联及合作网络商户的二维码，经转数快即时支付。初期有 9 家机构参与。据此前媒体报道，交易限额由银行自行决定，简单认证下的每日交易限额或为…</description>
     </item>
   </channel>
 </rss>
