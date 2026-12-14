@@ -7,144 +7,144 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
-      <title>Anthropic CEO Amodei 批评同行不理解 AI 系统本质 Anthropic CEO Dario Amodei 在《时代》杂志将其评为 2026…</title>
-      <link>https://t.me/zaihuapd/45748</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45748</guid>
-      <pubDate>Sun, 13 Dec 2026 13:22:28 GMT</pubDate>
-      <description>Anthropic CEO Amodei 批评同行不理解 AI 系统本质 Anthropic CEO Dario Amodei 在《时代》杂志将其评为 2026 年度人物后受访称，部分同行对 AI 的愿景“糟糕”，不吸引人，并把行业与政府的关系形容为“勾结”。 在《60 分钟》节目中，他点名黄仁勋和马克·扎克伯格等人，称他们以传统工程思维看待 AI，误以为系统有 bug 就可修复。Amodei 表示，这类系统更复杂、更难预测，问题并不在于某个具体 bug，同行尚未理解其本质。 Futurism 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>字节跳动发布 Seed3D 2.0，3D 生成转向生产可用 字节跳动发布新一代 3D 生成大模型 Seed3D 2.0，重点提升几何精度和材质质量，称已把 3D…</title>
+      <link>https://t.me/zaihuapd/45766</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45766</guid>
+      <pubDate>Mon, 14 Dec 2026 12:34:48 GMT</pubDate>
+      <description>字节跳动发布 Seed3D 2.0，3D 生成转向生产可用 字节跳动发布新一代 3D 生成大模型 Seed3D 2.0，重点提升几何精度和材质质量，称已把 3D 内容生成从演示级推进到生产可用。模型在几何生成和纹理材质生成两项核心指标上取得 SOTA，纹理生成人类评测中，相对主流模型的偏好率超过 69%。 Seed3D 2.0 还把能力扩展到部件级生成和场景组合，可先拆分 3D 内容部件再补全形状，并输出带完整关节信息、兼容 URDF 等标准格式的内容，适配 Isaac Sim 等物理仿真引擎。 Bytedance…</description>
     </item>
     <item>
-      <title>用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB 有用户在谷歌 AI 开发者论坛称，Antigravity CLI …</title>
-      <link>https://t.me/zaihuapd/45747</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45747</guid>
-      <pubDate>Sun, 13 Dec 2026 12:49:45 GMT</pubDate>
-      <description>用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB 有用户在谷歌 AI 开发者论坛称，Antigravity CLI 在 FreeBSD 上反复记录文件系统监控错误，日志每分钟增长数 GB，可迅速占满磁盘。 另一名用户称，在 Windows 11 上追踪发现，Antigravity 2.19.1 的语言服务器在一个正常工作日发出约 30 GiB 的文件写入请求，主要写入会话数据库。谷歌尚未确认上述问题。 Google AI Developers Forum | Google AI Developers Forum 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>🤖 DeepSeek-V4.1-Flash-1214 发布 DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本…</title>
+      <link>https://t.me/zaihuapd/45765</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45765</guid>
+      <pubDate>Mon, 14 Dec 2026 11:45:25 GMT</pubDate>
+      <description>🤖 DeepSeek-V4.1-Flash-1214 发布 DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214。 DeepSeek-V4.1-Flash-1214 重点强化了自主使用电脑执行长程复杂任务的能力。借助 Agent 框架，用户只需授予相应权限并给出明确指令，模型即可在后台操作电脑、读取屏幕信息并完成一系列操作，达成任务目标。 更新日志 | Hugging Face 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>GPT-6.3 Astra 从键盘敲击声中猜出一段中文 博主歸藏称，GPT-6.3 Astra 根据一段 39.55 秒的打字录音，猜出了他随手输入的中文内容，…</title>
-      <link>https://t.me/zaihuapd/45746</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45746</guid>
-      <pubDate>Sun, 13 Dec 2026 11:04:22 GMT</pubDate>
-      <description>GPT-6.3 Astra 从键盘敲击声中猜出一段中文 博主歸藏称，GPT-6.3 Astra 根据一段 39.55 秒的打字录音，猜出了他随手输入的中文内容，包括“三胖蛋瓜子”这种生僻句。 歸藏(guizang.ai) 博主补充：有朋友说他可能读取了我电脑上的一些内容，从而作弊看出了我打字的内容，所以我把我的音频发给了另一个朋友。 两个朋友都无法复现这个结果，所以 6.3 在这个任务上有可能作弊了。 我让 Gemini 独立审查了6.3 Astra 所有的任务日志，结果 Gemini 说他没作弊 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>三部门：明年起纯电动商用车及插混 / 增程车需缴纳车船税 财政部、税务总局、工业和信息化部发布公告，自 2027 年 1 月 1 日起，取消对节能汽车减半征收车…</title>
+      <link>https://t.me/zaihuapd/45764</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45764</guid>
+      <pubDate>Mon, 14 Dec 2026 09:34:31 GMT</pubDate>
+      <description>三部门：明年起纯电动商用车及插混 / 增程车需缴纳车船税 财政部、税务总局、工业和信息化部发布公告，自 2027 年 1 月 1 日起，取消对节能汽车减半征收车船税政策，同时取消对纯电动商用车、插电式（含增程式）混合动力汽车、燃料电池商用车的车船税免征政策，相关车辆均需依法缴税。官方称，2025 年插混/增程乘用车平均售价为 21.8 万元，部分车型超百万元，恢复征税有利于促进税收公平。纳税人新取得及公告实施前已取得的上述车辆，均须按规定缴纳车船税。 新华网 🌸 在花频道 · 茶馆水群 · 投稿通道</description>
     </item>
     <item>
-      <title>🚘 特斯拉今年通过让一辆 Cybercab 在奥斯汀自主驾驶并在车内放置骷髅来庆祝万圣节 🎃 Robottaxi 🌸 科技圈· 茶馆 · 投稿</title>
-      <link>https://t.me/zaihuapd/45745</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45745</guid>
-      <pubDate>Sun, 13 Dec 2026 10:34:40 GMT</pubDate>
-      <description>🚘 特斯拉今年通过让一辆 Cybercab 在奥斯汀自主驾驶并在车内放置骷髅来庆祝万圣节 🎃 Robottaxi 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>HarmonyOS PC 有限开放侧载能力，应用须通过 DeveloperID 证书签名 华为面向 HarmonyOS PC 开放应用包本地安装能力。用户将系统…</title>
-      <link>https://t.me/zaihuapd/45743</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45743</guid>
-      <pubDate>Sun, 13 Dec 2026 09:10:23 GMT</pubDate>
-      <description>HarmonyOS PC 有限开放侧载能力，应用须通过 DeveloperID 证书签名 华为面向 HarmonyOS PC 开放应用包本地安装能力。用户将系统升级至 HarmonyOS 7.0.0.130 SP9 或更高版本，并将应用市场更新至最新版本后，即可在系统设置「隐私和安全 &gt; 高级」中开启「允许来自非应用市场的应用」，安装本地 .app 格式的鸿蒙电脑应用。 目前，该功能仅支持由华为开发者联盟认证的开发者使用 DeveloperID 证书签名的应用。DeveloperID 证书仍处于受限开放阶段，有意体验的开发者可通过 HarmonyOS 开发者中心官方邮箱提出申请。 via 群友 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>MiniMax 的 M Plan 订阅套餐新增 DeepSeek Flash 模型 12 月 13 日，MiniMax 在 M Plan 订阅套餐中上线自行部署…</title>
-      <link>https://t.me/zaihuapd/45742</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45742</guid>
-      <pubDate>Sun, 13 Dec 2026 08:25:23 GMT</pubDate>
-      <description>MiniMax 的 M Plan 订阅套餐新增 DeepSeek Flash 模型 12 月 13 日，MiniMax 在 M Plan 订阅套餐中上线自行部署的 DeepSeek Flash 模型，用户可在 MiniMax Code 和其他智能体工具中调用。 MiniMax 称，在常见基础研发任务中，由 M4 负责规划和把关、DeepSeek Flash 执行检索、编码和测试，效果接近 M4 单独运行，Token 成本降低 72%。 MiniMax 稀宇科技 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>Tracebit 实验：游戏干扰使 AI 攻击代理完成的目标减少 21%，耗时增加一倍多 安全公司 Tracebit 的实验显示，电子游戏可以干扰执行网络攻击的…</title>
-      <link>https://t.me/zaihuapd/45741</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45741</guid>
-      <pubDate>Sun, 13 Dec 2026 07:05:28 GMT</pubDate>
-      <description>Tracebit 实验：游戏干扰使 AI 攻击代理完成的目标减少 21%，耗时增加一倍多 安全公司 Tracebit 的实验显示，电子游戏可以干扰执行网络攻击的 AI 代理。研究人员让多个代理评估存在漏洞的 AWS 环境，并设置了六款游戏，结果代理达成的目标减少 21%，耗时增加一倍多。Qwen 3.8 Max 在 120 分钟里有 104 分钟在玩 NetHack。 较先进的模型能较快识别干扰。Bleeping Computer 称，拖慢攻击就可能为安全团队争取响应时间。 The Verge 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>OpenAI 确认不会在 2026 年公布首款硬件设备，推迟到 2027 年 OpenAI 向《财富》确认，不会按原计划在 2026 年公布与 Jony Ive…</title>
-      <link>https://t.me/zaihuapd/45740</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45740</guid>
-      <pubDate>Sun, 13 Dec 2026 06:21:01 GMT</pubDate>
-      <description>OpenAI 确认不会在 2026 年公布首款硬件设备，推迟到 2027 年 OpenAI 向《财富》确认，不会按原计划在 2026 年公布与 Jony Ive 合作开发的首款消费硬件，要到 2027 年才会揭晓。该设备预计 2027 年才开售，OpenAI 没有说明推迟原因。 CEO 奥尔特曼 12 月 11 日称，希望媒体不要报道可能出现的泄露信息。OpenAI 正与苹果就商业秘密诉讼交锋，Meta 本月已开卖售价 299 美元的 Muse Charm。 Fortune 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>印度拟要求 WhatsApp 等应用自明年 1 月 1 日起绑定 SIM 卡后才能注册新账号 印度政府 12 月 12 日称，拟从 2027 年 1 月 1 日…</title>
-      <link>https://t.me/zaihuapd/45739</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45739</guid>
-      <pubDate>Sun, 13 Dec 2026 03:36:10 GMT</pubDate>
-      <description>印度拟要求 WhatsApp 等应用自明年 1 月 1 日起绑定 SIM 卡后才能注册新账号 印度政府 12 月 12 日称，拟从 2027 年 1 月 1 日起，要求 WhatsApp 等即时通讯应用仅在与手机 SIM 卡绑定后才允许用户注册新账号。 印度政府 12 月 10 日曾通知企业，不再强制要求应用在手机 SIM 卡被取出后停止运行。新提案也将收紧对现有用户的要求。 路透社 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>123 云盘澄清 PC 端 3.3.3 版系非官方包，已报警并强制升级至 3.3.4 版 123 云盘 12 月 14 日澄清，网传 PC 端 3.3.3 版本…</title>
+      <link>https://t.me/zaihuapd/45763</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45763</guid>
+      <pubDate>Mon, 14 Dec 2026 09:10:51 GMT</pubDate>
+      <description>123 云盘澄清 PC 端 3.3.3 版系非官方包，已报警并强制升级至 3.3.4 版 123 云盘 12 月 14 日澄清，网传 PC 端 3.3.3 版本包非官方发布，无官方数字签名。该公司称，12 月 4 日域名解析遭大流量攻击，内测发现异常升级提示，当日即推送 3.3.4 正版强制覆盖，10 日报警获受理，11 日清理替换 CDN 缓存。 针对篡改系统文件和窃密传闻，官方称多次复测未复现，客服仅收到 1 例安装反馈，影响范围仍在核查；核实确遭该包篡改的用户将获权益补偿。 123 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
       <title>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天…</title>
-      <link>https://t.me/zaihuapd/45738</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45738</guid>
-      <pubDate>Sun, 13 Dec 2026 02:29:26 GMT</pubDate>
+      <link>https://t.me/zaihuapd/45762</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45762</guid>
+      <pubDate>Mon, 14 Dec 2026 08:24:31 GMT</pubDate>
       <description>🤖 OpenAI 发布旗舰模型 GPT-6.3 Astra，首次原生理解音视频，API 价格不变 OpenAI 发布旗舰模型 GPT-6.3 Astra，当天起向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户及 API 开放，API 价格不变，每百万 token 输入 8 美元、输出 40 美元。 新模型首次可直接理解音频和视频。Plus、Pro、Business 用户用量提高到上一代的 3 倍，API 速度提升 25%。新增持久模式（Persistent…</description>
     </item>
     <item>
-      <title>🤖 Anthropic 数学家称用 Claude 证明黎曼猜想 11 月 20 日，AI 公司 Anthropic 的数学家 Levent Alpöge 称，…</title>
-      <link>https://t.me/zaihuapd/45737</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45737</guid>
-      <pubDate>Sun, 13 Dec 2026 02:18:04 GMT</pubDate>
-      <description>🤖 Anthropic 数学家称用 Claude 证明黎曼猜想 11 月 20 日，AI 公司 Anthropic 的数学家 Levent Alpöge 称，他借助 Claude 证明了数学界最著名的未解难题黎曼猜想，相关证明已用可验证数学正确性的编程语言 Lean 编码发布，详细证明文稿超过 25 万页。 该猜想由黎曼于 1859 年提出，涉及素数的分布规律。Alpöge 还称证明确认了更广泛的广义黎曼猜想。若验证通过，将为数学带来巨大变革。 Scientific American 🌸 科技圈·…</description>
+      <title>日本公布2025年度汉字“熊” 日本2025年度“年度汉字”公布，“熊”以23346票居首，因多起熊害及熊猫返华引发关注。“米”“高”分列其后。该评选始于199…</title>
+      <link>https://t.me/zaihuapd/45761</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45761</guid>
+      <pubDate>Mon, 14 Dec 2026 07:54:31 GMT</pubDate>
+      <description>日本公布2025年度汉字“熊” 日本2025年度“年度汉字”公布，“熊”以23346票居首，因多起熊害及熊猫返华引发关注。“米”“高”分列其后。该评选始于1995年，今年为30周年，书写作品将于清水寺及汉字博物馆展出。 朝日新聞 🍀 在花频道 🍵 茶馆 📮 投稿新鲜事</description>
     </item>
     <item>
-      <title>研究人员称可利用联发科 Wi-Fi 驱动漏洞绕过 WPA2 和 WPA3 认证 安全研究人员 Mohammed al-Ramadany 12 月 12 日称，他…</title>
-      <link>https://t.me/zaihuapd/45736</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45736</guid>
-      <pubDate>Sat, 12 Dec 2026 15:44:28 GMT</pubDate>
-      <description>研究人员称可利用联发科 Wi-Fi 驱动漏洞绕过 WPA2 和 WPA3 认证 安全研究人员 Mohammed al-Ramadany 12 月 12 日称，他在 GL.iNet GL-MT6000 路由器上测试发现，利用联发科 mt_wifi 驱动漏洞，无需密码即可接入 WPA2 或 WPA3 网络。 他还称，攻击者可恢复 WPA3 会话密钥或在认证前触发路由器重启。他检查过的固件都未修复上述漏洞。 oss-security 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>🤖 Tibo 追加 500 个 Pro 100 兑换码，供用户免费试用 🤖 GPT-6.3 Astra Tibo 于 12 月 14 日在 X 上称，他已向…</title>
+      <link>https://t.me/zaihuapd/45760</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45760</guid>
+      <pubDate>Mon, 14 Dec 2026 07:13:31 GMT</pubDate>
+      <description>🤖 Tibo 追加 500 个 Pro 100 兑换码，供用户免费试用 🤖 GPT-6.3 Astra Tibo 于 12 月 14 日在 X 上称，他已向所有人开放私信，将再发放 500 个 Pro 100 兑换码。用户可私信申领，免费获得 1 个月的 Pro 100 订阅，以试用 GPT-6.3 Astra。 Tibo | Tibo 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响 Mozilla 通报日本 CA 运营商 SECOM Trust Systems 的部分签发环境以启…</title>
-      <link>https://t.me/zaihuapd/45735</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45735</guid>
-      <pubDate>Sat, 12 Dec 2026 13:39:45 GMT</pubDate>
-      <description>日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响 Mozilla 通报日本 CA 运营商 SECOM Trust Systems 的部分签发环境以启动时间作为随机数生成器的种子来生成证书序列号，导致序列号不够随机、可被复现。 问题由第三方研究者发现，Mozilla 于 2026 年 10 月 30 日在 bugzilla 通报；SECOM 于 11 月 5 日更换生成器并移除时间依赖种子，此后签发的证书不受影响。截至 11 月 30 日，仍有 143,179 张受影响证书有效。 Mozilla 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>努比亚 AI 智能体手机获入网许可，豆包手机 9 月上市 全球首款 AI 智能体手机努比亚 NaviX Ultra（豆包手机二代）获入网许可，将于 9 月上市销…</title>
+      <link>https://t.me/zaihuapd/45759</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45759</guid>
+      <pubDate>Mon, 14 Dec 2026 06:22:31 GMT</pubDate>
+      <description>努比亚 AI 智能体手机获入网许可，豆包手机 9 月上市 全球首款 AI 智能体手机努比亚 NaviX Ultra（豆包手机二代）获入网许可，将于 9 月上市销售。该机由努比亚与字节跳动联合打造，搭载豆包手机助手，提供蓝境、幻梦、黑色、白色四款配色。 其「努比亚豆包手机大模型」已于 7 月 8 日完成生成式 AI 服务备案，成为首批完成手机端侧大模型备案的终端产品。 红星新闻 | 搜狐网 🌸 在花频道 · 茶馆水群 · 投稿通道</description>
     </item>
     <item>
-      <title>听说 6.3 Astra 又让人惊到瘫坐，想收集一下真实用例——你们用它做了哪些事？ 🌸 科技圈 · 茶馆 · 投稿</title>
-      <link>https://t.me/zaihuapd/45734</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45734</guid>
-      <pubDate>Sat, 12 Dec 2026 11:16:38 GMT</pubDate>
-      <description>听说 6.3 Astra 又让人惊到瘫坐，想收集一下真实用例——你们用它做了哪些事？ 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>🚘 马斯克：特斯拉 FSD 有望本月在华获批，全球付费用户破 170 万 ​当地时间 12 月 3 日，特斯拉 CEO 埃隆·马斯克在奥斯汀年度股东大会上表示…</title>
+      <link>https://t.me/zaihuapd/45758</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45758</guid>
+      <pubDate>Mon, 14 Dec 2026 05:43:31 GMT</pubDate>
+      <description>🚘 马斯克：特斯拉 FSD 有望本月在华获批，全球付费用户破 170 万 ​当地时间 12 月 3 日，特斯拉 CEO 埃隆·马斯克在奥斯汀年度股东大会上表示，预计 FSD（监督版）有望于本月获得中国监管部门批准，欧盟全境审批亦同步推进；目前 FSD 全球付费用户已突破 170 万。 ​今年以来，FSD 监督版已在华针对 HW4 车型开展受控试点，但尚未取得全面正式准入。随着本土高阶智驾竞争加剧，特斯拉正加速推进 FSD 在华完整落地，不过马斯克未披露中方审批的具体范围与时间表。 EV</description>
     </item>
     <item>
-      <title>微软呼吁美国明年上半年立法，禁止发布破解加密等危险 AI 能力 微软总裁布拉德·史密斯 12 月 8 日发文称，美国应在明年上半年通过两党立法，禁止企业发布危险…</title>
-      <link>https://t.me/zaihuapd/45733</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45733</guid>
-      <pubDate>Sat, 12 Dec 2026 10:29:50 GMT</pubDate>
-      <description>微软呼吁美国明年上半年立法，禁止发布破解加密等危险 AI 能力 微软总裁布拉德·史密斯 12 月 8 日发文称，美国应在明年上半年通过两党立法，禁止企业发布危险的 AI 能力。史密斯当天将与国会议员会面。 微软的五点方案包括禁止用于破解加密的 AI，禁止前沿模型在缺乏有效人类监督下自主改进，并对最先进模型实施政府监管、要求核验用户身份。 CNN 🌸 科技圈· 茶馆 · 投稿</description>
+      <title>🤖 Meta 服务大规模故障，包括 Muse 等受影响 12 月 14 日中午，WhatsApp 出现服务故障，Downdetector 上的故障报告在 12…</title>
+      <link>https://t.me/zaihuapd/45757</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45757</guid>
+      <pubDate>Mon, 14 Dec 2026 05:08:49 GMT</pubDate>
+      <description>🤖 Meta 服务大规模故障，包括 Muse 等受影响 12 月 14 日中午，WhatsApp 出现服务故障，Downdetector 上的故障报告在 12 时 34 分左右达到峰值 3894 条。报告最早出现在 11 时 49 分左右，当时有 7 条。 Meta 旗下其他服务似乎也受到影响。12 时 40 分左右，Instagram、Facebook 和 Muse 的故障报告分别为 685 条、176 条和 172 条。 The Straits Times 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>🤖 DeepSeek 开源华为昇腾平台生产级推理代码 DeepSeek 开源面向华为昇腾平台的 DeepInfer 生产级推理代码，优化涵盖核心算子、通信与内…</title>
-      <link>https://t.me/zaihuapd/45732</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45732</guid>
-      <pubDate>Sat, 12 Dec 2026 09:07:19 GMT</pubDate>
-      <description>🤖 DeepSeek 开源华为昇腾平台生产级推理代码 DeepSeek 开源面向华为昇腾平台的 DeepInfer 生产级推理代码，优化涵盖核心算子、通信与内存管理、推理流程及任务调度。该系统已承接 DeepSeek V4.1 Flash 的大规模线上流量。 在昇腾 950DT-PC16 UBL128 机型上，模型线上平均输入长度为 98K Tokens，P50 首字时延为 277 ms，单流输出速度达 138 Tokens/s。按闲时价格折算，单卡每小时收入为 118 元。 DeepSeek 🌸 …</description>
+      <title>GTA6 限制暴力血腥画面后可在抖音平台直播 《侠盗猎车手 6》将于 2026 年 11 月 18 日 19 时正式发售。抖音已向主播发布直播合规指引，重点限制…</title>
+      <link>https://t.me/zaihuapd/45755</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45755</guid>
+      <pubDate>Mon, 14 Dec 2026 04:49:08 GMT</pubDate>
+      <description>GTA6 限制暴力血腥画面后可在抖音平台直播 《侠盗猎车手 6》将于 2026 年 11 月 18 日 19 时正式发售。抖音已向主播发布直播合规指引，重点限制大面积血液飞溅、断肢断首及射杀执法人员等画面，建议用滤镜或色盲模式把红色血液改成绿色、灰色，违规内容仍按社区规范处置。 此前 2016 年文化部点名批评 19 家网络直播平台，GTA5 被列为违规直播内容，B站、斗鱼等平台陆续禁播。 GTA6（侠盗猎车手 6）抖音开播合规引导 🌸 科技圈· 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>Tibo 称 GPT-6.3 Astra 能较好响应带时间限制的指令 Tibo 12 月 12 日在 X 上发文称，GPT-6.3 Astra 对带时间限制的指…</title>
-      <link>https://t.me/zaihuapd/45731</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45731</guid>
-      <pubDate>Sat, 12 Dec 2026 07:37:59 GMT</pubDate>
-      <description>Tibo 称 GPT-6.3 Astra 能较好响应带时间限制的指令 Tibo 12 月 12 日在 X 上发文称，GPT-6.3 Astra 对带时间限制的指令响应良好。他建议用户试着告诉模型“快，我 2 分钟内就要”，或者“可以花 20 分钟，这事不急，我更希望结果打磨得精细”。 Tibo 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>部分 Xbox 玩家称分享《GTA 6》第二章成就后遭临时禁言 部分 Xbox 玩家称，在个人动态中展示《GTA 6》第二章通关成就后，账号暂时无法发送消息、参…</title>
+      <link>https://t.me/zaihuapd/45754</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45754</guid>
+      <pubDate>Mon, 14 Dec 2026 04:04:07 GMT</pubDate>
+      <description>部分 Xbox 玩家称分享《GTA 6》第二章成就后遭临时禁言 部分 Xbox 玩家称，在个人动态中展示《GTA 6》第二章通关成就后，账号暂时无法发送消息、参与语音聊天或分享媒体内容，但仍可继续游戏。 这项成就的名称含有粗俗用语，此前已通过微软审核。据 Notebookcheck 报道，单纯解锁成就不会触发禁言，部分玩家怀疑是他人举报了相关动态。 Notebookcheck 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>📱 徐直军称华为 2026 年营收有望首次突破 1 万亿元，昇腾发货量已超百万 据华为心声社区消息，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称…</title>
-      <link>https://t.me/zaihuapd/45730</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45730</guid>
-      <pubDate>Sat, 12 Dec 2026 06:17:41 GMT</pubDate>
-      <description>📱 徐直军称华为 2026 年营收有望首次突破 1 万亿元，昇腾发货量已超百万 据华为心声社区消息，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称，公司 2026 年营收有望首次突破 1 万亿元人民币，整体表现好于预期。 徐直军说，2026 年昇腾发货量已突破百万，超出年初预期。他预计，未来 5 年昇腾有望实现 10 倍增长，昇腾芯片将接近每年更新一代，每代算力翻倍。 新浪财经 🌸 科技圈 · 茶馆 · 投稿</description>
+      <title>HarmonyOS 代理软件 ClashBox 上架 AppGallery 国区应用商店 🌸 科技圈 · 茶馆 · 投稿</title>
+      <link>https://t.me/zaihuapd/45753</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45753</guid>
+      <pubDate>Mon, 14 Dec 2026 02:52:59 GMT</pubDate>
+      <description>HarmonyOS 代理软件 ClashBox 上架 AppGallery 国区应用商店 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>🤖 Anthropic 与 🤖 OpenAI 称发现互联网加密弱点，后量子密码迁移提前至 2027 年上半年 Anthropic 与 OpenAI 于 12…</title>
-      <link>https://t.me/zaihuapd/45729</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45729</guid>
-      <pubDate>Sat, 12 Dec 2026 05:23:30 GMT</pubDate>
-      <description>🤖 Anthropic 与 🤖 OpenAI 称发现互联网加密弱点，后量子密码迁移提前至 2027 年上半年 Anthropic 与 OpenAI 于 12 月 5 日发表联合声明称，两家公司研究人员在测试未发布模型时各自发现，保护互联网的部分加密存在数学弱点，这些弱点一直存在，不影响 NIST 后量子标准，对公众不构成迫在眉睫的威胁。两家公司称已向美国政府报告，并把自身系统迁移到后量子密码的时间提前至 2027 年上半年，关键系统更早完成，且不公开发现方法和时间表。 Anthropic 🌸 科技圈·…</description>
+      <title>法拉第未来因股价低于 1 美元收到纳斯达克摘牌通知 法拉第未来宣布，已收到纳斯达克认定函，被告知不再满足每股最低买盘价不低于 1 美元的持续上市要求，公司证券面…</title>
+      <link>https://t.me/zaihuapd/45752</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45752</guid>
+      <pubDate>Mon, 14 Dec 2026 02:46:40 GMT</pubDate>
+      <description>法拉第未来因股价低于 1 美元收到纳斯达克摘牌通知 法拉第未来宣布，已收到纳斯达克认定函，被告知不再满足每股最低买盘价不低于 1 美元的持续上市要求，公司证券面临从纳斯达克资本市场摘牌。 公司过去一年内实施过反向拆股，无权享有常规的 180 天合规整改宽限期。法拉第未来称，拟按期向纳斯达克听证委员会申请听证并提交方案，争取重新满足持续上市标准。 财联社 🌸 科技圈· 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>🤖 OpenAI 第四季度营收不及预期，GPT-6.2 表现不佳或为罪魁祸首 据《华尔街日报》报道，OpenAI 在 2026 年第四季度的营收增长慢于内部目…</title>
-      <link>https://t.me/zaihuapd/45728</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45728</guid>
-      <pubDate>Sat, 12 Dec 2026 02:49:45 GMT</pubDate>
-      <description>🤖 OpenAI 第四季度营收不及预期，GPT-6.2 表现不佳或为罪魁祸首 据《华尔街日报》报道，OpenAI 在 2026 年第四季度的营收增长慢于内部目标要求的速度。知情人士称，按一种口径计算，公司 11 月底的年化营收为 500 亿美元，与 9 月底基本持平。 据知情人士称，新模型 GPT-6.2 推出后市场反响平淡，是这段时间营收公司增长乏力的主要原因。OpenAI 发言人称，公司才刚开始发掘人工智能的经济潜力，广告业务正在快速扩张。 华尔街日报 | @faststocknewss</description>
+      <title>📱 华为扩大基于 Android 16 的 EMUI 16 海外测试范围 据 GSMArena 报道，华为已向德国、马来西亚、菲律宾等地区的 Mate 80 …</title>
+      <link>https://t.me/zaihuapd/45751</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45751</guid>
+      <pubDate>Mon, 14 Dec 2026 02:01:40 GMT</pubDate>
+      <description>📱 华为扩大基于 Android 16 的 EMUI 16 海外测试范围 据 GSMArena 报道，华为已向德国、马来西亚、菲律宾等地区的 Mate 80 Pro、Pura 80 Pro、Pura 80 Ultra 和 nova 14 Pro 用户开放 EMUI 16 测试报名。 德国科技博客 HUAWEI.blog 称，欧洲测试版基于 Android 16，首批招募覆盖上述机型中的后 3 款。 GSMArena | huaweiblog.de 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🍏 苹果被曝借 iOS 28 重做 iPhone 多任务 彭博爆料称，苹果正谋划重做 iPhone 的多任务交互，新方案可能随 2027 年的 iOS 28 …</title>
+      <link>https://t.me/zaihuapd/45750</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45750</guid>
+      <pubDate>Mon, 14 Dec 2026 01:31:40 GMT</pubDate>
+      <description>🍏 苹果被曝借 iOS 28 重做 iPhone 多任务 彭博爆料称，苹果正谋划重做 iPhone 的多任务交互，新方案可能随 2027 年的 iOS 28 落地。古尔曼列出的可能方向包括改进画中画、两三分屏、滑动手势和浮动窗口。 苹果此前在 iPad 与 Mac 上推台前调度，iPadOS 后来补上类 Mac 窗口，三星、一加也已把安卓多任务玩出花样。iOS 28 预计明年 6 月 WWDC 预览、秋季推送。 Digital Trends 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>📱 微软大面积宕机致 Outlook 等服务中断 微软于周四发生大面积宕机，影响 Microsoft 365、Outlook 和 Teams 等服务。故障在下…</title>
+      <link>https://t.me/zaihuapd/45749</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45749</guid>
+      <pubDate>Mon, 14 Dec 2026 00:59:19 GMT</pubDate>
+      <description>📱 微软大面积宕机致 Outlook 等服务中断 微软于周四发生大面积宕机，影响 Microsoft 365、Outlook 和 Teams 等服务。故障在下午 1 点前开始，追踪网站显示约 13 万用户报告 Outlook 出问题；微软称主要涉及 Exchange Online，正调查并尽快恢复。 微软最初将连接问题归因于多地区基础设施负载过高，后确认是部分服务器意外不可用、加重剩余基础设施负担所致。下午 4 点公司称已通过替代健康检查方法让部分服务器恢复，并将扩大应用。AWS 和 Google 用户亦有类似报告，但…</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic CEO Amodei 批评同行不理解 AI 系统本质 Anthropic CEO Dario Amodei 在《时代》杂志将其评为 2…</title>
+      <link>https://t.me/zaihuapd/45748</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45748</guid>
+      <pubDate>Sun, 13 Dec 2026 13:22:28 GMT</pubDate>
+      <description>🤖 Anthropic CEO Amodei 批评同行不理解 AI 系统本质 Anthropic CEO Dario Amodei 在《时代》杂志将其评为 2026 年度人物后受访称，部分同行对 AI 的愿景“糟糕”，不吸引人，并把行业与政府的关系形容为“勾结”。 在《60 分钟》节目中，他点名黄仁勋和马克·扎克伯格等人，称他们以传统工程思维看待 AI，误以为系统有 bug 就可修复。Amodei 表示，这类系统更复杂、更难预测，问题并不在于某个具体 bug，同行尚未理解其本质。 Futurism 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB 有用户在谷歌 AI 开发者论坛称，Antigravity C…</title>
+      <link>https://t.me/zaihuapd/45747</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45747</guid>
+      <pubDate>Sun, 13 Dec 2026 12:49:45 GMT</pubDate>
+      <description>🤖 用户称谷歌 Antigravity 命令行工具在 FreeBSD 上的日志每分钟增长数 GB 有用户在谷歌 AI 开发者论坛称，Antigravity CLI 在 FreeBSD 上反复记录文件系统监控错误，日志每分钟增长数 GB，可迅速占满磁盘。 另一名用户称，在 Windows 11 上追踪发现，Antigravity 2.19.1 的语言服务器在一个正常工作日发出约 30 GiB 的文件写入请求，主要写入会话数据库。谷歌尚未确认上述问题。 Google AI Developers Forum | Google AI Developers Forum 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 GPT-6.3 Astra 从键盘敲击声中猜出一段中文 博主歸藏称，GPT-6.3 Astra 根据一段 39.55 秒的打字录音，猜出了他随手输入的中文…</title>
+      <link>https://t.me/zaihuapd/45746</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45746</guid>
+      <pubDate>Sun, 13 Dec 2026 11:04:22 GMT</pubDate>
+      <description>🤖 GPT-6.3 Astra 从键盘敲击声中猜出一段中文 博主歸藏称，GPT-6.3 Astra 根据一段 39.55 秒的打字录音，猜出了他随手输入的中文内容，包括“三胖蛋瓜子”这种生僻句。 歸藏(guizang.ai ) 博主补充：有朋友说他可能读取了我电脑上的一些内容，从而作弊看出了我打字的内容，所以我把我的音频发给了另一个朋友。 两个朋友都无法复现这个结果，所以 6.3 在这个任务上有可能作弊了。 我让 Gemini 独立审查了6.3 Astra 所有的任务日志，结果 Gemini 说他没作弊 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>

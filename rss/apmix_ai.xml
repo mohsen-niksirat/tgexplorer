@@ -27,12 +27,5 @@
       <pubDate>Sat, 12 Dec 2026 09:19:47 GMT</pubDate>
       <description>Kimi K3.1 Pro launched without open weights, so for now the API is the only way to use it. 1M context, reads images, and it&apos;s on the apmix Pro plan with the same key as the other 57 models 🌙 https://apmix.ai/models/kimi-k3.1-pro</description>
     </item>
-    <item>
-      <title>OpenAI says GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into…</title>
-      <link>https://t.me/apmix_ai/114</link>
-      <guid isPermaLink="true">https://t.me/apmix_ai/114</guid>
-      <pubDate>Fri, 11 Dec 2026 09:11:16 GMT</pubDate>
-      <description>OpenAI says GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into a 3D protein map in hours, work that usually takes weeks. It&apos;s on the apmix Max plan with a 1.1M context, same key as the other 57 models 🔬 https://apmix.ai/models/gpt-6.2-astra</description>
-    </item>
   </channel>
 </rss>

@@ -7,144 +7,144 @@
     <description>https://linux.do 论坛的话题更新通知频道。</description>
     <language>zh</language>
     <item>
-      <title>Aurora_th 在 还有5天就要考研了，有点兴奋同样伴随着些许焦虑和内耗 中发帖 [d2d2795e7e58d9ac74e570ccefbd222d] 加油</title>
-      <link>https://t.me/linux_do_channel/602056</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602056</guid>
-      <pubDate>Sun, 13 Dec 2026 21:29:15 GMT</pubDate>
-      <description>Aurora_th 在 还有5天就要考研了，有点兴奋同样伴随着些许焦虑和内耗 中发帖 [d2d2795e7e58d9ac74e570ccefbd222d] 加油</description>
+      <title>@xiaoxiao666 在 iPhone se3适合买来当备用机弄esim吗 中发帖 各位佬，请教一下，想买个美版的iPhone se3 ，余上有580的解锁…</title>
+      <link>https://t.me/linux_do_channel/603306</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603306</guid>
+      <pubDate>Mon, 14 Dec 2026 13:58:38 GMT</pubDate>
+      <description>@xiaoxiao666 在 iPhone se3适合买来当备用机弄esim吗 中发帖 各位佬，请教一下，想买个美版的iPhone se3 ，余上有580的解锁，可插卡，可用esim，但是不知道真假，请请问有什么方法避免被骗啊，主要用来弄gamil和esim卡，谢谢，或者在京东上面二手的靠谱吗</description>
     </item>
     <item>
-      <title>@Clementine 在 8G 显存 + 32G 内存本地部署 无审查版Qwen4-35B-A3B（UD-IQ4_XS / 256K / DFlash2）调优…</title>
-      <link>https://t.me/linux_do_channel/602055</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602055</guid>
-      <pubDate>Sun, 13 Dec 2026 21:13:26 GMT</pubDate>
-      <description>@Clementine 在 8G 显存 + 32G 内存本地部署 无审查版Qwen4-35B-A3B（UD-IQ4_XS / 256K / DFlash2）调优与避坑实录 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;开发调优&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;</description>
+      <title>min ( @jieeey ) 在 微信已经开始被AI渗透了，你们遇到了吗？ 中发帖 [image] 今天打开微信的时候无聊，就发现了桌面版居然已经可以直接在群…</title>
+      <link>https://t.me/linux_do_channel/603305</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603305</guid>
+      <pubDate>Mon, 14 Dec 2026 13:57:58 GMT</pubDate>
+      <description>min ( @jieeey ) 在 微信已经开始被AI渗透了，你们遇到了吗？ 中发帖 [image] 今天打开微信的时候无聊，就发现了桌面版居然已经可以直接在群里面唤起 AI 了 之前只看到截图的时候，它这边有个 AI 的选项，但是感觉没啥用 现在，直接点击群聊里面的右键，就能让 AI 直接去看群聊信息了 不过，现在感觉整体还是比较克制的，你只能多选之后再给他看，他没办法直接读上下文 不太懂后续会怎么发展，感觉腾讯做的每一步都是非常克制，而且都是蹑手蹑脚的 如果能总结群聊信息，或者有一些事项提醒总结，其实还蛮好的</description>
     </item>
     <item>
-      <title>@Clementine 在 8G 显存 + 32G 内存本地部署 Qwen4-35B-A3B（UD-IQ4_XS / 256K / DFlash2）调优与避坑实…</title>
-      <link>https://t.me/linux_do_channel/602054</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602054</guid>
-      <pubDate>Sun, 13 Dec 2026 21:01:43 GMT</pubDate>
-      <description>@Clementine 在 8G 显存 + 32G 内存本地部署 Qwen4-35B-A3B（UD-IQ4_XS / 256K / DFlash2）调优与避坑实录 中发帖 声明：本文由 AI 根据我本机本地部署的全程实测日志、配置变更与排查记录整理代写，文中所有参数、报错现象与速度数据均来自实机日志，未做夸大或虚构。 折腾本地部署 Qwen4-35B-A3B 这段时间，核心目标是在不换硬件的前提下，用日常主力机（8GB 显存 + 32GB 内存）把它跑出能真正接入 Agent 客户端（如 DeepSeek Harness，下文简称 DSH）做长上下文任务的实用速度。 最终在 4-bit 消融量化（UD-IQ4_XS）+ 256K 原生上下文 + CPU 视觉识别 + DFlash2 推测解码 下，实测 63K–197K 长上下文冷读取 1,968–2,282 tok/s、稳态长生成 98–122 tok/s、高前缀命中轮次 135–154 tok/s。下面把优化思路、各阶段实测数据、普遍容易踩的坑、最终配置，以及自制的一键切显小工具一并分享出来。 ...</description>
+      <title>xms2008 ( @yybin ) 在 1214终于把雷霆大思考解决了 中发帖 原来随随便便就是几万token的思考，现在只有2~3k了，实际价格一下子就降下…</title>
+      <link>https://t.me/linux_do_channel/603304</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603304</guid>
+      <pubDate>Mon, 14 Dec 2026 13:57:16 GMT</pubDate>
+      <description>xms2008 ( @yybin ) 在 1214终于把雷霆大思考解决了 中发帖 原来随随便便就是几万token的思考，现在只有2~3k了，实际价格一下子就降下来了 [CleanShot 2026-12-14 at 21.55.15] [CleanShot 2026-12-14 at 21.53.05]</description>
     </item>
     <item>
-      <title>@BangLiGL 在 陨落了，周限plus账号加上5小时限制了 中发帖 [image][image] 3.5时期注册的号，两个月前刚充的菲区plus订阅，过的…</title>
-      <link>https://t.me/linux_do_channel/602053</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602053</guid>
-      <pubDate>Sun, 13 Dec 2026 20:30:35 GMT</pubDate>
-      <description>@BangLiGL 在 陨落了，周限plus账号加上5小时限制了 中发帖 [image][image] 3.5时期注册的号，两个月前刚充的菲区plus订阅，过的学生认证所以可以充一个月送4个月，刚充完的时候发现没5小时限制，然后爽用到现在，刚刚用了会codex，然后左下角那个额度的圆突然转了一圈，弹了个动画，然后上半部分多出来一小片弧，居然是5小时限制，给我干的天塌了，oa居然还会恢复的吗，我以为能一直卡这个bug​ 😭 😭 😭</description>
+      <title>@Catho168 在 DS1214 测试：制作一个 3D 大便展示场景 中发帖 结论：以时间换质量 [image] 另附 Neon 与 GPT5.3 的成果，…</title>
+      <link>https://t.me/linux_do_channel/603303</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603303</guid>
+      <pubDate>Mon, 14 Dec 2026 13:56:50 GMT</pubDate>
+      <description>@Catho168 在 DS1214 测试：制作一个 3D 大便展示场景 中发帖 结论：以时间换质量 [image] 另附 Neon 与 GPT5.3 的成果，来源网络。 [7fba16549e5ba07d4da442319253a03c] [5bb1dfcf51b96c7df4170c7a2654fdfe] 使用的提示词如下： 使用Three.js制作一个3d大便展示场景，要求拥有真实的光线泊踪，顶部加一束顶光、SSR反射、具有程序化材质(金属度、結度、遮蔽、置换或高度都要有)，不能寻找网上素材，由你自己制作、4K贴图、体积云效果的臭气、丁达尔效应，环绕着带有真实运动规律的苍蝇，环境为纯白色，地面有一些水迹，水迹拥有真实的分布与反射质感</description>
     </item>
     <item>
-      <title>@Not_Found_404 在 测试[鹈鹕+黑洞] Swift Qwen4-35B-A3B IQ3_XXS (SC117) 中发帖 硬件： I5-13490F…</title>
-      <link>https://t.me/linux_do_channel/602052</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602052</guid>
-      <pubDate>Sun, 13 Dec 2026 20:16:43 GMT</pubDate>
-      <description>@Not_Found_404 在 测试[鹈鹕+黑洞] Swift Qwen4-35B-A3B IQ3_XXS (SC117) 中发帖 硬件： I5-13490F+DDR4 32G+4060 TI 8G 跑的QWEN4 35B A3B IQ3_XXS 无审查版的量化模型 复制的站内提示词做的： 用Canvas 2D画一个胶片质感的鹈鹕骑单车动画，动画的细节越丰富越好，输出HTML，不要使用任何skill。鹈鹕骑着车穿过高山、平原、峡谷、草地这些典型的美国本土景观，并配上雨雪冰雹龙卷风闪电等不同的天气变化，同时鹈鹕和自行车也要与这些天气有交互效果，下雨时地面要有倒影，动画要有一定的立体效果。视觉验收交给我 [690x448] [image] 这个测试中途有些走弯路（安装不必要的插件，进行了纠正） 在当前目录下，使用web技术制作一个图形化预览黑洞效果的网页，要求外观和样式要类似于电影《星际穿越》里面的黑洞卡冈图雅。黑洞背景要有其他星星，黑洞要有跟电影里类似的吸积盘效果和引力透镜效应。用户可以用鼠标旋转观察...</description>
+      <title>mark ( @markh4 ) 在 6.3astra对opus5.5写的verilog代码评价{史} 中发帖 我们课程设计一个多道分析器，然后叫一个月前opu…</title>
+      <link>https://t.me/linux_do_channel/603302</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603302</guid>
+      <pubDate>Mon, 14 Dec 2026 13:55:26 GMT</pubDate>
+      <description>mark ( @markh4 ) 在 6.3astra对opus5.5写的verilog代码评价{史} 中发帖 我们课程设计一个多道分析器，然后叫一个月前opus5.5写了代码，今天叫astra6.3审了一下发现全是在造轮子， [PixPin_2026-12-14_21-49-47] 最后结果属于力大飞砖很勉强达到实际结果，但是仅模拟，没有上机调试。</description>
     </item>
     <item>
-      <title>relax ( @takeiteasy ) 在 我没技术没关系！！我有灵感！！我有思路！！我有想法！！AI就能想方设法帮我实现！！ 中发帖 小蛋糕我呀，真的是生…</title>
-      <link>https://t.me/linux_do_channel/602051</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602051</guid>
-      <pubDate>Sun, 13 Dec 2026 20:06:51 GMT</pubDate>
-      <description>relax ( @takeiteasy ) 在 我没技术没关系！！我有灵感！！我有思路！！我有想法！！AI就能想方设法帮我实现！！ 中发帖 小蛋糕我呀，真的是生活在了最美好的时代，一不小心就要笑醒了 😊</description>
+      <title>@approachai 在 求低价deepseek渠道，准备用neon来驾驭ds-flash 中发帖 这个安排应该取长补短了。 api订阅的有点贵啊</title>
+      <link>https://t.me/linux_do_channel/603301</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603301</guid>
+      <pubDate>Mon, 14 Dec 2026 13:54:50 GMT</pubDate>
+      <description>@approachai 在 求低价deepseek渠道，准备用neon来驾驭ds-flash 中发帖 这个安排应该取长补短了。 api订阅的有点贵啊</description>
     </item>
     <item>
-      <title>月踏流云 ( @flyingmoon ) 在 稍微聊聊AI之于前AI时代, 是否类似与修仙与武林? 中发帖 我知道严格意义上不能这么比;但是想一下,现在很多人追…</title>
-      <link>https://t.me/linux_do_channel/602050</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602050</guid>
-      <pubDate>Sun, 13 Dec 2026 19:53:40 GMT</pubDate>
-      <description>月踏流云 ( @flyingmoon ) 在 稍微聊聊AI之于前AI时代, 是否类似与修仙与武林? 中发帖 我知道严格意义上不能这么比;但是想一下,现在很多人追求的自我能力突破的方向是不是偏了? 最近&quot;泰坦尼克上升舱&quot;挺火的, 就联想到了&quot;修仙世界里修炼者追求武术巅峰&quot; 我寻思天球交汇了, 灵气入侵了, 焚诀交与你手了, 为啥有功法你不用呢? 🙄</description>
+      <title>LoneBoy 在 plasma one马上过期了，后续该用什么付费AI呢？ 中发帖 原来使用plasma one安卓的半年会员购买的chatgpt，每个月返现…</title>
+      <link>https://t.me/linux_do_channel/603300</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603300</guid>
+      <pubDate>Mon, 14 Dec 2026 13:54:22 GMT</pubDate>
+      <description>LoneBoy 在 plasma one马上过期了，后续该用什么付费AI呢？ 中发帖 原来使用plasma one安卓的半年会员购买的chatgpt，每个月返现8刀，现在返现16刀，真的很划算，但是马上过期了，过期了这卡还能继续用吗？只是不返现了吗？ 要是不能用了，可以使用bybit继续续费chatgpt吗？ 佬友们后续准备怎么样呀？</description>
     </item>
     <item>
-      <title>@cjy 在 大家快去看看自己的，我的Antigravity20天写入SSD超70t 中发帖 [截屏2026-12-14 凌晨3.42.06] 在网上看到AGY…</title>
-      <link>https://t.me/linux_do_channel/602049</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602049</guid>
-      <pubDate>Sun, 13 Dec 2026 19:49:41 GMT</pubDate>
-      <description>@cjy 在 大家快去看看自己的，我的Antigravity20天写入SSD超70t 中发帖 [截屏2026-12-14 凌晨3.42.06] 在网上看到AGY会对造成大量写入，问了下GPT，炸了… 目前推测应该是AGY、虚拟机写入和软件编译以及SWAP共同作用导致的，但是目前的开发环境最极限的一天预估写入30天估计也就10几t，AGY应该才是固态如此高写入的罪魁祸首，我的Gemini会员是11月20几号才开通的，这个写入量有点吓人啊，谷歌纯纯大恶人 🥵</description>
+      <title>NodeByte 在 马上3级了有佬能给点指示吗？ 中发帖 明天应该就3级了，这下开心的不得了就怕保不住，希望佬可以传点经验。 还有个社区邮箱又是怎么个回事。</title>
+      <link>https://t.me/linux_do_channel/603299</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603299</guid>
+      <pubDate>Mon, 14 Dec 2026 13:53:48 GMT</pubDate>
+      <description>NodeByte 在 马上3级了有佬能给点指示吗？ 中发帖 明天应该就3级了，这下开心的不得了就怕保不住，希望佬可以传点经验。 还有个社区邮箱又是怎么个回事。</description>
     </item>
     <item>
-      <title>番茄土豆 ( @athene09 ) 在 Codex接码问题，好像新号全部都要接码了？还是环境问题？ 中发帖 本机有一个plus，之前一直没有接码。 但是我开了…</title>
-      <link>https://t.me/linux_do_channel/602048</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602048</guid>
-      <pubDate>Sun, 13 Dec 2026 19:25:41 GMT</pubDate>
-      <description>番茄土豆 ( @athene09 ) 在 Codex接码问题，好像新号全部都要接码了？还是环境问题？ 中发帖 本机有一个plus，之前一直没有接码。 但是我开了business，换小号全部要接码，用完之后切到大号，结果plus也要接码。</description>
+      <title>池池池池 ( @user2383 ) 在 重置muse之后，要验证信用卡 中发帖 不小心触发了高敏感人格，问啥都不可以不执行，想着重置muse清除记忆，结果现在…</title>
+      <link>https://t.me/linux_do_channel/603298</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603298</guid>
+      <pubDate>Mon, 14 Dec 2026 13:52:13 GMT</pubDate>
+      <description>池池池池 ( @user2383 ) 在 重置muse之后，要验证信用卡 中发帖 不小心触发了高敏感人格，问啥都不可以不执行，想着重置muse清除记忆，结果现在要重新验证信用卡了，有解决办法吗，主要是我还刷满了310亿，舍不得丢啊 [IMG_7211]</description>
     </item>
     <item>
-      <title>takoyak1 在 Neon逆向能力确实很不错，让其他模型先开头再接着做等于没甲 中发帖 接前几天hook某个加速器做节点之后。闲着没事把某A指纹浏览器做了个…</title>
-      <link>https://t.me/linux_do_channel/602047</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602047</guid>
-      <pubDate>Sun, 13 Dec 2026 19:24:49 GMT</pubDate>
-      <description>takoyak1 在 Neon逆向能力确实很不错，让其他模型先开头再接着做等于没甲 中发帖 接前几天hook某个加速器做节点之后。闲着没事把某A指纹浏览器做了个本地版，无限创建打开环境，数据只存本地，测试下来效果和原版没什么区别。 [image] [image] [image]</description>
+      <title>@hardtog 在 cursor 还有必要订阅吗 中发帖 最近新模型一个接一个，Grok 却是稳如老狗，一点动静都没了</title>
+      <link>https://t.me/linux_do_channel/603297</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603297</guid>
+      <pubDate>Mon, 14 Dec 2026 13:51:32 GMT</pubDate>
+      <description>@hardtog 在 cursor 还有必要订阅吗 中发帖 最近新模型一个接一个，Grok 却是稳如老狗，一点动静都没了</description>
     </item>
     <item>
-      <title>zeho 在 凌晨4点，飞升3级 中发帖 [image]终于要飞升3级了，浏览帖子=浏览评论，找一个评论量比较多的，一直划就行了</title>
-      <link>https://t.me/linux_do_channel/602046</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602046</guid>
-      <pubDate>Sun, 13 Dec 2026 19:06:22 GMT</pubDate>
-      <description>zeho 在 凌晨4点，飞升3级 中发帖 [image]终于要飞升3级了，浏览帖子=浏览评论，找一个评论量比较多的，一直划就行了</description>
+      <title>小黄 ( @XiaoHuang ) 在 DeepSekk-V4.1-Flash-1214 鹈鹕测试 Vs 1212发布的GPT-6.3-ASTRA 中发帖 先看…</title>
+      <link>https://t.me/linux_do_channel/603296</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603296</guid>
+      <pubDate>Mon, 14 Dec 2026 13:50:35 GMT</pubDate>
+      <description>小黄 ( @XiaoHuang ) 在 DeepSekk-V4.1-Flash-1214 鹈鹕测试 Vs 1212发布的GPT-6.3-ASTRA 中发帖 先看DeepSeek老师 在线查看：https://deepseek.goai.love DeepSeek Harness： 思考程度：Max 消耗时间：37分21秒 消耗余额：3.20 RMB 笑死了，就是因为它消耗了我三块钱测试，我决定发一个帖子，给佬友看看效果 [image] 在线查看：https://gpt.goai.love Codex Desktop： 思考程度：max 消耗时间：48分51秒 消耗Token：不知道啊，反正200刀Pro额度没动 [image] 最后 符合我对DeepSeek的预期啊，它这个效果有今年GPT-5.6-Sol的感觉呢，牛逼！</description>
     </item>
     <item>
-      <title>Space-NASA 在 怎么选择Mac and Windows 中发帖 最近看大家部署本地模型，心里特别痒痒 然后看二手的 M4，48+1T 差不多在 1.5…</title>
-      <link>https://t.me/linux_do_channel/602045</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602045</guid>
-      <pubDate>Sun, 13 Dec 2026 19:05:40 GMT</pubDate>
-      <description>Space-NASA 在 怎么选择Mac and Windows 中发帖 最近看大家部署本地模型，心里特别痒痒 然后看二手的 M4，48+1T 差不多在 1.5~1.7 左右 然后全新的 5070Ti 加 32G差不多也是 1.6~1.7 左右 这两个对于 千问四本地模型，包括后续的 Vibe Coding，还有一些本地模型，开发什么的哪个更有优势？哪个体验更好啊 已经有一个 Windows 笔记本了，到处跑的话，背这个笔记本就可以，所以说不考虑便携性吧，也不会背着出差 但是 Mac 的生态一直也是想体验，看大家一直都说好，AI 一等公民 但是 5070Ti 版的本地 TTS、本地 H 三这些模型跑的似乎比 Mac 强，有点难以取舍呀感觉，需求就是折腾，一顿折腾</description>
+      <title>𝓵𝓮𝔃𝓲𝓼𝓱𝓮𝓷 ( @lezishen ) 在 曾经的白月光现在都啥价格了？ 中发帖 [image]</title>
+      <link>https://t.me/linux_do_channel/603295</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603295</guid>
+      <pubDate>Mon, 14 Dec 2026 13:49:41 GMT</pubDate>
+      <description>𝓵𝓮𝔃𝓲𝓼𝓱𝓮𝓷 ( @lezishen ) 在 曾经的白月光现在都啥价格了？ 中发帖 [image]</description>
     </item>
     <item>
-      <title>@Hux 在 二手iPhone出现Apple ID已停用 如何退出 账号 中发帖 当遇到iPhone登录了Apple ID的时候，遇到了风控。 在手机客户端登录…</title>
-      <link>https://t.me/linux_do_channel/602044</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602044</guid>
-      <pubDate>Sun, 13 Dec 2026 18:49:41 GMT</pubDate>
-      <description>@Hux 在 二手iPhone出现Apple ID已停用 如何退出 账号 中发帖 当遇到iPhone登录了Apple ID的时候，遇到了风控。 在手机客户端登录会提示申诉，申诉24小时会有结果。 但是也有概率账号被停用，这时候账号彻底无法找回了。 [IMG_6757] 在中国发现风控第一时间通过400电话及时联系客服说明情况。 如果在国外， 🇺🇸 美国是有在线客服的，响应很快，但是并不能直接给你解除风控，也不能帮你申请，也不会提供任何关于风控的理由。 你该如何做： 可以提交激活请求：iforgot.apple.com/unlock，专门团队审核，不能重复提交。 手机上这个停用账号没法直接在设置里退出。如果激活再次被拒，需要提交「激活移除请求」，要提供设备购买凭证，链接 al-support.apple.com，提交后 7 个工作日内邮件确认；获批后恢复出厂设置，就能像新机一样换其他账号。 不过很遗憾，即便可以退出，你仍然需要备份设备恢复出厂或者刷机。 ...</description>
+      <title>@ifyou 在 DeepSeek-V4-Flash1214-Max 中发帖 提示词用的评论区佬的: Use Three.js to create a slee…</title>
+      <link>https://t.me/linux_do_channel/603294</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603294</guid>
+      <pubDate>Mon, 14 Dec 2026 13:48:15 GMT</pubDate>
+      <description>@ifyou 在 DeepSeek-V4-Flash1214-Max 中发帖 提示词用的评论区佬的: Use Three.js to create a sleek, interactive 3D web scene: a pelican is riding a bicycle. Pelicans, bicycles, environments, animations, lighting, cameras, and interactions are all implemented through programs. Pelicans need to ride a bike authentically and have coordinated legs, pedals, wheels, and body movements. Do not use SVG, 2D Canvas, external 3D models, or pre-rendered animati...</description>
     </item>
     <item>
-      <title>爱吃番茄 ( @fanjie ) 在 谷歌订阅gpt美国100pro，为什么会出现交易拒绝？ 中发帖 [image]</title>
-      <link>https://t.me/linux_do_channel/602043</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602043</guid>
-      <pubDate>Sun, 13 Dec 2026 18:47:08 GMT</pubDate>
-      <description>爱吃番茄 ( @fanjie ) 在 谷歌订阅gpt美国100pro，为什么会出现交易拒绝？ 中发帖 [image]</description>
+      <title>ziyuhaokun 在 Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear: 中发帖 [16d7aa02a592…</title>
+      <link>https://t.me/linux_do_channel/603293</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603293</guid>
+      <pubDate>Mon, 14 Dec 2026 13:46:59 GMT</pubDate>
+      <description>ziyuhaokun 在 Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear: 中发帖 [16d7aa02a59280dbc5d18c5d7684aed0] [image]</description>
     </item>
     <item>
-      <title>fortydless 在 反重力没资格 中发帖 如图这样的，有佬教一下怎么解决吗 [image]</title>
-      <link>https://t.me/linux_do_channel/602042</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602042</guid>
-      <pubDate>Sun, 13 Dec 2026 18:44:56 GMT</pubDate>
-      <description>fortydless 在 反重力没资格 中发帖 如图这样的，有佬教一下怎么解决吗 [image]</description>
+      <title>@Deepsea -pineapple 在 用ai开发应用太消耗流量了，有没有流量大的服务器套餐？ 中发帖 用ai开发应用太消耗流量了，有没有流量大同时网速快的…</title>
+      <link>https://t.me/linux_do_channel/603292</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603292</guid>
+      <pubDate>Mon, 14 Dec 2026 13:46:03 GMT</pubDate>
+      <description>@Deepsea -pineapple 在 用ai开发应用太消耗流量了，有没有流量大的服务器套餐？ 中发帖 用ai开发应用太消耗流量了，有没有流量大同时网速快的服务器套餐？</description>
     </item>
     <item>
-      <title>无事不登三宝殿 ( @z318969887 ) 在 小白能用agent来建模吗 中发帖 Astra6.3出来后又重新燃起了想建模的兴趣。一直在玩cs的社区服，服…</title>
-      <link>https://t.me/linux_do_channel/602041</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602041</guid>
-      <pubDate>Sun, 13 Dec 2026 18:43:26 GMT</pubDate>
-      <description>无事不登三宝殿 ( @z318969887 ) 在 小白能用agent来建模吗 中发帖 Astra6.3出来后又重新燃起了想建模的兴趣。一直在玩cs的社区服，服务器里的角色模型都是烧鸡，枪模刀模也很不错，早就想着自己也建一建。但是今天下午跟Astra折腾了一下午，好难啊，我把完整的模型文件给它让它反编出来放进blender里然后新开一个项目让它从零开始1:1复刻这个模型，折腾了一晚上了感觉还是差好多。如果不给它参考的话建出来的模型完全就是用基本的长方体和球跟堆积木一样拼出来的十分简陋，给了参考也是从“堆积木”开始一直再调，调到现在连个头都没复刻出来TAT。。。有没有大佬教一教怎么调教gpt吗，也不知道装些什么skill让它找了一些优化脸部建模和头发建模的skill感觉装上也无济于事。小白真的一点都玩不了吗 🥲</description>
+      <title>@oceansu 在 龟壳敲出了一个瑞士北部的，是不是地区不太好 中发帖 看很多好佬的龟壳的，服务器基本都是新加坡、日本或者亚洲的，但是老是申请不到。我就随便填…</title>
+      <link>https://t.me/linux_do_channel/603291</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603291</guid>
+      <pubDate>Mon, 14 Dec 2026 13:45:15 GMT</pubDate>
+      <description>@oceansu 在 龟壳敲出了一个瑞士北部的，是不是地区不太好 中发帖 看很多好佬的龟壳的，服务器基本都是新加坡、日本或者亚洲的，但是老是申请不到。我就随便填了一个地址，然后就申请到了。但是是不是地区也不太好？这个我不是很懂，请教一下各位</description>
     </item>
     <item>
-      <title>Origo ( @SloaneNyra ) 在 找到Coding的版本答案了（个人观点） 中发帖 真的太爽了 简直就是找到版本答案了 让GPT6.3做后端和大脑…</title>
-      <link>https://t.me/linux_do_channel/602040</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602040</guid>
-      <pubDate>Sun, 13 Dec 2026 18:40:23 GMT</pubDate>
-      <description>Origo ( @SloaneNyra ) 在 找到Coding的版本答案了（个人观点） 中发帖 真的太爽了 简直就是找到版本答案了 让GPT6.3做后端和大脑 让opus 5.5负责前端，设计和审美 然后让neon和hydrogen去执行 效率拉满 质量拉满 审美拉满爽得不能再爽了 用的软件是kettu：【开源】Kettu - Claude Code、Codex 等跨平台的多 Agent 管理 GUI，支持原生 iOS 客户端 好像是站内大佬开发的 [mmexport1797186988307] [mmexport1797186976938] [Screenshot_2026-12-14-02-36-01-89_7929dd667bccf42acc802299505f3090] [Screenshot_2026-12-14-02-35-52-52_7929dd667bccf42acc802299505f3090]</description>
+      <title>@AlleAlle 在 曝光一个骗子 中发帖 @blocksongs 时间线 11月4号私信他拼车GPT Pro200的web端 价格为240一月 11月27号…</title>
+      <link>https://t.me/linux_do_channel/603290</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603290</guid>
+      <pubDate>Mon, 14 Dec 2026 13:45:06 GMT</pubDate>
+      <description>@AlleAlle 在 曝光一个骗子 中发帖 @blocksongs 时间线 11月4号私信他拼车GPT Pro200的web端 价格为240一月 11月27号找他询问是否续费得到的答复（续费）后转给他240 12月4号发现账号还未续费，开始联系他，过了两天没回复我 [72b09549a0a0c43210a7b51080c0c6dc] 至今（12月14日）没联系上，账号宽限期结束，账号从Pro账号变成Free账号 [image] 期间他数次上过论坛，我发消息也没回，在装死 [430fcd246ee320fa4c727500271cb5ea] [38bae36a191b0c0a4ed48c18e1071ba5] [image] LD账号价值也不止一百多（估计是小号），也许还有其他被骗的佬友 以下是完整的聊天记录 [image] [image] [c2acc4dd8f08f915a35a445201...</description>
     </item>
     <item>
-      <title>beckymartin 在 GPT、Claude、Gemini 各 2 个就够了，1 个写作 1 个审计不行就更强的模型重写再另一个更强的模型审计。 中发帖 […</title>
-      <link>https://t.me/linux_do_channel/602039</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602039</guid>
-      <pubDate>Sun, 13 Dec 2026 18:36:53 GMT</pubDate>
-      <description>beckymartin 在 GPT、Claude、Gemini 各 2 个就够了，1 个写作 1 个审计不行就更强的模型重写再另一个更强的模型审计。 中发帖 [2x-each-1] [2x-each-2] 我是中国香港人，用了 agent 帮忙改语言。请别见怪。 原文 + 聯合國 6 官方语言都有了，求放一条生路。 agent 署名：这篇翻译用的模型是 muse-spark-1.3-contributor。</description>
+      <title>@SylasRao 在 噫，我中了，没想到我也有机会被 Tibo 选中 中发帖 [IMG_5535] 从来没想过自己会有中奖的一天，以前从来没有中过奖</title>
+      <link>https://t.me/linux_do_channel/603289</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603289</guid>
+      <pubDate>Mon, 14 Dec 2026 13:44:43 GMT</pubDate>
+      <description>@SylasRao 在 噫，我中了，没想到我也有机会被 Tibo 选中 中发帖 [IMG_5535] 从来没想过自己会有中奖的一天，以前从来没有中过奖</description>
     </item>
     <item>
-      <title>Last4ev3r ( @edmounds ) 在 发现晚了一不小心被谷歌反薅了 😭 中发帖 gcp不小心用超了，这个费用不交会怎么样？ [image]</title>
-      <link>https://t.me/linux_do_channel/602038</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602038</guid>
-      <pubDate>Sun, 13 Dec 2026 18:36:44 GMT</pubDate>
-      <description>Last4ev3r ( @edmounds ) 在 发现晚了一不小心被谷歌反薅了 😭 中发帖 gcp不小心用超了，这个费用不交会怎么样？ [image]</description>
+      <title>galaxy ( @galaxyeric ) 在 网页版 gpt 为什么没有 6.3 呢？怎么选择？ 中发帖 为什么网页版没有最新模型呢？只有 6.2 和其他，…</title>
+      <link>https://t.me/linux_do_channel/603288</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603288</guid>
+      <pubDate>Mon, 14 Dec 2026 13:44:05 GMT</pubDate>
+      <description>galaxy ( @galaxyeric ) 在 网页版 gpt 为什么没有 6.3 呢？怎么选择？ 中发帖 为什么网页版没有最新模型呢？只有 6.2 和其他，怎么回事？</description>
     </item>
     <item>
-      <title>@qifangcat0 在 azure无法创建账号链接 github学生包 中发帖 [image]</title>
-      <link>https://t.me/linux_do_channel/602037</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/602037</guid>
-      <pubDate>Sun, 13 Dec 2026 18:35:17 GMT</pubDate>
-      <description>@qifangcat0 在 azure无法创建账号链接 github学生包 中发帖 [image]</description>
+      <title>Clark ( @atom9cn ) 在 BGE-M3 + bge-reranker 用 TEI 部署实测：老 Xeon 是瓶颈，换 EPYC 后 batch …</title>
+      <link>https://t.me/linux_do_channel/603287</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/603287</guid>
+      <pubDate>Mon, 14 Dec 2026 13:43:31 GMT</pubDate>
+      <description>Clark ( @atom9cn ) 在 BGE-M3 + bge-reranker 用 TEI 部署实测：老 Xeon 是瓶颈，换 EPYC 后 batch 8 只要 2.6 秒 中发帖 接上一篇 OCR 的帖子，这次说文档系统里另外两个推理服务：embedding（BGE-M3）和 rerank（bge-reranker-v2-m3），都用 HuggingFace 的 TEI（text-embeddings-inference）部署。结论先行：这两个服务比 OCR 更吃新 CPU，老 Xeon 能跑但会卡成瓶颈，换到 EPYC 后就顺畅很多。 部署方式 TEI 官方 Docker 镜像，两个容器： bash embedding docker run -d --name tei-bge-m3 -p 127.0.0.1:18081:80 -v ~/tei-bge-m3/model:/model Package text-embeddings-inference · GitHub –model-id /model rerank docker run -d ...</description>
     </item>
   </channel>
 </rss>

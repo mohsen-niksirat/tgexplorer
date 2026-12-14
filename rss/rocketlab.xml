@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/rocketlab.xml" rel="self" type="application/rss+xml"/>
     <description>We build rockets and spacecraft that open access to space</description>
     <language>en</language>
-
+    <item>
+      <title>Rocket Lab has been awarded a $591M contract by prime contractor Viasat to desig…</title>
+      <link>https://t.me/rocketlab/546</link>
+      <guid isPermaLink="true">https://t.me/rocketlab/546</guid>
+      <pubDate>Mon, 14 Dec 2026 13:54:27 GMT</pubDate>
+      <description>Rocket Lab has been awarded a $591M contract by prime contractor Viasat to design and build 160 satellite buses for Equatys, the company formed by Viasat and space42ai to enable Direct-to-Device and advanced Mobile Satellite Services. Viasat also holds options to order additional satellite buses with a potential incremental value of approximately $1 billion.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/My4ivz0MDKAqDW8ufr6T3rFr0arI7GROoAKoGzMBbC6adw5zQXnX9l7WpBCIE7oAcUj41LBA2f0-5pl7gmyODJalriRyDsBhJ44-mzaunaeMNgNT5Uwy1oXppBgJSxm8c3zBCEUt8l0I-27ozkRqIuzDguXXSmha2D7h1nIyy7tr6yL10mXU3BdE8dg5CEAPB7q8FhV_Xrdsx_d2JsDPs8cx4Xf_hyjQzHa0sfj8jRL0M04S0nMo6tOqR83aL-3Hp7yEPVaPeFLgMqv7-OH6ZeOyzSg4z15LNyMe7wHVO_FKG4R_wyqKNIN8KWlaZoK5BhBQE17EMLLulxcLqb1_6g.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>
