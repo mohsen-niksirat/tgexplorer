@@ -7,12 +7,44 @@
     <description>Welcome to GitHub repos. Here you&apos;ll find valuable information on the latest trending projects. Subscribe to stay informed and gain insights from the thriving GitHub community.</description>
     <language>en</language>
     <item>
+      <title>philschmidd/veyra-wallet Veyra — A cryptocurrency wallet prototype featuring pos…</title>
+      <link>https://t.me/github_repos/14148</link>
+      <guid isPermaLink="true">https://t.me/github_repos/14148</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:02 GMT</pubDate>
+      <description>philschmidd/veyra-wallet Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture. Language : TypeScript Stars : 1631 Issues : 0 Forks : 2 https://github.com/philschmidd/veyra-wallet</description>
+      <enclosure url="https://cdn4.telesco.pe/file/mSuCKoI6r1xW0ilCQz4ehBHOpUxHJRsEEAvHO7qz_T574qoIq0EeZxR5J9HNqp4sJbJihNP680wEcqs7WY1ZKQSd9dI5_dPhtzctEFyEcLhWvT5UjgyLPAUw4YZ8UKT4h1fmZdFxg4vViKRUKQGhKh9HAC7QIY6OpUynjwazXtGgd3B25kBPit4XHOUrMFLAnNqL7c5YwyEI7sY0PfxlcwjuiEXSv0qMbmuSFB4d_yPp26OobATc4yuTbH9nBTxDLsr50HMEHSa-Z2hP82ayihu-kNyaWTplRTyo57PoZVp1aa1UQ-yi2z-lfntM6DvRuTDRNiWsdCYVmPXO4A26iw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rover1218/PixelPerch A Dynamic Island and a glass dock (taskbar replacement) for…</title>
+      <link>https://t.me/github_repos/14147</link>
+      <guid isPermaLink="true">https://t.me/github_repos/14147</guid>
+      <pubDate>Tue, 15 Dec 2026 05:00:03 GMT</pubDate>
+      <description>Rover1218/PixelPerch A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust. Language : Rust #customization #desktop_app #direct2d #dock #dynamic_island #notch #notch_app #open_source #productivity #ricing #rust #taskbar #taskbar_replacement #windows #windows_11 #windows_customization Stars : 877 Issues : 7 Forks : 69 https://github.com/Rover1218/PixelPerch</description>
+      <enclosure url="https://cdn4.telesco.pe/file/F0_WQgMSmCUJ_TCvW_xz2pzlfTzjLZaW-Ap-rW6Oitir8A9x8yN7e-L6121ysuVtG-wZJCvG0PaWRDWflE7JcTqhemm1jAEvinFnXoxAW4cbfU16NvMR1y6TJcouE_yJsVXuqSrqXG6RLOeCZ_wiB_j0SCT18GlL83_bOWQrnZk_McXYUsx7Thp5sV3XU7gq6ohGIeoJzJacFv2MaXJYVZLdPjRxzb6nkS-KJ_2x9HcMKh2OzUH_TfvoO2-pEkz8WPT0KI4N73kHWvJPyoMvUUJ5DpvQ0ZWnVknBtpcNWL-uBKuJVZTRhcuKaU_X78-wf6Qgrl9t_-5bhQ9VBWn8Tw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>mikutyan4/P-Accept Calibrated paper acceptance probability &amp; positioning for top…</title>
+      <link>https://t.me/github_repos/14146</link>
+      <guid isPermaLink="true">https://t.me/github_repos/14146</guid>
+      <pubDate>Mon, 14 Dec 2026 23:00:02 GMT</pubDate>
+      <description>mikutyan4/P-Accept Calibrated paper acceptance probability &amp; positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill. Language : Python #academic_writing #agent_skill #calibration #iclr #llm_evaluation #neurips #peer_review #research_tools Stars : 889 Issues : 16 Forks : 60 https://github.com/mikutyan4/P-Accept</description>
+      <enclosure url="https://cdn4.telesco.pe/file/iCht8awTvGPqO6Cg5ZQ0wdme6u2Kybt41QxGewAJd2k7AdhhFcSlDnprkeCm6YckGYwLNwSt8BQXg25dP5oKs7mBZSI4dPTnLVVD4X0RWZ79cSt50wB0PK9fioeEpGkWQcHa5_pdb4VhyekqSq2r8z_ZI2wWtEeU-tcys7av0mt8RrbokdlVbuC-9-VOm-E9qG91RLiVDIN39rRiZbR-z5bUrf3DZvwLBry97rapVhPtMn6ibaT2Xc19c2hzyj5x5LXaJ58LggU5lfaVdP4X9wCsIsy5SCVQ782gHTnVcQ_qcFspvoblBsMX8Zer2mQaFQ350nhRFP2UTnd3C5SxcA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>51bodila/awesome-chatgpt-trading Two paths in one repo: learn quant trading from…</title>
+      <link>https://t.me/github_repos/14145</link>
+      <guid isPermaLink="true">https://t.me/github_repos/14145</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:03 GMT</pubDate>
+      <description>51bodila/awesome-chatgpt-trading Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex. Language : Python #ai_trading #algorithmic_trading #alpaca #backtesting #chatgpt #codex #learn_trading #llm #multi_agent #openai #paper_trading #python #quant_trading #quantitative_finance #trading_agents #trading_bot Stars : 1009 Issues : 3 Forks : 119 https://github.com/51bodila/awesome-chatgpt-trading</description>
+      <enclosure url="https://cdn4.telesco.pe/file/t2uKFdgK1tNWtjliBOCPQGUm6w2w5Z1r_eoKr-cOQmHt14qkfajQeCV3ERI2hjTqyMp7NDidcxKLnLDzZZGp3gir_XeNI7RQp4GzJ99cl-Ihq8eE6Qw-Lj2vSXlkX_pgb_RnJpgijwHgOQ3bithsUQ9uXNK3igeBGTji0w5guvyaDnMX-8EH1RieC7Z3z7FcU7qLRy3nk4xITVz9yFJRSOKbnS2YVp7msCQkA8apRgA1j_4tnLgy-CdhAhs64vbtj1cnopH9VAb6_XMRA5IzSo3trgodUK6eKSLi3mzKVsoTIGqrAcyrOBCjU8160206ATkMs-b9x-wQ_86kBiuccA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>petergpt/cpp-3d-styles Explore 630 animation styles and 15 longer films. Find a …</title>
       <link>https://t.me/github_repos/14144</link>
       <guid isPermaLink="true">https://t.me/github_repos/14144</guid>
       <pubDate>Mon, 14 Dec 2026 11:00:03 GMT</pubDate>
       <description>petergpt/cpp-3d-styles Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene. Language : C++ Stars : 1413 Issues : 2 Forks : 162 https://github.com/petergpt/cpp-3d-styles</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PZBGUB3YIrCAMaY1rlpfmQ7MfDIglNc6Mk_v5iSJaOKDYaAW-ADy7T4YQIP5rJe84-0K7YYNYpxxiwJdTR6eyER5cB_6_uIPmIlV4idqGDmPYurweL7IpQIaLylTygrSCnQmG9mcoN3Uf9ktwrmu-lSw9NGBKGNpzGeTUszeXxtpCZK8aUAPRqc1IkiuTsyz0lOoul4MD19g7HBIFKLXyB9djVkSgGvriNf-oBJ0F5hcmqG2B_CqA3YGzTL7S8fHk1BtHIPUUWSk8PvFOSjBn45AFcLXgRryvWe0l6nirCZlwPvdt-7VEWYonDUt-ypTSYoyAkkzAbPFd-D8S2_2Zg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/U1K0YbDmebtTaGWCg3bpwO27vYn_gmAN_mo54WSC2Gy4kjm4AShrY6t0SZH7bn0EH4lOQhgZo6-UcUGhRD6Dc63mu8n2GlAizHDa1Fv92lE-VbNX8jHpD2VpFh8BGaDu2-nE4kKXyQNGMPwm4K_4m5Gx-46L91GU3MbQI8fmuSFh47ATpJi_0jMV2CFRTFT-Nj9IlXqN-KtPoUUnTru9CNaUzqnxasQ213zIk19mzZ_-gdqBxKcP4jtj8SdVour1mfjOQM7Qw-9p5falMTcPVmpkqU6qhIc5Ne40kU4-pfQKNGbZGNyOGmblJED3p9aJpDe3pi3DKoG6GS10PdXo2A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>maobao-ai/banana3-25d-parallax Turn ONE flat image into a 60fps 2.5D parallax re…</title>
@@ -20,7 +52,7 @@
       <guid isPermaLink="true">https://t.me/github_repos/14143</guid>
       <pubDate>Mon, 14 Dec 2026 05:00:04 GMT</pubDate>
       <description>maobao-ai/banana3-25d-parallax Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill) Language : Python Stars : 1035 Issues : 0 Forks : 105 https://github.com/maobao-ai/banana3-25d-parallax</description>
-      <enclosure url="https://cdn4.telesco.pe/file/p5LXz7lw83t9EI5uIQ_QwDJ9gFO5OLDmpkJx5yGAMCVi1qUzGQ_kY5tlst7V52P7Lv6gaY5MqwToS5wWabmAZsUhlHemEml8eaKPFPCU_VssmV69wgunNKf-rp0gd3-n9FMUV06iMl-9Zy1QVmuKTIKscRwu8ydTgkiXjBCIO2EMjzMSGIDjkmpZTbypKMBeOF2NJelCWKpk98TLhIHp3nV0avZ984ivU_jQGy9y61mxdn_7twv-9-z7iUEsRjw5UjyX8p4GA3yxMuli3kH11UvltFortu_Ao1hfNvhAseZeJ0agE3AVKIcNZRQX2pFefW44sDKsnmdJUPU22ZLhXw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/RGqWQCN1cPgbeNpblln-RukndPl4AwPVqQzgvzjHGUcHqCoztomuIEGiIF0G9Jr1Nf1fZmZXjM1wJjcF-AiygRRFhUxkh-BXhW9kklKHhVgNwUww1w5v_O6kkf7Pw4rTduOTBTjW_5fb6pQdla6mBahiSq1Ratqsxz2oM4W9kzeHlrIVNynpvGIqR9swqtHSElyBy7JKSedPh3n0gs--iXrplukgt7tYWOFfyXO6OmdwsvHRGmoTVrsYt7X7GI6ATD_hYIHq9Vh6YcvtT30P9wrOmRq0Wha-Yl3USUD6xlnFPR_XtmJNSbKDFyiyByboqZKtbfegvHC7gBoShCoSAQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>erkamyaman/sleepytoken Spends your leftover AI tokens while you sleep, turning t…</title>
@@ -28,7 +60,7 @@
       <guid isPermaLink="true">https://t.me/github_repos/14142</guid>
       <pubDate>Sun, 13 Dec 2026 23:00:02 GMT</pubDate>
       <description>erkamyaman/sleepytoken Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. Language : Rust #ai #ai_agents #automation #claude_code #cli #codex #coding_agents #gemini_cli #grok #llm #overnight #productivity #rust #tokens Stars : 1109 Issues : 38 Forks : 105 https://github.com/erkamyaman/sleepytoken</description>
-      <enclosure url="https://cdn4.telesco.pe/file/deUAWac_KPYIwxGisliJ4aycnrlG2W8AZ_dxgX6Tf4ZuhPzzMyj9yCFPyF0e2PVQ5tGyf6Jch__5sdvIQjprY1SrJyWSQjKUQpBo_N3jr_B2UmM_BlCKyqvY9TokR0chnS28mBWI0oXHO-W4Cn6OBJGOEJwoWRy8WGfSRDoA7h-tEqcDEUVkJQWl1nIODNcAppeNdUwHWZMhrAodDM4chmsNgauJg8ZSDmaw2Ozh4cRB0zeMm-QYBpYK81z98IO_SPqSrWDa3tDl44-rRJLvbTJJk5P9fb2lGkAuG5-77XP-K26KuSFi38G5X4paSPavH4Kt2dr7DuXswdoCQd_YlA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/LltAiInAUfS8HnhEhIH6Uu03JzQEVNQUhsTyNOniIledXwNFsMaoalwarMEbQLa-U8mcX7wEF58Ag19LP6U3RrCT86d7hwNefFYhMqCfgllnQjbbjRiMiXVz0VtmoSN4TR8KOuf27t1TXCnV8uTsGa7vfDErNdPEkMziT6860DZsRyqQD5kKcKC_Bal0LmtJjLP2SiYGzQWdgzfLPdYXivXhnhPUaOic_CHF7dWYzRn8_t7EJ3sCLSYJKznjkg1tlcUQ5GH_XGZ9DT05kEWUsmMdvUr_JmtDp1S8_Q2ajgVt-DR_v8Bf6-b3DcBOBHmLWrBkram8UhgzVZVKr3gweg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MeshInfiltratorGuide/Lossless-Scaling-2026 Lossless Scaling is a versatile appli…</title>
@@ -36,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github_repos/14141</guid>
       <pubDate>Sun, 13 Dec 2026 17:00:03 GMT</pubDate>
       <description>MeshInfiltratorGuide/Lossless-Scaling-2026 Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms Language : HTML #lossless_scal_download #lossless_scaling_patched Stars : 1452 Issues : 0 Forks : 0 https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mFZeWLHMQkn8TS12OsjsoGxkG4mDMw7t4j1OgF8op6qv-3GHzo0DldfKU1EixFIKrl1DFC17MJJsD8PvcJ2y5KJCUSj0qdpzZUBLj01QCTpOEjp8U3ngbubaiGJ_QaF5o4d-9R3UfPOiFdBgA_U5ipBnljNhBFF0Yf6bf5qNJdjyisjm8XarBaKaZso7454dfTbh5h34L7zSQWQ25q23YoNPpl37YbHZHttYDYJV861LjciAD3dAlDfe963IBXswCAH9sv3eN6cv1PhysnxKIolGFvyHcl9m4f4NOwh0psGzAHx2Kln1JixOfjupgBQeK69XmoljMIzt_Hzsu6rqUA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/RxuKbvYQmJtzgRDJngEfsGlSex3Miz6lu8Tc7cVqHz8vu74bpL2EoAumSXLGS63c7zJEEdRHwiLsm7PCHTbUSliTViXQSQP7hx21GmSG_RWNN7Okux5dgqH6EhA9Wh8x7Ht1Uy0MplDmRyzCug_sFH64waFIqxGYzeMyO-CtBZZKcWwUjhQRxKa0UkFvWPhR-8lvGFLjl1wVwc0pB6stDxUEGp6KsRjQPgANgLgsKZEAJFVxjPdomahvRL66JmdzWJPMMN4ODKbG5GavejvllNiCx7Rb3VCq9FfIoR08x6vR7ybOl7ALTgP7qljKVwMy7mapzSg2MZwBQAXy0oZsgg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>ACE-Music/ACE-Music-V1-Flash ACE Music V1 Flash: text to whole songs on your own…</title>
@@ -44,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github_repos/14140</guid>
       <pubDate>Sun, 13 Dec 2026 11:00:03 GMT</pubDate>
       <description>ACE-Music/ACE-Music-V1-Flash ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++. Language : Python #llama_cpp #local_ai #looped_transformer #mlx #music_generation #song_generation #text_to_audio #text_to_music #vllm Stars : 1489 Issues : 26 Forks : 117 https://github.com/ACE-Music/ACE-Music-V1-Flash</description>
-      <enclosure url="https://cdn4.telesco.pe/file/b4KC1tt529qnGABXsQC8tT5oHKd6QlWrgEwfY9iXCpWD8qFwMSpvIu2nYV-nk9Q_roFC5b-LoXlmDK-oN_osrtqPPtl845-WMguUsagBTAfFzIW5GEFs29lE3yG2TB_ff81YnAzFB7ujPbk6fkLf5VbfV_VimgM00R71ieCC6nci9HQLmQMulW7VDFhwBDSPkAhEMFjaijO7bgjsq9K5tEx9b2k18P_wBnhoZMQDItD_K4LQSY1v8r3mtNwxekU_sph2IDlFbkMD7Uj6COUT_3t5l1dq67TCLYVBmYFBQV6iFcWXCDsLkPNt0rdtzBjx9sVcBD7-2Mf8FZB_MJnRFA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ij42jfCHFpPSeiqk0d2UuF07cYVEpnVGUKPG1HJCOg5b-QpG-KcG0MosEdlR85UquVvYnl8cDignBJu8TMn50aEE_MV-gPEaPYgJrcjhW2cM8nnH1S_6v273yG7TynGRzQeCliCg-xyC8TWyoGskkTqH9gVH4yFnxkHK5NS6m9YiEX8YOnjt-O-XdM2nlpQioQmf-U9CzFNf2Ngu2nY5IoJx55NXd2NCv1D_B2AsKxqYA7RoPMKqf77Smzp5fh_703iaqD9zzl0jrFmueoZmBCRFEyETkY2MJLmKFLgyfuSbT-sSxMV00ILaMRcGRaqFMbo1YFhu0Jao2sGM8NyMEA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>facebookresearch/universal-brain Universal Brain Model: a single foundation mode…</title>
@@ -52,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github_repos/14139</guid>
       <pubDate>Sun, 13 Dec 2026 05:00:03 GMT</pubDate>
       <description>facebookresearch/universal-brain Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS Language : Jupyter Notebook Stars : 1405 Issues : 20 Forks : 183 https://github.com/facebookresearch/universal-brain</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bLte9RWAziZRe58PnOZuvEtjuv4K7Kx8BgQgrII8IziBStDGk2hoIXC1JUTAjAWtm0TnN5Cs-HuKX5Ps87Xkg1Kv0gAdptdq_GLfy9hdJTwB6kbO-15uIGBe-EX15YMMSn4iGZ86RC1w2k9fzszOyNOodUvDyVSvQrKeMCtFCLvPpX0qemt6q2CqRJHcwgoY2mqvUdqHdccjE_Z1LQqs5Y7cOMRoGmpX0qdI5aAooCHM5XjvbwvSvSumj6We7jsVLwKbtJ8edtP6nsZYEer5nw3WILfyfGEZVR9tzYg2gfQ02vwtanbFUJo9dsElNzizpa6iggdqVhcOBDymECG1OQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/cCFZxeEiEQt0-dt04twx8bUS2FlRvbajJhoz_5aHrGo0hYDVmSJ_BMZXwcg3eKswiN_977GJ1IY2wsoIoGsGo0aDLyEL9ixwbMZqHIQ8693Vj4NJLY0I6UTBSaQoLm8bhEGjWy9fkeOxak8fuqQCv1FW1Y2JPH3_YwKkSbczGUzZFl6cTjiWeLLbscEWGV_Qoa2BkR--P6OZXgNr_kxLKxSFisLFOrMgrWTW5yUGdqF9KDDhUtiNuIiF2Z_xbW3KuP95CznXRm0V5kcoSv4o2XUVeBRS1bcRMStvyiFtyial8WbRejH_HWOt871Fg7KQnWM6tEcLu2fjxsS9K6iOWA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>anomalyco/tear Deterministic simulation and model-based testing. Verify your cod…</title>
@@ -60,7 +92,7 @@
       <guid isPermaLink="true">https://t.me/github_repos/14138</guid>
       <pubDate>Sat, 12 Dec 2026 23:00:03 GMT</pubDate>
       <description>anomalyco/tear Deterministic simulation and model-based testing. Verify your code. Language : TypeScript Stars : 1566 Issues : 5 Forks : 38 https://github.com/anomalyco/tear</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pg0pWk2_J5qgzQFyWDc9b15FCsXRjfwDDFT_Wt2FivC0RqDH-rP9wqOeSBrW_UDZrwAVdpXFy4E1xbL-oJPE_46LZ9PrYIOgOL1cTtVFl_-BDE-_lUM0BnLYpGXHoLj9Tnv-yjsH0CA80iqExQuNV96kFG12I0CrwagqNGxxWByE-43ZXwznJjBOPZrd2yAFUdgtWziKGNC_50jPsQmefphnPt-FZPME06Z2AlLL72WfjZzy9LEQNNjTpRU5rfst3T7DaEy-Y3WZClWM3J0AVZxqTNOCe34IZc49GI7p-yL1PEIbtvPfLJrUzDJKplZM3WXQVbJcAbH5lIZMIihsWA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/TidNAvhajYrauyNd4HkHf5tPA24FeecOsXeHMpz81gwGaucXli4awDH1E8-O5GOBHcBCZHZ9LQoX2A1L3W-8cEhmAfzVZtomFDUqS9wunSD80UvI7q0oqLtFufJIHcHl-fjfqK2hrRMQG0klqOBZOnNFOcnle3lUmBrRF37xqOexaQY9Qrrp7DrLghgPi81ukAd-vAPmuFl3DYdJoKK8NUtJ0xDB5b_CK4GCTZDUkRiue4C70mY9UO7nebjrPEq_pFNcFuBmphyNof2aKpju8-KBqszAP0cVJ6BPy00A4a2XVF_5dUBnHVEP3bgVxiFnIERO-yycB8V7VJR_hNjIzg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>RitOnchain/awesome-free-ai-apis Curated factory of every free AI API : 89 verifi…</title>
@@ -68,37 +100,7 @@
       <guid isPermaLink="true">https://t.me/github_repos/14137</guid>
       <pubDate>Sat, 12 Dec 2026 17:00:02 GMT</pubDate>
       <description>RitOnchain/awesome-free-ai-apis Curated factory of every free AI API : 89 verified providers, 458 free models &amp; upto 200,000 free requests a month. Language : Python #awesome_list #free_llm_api Stars : 2222 Issues : 8 Forks : 271 https://github.com/RitOnchain/awesome-free-ai-apis</description>
-      <enclosure url="https://cdn4.telesco.pe/file/sYbEZyIz0ffVMLEOhjv7NVOFLF_pecr4BLjrfiEfd9GIjQiJQUXiGV-iiDAUjdSG51KJj1Nx9Gc-DTZXn7R1wUpclqHOfYpVWXc9AP70OK1KwyW7wVIb_z3H37BicAmvZYLMzYRmzAP_s_MXNZMsm-L5UpjQvvPcL5eS61qfHO40a6TCAGSptVMWusV3sk0DmpHyqBOK9BzNe4TpUq4AdbOBm3XX9rhTYwWAT61Cz4qQLGJFY4JKNPpATqoNPdEDtLcWaAr6l-7aJmjBBKd2YVru8-F7mVyZiVavfH22iQPZuxLdLQGIFXiOgp9LCS48sobgMNhQN4NfSzJor3IDKw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>anshpay/simbox Run Apple&apos;s ecosystem at near-native speed on Linux, zero-VM iOS/…</title>
-      <link>https://t.me/github_repos/14136</link>
-      <guid isPermaLink="true">https://t.me/github_repos/14136</guid>
-      <pubDate>Sat, 12 Dec 2026 11:00:03 GMT</pubDate>
-      <description>anshpay/simbox Run Apple&apos;s ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM. Language : Python #apple #devtools #ios_simulator #kvm #linux #macos #qemu #swift #swiftui #vulkan #x86sim #xcode Stars : 2295 Issues : 15 Forks : 202 https://github.com/anshpay/simbox</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PnD49icWSHk4txMkszEAAxCZvDR0PVZBtKpAJv2BHWWqBKxuoBGBtq8JAttLVal88ulutaDSQxW-hqO9CO88_KzEI_ynVhdRm6neP-O_iC37MktCL7Uer3N22b0TYypmH92h49LK4hL3cSzLof8Wm87n2er6t83Z475YmKjL7nj8XYu1ZD5hmZWYWqR2ddY3BpUwdWaHRpaUJRw-JvDD7nfd4EQeS9MpH-it7klfBYetXVnHooAy-rVQlKxxqlRYCEK0tiutQEqT42LMTQJCVCVsNIBxHc2zOVdjw6k9IHNiW8emZvjqrjczdR7k4_OT3xzDRZvAPH9Oep1_Y8Td2w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Aditya1404Sal/wasmdroid 📱 Android 17 (LineageOS 24) running entirely in a brows…</title>
-      <link>https://t.me/github_repos/14135</link>
-      <guid isPermaLink="true">https://t.me/github_repos/14135</guid>
-      <pubDate>Sat, 12 Dec 2026 05:00:03 GMT</pubDate>
-      <description>Aditya1404Sal/wasmdroid 📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs. Language : JavaScript #android #android_emulator #apk #arm64 #browser #jit #lineageos #linux_kernel #unkernel #wasm #webassembly #webgl2 Stars : 1226 Issues : 4 Forks : 133 https://github.com/Aditya1404Sal/wasmdroid</description>
-    </item>
-    <item>
-      <title>skuza-oss/vodka VODKA — high-performance Windows D3D12 Xbox Series compatibility…</title>
-      <link>https://t.me/github_repos/14134</link>
-      <guid isPermaLink="true">https://t.me/github_repos/14134</guid>
-      <pubDate>Fri, 11 Dec 2026 23:00:03 GMT</pubDate>
-      <description>skuza-oss/vodka VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9 Language : HLSL Stars : 1857 Issues : 161 Forks : 137 https://github.com/skuza-oss/vodka</description>
-    </item>
-    <item>
-      <title>Misakago/langcore-live2d-studio Zero-SDK WebGL2 Live2D Studio for LangCore (47-p…</title>
-      <link>https://t.me/github_repos/14133</link>
-      <guid isPermaLink="true">https://t.me/github_repos/14133</guid>
-      <pubDate>Fri, 11 Dec 2026 17:00:03 GMT</pubDate>
-      <description>Misakago/langcore-live2d-studio Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill) Language : TypeScript #2d_animation #agent_skills #ai_agent #anime #arkit #avatar #cloudflare_workers #face_tracking #gemini #live2d #mediapipe #nano_banana_3 #physics #react #typescript #vtuber #webgl2 #zero_sdk Stars : 2129 Issues : 29 Forks : 205 https://github.com/Misakago/langcore-live2d-studio</description>
-      <enclosure url="https://cdn4.telesco.pe/file/D5XB7GwpNxagUKnQUtgLuI-OONg1-CnauyI-cEU6cou0vYc7WunhdUq7wk4dgo1stvl9qMdIcP-W4sZuathwRiy_b3EqwpxsgIxPoBGeEX6-LfqXHBOkncgbC9EpcYpMCw17blv_nvmECkzYaDCTOwGKQlZjeU1_Ef4JJ259zLPk36C7IpW_59oV_aQ-II6OhPOWjLUC2fYjthKawuWQpQ8APUdAKCv9jE6y-jeREu_mGORwuhcpLWpgkyLdvnShBUEVCttJMWRUVsFCL51tfwI5Veoc8cADOUqh-oygmjGmOH1RehGykICCKxfbxg7xdyHOlIkGOZ4u2MnblGKvvg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ZgZf0XGisAxbPjPph_Gft1AqnwzfUD2Ef3eSlvbsxr7cjrLkw8WFr2WS4FNz8UCxv0Wq_bvhagFhjbzCmv8Ke9LUUfZLsC6uEBNHKhC158z1ZQQeQt_1QHF6O-3gl5Sh56y34uHNQSBlK3eajWo2B60zRpNzlVDHja19HsD5ivo-QUNGhPkBh2ctM9NZkA5bw9YIdu0IzmpUHpEJ6adt5HAsSdcBW5CoXmhCxL4pO5bu_yqAyYazH9M2WD6l8PFoJLywhGGzowzb8bGa7yskZyHowUU53lGHbkK9S3p8eDHURmePAezsMlfmVkjGmmeLqCQ7QpbuBXqzGT1ZiWCwfg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

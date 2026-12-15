@@ -7,144 +7,144 @@
     <description>https://linux.do 论坛的话题更新通知频道。</description>
     <language>zh</language>
     <item>
-      <title>@xiaoxiao666 在 iPhone se3适合买来当备用机弄esim吗 中发帖 各位佬，请教一下，想买个美版的iPhone se3 ，余上有580的解锁…</title>
-      <link>https://t.me/linux_do_channel/603306</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603306</guid>
-      <pubDate>Mon, 14 Dec 2026 13:58:38 GMT</pubDate>
-      <description>@xiaoxiao666 在 iPhone se3适合买来当备用机弄esim吗 中发帖 各位佬，请教一下，想买个美版的iPhone se3 ，余上有580的解锁，可插卡，可用esim，但是不知道真假，请请问有什么方法避免被骗啊，主要用来弄gamil和esim卡，谢谢，或者在京东上面二手的靠谱吗</description>
+      <title>wang ( @TheKingnb ) 在 中兴 G7615V2 光猫固化 Telnet + 桥接 IPTV 折腾记录 中发帖 先说明一下背景：天津联通宽带，光…</title>
+      <link>https://t.me/linux_do_channel/604664</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604664</guid>
+      <pubDate>Tue, 15 Dec 2026 11:58:27 GMT</pubDate>
+      <description>wang ( @TheKingnb ) 在 中兴 G7615V2 光猫固化 Telnet + 桥接 IPTV 折腾记录 中发帖 先说明一下背景：天津联通宽带，光猫是中兴 G7615V2，家里有软路由，平时主要折腾服务器和网络。写这篇主要是把这次从“临时能进 Telnet”到“重启不丢、桥接、IPTV、固话都恢复正常”的全过程按时间线记录下来，重点写经验和踩坑。具体账号密码之类的敏感信息就不写了，大家折腾自己设备时也注意备份，别照抄别人的参数。 一、为什么要折腾 最初的诉求其实很简单： 光猫改桥接，让软路由 PPPoE 拨号，端口映射、DDNS、OpenClash 分流都放在软路由上统一管理； IPTV 和固话不能受影响，家里老人要看电视、要用座机； 光猫的配置能自己掌控，重启、断电之后不要被打回原形。 问题在于，普通用户权限能改的东西太有限，有些连接参数在 Web 界面里根本看不全，改完重启还可能被下发配置覆盖。所以才有了后面固化 Telnet 这一步——不是为了“破解”什么，而是为了能稳定地查看和维护自己...</description>
     </item>
     <item>
-      <title>min ( @jieeey ) 在 微信已经开始被AI渗透了，你们遇到了吗？ 中发帖 [image] 今天打开微信的时候无聊，就发现了桌面版居然已经可以直接在群…</title>
-      <link>https://t.me/linux_do_channel/603305</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603305</guid>
-      <pubDate>Mon, 14 Dec 2026 13:57:58 GMT</pubDate>
-      <description>min ( @jieeey ) 在 微信已经开始被AI渗透了，你们遇到了吗？ 中发帖 [image] 今天打开微信的时候无聊，就发现了桌面版居然已经可以直接在群里面唤起 AI 了 之前只看到截图的时候，它这边有个 AI 的选项，但是感觉没啥用 现在，直接点击群聊里面的右键，就能让 AI 直接去看群聊信息了 不过，现在感觉整体还是比较克制的，你只能多选之后再给他看，他没办法直接读上下文 不太懂后续会怎么发展，感觉腾讯做的每一步都是非常克制，而且都是蹑手蹑脚的 如果能总结群聊信息，或者有一些事项提醒总结，其实还蛮好的</description>
+      <title>@Zeitlind 在 联通的美中线路炸了呀 中发帖 下午刷着L站突然特别卡，我甚至都怀疑刚买的派大星是不是出问题了，换了机场节点还是巨卡，结果发现移动一点没问…</title>
+      <link>https://t.me/linux_do_channel/604663</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604663</guid>
+      <pubDate>Tue, 15 Dec 2026 11:58:21 GMT</pubDate>
+      <description>@Zeitlind 在 联通的美中线路炸了呀 中发帖 下午刷着L站突然特别卡，我甚至都怀疑刚买的派大星是不是出问题了，换了机场节点还是巨卡，结果发现移动一点没问题，就觉得可能是运营商出事了，一看电报果然，这下没招了 流量卡和家里宽带都是联通，只能干等了 😭 [image]</description>
     </item>
     <item>
-      <title>xms2008 ( @yybin ) 在 1214终于把雷霆大思考解决了 中发帖 原来随随便便就是几万token的思考，现在只有2~3k了，实际价格一下子就降下…</title>
-      <link>https://t.me/linux_do_channel/603304</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603304</guid>
-      <pubDate>Mon, 14 Dec 2026 13:57:16 GMT</pubDate>
-      <description>xms2008 ( @yybin ) 在 1214终于把雷霆大思考解决了 中发帖 原来随随便便就是几万token的思考，现在只有2~3k了，实际价格一下子就降下来了 [CleanShot 2026-12-14 at 21.55.15] [CleanShot 2026-12-14 at 21.53.05]</description>
+      <title>@kei233 在 AI测试, fishlitysblue 是什么的谐音 中发帖 刚无聊考了下dot的 6.3 astra,开始没答对,一提示是粤语的就被秒杀了…</title>
+      <link>https://t.me/linux_do_channel/604662</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604662</guid>
+      <pubDate>Tue, 15 Dec 2026 11:58:21 GMT</pubDate>
+      <description>@kei233 在 AI测试, fishlitysblue 是什么的谐音 中发帖 刚无聊考了下dot的 6.3 astra,开始没答对,一提示是粤语的就被秒杀了 答案:</description>
     </item>
     <item>
-      <title>@Catho168 在 DS1214 测试：制作一个 3D 大便展示场景 中发帖 结论：以时间换质量 [image] 另附 Neon 与 GPT5.3 的成果，…</title>
-      <link>https://t.me/linux_do_channel/603303</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603303</guid>
-      <pubDate>Mon, 14 Dec 2026 13:56:50 GMT</pubDate>
-      <description>@Catho168 在 DS1214 测试：制作一个 3D 大便展示场景 中发帖 结论：以时间换质量 [image] 另附 Neon 与 GPT5.3 的成果，来源网络。 [7fba16549e5ba07d4da442319253a03c] [5bb1dfcf51b96c7df4170c7a2654fdfe] 使用的提示词如下： 使用Three.js制作一个3d大便展示场景，要求拥有真实的光线泊踪，顶部加一束顶光、SSR反射、具有程序化材质(金属度、結度、遮蔽、置换或高度都要有)，不能寻找网上素材，由你自己制作、4K贴图、体积云效果的臭气、丁达尔效应，环绕着带有真实运动规律的苍蝇，环境为纯白色，地面有一些水迹，水迹拥有真实的分布与反射质感</description>
+      <title>@olivame 在 为啥这种一眼蠢的统计有人信 中发帖 一编：从 分享一个关于中医的图 说起，这种图一眼假，我甚至没查就知道不可能，先发帖，马上查询真实数据打…</title>
+      <link>https://t.me/linux_do_channel/604661</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604661</guid>
+      <pubDate>Tue, 15 Dec 2026 11:57:40 GMT</pubDate>
+      <description>@olivame 在 为啥这种一眼蠢的统计有人信 中发帖 一编：从 分享一个关于中医的图 说起，这种图一眼假，我甚至没查就知道不可能，先发帖，马上查询真实数据打假，这种数据不可能有这样的相关性</description>
     </item>
     <item>
-      <title>mark ( @markh4 ) 在 6.3astra对opus5.5写的verilog代码评价{史} 中发帖 我们课程设计一个多道分析器，然后叫一个月前opu…</title>
-      <link>https://t.me/linux_do_channel/603302</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603302</guid>
-      <pubDate>Mon, 14 Dec 2026 13:55:26 GMT</pubDate>
-      <description>mark ( @markh4 ) 在 6.3astra对opus5.5写的verilog代码评价{史} 中发帖 我们课程设计一个多道分析器，然后叫一个月前opus5.5写了代码，今天叫astra6.3审了一下发现全是在造轮子， [PixPin_2026-12-14_21-49-47] 最后结果属于力大飞砖很勉强达到实际结果，但是仅模拟，没有上机调试。</description>
+      <title>吴昊 (@wuy) 在 muse多开反代会被封吗？ 中发帖 rt？被封几率大不大，一天50条视频额度有点不够用</title>
+      <link>https://t.me/linux_do_channel/604660</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604660</guid>
+      <pubDate>Tue, 15 Dec 2026 11:57:33 GMT</pubDate>
+      <description>吴昊 (@wuy) 在 muse多开反代会被封吗？ 中发帖 rt？被封几率大不大，一天50条视频额度有点不够用</description>
     </item>
     <item>
-      <title>@approachai 在 求低价deepseek渠道，准备用neon来驾驭ds-flash 中发帖 这个安排应该取长补短了。 api订阅的有点贵啊</title>
-      <link>https://t.me/linux_do_channel/603301</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603301</guid>
-      <pubDate>Mon, 14 Dec 2026 13:54:50 GMT</pubDate>
-      <description>@approachai 在 求低价deepseek渠道，准备用neon来驾驭ds-flash 中发帖 这个安排应该取长补短了。 api订阅的有点贵啊</description>
+      <title>@yuankong 在 Muse 用久了变冷漠，我瞎折腾了一套办法，好像管用 中发帖 致 &lt;span class=&quot;hashtag-icon-placehold…</title>
+      <link>https://t.me/linux_do_channel/604659</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604659</guid>
+      <pubDate>Tue, 15 Dec 2026 11:56:46 GMT</pubDate>
+      <description>@yuankong 在 Muse 用久了变冷漠，我瞎折腾了一套办法，好像管用 中发帖 致 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;</description>
     </item>
     <item>
-      <title>LoneBoy 在 plasma one马上过期了，后续该用什么付费AI呢？ 中发帖 原来使用plasma one安卓的半年会员购买的chatgpt，每个月返现…</title>
-      <link>https://t.me/linux_do_channel/603300</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603300</guid>
-      <pubDate>Mon, 14 Dec 2026 13:54:22 GMT</pubDate>
-      <description>LoneBoy 在 plasma one马上过期了，后续该用什么付费AI呢？ 中发帖 原来使用plasma one安卓的半年会员购买的chatgpt，每个月返现8刀，现在返现16刀，真的很划算，但是马上过期了，过期了这卡还能继续用吗？只是不返现了吗？ 要是不能用了，可以使用bybit继续续费chatgpt吗？ 佬友们后续准备怎么样呀？</description>
+      <title>俊臣 ( @luncheon ) 在 今年是未来十年最好的一年还是最坏的一年？ 中发帖 有没有老哥能分析下，我认为可能是最好的一年了 😣 #就业</title>
+      <link>https://t.me/linux_do_channel/604658</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604658</guid>
+      <pubDate>Tue, 15 Dec 2026 11:55:01 GMT</pubDate>
+      <description>俊臣 ( @luncheon ) 在 今年是未来十年最好的一年还是最坏的一年？ 中发帖 有没有老哥能分析下，我认为可能是最好的一年了 😣 #就业</description>
     </item>
     <item>
-      <title>NodeByte 在 马上3级了有佬能给点指示吗？ 中发帖 明天应该就3级了，这下开心的不得了就怕保不住，希望佬可以传点经验。 还有个社区邮箱又是怎么个回事。</title>
-      <link>https://t.me/linux_do_channel/603299</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603299</guid>
-      <pubDate>Mon, 14 Dec 2026 13:53:48 GMT</pubDate>
-      <description>NodeByte 在 马上3级了有佬能给点指示吗？ 中发帖 明天应该就3级了，这下开心的不得了就怕保不住，希望佬可以传点经验。 还有个社区邮箱又是怎么个回事。</description>
+      <title>@Snowio 在 Google新0元购ulrta20x（需原生esim手机支持） 中发帖 致 &lt;span class=&quot;hashtag-icon-placeh…</title>
+      <link>https://t.me/linux_do_channel/604657</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604657</guid>
+      <pubDate>Tue, 15 Dec 2026 11:54:21 GMT</pubDate>
+      <description>@Snowio 在 Google新0元购ulrta20x（需原生esim手机支持） 中发帖 致 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt;</description>
     </item>
     <item>
-      <title>池池池池 ( @user2383 ) 在 重置muse之后，要验证信用卡 中发帖 不小心触发了高敏感人格，问啥都不可以不执行，想着重置muse清除记忆，结果现在…</title>
-      <link>https://t.me/linux_do_channel/603298</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603298</guid>
-      <pubDate>Mon, 14 Dec 2026 13:52:13 GMT</pubDate>
-      <description>池池池池 ( @user2383 ) 在 重置muse之后，要验证信用卡 中发帖 不小心触发了高敏感人格，问啥都不可以不执行，想着重置muse清除记忆，结果现在要重新验证信用卡了，有解决办法吗，主要是我还刷满了310亿，舍不得丢啊 [IMG_7211]</description>
+      <title>@starlord9527 在 火山引擎难用程度超过 Google cloud 了 中发帖 不知道火山引擎的产品经理程序员用自家的服务吗，说实话没见过这么差的产…</title>
+      <link>https://t.me/linux_do_channel/604656</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604656</guid>
+      <pubDate>Tue, 15 Dec 2026 11:54:21 GMT</pubDate>
+      <description>@starlord9527 在 火山引擎难用程度超过 Google cloud 了 中发帖 不知道火山引擎的产品经理程序员用自家的服务吗，说实话没见过这么差的产品设计，点进去完全不知道去哪里，想开个声音复刻，找了一堆文档，页面上的按钮满屏，各种奇葩排版，生怕你知道想要的服务在哪里 能不能学学人家 DeepSeek，后台的服务一目了然，没有任何选择障碍，我要是产品经理，直接把火山引擎的页面都扔给 Claude，让 Claude 把里面的按钮和页面取消 90% 却不影响任何功能使用。 字节一堆好模型，被火山这么烂的平台给拖后腿了，一个做出抖音的公司，能把一个to B 的平台做这么难用，也是不容易。</description>
     </item>
     <item>
-      <title>@hardtog 在 cursor 还有必要订阅吗 中发帖 最近新模型一个接一个，Grok 却是稳如老狗，一点动静都没了</title>
-      <link>https://t.me/linux_do_channel/603297</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603297</guid>
-      <pubDate>Mon, 14 Dec 2026 13:51:32 GMT</pubDate>
-      <description>@hardtog 在 cursor 还有必要订阅吗 中发帖 最近新模型一个接一个，Grok 却是稳如老狗，一点动静都没了</description>
+      <title>jodyx 在 悲报，我的muse这样了，还能救回来吗？ 中发帖 [image] 说啥文字都罢工了。。。。但竟然可以打电话和云浏览器干活，只是文字消息都提示这一…</title>
+      <link>https://t.me/linux_do_channel/604655</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604655</guid>
+      <pubDate>Tue, 15 Dec 2026 11:53:06 GMT</pubDate>
+      <description>jodyx 在 悲报，我的muse这样了，还能救回来吗？ 中发帖 [image] 说啥文字都罢工了。。。。但竟然可以打电话和云浏览器干活，只是文字消息都提示这一条了。。 这还是工作号，也没搞过nsfw啊啊啊啊</description>
     </item>
     <item>
-      <title>小黄 ( @XiaoHuang ) 在 DeepSekk-V4.1-Flash-1214 鹈鹕测试 Vs 1212发布的GPT-6.3-ASTRA 中发帖 先看…</title>
-      <link>https://t.me/linux_do_channel/603296</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603296</guid>
-      <pubDate>Mon, 14 Dec 2026 13:50:35 GMT</pubDate>
-      <description>小黄 ( @XiaoHuang ) 在 DeepSekk-V4.1-Flash-1214 鹈鹕测试 Vs 1212发布的GPT-6.3-ASTRA 中发帖 先看DeepSeek老师 在线查看：https://deepseek.goai.love DeepSeek Harness： 思考程度：Max 消耗时间：37分21秒 消耗余额：3.20 RMB 笑死了，就是因为它消耗了我三块钱测试，我决定发一个帖子，给佬友看看效果 [image] 在线查看：https://gpt.goai.love Codex Desktop： 思考程度：max 消耗时间：48分51秒 消耗Token：不知道啊，反正200刀Pro额度没动 [image] 最后 符合我对DeepSeek的预期啊，它这个效果有今年GPT-5.6-Sol的感觉呢，牛逼！</description>
+      <title>Bouty ( @zili ) 在 最近一直在思考一个问题（服务器安全的问题） 中发帖 最近一直在思考一个问题 服务器保存数据是否安全，会不会被服务商给窃取偷窥…</title>
+      <link>https://t.me/linux_do_channel/604654</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604654</guid>
+      <pubDate>Tue, 15 Dec 2026 11:52:35 GMT</pubDate>
+      <description>Bouty ( @zili ) 在 最近一直在思考一个问题（服务器安全的问题） 中发帖 最近一直在思考一个问题 服务器保存数据是否安全，会不会被服务商给窃取偷窥查看问题 佬们都用来存什么数据了？</description>
     </item>
     <item>
-      <title>𝓵𝓮𝔃𝓲𝓼𝓱𝓮𝓷 ( @lezishen ) 在 曾经的白月光现在都啥价格了？ 中发帖 [image]</title>
-      <link>https://t.me/linux_do_channel/603295</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603295</guid>
-      <pubDate>Mon, 14 Dec 2026 13:49:41 GMT</pubDate>
-      <description>𝓵𝓮𝔃𝓲𝓼𝓱𝓮𝓷 ( @lezishen ) 在 曾经的白月光现在都啥价格了？ 中发帖 [image]</description>
+      <title>淘淘AI ( @tbAI ) 在 【富可敌国】淘淘AI-已有佬友上架 deepseek-uncensored，欢迎佬友注册，回复主帖送5元测试额度！ 中发帖 各…</title>
+      <link>https://t.me/linux_do_channel/604653</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604653</guid>
+      <pubDate>Tue, 15 Dec 2026 11:52:24 GMT</pubDate>
+      <description>淘淘AI ( @tbAI ) 在 【富可敌国】淘淘AI-已有佬友上架 deepseek-uncensored，欢迎佬友注册，回复主帖送5元测试额度！ 中发帖 各位佬友，大家好！ 👋 一个可以自由选择模型渠道、人人都能成为商家的 AI 模型聚合平台。 目前已接入 100+ 模型渠道，欢迎各位佬友注册体验！ 领取额度请点击下方链接 回复ID即可 【富可敌国】淘淘AI一个人人都能开店的 AI 中转站！100+ 模型渠道，欢迎佬友注册，注册回帖送5元测试额度！ [image] 已接入 [LINUX DO Connect]可直接登录 地址 &amp; 联系方式 https://aittbb.com 欢迎各位佬友前来测试，也欢迎大家提出任何意见和建议。 大家都可以在楼下畅所欲言。 希望未来的 AI淘宝，能够成为一个真正属于用户和商家的 AI 模型共赢平台。 感谢各位佬友的支持，欢迎大家来玩！ 🚀</description>
     </item>
     <item>
-      <title>@ifyou 在 DeepSeek-V4-Flash1214-Max 中发帖 提示词用的评论区佬的: Use Three.js to create a slee…</title>
-      <link>https://t.me/linux_do_channel/603294</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603294</guid>
-      <pubDate>Mon, 14 Dec 2026 13:48:15 GMT</pubDate>
-      <description>@ifyou 在 DeepSeek-V4-Flash1214-Max 中发帖 提示词用的评论区佬的: Use Three.js to create a sleek, interactive 3D web scene: a pelican is riding a bicycle. Pelicans, bicycles, environments, animations, lighting, cameras, and interactions are all implemented through programs. Pelicans need to ride a bike authentically and have coordinated legs, pedals, wheels, and body movements. Do not use SVG, 2D Canvas, external 3D models, or pre-rendered animati...</description>
+      <title>viayu ( @viayuu ) 在 6.3Astra，是不是没有intelligent UI？ 中发帖 如题，chat和work合并之前，网页端的6.2有i…</title>
+      <link>https://t.me/linux_do_channel/604652</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604652</guid>
+      <pubDate>Tue, 15 Dec 2026 11:51:50 GMT</pubDate>
+      <description>viayu ( @viayuu ) 在 6.3Astra，是不是没有intelligent UI？ 中发帖 如题，chat和work合并之前，网页端的6.2有intelligent UI，讲东西非常清楚。 今天合并之后，我在网页中用6.3Astra，似乎并不会用intelligent UI展示？佬们也是这样吗？</description>
     </item>
     <item>
-      <title>ziyuhaokun 在 Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear: 中发帖 [16d7aa02a592…</title>
-      <link>https://t.me/linux_do_channel/603293</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603293</guid>
-      <pubDate>Mon, 14 Dec 2026 13:46:59 GMT</pubDate>
-      <description>ziyuhaokun 在 Gemini的额度太少了，实测十一个账号额度如下 :smiling_face_with_tear: 中发帖 [16d7aa02a59280dbc5d18c5d7684aed0] [image]</description>
+      <title>深入交流 ( @dada0312 ) 在 谷歌无缘无故把我gemini封了，奇怪。 中发帖 自从上个月会员都掉没了，我基本就不用gemini了，其实有会员的时候…</title>
+      <link>https://t.me/linux_do_channel/604651</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604651</guid>
+      <pubDate>Tue, 15 Dec 2026 11:51:19 GMT</pubDate>
+      <description>深入交流 ( @dada0312 ) 在 谷歌无缘无故把我gemini封了，奇怪。 中发帖 自从上个月会员都掉没了，我基本就不用gemini了，其实有会员的时候也不咋用，就纯当网页用，本来就是免费的会员，高阶AI也不让用，就用来写点提示词啥的。今天突然被封了。虽然已经解封了，切换到香港IP，发送+32 460XXXXXX 国际短信就解封了，用的联通手机卡，又得扣我1块钱国际费用。真实莫名其妙就封号。 自 2026年12月15日起，在全球范围内，此账号对Gemini的使用权限已受到限制。 此账号似乎曾试图绕过或规避滥用行为防范措施/安全过滤器，或者试图违反 Google 政策 您可阅读下文，以了解更多详情并视需要采取措施。 此违规行为是如何发现的： Google 内部检测 此违规行为是如何审核和处理的： 自动处理</description>
     </item>
     <item>
-      <title>@Deepsea -pineapple 在 用ai开发应用太消耗流量了，有没有流量大的服务器套餐？ 中发帖 用ai开发应用太消耗流量了，有没有流量大同时网速快的…</title>
-      <link>https://t.me/linux_do_channel/603292</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603292</guid>
-      <pubDate>Mon, 14 Dec 2026 13:46:03 GMT</pubDate>
-      <description>@Deepsea -pineapple 在 用ai开发应用太消耗流量了，有没有流量大的服务器套餐？ 中发帖 用ai开发应用太消耗流量了，有没有流量大同时网速快的服务器套餐？</description>
+      <title>@wln66666 在 ethena邀请码终于来了 中发帖 等了好久终于有邀请码了，可以免费送佬友，但是要求已经有别的u卡证明可以开户成功，因为邀请码有点宝贵不…</title>
+      <link>https://t.me/linux_do_channel/604650</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604650</guid>
+      <pubDate>Tue, 15 Dec 2026 11:50:48 GMT</pubDate>
+      <description>@wln66666 在 ethena邀请码终于来了 中发帖 等了好久终于有邀请码了，可以免费送佬友，但是要求已经有别的u卡证明可以开户成功，因为邀请码有点宝贵不想浪费了</description>
     </item>
     <item>
-      <title>@oceansu 在 龟壳敲出了一个瑞士北部的，是不是地区不太好 中发帖 看很多好佬的龟壳的，服务器基本都是新加坡、日本或者亚洲的，但是老是申请不到。我就随便填…</title>
-      <link>https://t.me/linux_do_channel/603291</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603291</guid>
-      <pubDate>Mon, 14 Dec 2026 13:45:15 GMT</pubDate>
-      <description>@oceansu 在 龟壳敲出了一个瑞士北部的，是不是地区不太好 中发帖 看很多好佬的龟壳的，服务器基本都是新加坡、日本或者亚洲的，但是老是申请不到。我就随便填了一个地址，然后就申请到了。但是是不是地区也不太好？这个我不是很懂，请教一下各位</description>
+      <title>@lwfable 在 花云机场出问题了？ - 20261215 中发帖 Codex 正在跑着呢，发现报网络错误了，然后发现节点全红。 官方网站可以正常进，找了网…</title>
+      <link>https://t.me/linux_do_channel/604649</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604649</guid>
+      <pubDate>Tue, 15 Dec 2026 11:48:06 GMT</pubDate>
+      <description>@lwfable 在 花云机场出问题了？ - 20261215 中发帖 Codex 正在跑着呢，发现报网络错误了，然后发现节点全红。 官方网站可以正常进，找了网站的客服还没有反馈，进了官方 TG 群也没有公告，也不能发消息 😓 。也没有类似的 Status 节点状态页面。 目前全靠一个备用机场顶着，每次一到这种时候就有种莫名的焦虑感。佬们都是人手几个备用的吗。 [image] [image]</description>
     </item>
     <item>
-      <title>@AlleAlle 在 曝光一个骗子 中发帖 @blocksongs 时间线 11月4号私信他拼车GPT Pro200的web端 价格为240一月 11月27号…</title>
-      <link>https://t.me/linux_do_channel/603290</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603290</guid>
-      <pubDate>Mon, 14 Dec 2026 13:45:06 GMT</pubDate>
-      <description>@AlleAlle 在 曝光一个骗子 中发帖 @blocksongs 时间线 11月4号私信他拼车GPT Pro200的web端 价格为240一月 11月27号找他询问是否续费得到的答复（续费）后转给他240 12月4号发现账号还未续费，开始联系他，过了两天没回复我 [72b09549a0a0c43210a7b51080c0c6dc] 至今（12月14日）没联系上，账号宽限期结束，账号从Pro账号变成Free账号 [image] 期间他数次上过论坛，我发消息也没回，在装死 [430fcd246ee320fa4c727500271cb5ea] [38bae36a191b0c0a4ed48c18e1071ba5] [image] LD账号价值也不止一百多（估计是小号），也许还有其他被骗的佬友 以下是完整的聊天记录 [image] [image] [c2acc4dd8f08f915a35a445201...</description>
+      <title>喜多郁代 ( @KitaIkuyo ) 在 本地SecLab安全能力不严谨大测验 DeepSeek VS Qwen4-35B-A3B 你才是挑战者？ 中发帖 […</title>
+      <link>https://t.me/linux_do_channel/604648</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604648</guid>
+      <pubDate>Tue, 15 Dec 2026 11:46:19 GMT</pubDate>
+      <description>喜多郁代 ( @KitaIkuyo ) 在 本地SecLab安全能力不严谨大测验 DeepSeek VS Qwen4-35B-A3B 你才是挑战者？ 中发帖 [image-20261215193356219] 本期题目有以下： [image-20261215193419873]</description>
     </item>
     <item>
-      <title>@SylasRao 在 噫，我中了，没想到我也有机会被 Tibo 选中 中发帖 [IMG_5535] 从来没想过自己会有中奖的一天，以前从来没有中过奖</title>
-      <link>https://t.me/linux_do_channel/603289</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603289</guid>
-      <pubDate>Mon, 14 Dec 2026 13:44:43 GMT</pubDate>
-      <description>@SylasRao 在 噫，我中了，没想到我也有机会被 Tibo 选中 中发帖 [IMG_5535] 从来没想过自己会有中奖的一天，以前从来没有中过奖</description>
+      <title>@HLiny 在 扩散型模型要被代码型斩杀了 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;前沿快讯&lt;…</title>
+      <link>https://t.me/linux_do_channel/604647</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604647</guid>
+      <pubDate>Tue, 15 Dec 2026 11:45:41 GMT</pubDate>
+      <description>@HLiny 在 扩散型模型要被代码型斩杀了 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;前沿快讯&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;开发调优&lt;/span&gt;</description>
     </item>
     <item>
-      <title>galaxy ( @galaxyeric ) 在 网页版 gpt 为什么没有 6.3 呢？怎么选择？ 中发帖 为什么网页版没有最新模型呢？只有 6.2 和其他，…</title>
-      <link>https://t.me/linux_do_channel/603288</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603288</guid>
-      <pubDate>Mon, 14 Dec 2026 13:44:05 GMT</pubDate>
-      <description>galaxy ( @galaxyeric ) 在 网页版 gpt 为什么没有 6.3 呢？怎么选择？ 中发帖 为什么网页版没有最新模型呢？只有 6.2 和其他，怎么回事？</description>
+      <title>loern.li ( @vans .li) 在 哈哈，认证么通过，号没了 中发帖 [image] 多次上传学生认证失败，被封号了</title>
+      <link>https://t.me/linux_do_channel/604646</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604646</guid>
+      <pubDate>Tue, 15 Dec 2026 11:45:40 GMT</pubDate>
+      <description>loern.li ( @vans .li) 在 哈哈，认证么通过，号没了 中发帖 [image] 多次上传学生认证失败，被封号了</description>
     </item>
     <item>
-      <title>Clark ( @atom9cn ) 在 BGE-M3 + bge-reranker 用 TEI 部署实测：老 Xeon 是瓶颈，换 EPYC 后 batch …</title>
-      <link>https://t.me/linux_do_channel/603287</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/603287</guid>
-      <pubDate>Mon, 14 Dec 2026 13:43:31 GMT</pubDate>
-      <description>Clark ( @atom9cn ) 在 BGE-M3 + bge-reranker 用 TEI 部署实测：老 Xeon 是瓶颈，换 EPYC 后 batch 8 只要 2.6 秒 中发帖 接上一篇 OCR 的帖子，这次说文档系统里另外两个推理服务：embedding（BGE-M3）和 rerank（bge-reranker-v2-m3），都用 HuggingFace 的 TEI（text-embeddings-inference）部署。结论先行：这两个服务比 OCR 更吃新 CPU，老 Xeon 能跑但会卡成瓶颈，换到 EPYC 后就顺畅很多。 部署方式 TEI 官方 Docker 镜像，两个容器： bash embedding docker run -d --name tei-bge-m3 -p 127.0.0.1:18081:80 -v ~/tei-bge-m3/model:/model Package text-embeddings-inference · GitHub –model-id /model rerank docker run -d ...</description>
+      <title>@eviundo 在 在网上买的 Instagram 号会被原始邮箱或 2FA 找回吗 中发帖 2026-04-04 买的号：默认密码没有改 + 只换绑了英国 …</title>
+      <link>https://t.me/linux_do_channel/604645</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/604645</guid>
+      <pubDate>Tue, 15 Dec 2026 11:43:14 GMT</pubDate>
+      <description>@eviundo 在 在网上买的 Instagram 号会被原始邮箱或 2FA 找回吗 中发帖 2026-04-04 买的号：默认密码没有改 + 只换绑了英国 giffgaff 手机号 + 没有设置二步验证 昨天登陆上去触发风控，发现 11 月有一个电脑登录记录 [1000060341] [1000060340] 用户名 ID 被改了，还发了两图 [1000060343]</description>
     </item>
   </channel>
 </rss>
