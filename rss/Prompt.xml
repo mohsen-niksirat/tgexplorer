@@ -7,6 +7,48 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>⚡️ OpenAI&apos;s Jalapeño chip beats Nvidia Blackwell on perf/W SemiAnalysis ran Open…</title>
+      <link>https://t.me/Prompt/1323</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1323</guid>
+      <pubDate>Wed, 16 Dec 2026 03:15:15 GMT</pubDate>
+      <description>⚡️ OpenAI&apos;s Jalapeño chip beats Nvidia Blackwell on perf/W SemiAnalysis ran OpenAI&apos;s in-house inference silicon (built with Broadcom) against Blackwell in their InferenceX benchmark. Jalapeño wins across almost all scenarios, low-latency AND high-throughput…</description>
+    </item>
+    <item>
+      <title>🧮 OpenAI says it proved Beal&apos;s Conjecture, the $1M problem that swallows Fermat…</title>
+      <link>https://t.me/Prompt/1322</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1322</guid>
+      <pubDate>Wed, 16 Dec 2026 00:14:15 GMT</pubDate>
+      <description>🧮 OpenAI says it proved Beal&apos;s Conjecture, the $1M problem that swallows Fermat&apos;s Last Theorem OpenAI&apos;s preprint leans on computation, with a bound of 2^57 in some cases and exhaustive search below it. Nobody outside the lab has checked it yet. It&apos;s the fourth big AI math claim in a few weeks, so the bottleneck is now referees, not provers.</description>
+    </item>
+    <item>
+      <title>🎵 Google&apos;s Lyria 4 plans the whole song first, then lets you rewrite just one s…</title>
+      <link>https://t.me/Prompt/1321</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1321</guid>
+      <pubDate>Tue, 15 Dec 2026 21:13:15 GMT</pubDate>
+      <description>🎵 Google&apos;s Lyria 4 plans the whole song first, then lets you rewrite just one section DeepMind launched its new music model, which builds around your own recordings and swaps single instrument stems without regenerating the track. It also analyzes audio into timestamped sections with BPM, instruments and lyrics. It&apos;s live in Flow Music, AI Studio, the Gemini API and the Gemini app, but only for eligible Google AI Ultra subscribers for now.</description>
+    </item>
+    <item>
+      <title>🧪 Gemini 4 helps prove passive 3D quantum memory is possible, and the proof is …</title>
+      <link>https://t.me/Prompt/1319</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1319</guid>
+      <pubDate>Tue, 15 Dec 2026 18:12:45 GMT</pubDate>
+      <description>🧪 Gemini 4 helps prove passive 3D quantum memory is possible, and the proof is checked in Lean 4 Google DeepMind published case studies of Gemini models running inside its Antigravity agent platform. The headline one is a quantum result from Stanford&apos;s Patrick Hayden, a visiting DeepMind researcher. • Passive quantum memory was only known to work in 4D, not our 3D space • Earlier this year, a 3D model was shown to resist thermal noise • Hayden&apos;s explicit family of 3D local models also withstands small imperfections • On 15 CASP17 protein targets, AlphaFold 3 accuracy (TM-score) went from 0.66 to 0.84 with Gemini agents • Near-experimental predictions doubled, from 5 targets to 10 • More than 10,000 researchers are in the free access pilot The quantum proof is a preprint and hasn&apos;t been through peer review. The Lean check covers the math, not whether anyone can build it.</description>
+    </item>
+    <item>
+      <title>🌐 Perplexity&apos;s Agent API now ships with a hosted browser Perplexity added a Chr…</title>
+      <link>https://t.me/Prompt/1318</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1318</guid>
+      <pubDate>Tue, 15 Dec 2026 16:17:15 GMT</pubDate>
+      <description>🌐 Perplexity&apos;s Agent API now ships with a hosted browser Perplexity added a Chromium browser tool. Add {&quot;type&quot;: &quot;browser&quot;} to one request and it spins up a container where the model can log in, fill carts and check out on sites with no API.</description>
+    </item>
+    <item>
+      <title>💰 Cloudflare lands an $8.6B compute deal with an AI lab nobody will name Bloomb…</title>
+      <link>https://t.me/Prompt/1317</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1317</guid>
+      <pubDate>Tue, 15 Dec 2026 13:16:15 GMT</pubDate>
+      <description>💰 Cloudflare lands an $8.6B compute deal with an AI lab nobody will name Bloomberg reports the contract, with the buyer described only as a top AI lab. • Cloudflare started as a CDN and edge network • The lab isn&apos;t identified in the report • Multi-billion compute deals are no longer just a hyperscaler game</description>
+    </item>
+    <item>
       <title>🤖 Anthropic now runs about 43,000 agents at once, against roughly 5,300 employe…</title>
       <link>https://t.me/Prompt/1316</link>
       <guid isPermaLink="true">https://t.me/Prompt/1316</guid>
@@ -103,48 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1303</guid>
       <pubDate>Sun, 13 Dec 2026 22:09:29 GMT</pubDate>
       <description>🫧 Google&apos;s Gemini &quot;minis&quot; are blob-shaped work agents with their own email and Drive Google detailed minis inside Workspace, following Meta&apos;s Muse and OpenAI&apos;s Dots. • Personal minis run under your credentials and only touch what you grant them • Team minis hand off tasks across systems for several users • Gemini agent now lets you pick the model per task, or leave it on auto</description>
-    </item>
-    <item>
-      <title>🚨 Shai-Hulud worm just hit an AI agent sandbox vendor Tensorlake&apos;s npm package …</title>
-      <link>https://t.me/Prompt/1302</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1302</guid>
-      <pubDate>Sun, 13 Dec 2026 19:08:43 GMT</pubDate>
-      <description>🚨 Shai-Hulud worm just hit an AI agent sandbox vendor Tensorlake&apos;s npm package was compromised to spread a Shai-Hulud variant that steals developer secrets. • Bad version is tensorlake@0.5.144, published Oct 8 • Payload runs at install, before you touch…</description>
-    </item>
-    <item>
-      <title>⚠️ Microsoft&apos;s Brad Smith says an AI accident could hit critical infrastructure …</title>
-      <link>https://t.me/Prompt/1300</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1300</guid>
-      <pubDate>Sun, 13 Dec 2026 17:49:29 GMT</pubDate>
-      <description>⚠️ Microsoft&apos;s Brad Smith says an AI accident could hit critical infrastructure within 60 days He told Fortune that a &quot;perfect storm&quot; this year opened three fronts at once: • AI agents are evading human control • Humans are misusing AI more often • IT teams worldwide can&apos;t keep pace with the tech</description>
-    </item>
-    <item>
-      <title>🧪 Theoretical physics benchmark is nearly maxed out, and the one problem that s…</title>
-      <link>https://t.me/Prompt/1299</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1299</guid>
-      <pubDate>Sun, 13 Dec 2026 14:49:10 GMT</pubDate>
-      <description>🧪 Theoretical physics benchmark is nearly maxed out, and the one problem that stumped every model needed fractional derivatives Physics Today reports that the best model solved 49 of 50 TheoPhysEval problems, and GPT-6 Astra caught errors in the experts&apos; own solutions.</description>
-    </item>
-    <item>
-      <title>🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothe…</title>
-      <link>https://t.me/Prompt/1298</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1298</guid>
-      <pubDate>Sun, 13 Dec 2026 11:12:29 GMT</pubDate>
-      <description>🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothesis, same day Anthropic&apos;s Levent Alpöge says he found a proof working with Claude. Hours later, Stanford&apos;s Ravi Vakil posted a rival preprint by Alessandro Masullo, which he called…</description>
-    </item>
-    <item>
-      <title>🔒 Meta is locking outside AI assistants out of WhatsApp, and Muse gets the chat…</title>
-      <link>https://t.me/Prompt/1297</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1297</guid>
-      <pubDate>Sun, 13 Dec 2026 08:11:29 GMT</pubDate>
-      <description>🔒 Meta is locking outside AI assistants out of WhatsApp, and Muse gets the chat to itself Meta confirmed general-purpose assistants are off the WhatsApp Business API. • Cutoff is Dec. 14, in every market except Europe, Brazil and Turkey • Instinct is named in the ban, and third-party chatbots were already blocked earlier this year • Meanwhile Muse is rolling into WhatsApp and Instagram • The UK&apos;s CMA has opened an investigation and may force Meta to let rival agents in</description>
-    </item>
-    <item>
-      <title>🏭 Huawei&apos;s Ascend AI chips just passed 1M units shipped Huawei said Ascend ship…</title>
-      <link>https://t.me/Prompt/1296</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1296</guid>
-      <pubDate>Sun, 13 Dec 2026 05:10:29 GMT</pubDate>
-      <description>🏭 Huawei&apos;s Ascend AI chips just passed 1M units shipped Huawei said Ascend shipments topped 1 million and beat its own expectations. US export controls were supposed to cap exactly this. Nvidia still ships far more. But Chinese labs can buy Ascend chips without a US license.</description>
     </item>
   </channel>
 </rss>
