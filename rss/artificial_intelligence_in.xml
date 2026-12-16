@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/artificial_intelligence_in.xml" rel="self" type="application/rss+xml"/>
     <description>AI will not replace you but person using AI will🚀 I make Artificial Intelligence easy for everyone so you can start with minimum effort. 🚀Artificial Intelligence 🚀Machine Learning 🚀Deep Learning 🚀Data Science 🚀Python + R 🚀AR and VR Dm @Aiindian</description>
     <language>en</language>
-    <item>
-      <title>Python will end as a major programming language in the next 5-10 years. Python’s…</title>
-      <link>https://t.me/artificial_intelligence_in/1265</link>
-      <guid isPermaLink="true">https://t.me/artificial_intelligence_in/1265</guid>
-      <pubDate>Sun, 13 Dec 2026 08:09:42 GMT</pubDate>
-      <description>Python will end as a major programming language in the next 5-10 years. Python’s strongest selling point “being easy to learn” is no longer necessary because English is easier to learn in 2026. Python is also 50-100 times slower than C++ / Rust. AI models have eliminated Python’s strongest selling point. So all we have left is a very slow language that isn’t type-safe. AI models generating Rust code is the long-term future here. Learning the foundations of Rust today will pay huge dividends. Here are Observations : - Rust is high performance programming language. - Rust is ×100 faster and more secure. - Concurrency, memory safety and supports cross platform. Updates: - Linux is replacing critical C code with Rust. - Rust is GitHub&apos;s fastest-growing major language. - Microsoft promotes Rust to Tier-1 status. - Anthropic shifts. Claude API from Python to Rust on 25th November, it required 70% less CPU usage. Follow Artificial Intelligence channel on WhatsApp. Author : Niraj Lunavat</description>
-    </item>
+
   </channel>
 </rss>

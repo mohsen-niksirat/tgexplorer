@@ -7,6 +7,111 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令 Oracle 在 12 月关键补丁更新中修复数据库高危漏洞 CV…</title>
+      <link>https://t.me/zaihuapd/45819</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45819</guid>
+      <pubDate>Wed, 16 Dec 2026 16:25:48 GMT</pubDate>
+      <description>Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令 Oracle 在 12 月关键补丁更新中修复数据库高危漏洞 CVE-2026-127507（代号 Oracle24Shell），该漏洞潜伏约 24 年，攻击者无需账号即可经由网络在服务器执行系统命令，CVSS 评分达 9.8（满分 10）。漏洞位于 Oracle XML DB 组件，解析 HTTP 认证头时因整数下溢引发越界写，除常规 Web 接口外，也可通过默认 1521 端口的数据库监听器触发，且不会留下常规登录失败审计记录。 受影响版本为 19.3 至 19.32、21.3 至 21.24 及 23.4.0 至 23.26.3（含 Free 版）。安全团队 指出，19c 与 23ai 需分别升至 19.33 和 23.26.4 及以上版本，21c 需安装 12 月补丁；目前暂未发现明确在野利用，但已有技术分析与第三方利用代码流出，建议管理员尽快更新并收紧 1521 端口访问范围。 注：已停止支持的老旧版本（如 9.2、10.2 等）同样存在同源底层缺陷，且不同版本的触发路径与完整利用链偏移存在差异，官方已不再提供常规补丁，建议尽快升级受支持版本或严格收紧网络访问。 The Hacker News 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>美科技巨头推动游说阻止各州自定 AI 立法 美国科技巨头正在支持一项游说活动，旨在推动十年内禁止各州对人工智能模型进行监管。亚马逊、谷歌、微软和 Meta 的游…</title>
+      <link>https://t.me/zaihuapd/45818</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45818</guid>
+      <pubDate>Wed, 16 Dec 2026 15:33:32 GMT</pubDate>
+      <description>美科技巨头推动游说阻止各州自定 AI 立法 美国科技巨头正在支持一项游说活动，旨在推动十年内禁止各州对人工智能模型进行监管。亚马逊、谷歌、微软和 Meta 的游说者呼吁参议院通过这一禁令，以防止各州制定自己的 AI 立法。该提案已作为特朗普总统预算案的一部分在众议院获得通过，参议院计划本周公布其版本，目标是在 7 月 4 日前通过立法。 批评者认为，这一禁令是科技公司试图巩固其在人工智能领域的主导地位。共和党内部对此提案存在分歧，一些议员担心禁止州监管可能导致社会和经济动荡；支持者则认为，禁令有助于避…</description>
+    </item>
+    <item>
+      <title>苹果与美光达成 85 亿美元协议，将在美生产未来调制解调器内存 苹果与美光宣布达成 85 亿美元协议，美光将从 2028 年起在弗吉尼亚州马纳萨斯工厂为苹果生产…</title>
+      <link>https://t.me/zaihuapd/45817</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45817</guid>
+      <pubDate>Wed, 16 Dec 2026 15:15:22 GMT</pubDate>
+      <description>苹果与美光达成 85 亿美元协议，将在美生产未来调制解调器内存 苹果与美光宣布达成 85 亿美元协议，美光将从 2028 年起在弗吉尼亚州马纳萨斯工厂为苹果生产 LPDDR5X 内存，用于其未来 5G 调制解调器，生产预计持续至下个十年。 这些内存将针对苹果自研蜂窝调制解调器设计，该工厂将成为美国首家以 1-alpha 工艺生产 LPDDR5X 的设施。美光将额外投入至少 10 亿美元扩建工厂，使弗吉尼亚州投资总额超过 35 亿美元，项目预计支持逾 3100 个岗位。 MacRumors via LI Tree 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>MuMu 模拟器称配合警方抓获售卖会员破解工具制作者曾某 MuMu 模拟器官方通报称，网易集团法务配合警方抓获破解工具制作者曾某。通报称，曾某 2026 年 1…</title>
+      <link>https://t.me/zaihuapd/45816</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45816</guid>
+      <pubDate>Wed, 16 Dec 2026 14:36:58 GMT</pubDate>
+      <description>MuMu 模拟器称配合警方抓获售卖会员破解工具制作者曾某 MuMu 模拟器官方通报称，网易集团法务配合警方抓获破解工具制作者曾某。通报称，曾某 2026 年 10 月起制作适配多系统的会员破解工具，在多个平台售卖，且拒绝下架。 官方提醒用户从官方渠道获取软件，称来源不明的安装包可能植入木马，并表示将持续打击破解软件和盗版网站。 MuMu 模拟器 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>小米手机射频团队再登 IEDM 2026，突破 6G 功放技术 12 月 16 日，小米技术披露，小米手机部联合苏州能讯高能半导体、香港科技大学的论文入选第 7…</title>
+      <link>https://t.me/zaihuapd/45814</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45814</guid>
+      <pubDate>Wed, 16 Dec 2026 13:37:00 GMT</pubDate>
+      <description>小米手机射频团队再登 IEDM 2026，突破 6G 功放技术 12 月 16 日，小米技术披露，小米手机部联合苏州能讯高能半导体、香港科技大学的论文入选第 72 届国际电子器件大会（IEDM 2026），继去年首次亮相后连续第二年获顶会认可。 此次入选标志着团队在面向 5G-A 及未来 6G 移动通信前瞻性技术探索中取得重要突破。该论文率先报道覆盖 U6G 候选频段（6.425–7.125 GHz）的高效率宽带低压氮化镓（GaN）射频功放芯片，在 10V 供电与连续波测试下实现 57% 功率附加效率与 39 dBm 饱和输出功率，针对传统氮化镓电压过高、难适配手机供电的痛点进行了优化。 小米技术 | IEDM 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>民航充电宝新规生效 其他电池或外国充电宝按原规定执行 根据中国民航局通知，自6月28日起，一项关于旅客携带充电宝的新规正式实施。新规明确禁止旅客在境内航班上携带…</title>
+      <link>https://t.me/zaihuapd/45813</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45813</guid>
+      <pubDate>Wed, 16 Dec 2026 13:05:00 GMT</pubDate>
+      <description>民航充电宝新规生效 其他电池或外国充电宝按原规定执行 根据中国民航局通知，自6月28日起，一项关于旅客携带充电宝的新规正式实施。新规明确禁止旅客在境内航班上携带没有3C标识、3C标识不清晰，或属于被召回型号及批次的充电宝。深圳机场已开始执行此项政策，并为旅客提供了相应处置方案：对于不合规的充电宝，旅客除自弃外，也可在航站楼指定柜台免费暂存7天。 以下情况则按原规定执行： （1）民航局本次通知仅针对旅客携带的充电宝产品，对于旅客携带的其他电池或含电池产品，深圳机场按原检查标准和要求执行。 （2）民航局本…</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI 称前沿企业每名活跃用户输出 token 数是普通企业 8.1 倍，差距半年扩大近三分之二 OpenAI 在《Enterprise Signa…</title>
+      <link>https://t.me/zaihuapd/45812</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45812</guid>
+      <pubDate>Wed, 16 Dec 2026 12:35:00 GMT</pubDate>
+      <description>🤖 OpenAI 称前沿企业每名活跃用户输出 token 数是普通企业 8.1 倍，差距半年扩大近三分之二 OpenAI 在《Enterprise Signals》报告中称，11 月前沿企业每名活跃用户的输出 token 数是普通企业的 8.1 倍，5 月为 4.9 倍。同期，智能体产品占企业输出 token 的比例从 38%升至 76%。 报告称，前沿企业经常使用浏览器或计算机工具的用户占 15%，普通企业为 2%；但插件、技能等四类智能体能力在前沿企业的经常使用率都未过半。 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>特朗普称英伟达黄仁勋领先对手“10 年”，警告若受不公对待可能转投中国 特朗普在佛罗里达州二十国集团峰会闭幕后的记者会上称，英伟达 CEO 黄仁勋在芯片研发上领…</title>
+      <link>https://t.me/zaihuapd/45811</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45811</guid>
+      <pubDate>Wed, 16 Dec 2026 11:51:00 GMT</pubDate>
+      <description>特朗普称英伟达黄仁勋领先对手“10 年”，警告若受不公对待可能转投中国 特朗普在佛罗里达州二十国集团峰会闭幕后的记者会上称，英伟达 CEO 黄仁勋在芯片研发上领先任何竞争对手“10 年”，并警告若对他不公，他可能转而为中国效力。这是他对彭博社记者的表述。 特朗普说，黄仁勋掌握的知识比“任何其他头脑”都更有价值。 彭博社 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>字节跳动豆包日活跃用户突破 1 亿，系推广成本最低的破亿产品 字节跳动旗下 AI 应用豆包的日均活跃用户数（DAU）已突破 1 亿大关。据内部人士透露，该产品系…</title>
+      <link>https://t.me/zaihuapd/45810</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45810</guid>
+      <pubDate>Wed, 16 Dec 2026 10:47:07 GMT</pubDate>
+      <description>字节跳动豆包日活跃用户突破 1 亿，系推广成本最低的破亿产品 字节跳动旗下 AI 应用豆包的日均活跃用户数（DAU）已突破 1 亿大关。据内部人士透露，该产品系字节跳动历史上推广费用最低的破亿 DAU 产品。 36kr 🍀 在花频道 🍵 茶馆 📮 投稿新鲜事</description>
+    </item>
+    <item>
+      <title>脉脉报告：中美 AI 工程师薪资差距缩至 2 倍，中国从业者工作时长更短 脉脉高聘人才智库研究显示，中国 AI 工程师与美国同行的薪资差距已缩短至约 2 倍，远…</title>
+      <link>https://t.me/zaihuapd/45809</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45809</guid>
+      <pubDate>Wed, 16 Dec 2026 10:02:07 GMT</pubDate>
+      <description>脉脉报告：中美 AI 工程师薪资差距缩至 2 倍，中国从业者工作时长更短 脉脉高聘人才智库研究显示，中国 AI 工程师与美国同行的薪资差距已缩短至约 2 倍，远低于普通程序员 7 倍的差距和人民币兑美元 7:1 的汇率差。在脉脉平台上，华为、字节跳动、MiniMax 等企业发布的 AI 相关岗位年薪最高可达 140 万元。 工作强度方面，美国 AI 从业者每周工作时长高达 80-100 小时，而约三分之二的中国 AI 从业者每周工作时长低于 60 小时。2025 年 9 月，中国 AI 相关新发岗位数量同比增长超过…</description>
+    </item>
+    <item>
+      <title>“奶龙”权利人筹备起诉“奶蛙”商业化运营方，指相关商标申请近 200 件 2026 年 12 月 16 日，“奶龙”权利人第七印象文化传媒委托律师事务所发布声明…</title>
+      <link>https://t.me/zaihuapd/45808</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45808</guid>
+      <pubDate>Wed, 16 Dec 2026 09:07:34 GMT</pubDate>
+      <description>“奶龙”权利人筹备起诉“奶蛙”商业化运营方，指相关商标申请近 200 件 2026 年 12 月 16 日，“奶龙”权利人第七印象文化传媒委托律师事务所发布声明，称已就个别主体围绕 AI 二创形象“奶蛙”的商业化运营完成初步取证，筹备提起民事诉讼，并通过商标异议、无效宣告等途径维权。 声明称，相关主体申请近 200 件“奶蛙”商标，并通过应用、网站、新媒体账号和周边商品推广及授权。此次维权针对商业运营和批量商标申请，不针对网友非商业二创。 极目新闻 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🐧 腾讯 QQ 2026 年度盘点页面曝光，12 月 24 日开放 腾讯 QQ 的“2026 QQ 年度盘点”活动页面已提前曝光，主题为“点燃新年的第一场烟花…</title>
+      <link>https://t.me/zaihuapd/45807</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45807</guid>
+      <pubDate>Wed, 16 Dec 2026 08:41:07 GMT</pubDate>
+      <description>🐧 腾讯 QQ 2026 年度盘点页面曝光，12 月 24 日开放 腾讯 QQ 的“2026 QQ 年度盘点”活动页面已提前曝光，主题为“点燃新年的第一场烟花”。页面目前提示活动内测中，用户需在 12 月 24 日后进入。 活动规则显示，活动时间为北京时间 2026 年 12 月 24 日 0 点至 2027 年 1 月 7 日 23 点 59 分 59 秒。参与活动需授权 QQ 获取基础资料、好友、群聊、QQ空间等数据。 腾讯 QQ 年度盘点活动页 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>新版 🤖 Codex 提供官方图形界面添加自定义模型 OpenAI 🌸 科技圈 · 茶馆 · 投稿</title>
+      <link>https://t.me/zaihuapd/45806</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45806</guid>
+      <pubDate>Wed, 16 Dec 2026 08:11:07 GMT</pubDate>
+      <description>新版 🤖 Codex 提供官方图形界面添加自定义模型 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI 首款自研芯片 Jalapeño 能效最高或达英伟达 Vera Rubin NVL72 的 17.1 倍 SemiAnalysis 称 Ope…</title>
+      <link>https://t.me/zaihuapd/45805</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45805</guid>
+      <pubDate>Wed, 16 Dec 2026 07:26:07 GMT</pubDate>
+      <description>🤖 OpenAI 首款自研芯片 Jalapeño 能效最高或达英伟达 Vera Rubin NVL72 的 17.1 倍 SemiAnalysis 称 OpenAI 将首款自研芯片 Jalapeño 提交至 AgentX 测试，其每瓦性能为英伟达 Vera Rubin NVL72 的 17 倍。测试使用 Meta 开源模型 Muse Spark Open 816B，在 P90 延迟均约 4.4 秒时，Jalapeño 每兆瓦约 2210 万 tok/s，Vera Rubin NVL72 约 129 万 tok/s，两者 P90 端到端延迟分别为 4.36 秒和 4.39 秒。 SemiAnalysis 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>字节发布 Seedance2.5 4K 模型，为大荧幕而生 字节跳动旗下火山引擎正式发布 Seedance 2.5 4K 模型，为该系列最强版本。模型通过专项训…</title>
+      <link>https://t.me/zaihuapd/45804</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45804</guid>
+      <pubDate>Wed, 16 Dec 2026 06:28:09 GMT</pubDate>
+      <description>字节发布 Seedance2.5 4K 模型，为大荧幕而生 字节跳动旗下火山引擎正式发布 Seedance 2.5 4K 模型，为该系列最强版本。模型通过专项训练，更充分学习人物表情、细微动作与画面细节；支持 Draft 模式，可先用 480P 样片快速验证分镜，满意后再生成 4K 正片，兼顾创意探索与视觉呈现。 该模型具备 10-bit 色深，色彩层次丰富、过渡平滑，画面质感可胜任大荧幕。影视文戏测试中，4K 版本对人物细微反应的呈现更充分，表演更有层次。目前仅供部分企业客户试用，后续或将逐步扩大开放范围。…</description>
+    </item>
+    <item>
       <title>🤖 Gemini 在 Mac 上开始代用户操作，后台运行还能随时暂停 Google Gemini 新增“电脑操作”功能，可在 Mac 上点击、输入、浏览菜单和…</title>
       <link>https://t.me/zaihuapd/45803</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45803</guid>
@@ -40,111 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45799</guid>
       <pubDate>Wed, 16 Dec 2026 03:27:48 GMT</pubDate>
       <description>百度文心智能体平台将于 12 月 31 日停止运营 百度文心智能体平台 12 月 16 日发布公告称，将于 2026 年 12 月 31 日 0 点停止运营。届时，用户创建的智能体、插件、工作流、知识库及其他相关服务将无法使用，平台提醒用户提前备份和迁移。 平台有收益的用户需尽快提现，可前往百度交易平台操作。今年 8 月 31 日，该平台已关闭智能体创建、做同款和工作流创建入口。 新浪财经 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Claude Code 桌面端支持自定义主题 Claude Code 桌面版现已支持通过 mods 构建自定义主题，可调整配色、加入动态背景，做出自己的界…</title>
-      <link>https://t.me/zaihuapd/45797</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45797</guid>
-      <pubDate>Wed, 16 Dec 2026 02:45:10 GMT</pubDate>
-      <description>🤖 Claude Code 桌面端支持自定义主题 Claude Code 桌面版现已支持通过 mods 构建自定义主题，可调整配色、加入动态背景，做出自己的界面风格。用户可直接告诉 Claude 想要的界面效果，或借助 theme-examples 插件快速上手。 ClaudeDevs(@ClaudeDevs) 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 iOS 端豆姐头像更新了 界面新闻 🌸 科技圈 · 茶馆 · 投稿</title>
-      <link>https://t.me/zaihuapd/45795</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45795</guid>
-      <pubDate>Wed, 16 Dec 2026 02:19:02 GMT</pubDate>
-      <description>🤖 iOS 端豆姐头像更新了 界面新闻 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>👁️ 英伟达股价 49 个交易日腰斩，市值蒸发 2.9 万亿美元 ​美东时间 12 月 15 日（周二）收盘，英伟达跌 3.56% 报 119.22 美元。道…</title>
-      <link>https://t.me/zaihuapd/45794</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45794</guid>
-      <pubDate>Wed, 16 Dec 2026 01:46:28 GMT</pubDate>
-      <description>👁️ 英伟达股价 49 个交易日腰斩，市值蒸发 2.9 万亿美元 ​美东时间 12 月 15 日（周二）收盘，英伟达跌 3.56% 报 119.22 美元。道琼斯市场数据显示，该股较 10 月 6 日 239.24 美元的历史收盘高点累计下跌 50.17%，仅用 49 个交易日便跌去一半，期间市值累计蒸发约 2.9 万亿美元（约合人民币 19.4 万亿元）。 ​至此，英伟达股价已创 2025 年 5 月 9 日以来新低；2026 年内累计下跌超 36%，跌幅在费城半导体指数成分股中位列第二。 MarketWatch 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>📱 微软宣布 Windows Insider 预览版将于 2027 年 1 月初起停止支持传统 BIOS 微软 12 月 14 日宣布，自 2027 年 1 …</title>
-      <link>https://t.me/zaihuapd/45793</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45793</guid>
-      <pubDate>Tue, 15 Dec 2026 16:18:33 GMT</pubDate>
-      <description>📱 微软宣布 Windows Insider 预览版将于 2027 年 1 月初起停止支持传统 BIOS 微软 12 月 14 日宣布，自 2027 年 1 月初起，新发布的 Windows Insider 预览版将只支持 UEFI 固件。使用传统 BIOS 的设备（包括第一代 Hyper-V 虚拟机）将不再收到新版推送，也无法启动新版。 已正式发布的 Windows 版本不受影响。要继续测试新版，用户需使用以 UEFI 启动的设备或第二代 Hyper-V 虚拟机。 Windows Insider Blog 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>Epic Games 首席运营官称 AI 数月就能做出《GTA 6》级游戏，遭玩家批评 Epic Games 首席运营官 Daniel Vogel 在 X 上称…</title>
-      <link>https://t.me/zaihuapd/45792</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45792</guid>
-      <pubDate>Tue, 15 Dec 2026 15:39:23 GMT</pubDate>
-      <description>Epic Games 首席运营官称 AI 数月就能做出《GTA 6》级游戏，遭玩家批评 Epic Games 首席运营官 Daniel Vogel 在 X 上称，《GTA 6》的各项内容 AI 都能做到：2 月或 3 月开工，几个月后完成，再花几个月&quot;打磨乐趣&quot;，前提是有足够多的 AI 智能体和算力。他还说，Astra 6.3 大幅降低了 3D 内容制作的门槛，美术不必再手工建模。 这番言论随即招致批评。反对者担心，企业会要求美术在同样的工时内产出更多素材，最终做出粗制滥造的&quot;AI 游戏&quot;。 Tom&apos;s Hardware 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>首批美国组装 Mac mini 开始发货 苹果宣布，在其得克萨斯州休斯敦工厂完成组装的首批 Mac mini 已开始发货，将于下周起陆续送达用户。此次发货机型为…</title>
-      <link>https://t.me/zaihuapd/45791</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45791</guid>
-      <pubDate>Tue, 15 Dec 2026 14:40:18 GMT</pubDate>
-      <description>首批美国组装 Mac mini 开始发货 苹果宣布，在其得克萨斯州休斯敦工厂完成组装的首批 Mac mini 已开始发货，将于下周起陆续送达用户。此次发货机型为搭载 M6 与 M5 Pro 芯片的新款 Mac mini。 苹果今年早些时候公布该机型在美组装计划，零部件来自全球，最终组装在休斯敦工厂完成。中国和越南的生产仍在进行，苹果未披露休斯敦工厂产量占比。该工厂同时为苹果数据中心生产用于 Apple Intelligence 的 AI 服务器。 9to5Mac 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>宇树科技：拟使用不超 35 亿元闲置募集资金进行现金管理 宇树科技公告称，公司募投项目拟分二至三年投入，计划使用不超过 35 亿元的部分闲置募集资金(含超募资金…</title>
-      <link>https://t.me/zaihuapd/45790</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45790</guid>
-      <pubDate>Tue, 15 Dec 2026 14:05:47 GMT</pubDate>
-      <description>宇树科技：拟使用不超 35 亿元闲置募集资金进行现金管理 宇树科技公告称，公司募投项目拟分二至三年投入，计划使用不超过 35 亿元的部分闲置募集资金(含超募资金)进行现金管理，用于购买安全性高、流动性好的保本型产品，产品期限不超过 12 个月。该事项已获董事会审议通过，无需提交股东会审议。 科创板日报 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🍏 苹果「iCloud专用代理」被曝特定情况无法隐藏用户 IP 安全研究员 Tommy Mysk 与 Talal Haj Bakry 发现，苹果 iCloud…</title>
-      <link>https://t.me/zaihuapd/45789</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45789</guid>
-      <pubDate>Tue, 15 Dec 2026 13:39:56 GMT</pubDate>
-      <description>🍏 苹果「iCloud专用代理」被曝特定情况无法隐藏用户 IP 安全研究员 Tommy Mysk 与 Talal Haj Bakry 发现，苹果 iCloud+ 付费功能「专用代理」存在缺陷，部分情况下无法真正隐藏用户 IP：任何支持或假装支持 passkey 的网站都可能借此获取用户真实 IP，不少网站已在无意中收集了这些信息。研究员搭建了检测网站，404 Media 实测确认其能返回本应受保护用户的真实 IP。 问题根源在于 iOS 上所有浏览器都必须使用的 WebKit 引擎：passkey 验证时，设备由系统凭证服务而非…</description>
-    </item>
-    <item>
-      <title>欧盟成员国投票支持特斯拉在欧洲推广 TAD 辅助驾驶系统 当地时间 12 月 15 日，欧盟成员国在欧盟机动车辆技术委员会会议上投票通过了授权荷兰向特斯拉 TA…</title>
-      <link>https://t.me/zaihuapd/45788</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45788</guid>
-      <pubDate>Tue, 15 Dec 2026 12:56:22 GMT</pubDate>
-      <description>欧盟成员国投票支持特斯拉在欧洲推广 TAD 辅助驾驶系统 当地时间 12 月 15 日，欧盟成员国在欧盟机动车辆技术委员会会议上投票通过了授权荷兰向特斯拉 TAD（即原 FSD 监督版的欧洲更名版本）辅助驾驶系统授予欧盟型式认证的提案。 特斯拉称，将在欧盟委员会正式公布审批决定后启动推广。具体生效时间、覆盖国家和各项功能的使用条件尚未公布。 Tesla 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>追觅拖欠百万元合作款，将被停用飞书账号 针对停用追觅飞书账号一事，一位飞书内部人士向第一财经记者予以确认。另一位内部人士对记者表示，飞书不会主动对客户账号进行停…</title>
-      <link>https://t.me/zaihuapd/45787</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45787</guid>
-      <pubDate>Tue, 15 Dec 2026 12:16:44 GMT</pubDate>
-      <description>追觅拖欠百万元合作款，将被停用飞书账号 针对停用追觅飞书账号一事，一位飞书内部人士向第一财经记者予以确认。另一位内部人士对记者表示，飞书不会主动对客户账号进行停服处理，除非多次追款仍无法追回，才会考虑停服处理。他预估，追觅公司体量造成的坏账规模将超过百万元，甚至更多。 第一财经 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>深圳电动自行车管理新规发布：号牌有效期 5 年，个人违规改装最高罚款 5000 元 12 月 15 日，深圳市人民政府公布《深圳市电动自行车管理规定》（市政府令…</title>
-      <link>https://t.me/zaihuapd/45786</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45786</guid>
-      <pubDate>Tue, 15 Dec 2026 11:21:52 GMT</pubDate>
-      <description>深圳电动自行车管理新规发布：号牌有效期 5 年，个人违规改装最高罚款 5000 元 12 月 15 日，深圳市人民政府公布《深圳市电动自行车管理规定》（市政府令第 373 号），自 2027 年 1 月 15 日起正式施行。 新规共 59 条，主要内容如下： 1. 电动自行车号牌有效期为 5 年，自登记之日起计算。 2. 符合强制性国家标准的车辆，可在号牌到期前 90 日内申请延期，每次延期 2 年。 3. 车辆过户不重新计算号牌有效期，到期未申请延期的号牌将被注销。 4. 深圳将依法对电动自行车实行总量调控，并推行智能信息化号牌。 5. 交管部门可参照机动车驾驶证管理模式，对电动自行车驾驶人实行累积记分制度。 6. 利用人工智能等信息化技术识别、取证和查处电动自行车交通违法行为。 7. 个人非法加装、改装车辆，处 500 元至 5000 元罚款；经营主体情节严重的，最高可罚款 10 万元。 8. 禁止在互联网上发布电动自行车非法加装、改装信息。 9. 禁止携带电动自行车及其电池进入电梯轿厢，禁止使用电动汽车充电设施为电动自行车及其电池充电。 10. 电动自行车密集的园区、住宅小区、医疗机构等场所，应依法设置停车区域及充换电设施，禁止擅自停用停车设施或改变其用途。 需要注意的是， 号牌有效期 5 年并不等于车辆 5 年强制报废 。存量车辆号牌有效期具体起算时间、总量调控及累积记分制度的实施细则，仍有待进一步公布。 深圳市人民政府 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🍏 iPhone 国内运营商出现小区广播「政府警报」的设置和代码 iOS 27.3 beta 1 出现了三大运营商的小区广播验签证书但可能尚未启用，在 iOS…</title>
-      <link>https://t.me/zaihuapd/45785</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45785</guid>
-      <pubDate>Tue, 15 Dec 2026 10:26:45 GMT</pubDate>
-      <description>🍏 iPhone 国内运营商出现小区广播「政府警报」的设置和代码 iOS 27.3 beta 1 出现了三大运营商的小区广播验签证书但可能尚未启用，在 iOS 设置的「通知」中也出现了「政府警示」。推测 12 月有望实现系统级的国内地震预警。 via 群友 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>安克创新回应欧洲 8 国无线充电器禁售：正推进专利和解，预计不久恢复上架 欧洲统一专利法院（UPC）裁定，安克多款无线充电产品侵犯飞利浦专利，须立即在欧洲 8 …</title>
-      <link>https://t.me/zaihuapd/45784</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45784</guid>
-      <pubDate>Tue, 15 Dec 2026 09:37:10 GMT</pubDate>
-      <description>安克创新回应欧洲 8 国无线充电器禁售：正推进专利和解，预计不久恢复上架 欧洲统一专利法院（UPC）裁定，安克多款无线充电产品侵犯飞利浦专利，须立即在欧洲 8 国停售并撤回相关设备，并支付约 12.7 万欧元临时损害赔偿。禁令已生效，安克仍可上诉，涉案产品已在安克官方商城及亚马逊等平台下架。 安克创新回应称，公司正就专利许可和 UPC 案达成和解，妥善处理相关专利争议，预计不久恢复上架。 每日经济新闻 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🍎 苹果在中国香港、中国台湾和马来西亚将 Apple TV 等三项服务纳入 iCloud+，不额外收费 苹果宣布，12 月 15 日起，香港、台湾和马来西亚的…</title>
-      <link>https://t.me/zaihuapd/45783</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45783</guid>
-      <pubDate>Tue, 15 Dec 2026 08:35:14 GMT</pubDate>
-      <description>🍎 苹果在中国香港、中国台湾和马来西亚将 Apple TV 等三项服务纳入 iCloud+，不额外收费 苹果宣布，12 月 15 日起，香港、台湾和马来西亚的 iCloud+ 订户无需额外付费即可使用 Apple TV、Apple Arcade 和 Apple Music Select 电台。三地 50 GB 套餐月费分别为 8 港元、30 元新台币和 3.90 林吉特。 苹果已在三地停止单独提供 Apple TV 和 Apple Arcade 订阅，原有单独订阅将取消。 Apple 香港 | Apple 台灣 | Apple Malaysia 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>✈️ 俄罗斯监管机构 Roskomnadzor 开始限制 Telegram 访问速度 俄罗斯联邦通信、信息技术和大众传媒监督局（Roskomnadzor）于 2…</title>
-      <link>https://t.me/zaihuapd/45782</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45782</guid>
-      <pubDate>Tue, 15 Dec 2026 07:46:49 GMT</pubDate>
-      <description>✈️ 俄罗斯监管机构 Roskomnadzor 开始限制 Telegram 访问速度 俄罗斯联邦通信、信息技术和大众传媒监督局（Roskomnadzor）于 2 月 10 日开始采取措施，限制即时通讯软件 Telegram 在境内的访问速度。据 RBC 援引行业及政府消息人士称，相关限制措施目前已在执行中。俄政府正同步推广名为 Max 的国产“超级应用”，旨在替代境外通讯服务。 此前，该机构曾于 2025 年 8 月限制 Telegram 的通话功能，并于今年 1 月因该平台未及时封禁匿名频道而对其进行部分限制。2…</description>
     </item>
   </channel>
 </rss>

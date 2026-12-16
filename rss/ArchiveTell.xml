@@ -7,163 +7,150 @@
     <description>‌‌&amp;rlm;🚀&amp;rlm; آرشیوتل‌&amp;rlm; مرجع تخصصی معرفی، آرشیو و آموزش ابزارهای متن‌باز آموزش‌های فنی به زبان ساده&amp;#33; 🌐 تبلیغات دایرکت کانال www.youtube.com/@ArchiveTell</description>
     <language>fa</language>
     <item>
-      <title>&amp;rlm; 🤖 ارزیابی چند پرسش با Gemini Decision 2 گوگل ⠀ &amp;rlm;برای یک ورودی، چند پر…</title>
-      <link>https://t.me/ArchiveTell/9119</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9119</guid>
-      <pubDate>Wed, 16 Dec 2026 05:32:39 GMT</pubDate>
-      <description>&amp;rlm; 🤖 ارزیابی چند پرسش با Gemini Decision 2 گوگل ⠀ &amp;rlm;برای یک ورودی، چند پرسش مشخص می‌فرستی و احتمال هر جواب رو می‌گیری تا کدت بر اساس نتیجه تصمیم بگیره. ⠀ &amp;rlm; 🔹 پرسش‌ها می‌تونن بله‌وخیر، چندگزینه‌ای یا امتیازدهی باشن؛ مثلاً چند شرط رو روی یک قرارداد بررسی کنی. &amp;rlm; 🔹 ورودی می‌تونه متن، تصویر، صدا، ویدیو یا PDF باشه؛ سقف هر درخواست ۲۵۶ هزار توکنه. &amp;rlm; 🔹 قیمت اعلام‌شده برای هر یک میلیون توکن ورودی ۰٫۱۰ دلاره و توکن خروجی هزینه نداره. &amp;rlm; 🔹 گوگل تأخیر کامل API رو ۱۲۰ تا ۱۷۰ میلی‌ثانیه اعلام کرده. ⠀ &amp;rlm; ⚠️ برای برنامه‌نویسی که می‌خواد سند یا تماس رو با معیارهای ثابت دسته‌بندی کنه، این مدل به کار میاد. در Google AI Studio سطح بدون هزینه برای آزمایش داره، ولی سقف و مدت اون مشخص نیست. شروع کار به ورود با حساب گوگل نیاز داره؛ شرط کارت بانکی و دسترسی از ایران در منبع روشن نشده. ⠀ &amp;rlm; 📌 معرفی رسمی مدل در گوگل &amp;rlm; 🌐 آزمایش مدل در Google AI Studio &amp;rlm; 🟢 راهنمای برنامه‌نویسی Decisions API ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lH83LZKv94_9u8PZ8ZZdE0Ni5-5DZvz0VQTYeS-QWZHOpb5khovDM2rfeDbj-JKXXXSS2hJ0Y8OMAYursdC5IPcBHu45tKveVsvEFWKO7hMon8Nwjnp8ep9nYkhu3VFmG_EQ57hFItFRSm8AtsdElHnLoVEMR44hwWsh1HHSawKmSN7Z2OvmT1MglNFewWLXBpQwnBhODmqVJKlmsb6z1C9Ub6zTmGjQGFFLiTPEXA4Xs6Sw1MbCkF_7CdE02N5CVRpZXGlm27wUPzKdwFmvPoIR5MLLXU6F41923bBLBR_5tBmD8kSFpXNHnqsKeY_Ctvr2KiLWsEPVMkCjlmf3YA.jpg" type="image/jpeg" length="0"/>
+      <title>&amp;rlm; 🛡 چارچوب Plumb برای پژوهش مجاز چندایجنتی آسیب‌پذیری ⠀ &amp;rlm; 🤖 این چارچوب…</title>
+      <link>https://t.me/ArchiveTell/9151</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9151</guid>
+      <pubDate>Wed, 16 Dec 2026 16:30:02 GMT</pubDate>
+      <description>&amp;rlm; 🛡 چارچوب Plumb برای پژوهش مجاز چندایجنتی آسیب‌پذیری ⠀ &amp;rlm; 🤖 این چارچوب متن‌باز، ۵۱ ایجنت را از راه‌اندازی محصول تا ساخت و بررسی نمونهٔ اثبات آسیب‌پذیری هماهنگ می‌کنه. ⠀ &amp;rlm; 🤖 هماهنگ‌کننده کار را بین ۵۰ متخصص و بیش از ۲۰ ممیز ایستا تقسیم می‌کنه &amp;rlm; 🔍 یافته‌ها روی هدف زنده بازتولید و مستقل بررسی می‌شن &amp;rlm; 🔐 شواهد به داده‌های میزبان و هش‌های SHA-256 وصل می‌شن &amp;rlm; 📈 سازندگان از انتشار ۱۸۰ هشدار و ثبت ۱۵ شناسهٔ CVE خبر داده‌اند ⠀ &amp;rlm; ⚠️ این پروژه برای تیم‌های امنیتی مجاز ساخته شده و اسکنر ساده‌ای برای تازه‌کارها نیست. ⠀ &amp;rlm; ⚙️ پیش‌نیازها و محدودیت‌ها &amp;rlm;— نیازمند Python 3.13+ ، SQLite 3.51.3+ و Codex CLI پیکربندی‌شده است &amp;rlm;— ویندوز فقط با WSL و Ubuntu 24.04 ؛ کنسول وب هم Node.js و npm می‌خواد &amp;rlm;— فقط برای هدف خودتان یا هدفی با مجوز کتبی، در آزمایشگاه ایزوله مجازه ⠀ &amp;rlm; ✴️ گیت‌هاب پروژه ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
+      <enclosure url="https://cdn4.telesco.pe/file/BxH2JUAFy5XBqgDOwyEVyVT34d8OoUujkhXK4U0cwCJeU_RHlwCZk72R6_q-mt908NDq1pCeBqesOpdnx1r1oqv_ly9G7s-Igktv6jJ2h0bEQKZWBibilGG5U_PDAhG1lA8QTk3Uli0qWCW6OhTW10mOswFl_YmgiOec52GqWLUwK7KZw-NJiC4ye03kZSEiYNO1DProaBJqCf4HGMmGxx588vrQZNogc839kpm9gOS3yrZp7O-pgrS645CwomBQm5F9XqKypT92zh6A8nucD8M--78P7bKjuBvASoC58GdDmCxKWzWxEuBsmIbBdaBcVCk5f-5_Cf5EuierWxl8PQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>&amp;rlm; 🤖 ۴۳ هزار دستیار هوش مصنوعی کنار ۵٬۳۰۰ کارمند ⠀ &amp;rlm;آنتروپیک گزارشی از ت…</title>
-      <link>https://t.me/ArchiveTell/9115</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9115</guid>
-      <pubDate>Tue, 15 Dec 2026 21:50:07 GMT</pubDate>
-      <description>&amp;rlm; 🤖 ۴۳ هزار دستیار هوش مصنوعی کنار ۵٬۳۰۰ کارمند ⠀ &amp;rlm;آنتروپیک گزارشی از تجربهٔ همکاری کارمندهاش با هزاران دستیار هوش مصنوعی Claude در پروژه‌های تحقیقاتی و توسعهٔ نرم‌افزار منتشر کرده. ⠀ &amp;rlm; 🔹 حجم تخمینی کار دستیارها طی ۷ ماه حدود ۲۰۰ برابر شده. &amp;rlm; 🔹 معادل کار یک ماه مارس رو توی کمتر از ۴ ساعت انجام می‌دن. &amp;rlm; 🔹 در ساعات اوج کاری، ۱۰٪ اعضای تیم‌های پژوهشی حداقل ۵۰ دستیار هم‌زمان داشتن. &amp;rlm; 🔹 حدود یک‌سوم توکن‌های خروجی صرف بررسی کار خودشون و همدیگه شده. ⠀ &amp;rlm;جالب اینجاست که دستیارها خودشون هم کاغذبازی اداری راه انداختن! برای اجرای ساده‌ترین دستورها، برنامه‌ریزی، اجرای آزمایشی و گزارش می‌خواستن. ⠀ &amp;rlm;توی یکی از تیم‌ها فقط در یک روز ۶۱٬۴۳۵ بار از یه دستیار دیگه درخواست مجوز کردن و ۱۱ دستیار دیگه هم برای رسیدگی به کاغذبازی‌ها به کار گرفتن! ⠀ &amp;rlm; 📌 گزارش رسمی آنتروپیک &amp;rlm; 📥 دانلود گزارش کامل ۲۲ صفحه‌ای ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/O2NLJz2i1FmjRJQL6iNkwbLubL0XYl1TMIqjBWt3lGcYl-Px9Sp5y-dMCmVedFomsUsm733ZUN-RJoAhJBx3M4S0oGiLzdSe5dxL--M7FVJxwbEKXnT_DqcL8besJ8uMD3FQvD9oSTYRxfZkOI9ZB7Kxa6JFTUtqaF1EXJhypxQRDm7ItZaJY__373nxnlNpoGeYENepWiYqBjNdrkcTd9VoTBCOn39mt6V7adwelCuXyvDA3AC0E9uRk5LdL_niYh4_DDUFBxhQw0AeHl15cLkZ3dlHvpKhEreAWLItdLzOKiUVHNmstNyJQzJygOapkXBVZXI_ur1FJf3eiJPkMQ.jpg" type="image/jpeg" length="0"/>
+      <title>جدیدترین محصول گوگل برای تکمیل جدول تناوبی عناصر — Gemini Titanium ، قدرتمندترین…</title>
+      <link>https://t.me/ArchiveTell/9148</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9148</guid>
+      <pubDate>Wed, 16 Dec 2026 16:20:19 GMT</pubDate>
+      <description>جدیدترین محصول گوگل برای تکمیل جدول تناوبی عناصر — Gemini Titanium ، قدرتمندترین سیستم هوش مصنوعی گوگل برای امنیت سایبری 😎 . به مقیاس آن توجه کنید: — در عرض 48 ساعت، پنج محقق با استفاده از این سیستم، بیش از 100 آسیب‌پذیری جدید در سیستم‌های حیاتی را شناسایی کردند. — در مرورگر کرومیوم، 140 آسیب‌پذیری ناشناخته کشف شد. — و کارشناسان Wiz در 15 دقیقه، آسیب‌پذیری‌های جدیدی را در کدی پیدا کردند که قبلاً بیش از 370 ساعت با استفاده از Gemini 4 Neon مورد تجزیه و تحلیل قرار گرفته بود. این مدل در دسترس عموم قرار نخواهد گرفت. هزینه استفاده از آن 6 دلار برای هر میلیون ورودی و 30 دلار برای هر میلیون خروجی است. ✈️ @ArchiveTell</description>
+      <enclosure url="https://cdn1.telesco.pe/file/gAanyFph0ndzyCNGmL1v0vajzbtRs_DsWjAMyyeWDB-y16UK45HNj-bmeLYA9Q_SHFHkLlEhGriuMf79Hb85ev8E2DMr97Jwd-v4fXyjeuKLYkEqdMCZUlLljE0kNhBLR-rV1ErbwYqGWOt87dXWS9fdDTp-WAuZHOSw33Lh1G_PtwI4XyYrcX5EwuQXycGtIUsyR6iwHckgur4Zmumzw5h0kfJSWUJvLb1eXCCOXxCS0JC1ChwNjSfy39TBYImRXJQkB2EBmQ3ikwtHYbxXkV7psOXv58x4qAQ4lWcy2fF92V_TA58D4QYUkvF2G0ja5Ebo7TPMv9rLVBiCW80irQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>&amp;rlm; 🧊 با Dust روی کامپیوتر خودت مدل سه‌بعدی بساز ⠀ &amp;rlm;این خانواده از مدل‌ها…</title>
-      <link>https://t.me/ArchiveTell/9114</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9114</guid>
-      <pubDate>Tue, 15 Dec 2026 21:25:33 GMT</pubDate>
-      <description>&amp;rlm; 🧊 با Dust روی کامپیوتر خودت مدل سه‌بعدی بساز ⠀ &amp;rlm;این خانواده از مدل‌های هوش مصنوعی می‌تونن متن، عکس و نقشه‌های فنی رو به مدل‌های سه‌بعدی قابل‌ویرایش تبدیل کنن. ⠀ &amp;rlm; 🔵 سه نسخه بر پایهٔ Qwen3.5 با ۲، ۴ و ۹ میلیارد پارامتر &amp;rlm; 🔵 پشتیبانی از ۴ عکس از زاویه‌های مختلف &amp;rlm; 🔵 امکان تغییر ابعاد، رنگ و جنس هر قطعه &amp;rlm; 🔵 قابلیت اجرای محلی با افزونهٔ ComfyUI روی سیستم شخصی ⠀ &amp;rlm;خروجی مدل به‌صورت کد Python هست. مثلاً اگه یه نیمکت بسازی، برای تغییر طولش کافیه یک عدد رو توی کد تغییر بدی و دوباره اجراش کنی. ⠀ &amp;rlm;پردازش تصاویر در اجرای محلی روی سیستم خودت انجام می‌شه. مدل‌ها در ساخت انسان و حیوانات ضعف دارن و مجوز وزن‌ها فقط استفادهٔ غیرتجاری رو مجاز می‌دونه. ⠀ &amp;rlm; 📌 معرفی مدل‌ها و نمونه‌ کارها &amp;rlm; 🌐 دانلود وزن مدل‌ها از هاگینگ‌فیس &amp;rlm; 📥 دانلود مجموعه داده‌های آموزشی ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/OQIBV8V5RbGa0i1yHpWHv0pXWQJ0JFSr9EGRbQ1b7GIK58dRtXxaf49sc7dsqw18Yn9h5WI6SYzJ9iY8gdKV6KjlU4CWI4BgmWhQnMHsXBQ4LVN77Yy074KYqTMaH9eHH9cDhIeU_ELI7I03AjdnnvrlnDrJtoXCZZqBsvtfHFXZHdHmfPPoz9DLxt8hPONysFegYuRaKn8urqqqRjio2TPcRV5Lc3RTNbnNLgrKDgFDnDJ5De-M76rMWgIiqLVMZcq_QSACOm0b2dT5sdCdH_MSiZDwME2hC8z1DGYa6vRVwY9ZiBa-FvWoh1lPZH0TXSuS1FA6VIPZ8RZ1YZwHRA" type="image/jpeg" length="0"/>
+      <title>بایت‌دنس، مدل جدید تولید ویدیو خود به نام Seedance 2.6 را معرفی کرد. بایت‌دنس، S…</title>
+      <link>https://t.me/ArchiveTell/9145</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9145</guid>
+      <pubDate>Wed, 16 Dec 2026 16:04:44 GMT</pubDate>
+      <description>بایت‌دنس، مدل جدید تولید ویدیو خود به نام Seedance 2.6 را معرفی کرد. بایت‌دنس، Seedance 2.6 را با نسخه‌های Flagship و Flash، قابلیت تولید ویدیو با کیفیت 4K و کنترل حرکتی پیشرفته‌تر، عرضه کرده است. دسترسی به CapCut و یک API نیز به زودی ارائه خواهد شد، در حالی که قیمت‌گذاری و محدودیت‌های استفاده هنوز مشخص نشده‌اند. ✈️ @ArchiveTell</description>
+      <enclosure url="https://cdn1.telesco.pe/file/oSEIcvMeXutHF93iGd1aR2cVesToAQWt1UpE9-wvIp6LNBRLpMcYPnLD6aEgecijlhrhfCF6DKkip0lyHawhlVJXPMWYmmHIs10KZSPJEnebGShbqPCauP1zscPjUCFjvAMU_JGv5ISVhrD6z-SsiuMDsiL4wXkFVVfj0zbP4zQ_TB6C_EMMuiIRIINY3J7NxAn-DniCO5J2bRR6giqhyWl3Tzx4vA5qDprMuayz7NR8EfXZXVba2U_1a3xnU6dXGgzKmrnXHJbLsijc5IeiW299cPTvByDoisBC3w6l6nrVr_s7x1qvJbDN0QDEvOSD1277rTW7w9LP1i4A8ZgDKQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>#موقت کسی برای تماشا بازی های انلاین فوتبال با گزارش انگلیسی سایتی رو میشناسه؟ —…</title>
-      <link>https://t.me/ArchiveTell/9113</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9113</guid>
-      <pubDate>Tue, 15 Dec 2026 20:13:20 GMT</pubDate>
-      <description>#موقت کسی برای تماشا بازی های انلاین فوتبال با گزارش انگلیسی سایتی رو میشناسه؟ —— https://strmcrnr.st https://t.me/ArchiveTell/9113?comment=380690 https://t.me/ArchiveTell/6317</description>
+      <title>بنطرتون پرامپت انجینیرینگ برای ایجنت ها هنوز لازمه؟ ( مهندسی پرامپت ) نظرتون رو …</title>
+      <link>https://t.me/ArchiveTell/9144</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9144</guid>
+      <pubDate>Wed, 16 Dec 2026 14:51:56 GMT</pubDate>
+      <description>بنطرتون پرامپت انجینیرینگ برای ایجنت ها هنوز لازمه؟ ( مهندسی پرامپت ) نظرتون رو بگید تا جواب رو بنویسم</description>
     </item>
     <item>
-      <title>مدل GPT 6.3 Astra می‌تواند تشخیص دهد که چه عددی روی تاس بازی افتاده است، فقط با …</title>
-      <link>https://t.me/ArchiveTell/9112</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9112</guid>
-      <pubDate>Tue, 15 Dec 2026 18:46:50 GMT</pubDate>
-      <description>مدل GPT 6.3 Astra می‌تواند تشخیص دهد که چه عددی روی تاس بازی افتاده است، فقط با شنیدن صدای برخورد آن. ؛ Astra هزاران شبیه‌سازی از حرکت تاس را انجام می‌دهد، حرکت لیوان را در ویدیو تحلیل می‌کند، صداهای برخورد را بررسی می‌کند، 100 گزینه مشابه را انتخاب می‌کند و بر اساس آن‌ها، نتیجه را پیش‌بینی می‌کند. کازینوها باید نگران شوند. 😈 ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/s5BD_fkta1KYc5dg14PDpxxSL-3aZuLIX-BRNoQhYI7kWgD5thgNT6LPqocGDr24WfeOXgYVffHtbWZyoi9itn9dkNqvcSPQF5pfFAyX9YQ91bEiZ9HNtkXgvbtd_3AO17b8LFLycNkdc_MMDcfHvp8D62M0V4LentiDt2H7hMWNl4pBxvDRvklXh86jJkrbxHpGGqPx6ctIrmYAQzVaMuyfcHzb5iOHV3Ll6ms3AUHJXvFcmiPLCCU-mxIiwcafETpPTk-HeDHhgUAHZ58l-OUiUXOckXu6x3-yusRDAtdqOmUE_y-84x6brU3QxhuX-oN34BKGMStQAMAWYwDZzA" type="image/jpeg" length="0"/>
+      <title>بنطرتون پرامپت انجینیرینگ برای ایجنت ها هنوز لازمه؟ ( مهندسی پرامپت ) نظرتون رو …</title>
+      <link>https://t.me/ArchiveTell/9143</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9143</guid>
+      <pubDate>Wed, 16 Dec 2026 14:37:04 GMT</pubDate>
+      <description>بنطرتون پرامپت انجینیرینگ برای ایجنت ها هنوز لازمه؟ ( مهندسی پرامپت ) نظرتون رو بگید تا جواب رو بنویسم</description>
     </item>
     <item>
-      <title>&amp;rlm; 🎵 با Lyria 4 از روی زمزمه‌ات آهنگ بساز ⠀ &amp;rlm;مدل موسیقی گوگل از روی صدای…</title>
-      <link>https://t.me/ArchiveTell/9111</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9111</guid>
-      <pubDate>Tue, 15 Dec 2026 18:25:17 GMT</pubDate>
-      <description>&amp;rlm; 🎵 با Lyria 4 از روی زمزمه‌ات آهنگ بساز ⠀ &amp;rlm;مدل موسیقی گوگل از روی صدای ضبط‌شده‌ات آهنگی تا ۵ دقیقه می‌سازه و می‌ذاره هر بخش رو جداگانه ویرایش کنی. ⠀ &amp;rlm; 🔺 جایگزین کردن یک ساز بدون تغییر بقیهٔ آهنگ &amp;rlm; 🔺 بازنویسی بخشی از ترانه با حفظ ملودی &amp;rlm; 🔺 تغییر سبک آهنگ بدون عوض کردن صدای خواننده &amp;rlm; 🔺 ترجمهٔ ترانه به زبان‌های مختلف با حفظ ریتم ⠀ &amp;rlm;برای ویرایش آهنگ می‌تونی از Google Flow Music استفاده کنی. توی اپ Gemini فعلاً فقط مشترک‌های واجد شرایط Google AI Ultra به این مدل دسترسی دارن و امکان ویرایش هنوز فعال نیست. ⠀ &amp;rlm;امکان آپلود صدای خواننده به منطقه بستگی داره. فایل صوتی هم به سرورهای گوگل می‌ره، پس فقط صدایی رو بفرست که اجازهٔ استفاده ازش رو داری. ⠀ &amp;rlm; 📌 معرفی مدل در وبلاگ گوگل &amp;rlm; 🌐 ساخت و ویرایش آهنگ &amp;rlm; 👂 شنیدن نمونه‌آهنگ‌های مدل ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CrgMxjd_cgTJFyGUIK3JOqOImDGsh6zATWbyAlr_S1TUseW2KwSbladyUUMOFm57oMJvz1W6NtWQCbIZ8UCf7wLya9sQ27insvMAPu1p2JYJWGflePYw-691xusNGMxjnmxzOvH0ZUjuOJSKVT9qhtSfByU1btt4htElISvGWSzDcAH01hJWuvFqtQLsyag2pWs8T1hUD0_jPkWeTaiC0b-8SQesG7qb3iiL6AbyEPK6LIdDmixSp4jBlgQWINRrvjuiTSUZ8hkwmhYTp2_jKt7q_Ne_d2j62G1eYPW3FmNx-xk_uUmmH6mYQvdp9Y5avYL1ssHb9JuJDz6Mov-n4A.jpg" type="image/jpeg" length="0"/>
+      <title>یک رقیب برای انویدیا در حال ظهور است: تراشه هوش مصنوعی اختصاصی OpenAI قادر است ت…</title>
+      <link>https://t.me/ArchiveTell/9142</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9142</guid>
+      <pubDate>Wed, 16 Dec 2026 13:43:41 GMT</pubDate>
+      <description>یک رقیب برای انویدیا در حال ظهور است: تراشه هوش مصنوعی اختصاصی OpenAI قادر است تا 17 برابر بیشتر توکن در ثانیه تولید کند، در حالی که مصرف برق آن برابر با جدیدترین سیستم انویدیا، Vera Rubin NVL72 است 😳 . این نتایج اولیه توسط تراشه Jalapeño در آزمایش‌هایی که عملکرد هوش مصنوعی را شبیه‌سازی می‌کنند، نشان داده شده است. نکته قابل توجه این است که این تراشه با مدل Meta با 816 میلیارد پارامتر، نه با شبکه عصبی اختصاصی OpenAI، آزمایش شده است. اگر این نتایج تایید شوند، OpenAI می‌تواند هزینه‌های مربوط به عملکرد شبکه‌های عصبی را به طور قابل توجهی کاهش دهد. وابستگی به هوآنگ (مدیر عامل انویدیا) به زودی به پایان خواهد رسید 🤔 . ✈️ @ArchiveTell</description>
+      <enclosure url="https://cdn1.telesco.pe/file/k-wH9ptNem5xCoyIqa-yT7J-4fWzzfkItzoaB2yFngeWBjKdIRbvnbIGcdNe1gOthYjTqPLVZFHb_f82hg6nO2xvR69ZJzoxZ4jiWtHAevHx9Euw01RFVovXBSvPwT-onmC0Aqi0Ap4hyXi93ZWAS-O2R8o7xaw-a9jms8_i7So8qNyO_Qo6QvzkI5Jw5yxVPl8JnQ_B8FWPOX_nX2BYYzLcP_yEAkJ_ERaC5TkWz4N6jR9ZUWKZkzF9UT-QmfAT04G_AUJEfnRFLQoVQtT4DTLyCyQFupqiK2qR0eTzeUNTReAyBVgjgbmKBy4i_8tWp44lj2muDECTCmZf-sjyZA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>&amp;rlm; 🌐 تونل رایگان GetIP.online برای گرفتن IPv6 ثابت ⠀ &amp;rlm; 🎁 این سرویس با W…</title>
-      <link>https://t.me/ArchiveTell/9110</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9110</guid>
-      <pubDate>Tue, 15 Dec 2026 17:31:31 GMT</pubDate>
-      <description>&amp;rlm; 🌐 تونل رایگان GetIP.online برای گرفتن IPv6 ثابت ⠀ &amp;rlm; 🎁 این سرویس با WireGuard به هر دستگاه یک IPv6 ثابت /۱۲۸ و ماهانه ۱۰۰ گیگابایت ترافیک می‌ده. ⠀ &amp;rlm; 💸 کارت بانکی نمی‌خواد؛ ثبت‌نام با ایمیله و هر حساب تا ۵ تونل رایگان داره. &amp;rlm; 💻 برای Windows ۱۰/۱۱، macOS، Linux،…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/X_haNcULgWo18Z5tFXXtyEX-FXTlKcZ6LIuA2VDiyOo_XufdRJnYtbypQJz56qa0GB5ubXCTy5rV1kQpmaiPg3bzbQrWWPQYbFrr3jAig4EdJWvlFhyni0GU_2PWPq539AeHNBgMKoC98cXXjM_F0XKsDUiaFLJCwCB1lHSx3vLJSe8-M_c-MLXhTWvIyMDh9QDeUiyoGz9tZKl9aona56-o8IMcujblbw4oyfos2bDKhBpiyMFC5L1y48jFv7ZJ5VlOXuw4gVOAFwuv5ksIofXkrQfL3b7MnjfTqWbMd1GaPjKrpLMxPLzB7C-yj_uFVF8BxH8KxN3C_531m3xgOw.jpg" type="image/jpeg" length="0"/>
+      <title>وحشت‌آور: دانشمندان شروع به پرورش &quot;مغزهای کوچک&quot; مستقیماً روی صفحات سیلیکونی کرده…</title>
+      <link>https://t.me/ArchiveTell/9141</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9141</guid>
+      <pubDate>Wed, 16 Dec 2026 12:56:45 GMT</pubDate>
+      <description>وحشت‌آور: دانشمندان شروع به پرورش &quot;مغزهای کوچک&quot; مستقیماً روی صفحات سیلیکونی کرده‌اند - آن‌ها قصد دارند با این روش، کامپیوترهای نسل جدیدی برای هوش مصنوعی ایجاد کنند. محققان چینی موفق شدند 800 &quot;مغز کوچک&quot; را از سلول‌های بنیادی انسانی روی یک صفحه پرورش داده و به هم متصل کنند. در این سیستم هیبریدی، محاسبات توسط نورون‌های زنده انجام می‌شوند، در حالی که تراشه‌های سیلیکونی، سیگنال‌های آن‌ها را دریافت و تحریک می‌کنند. و حتی این هم تمام ماجرا نیست: برنامه‌های این گروه از دانشمندان، ساخت یک کامپیوتر بیولوژیکی به وزن هفت تن است که از 1000 صفحه ساخته می‌شود، و هر صفحه تا 80 هزار &quot;مغز کوچک&quot; خواهد داشت. دلیل این کار این است که این کامپیوترهای بیولوژیکی می‌توانند مصرف انرژی مورد نیاز برای عملکرد هوش مصنوعی را به طور قابل توجهی کاهش دهند. این موضوع، یادآور شروع یک فیلم ترسناک علمی-تخیلی است 🤨 ✈️ @ArchiveTell</description>
+      <enclosure url="https://cdn1.telesco.pe/file/qcsRTBhsjTFPgwOIk7Nvm6ueT7iE8LEGGpFtMF56xp1pH1J4TS_N8bnFLPF2INCwBZNb5vCl6VN-qrGn_WAazRtawbtL6k8KUyjb9jXYu7IcGQI4UyJaJczlwUoeJohUYn23aSoYZmkp52YVut_CX5pT2f-prKy2LBUiyMzz4ic2iPnFRwRKQ5wOBuIEbAUPYhqZckNPXnxBCLjXQiulMv9q2aOn-tBSamd1M5ZegiO2fLPTEuJ-S4BWPpmAyELWed1jBON3BIPdfjsViHXlR9WK3S1lbGT9SHW0F__tDwshRYgD_pNMcAO8vBwt5txYR2XoJoG0rxznOWyu67PJ1g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>&amp;rlm; 🌐 تونل رایگان GetIP.online برای گرفتن IPv6 ثابت ⠀ &amp;rlm; 🎁 این سرویس با W…</title>
-      <link>https://t.me/ArchiveTell/9109</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9109</guid>
-      <pubDate>Tue, 15 Dec 2026 17:30:02 GMT</pubDate>
-      <description>&amp;rlm; 🌐 تونل رایگان GetIP.online برای گرفتن IPv6 ثابت ⠀ &amp;rlm; 🎁 این سرویس با WireGuard به هر دستگاه یک IPv6 ثابت /۱۲۸ و ماهانه ۱۰۰ گیگابایت ترافیک می‌ده. ⠀ &amp;rlm; 💸 کارت بانکی نمی‌خواد؛ ثبت‌نام با ایمیله و هر حساب تا ۵ تونل رایگان داره. &amp;rlm; 💻 برای Windows ۱۰/۱۱، macOS، Linux، Android، iOS و OpenWrt راهنما داره. &amp;rlm; 🔒 فعالیت اینترنتی رو ثبت نمی‌کنه، اما سوابق اتصال رو تا ۱۸۰ روز نگه می‌داره. ⠀ &amp;rlm; ⚙️ راه‌اندازی &amp;rlm;— WireGuard رو نصب کن، سرور رو انتخاب کن و تنظیمات یا کد QR رو بگیر. &amp;rlm;— فایروال باید ترافیک UDP درگاه ۳۸۰۴۷ رو عبور بده. ⠀ &amp;rlm; 💸 هزینه‌ها و محدودیت‌ها &amp;rlm;— فایروال سفارشی ماهانه ۱ دلار و تمدید خودکار سالانه ۱ دلار برای هر peer هزینه داره. &amp;rlm;— هر ۱ ترابایت ترافیک اضافه ۳ دلاره و بعد از ۶ ماه منقضی می‌شه. &amp;rlm;— بدون فایروال پولی، درگاه‌های ۸۰ و ۴۴۳ فقط ترافیک Cloudflare رو می‌پذیرن و SMTP محدوده. ⠀ &amp;rlm; 💡 برای دسترسی از راه دور، مدیریت دستگاه یا آزمایش IPv6 به کار میاد. ⠀ &amp;rlm; 📌 سایت رسمی GetIP.online &amp;rlm; 🔗 راهنماهای راه‌اندازی ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn4.telesco.pe/file/l_GIxGAMvR6NYUkVW282X8yWZA2XcJcfsKe81RpuWFXTAdyw56gYppJ6kGQ3pfJ2aJxUXuy1GfpU9DR0SB0um9x-caVdYOQGBmXdTY_bkHcC5anzmNXTEY2H6uxP3CET88prlDLLZ8q8Ff0Rp0raCBBo6xvV8q8sNPp4xL0F6w1XBFOs-4yNQJofQ6yvrzqu0qShZRnSFSHCLD3_H0old2stnVB_CZCEf9p5-wlKvQquhERL2rSKrls3vpqMk5S0TH__a2VUL0zewyZY7ZA6jU7whlg9b97RJilpsGHvO9te1qGtIgMnLcygfL6OJIB67cVdd-fbZaU1FY0zqpJMmQ.jpg" type="image/jpeg" length="0"/>
+      <title>تا شب پین می‌کنم هر کسی خواست بخونه از اینجا شروع کنه #موقت</title>
+      <link>https://t.me/ArchiveTell/9140</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9140</guid>
+      <pubDate>Wed, 16 Dec 2026 11:58:51 GMT</pubDate>
+      <description>تا شب پین می‌کنم هر کسی خواست بخونه از اینجا شروع کنه #موقت</description>
     </item>
     <item>
-      <title>&amp;rlm; 🤖 دستیار هوش مصنوعی تلگرام با اسم دیکتاتور ⠀ &amp;rlm;تلگرام داره برای مک یه …</title>
-      <link>https://t.me/ArchiveTell/9108</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9108</guid>
-      <pubDate>Tue, 15 Dec 2026 17:24:03 GMT</pubDate>
-      <description>&amp;rlm; 🤖 دستیار هوش مصنوعی تلگرام با اسم دیکتاتور ⠀ &amp;rlm;تلگرام داره برای مک یه دستیار می‌سازه که چت‌هات رو می‌خونه، خلاصه می‌کنه و به‌جات جواب می‌ده. ⠀ &amp;rlm;از بتای تلگرام مک لو رفته که یه ایجنت به اسم Dictator تو راهه؛ تلگرام هنوز رسماً چیزی اعلام نکرده. به گفتهٔ TestingCatalog&amp;rlm;،…</description>
-      <enclosure url="https://cdn1.telesco.pe/file/dZPlde0KXYYgcpUQyzoUU9impsTuknB_2U8Q4vaCcPbwTNuEXAip2SGhsAJQ8kJhhxRttlF60O8lAViYJIC_cittcZAEh87qow-6O8RTC2_KxlmICnBtlpW3k1SzTUXYPxsJTJdrDCH5eygQm5zEQzF4Ip1KyWoeQUtIXymvqZ9dYUuyb89Aqr5xH1Fb-GqEchfcHatikuT3Undrck7OBnjQ4bH92yYo6py1FUPLQha1FHg-ZXwTH6kf2M8o-ohdHxOXh-ILFjioGC5TwxA4V-O7iztZUjTB17Nj9o0HVStdD2BIi7oo8oGf-uhE4WSOac-qdUl7k_b6MqZwnCpJVQ" type="image/jpeg" length="0"/>
+      <title>ArchiveTel pinned « بدور از پست های معمولی کانال درباره یک موضوع مهم باید صحبت ک…</title>
+      <link>https://t.me/ArchiveTell/9139</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9139</guid>
+      <pubDate>Wed, 16 Dec 2026 11:58:34 GMT</pubDate>
+      <description>ArchiveTel pinned « بدور از پست های معمولی کانال درباره یک موضوع مهم باید صحبت کنیم! اول با یک خبر شروع کنیم : جک کلارک از بنیان گذاران آنتروپیک : عصر - تکینگی - هوش مصنوعی آغاز شده است. حالا تکینگی چیه؟ نقطه‌ای که هوش مصنوعی خودش رو سریع‌تر از انسان بهتر کنه یعنی سرعت تغییر… »</description>
     </item>
     <item>
-      <title>🔥 برنامه دسکتاپ Muse برای سیستم عامل ویندوز الان در دسترسه ✈️ @ArchiveTell</title>
-      <link>https://t.me/ArchiveTell/9106</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9106</guid>
-      <pubDate>Tue, 15 Dec 2026 17:11:09 GMT</pubDate>
-      <description>🔥 برنامه دسکتاپ Muse برای سیستم عامل ویندوز الان در دسترسه ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/n1ewMQZG2212uuCKXU6bl048Y2PdKcpzy60mjauYv0MteNECE2vX7dNQTdUsjbfij5JHL-IhmnvXid4HuOfYbkWdQOOTilK7qpTTCq8aSahfgI6uIoiWNSThfCLjmL5VDCbMGiFy9gmytpHqWXInyRXSw0ogP7QQ8KDRRHpt-WIN4LVPwYXEajml-RqVBDug6wVRcQPbiPrOWMBcV3XleL_yUKVSWbYsyoftqb6GtT681-M1PR_CqyIm0ntUovgvwl_pMVd67vpHAPPLOwgFa7p-MYa3Xo1B3TfcWYlSwzK5UtAhyEn8rKzBmSdtMhkRuNpMUcoWJEbgIz_lfxEjBw.jpg" type="image/jpeg" length="0"/>
+      <title>AirBridge متن را روی گوشی خود کپی کنید، و در لپ‌تاپ خود پیست کنید. موس خود را از…</title>
+      <link>https://t.me/ArchiveTell/9138</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9138</guid>
+      <pubDate>Wed, 16 Dec 2026 11:57:32 GMT</pubDate>
+      <description>AirBridge متن را روی گوشی خود کپی کنید، و در لپ‌تاپ خود پیست کنید. موس خود را از لبه‌ی مک دور کنید و کار را روی کامپیوتر ویندوزی ادامه دهید. ببینید چه کسی با گوشی اندروید شما تماس گرفته است، بدون اینکه نیاز به دسترسی به آن داشته باشید. ؛ AirBridge کاری را انجام می‌دهد که دستگاه‌های اپل برای یکدیگر انجام می‌دهند، اما این کار را برای دستگاه‌هایی انجام می‌دهد که شما واقعاً مالک آن‌ها هستید. این برنامه از طریق وای‌فای شما کار می‌کند. نیازی به حساب کاربری یا فضای ابری ندارد. 🌐 سایت ✈️ @ArchiveTell</description>
+      <enclosure url="https://cdn1.telesco.pe/file/D2R1anA21gLKCBZ4cvVGKgUrabMWcIsx231l-Ukec3324-sEs6IQM_3j1iXdtbIKTKbiZcagsHKDJ43o7PPa3GyNLfyqqprmQPYeJS4Vbfa3lFvnl-Mz-6K7Ic0BWvljH325p2IZfyqqAS0fDP2I-UE5oI65INKhi0qZj2iQOuQmRCBEY0P4XAeWoCWfyxJsm_Iu_2rlOAtq9dtwX4o56c2WGfehiQMdqnZzsWzpxluCKm0aEAwwDD6Tzljcz2TyR1TvLU1bhCN2KbHiVKieAk_YxzVpwrZBlRsUUzt5JNQ_8SRGw5-u_PckXaXOx96ZKEEIf40A_dipWCvk1A6_Bw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>مدل GPT-6.3 Astra در عرض 45 دقیقه، یک کپی از بازی Dead Space را ساخت این بازی مس…</title>
-      <link>https://t.me/ArchiveTell/9105</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9105</guid>
-      <pubDate>Tue, 15 Dec 2026 16:27:35 GMT</pubDate>
-      <description>مدل GPT-6.3 Astra در عرض 45 دقیقه، یک کپی از بازی Dead Space را ساخت این بازی مستقیماً در مرورگر اجرا می‌شود و روی هر سیستمی قابل استفاده است. نکته جالب این است که توسعه‌دهنده فقط از دو دستور (prompt) استفاده کرده است. کاربر، حالت &quot;xhigh&quot; را انتخاب کرد و هوش مصنوعی به طور خودکار مدل‌ها، مه غلیظ، خون، اندام‌های داخلی، اسلحه‌ها، صدا، مبارزه و محیط بازی را ایجاد کرد. کل بازی در یک فایل HTML با حجم 28 مگابایت جای گرفته است. نتیجه کار به این صورت بود: 🔵 یک سفینه فضایی با هفت بخش و 25 نوع موجود زنده. 🔵 هوش مصنوعی به طور کامل محیط سه‌بعدی را در نرم‌افزار Blender و بدون استفاده از هیچ مدل آماده‌ای ایجاد کرد. 🔵 علاوه بر این، مه غلیظ، نورپردازی پویا و بازتاب‌های بلادرنگ را نیز به آن اضافه کرد. اولین دستور (prompt): Build a fully playable, photorealistic third-person sci-fi survival horror game targeting the visual fidelity of Dead Space (2023). Use Three.js, WebGPU, Blender via Python, custom GLSL/WGSL shaders, and every available engineering tool. Create a colossal, derelict industrial spaceship featuring claustrophobic corridors, monumental machinery, articulated mechanical arms, exposed pipes, hanging cables, grated catwalks, leaking ceilings, and wet, weathered steel surfaces. Model an anatomically realistic, fully rigged protagonist wearing intricate segmented engineering armor, a heavy enclosed helmet, and a glowing cyan spinal health indicator. Implement cinematic over-the-shoulder controls, physically convincing animations, inverse kinematics, and disturbing alien creatures. Achieve extreme geometric detail, physically based materials, micro-surface imperfections, volumetric lighting and fog, physically plausible reflections, contact shadows, atmospheric particles, dynamic lighting, spatial audio, and desaturated charcoal-green cinematic color grading with deep blacks and piercing white industrial lights. Generate absolutely everything from scratch: meshes, rigs, animations, textures, materials, shaders, particles, and audio. No external assets, downloaded models, stock textures, prebuilt environments, placeholders, or primitive-looking geometry. Continuously render, visually inspect, profile, and refine the actual game. Exploit all available computational resources and parallel agents. Prioritize photorealism, environmental complexity, atmosphere, and native AAA production quality over development time and implementation convenience. Do not stop at a prototype. دومین دستور (prompt): Perform an uncompromising AAA production-quality refinement of the existing game. Preserve its foundations, but dramatically elevate every visual, auditory, and physical aspect. Rebuild the protagonist and enemies with photorealistic anatomy, intricate geometry, detailed armor, organic tissue, realistic deformation, advanced skeletal rigs, and fluid, physically convincing animations. Eliminate all cartoonish, procedural-looking, or artificial-looking elements. Push atmospheric horror to its absolute limit through oppressive darkness, physically based flashlight illumination, volumetric light scattering, dynamic shadows, realistic blood effects, wet surfaces, environmental reflections, and cinematic post-processing. Overhaul spatial audio with directional creature sounds, metallic reverberation, distant machinery, footsteps, breathing, environmental ambience, and visceral combat feedback. Use Blender, Three.js, WebGPU, custom shaders, inverse kinematics, advanced physics, and all available computational resources. Generate everything from scratch. Continuously render, visually inspect, test, and refine the actual game until it approaches the production quality of Dead Space (2023). Prioritize photorealism, artistic coherence, physical realism, and immersion over execution time. Do not settle for anything resembling an indie prototype. می‌توانید آن را در مرورگر خود اجرا کنید. ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/XOTgS8wLqAt7wM_NDJ02YQqhHOkrdcgACn6cRzocsoFi3XtsaLNY1yh6mwRMHdUE6MwN4RxP1L0aLAa1xcuhCz20ZWi5TtaQuT-SrZZtmhjAa_nlgGKqWsS5WrkhkNtWEjn4yKIS3m120X_TH9p7oJtsfXSuwgtQmWLtxYPpK-5d2z6ybely6-SLxFlhfIdKfpO96qPZcrio2F7WaIGVT4X5p36p9s_2_XRlZrb3URMihj_8mmeu_YV95WWzeykJf4Pucp80rGGL6EDfyegW6C-uyR1TedILRyETKJDEkcBIhTbaXKKnzv8nDRK3H-svU0dM7iuALbD7MDg8MdQEWQ" type="image/jpeg" length="0"/>
+      <title>عرضم تمام. اگر سوالی بود بپرسید در خدمتم شرمنده وقتتونو گرفتم. 🙏 ❤️</title>
+      <link>https://t.me/ArchiveTell/9137</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9137</guid>
+      <pubDate>Wed, 16 Dec 2026 11:46:30 GMT</pubDate>
+      <description>عرضم تمام. اگر سوالی بود بپرسید در خدمتم شرمنده وقتتونو گرفتم. 🙏 ❤️</description>
     </item>
     <item>
-      <title>WinScreen این ابزار متن‌باز ویندوز، قابلیت‌های مدیریت پنجره‌ها را گسترش می‌دهد و…</title>
-      <link>https://t.me/ArchiveTell/9104</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9104</guid>
-      <pubDate>Tue, 15 Dec 2026 15:43:15 GMT</pubDate>
-      <description>WinScreen این ابزار متن‌باز ویندوز، قابلیت‌های مدیریت پنجره‌ها را گسترش می‌دهد و یک حالت تعاملی &quot;تصویر در تصویر&quot; و همچنین آیکون‌های شناور برای بازگرداندن پنجره‌ها را اضافه می‌کند. می‌توانید ویدیو یا چت را به یک حالت فشرده تبدیل کنید و آن را روی سایر پنجره‌ها نمایش دهید و مستقیماً با آن کار کنید، بدون اینکه پنجره اصلی را باز کنید. نصب‌کننده هنوز توسط یک منبع معتبر امضا نشده است، بنابراین ممکن است SmartScreen هشداری نمایش دهد. این پروژه تحت مجوز MIT منتشر شده است. زبان: C# ✴️ گیت‌هاب پروژه ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/fVh0Uf5UegXbd6h14id_eG3rNE25IM9rDbB06mfUu7jhnXLVNO-qzJV108ixw593IndRZdYVa7Sp4VR121BF8C8dBWOzv4zQ4HOaOcxX8IsgAgSIcmukbP-I6DRab5ZeMajLttAokIiGU_yR1NZMlNRDvP26PzhW06_EzfpGu5UlrROuNCAlR710fOTclB_fpVFE9XJeNdNSvbab_bPQT9rylI8n_cGgLhP62e2npnJwQkKPjqi8Ybh1kWTMlz-RUedd_5XtkSnS6l896d_YDLUjCtrf9vbh-BZoQzuxg5Dib0zTvCzUvRKxg62NO2Uy3BnazAMkgfrf33tYfcpOKw" type="image/jpeg" length="0"/>
+      <title>عرضم تمام. اگر سوالی بود بپرسید در خدمتم شرمنده وقتتونو گرفتم. 🙏 ❤️</title>
+      <link>https://t.me/ArchiveTell/9136</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9136</guid>
+      <pubDate>Wed, 16 Dec 2026 11:41:41 GMT</pubDate>
+      <description>عرضم تمام. اگر سوالی بود بپرسید در خدمتم شرمنده وقتتونو گرفتم. 🙏 ❤️</description>
     </item>
     <item>
-      <title>20 دلار API دسترسی به DeepSeek V4.1 Flash 1214 این آزمایشگاه کانادایی، 20 دلار ا…</title>
-      <link>https://t.me/ArchiveTell/9103</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9103</guid>
-      <pubDate>Tue, 15 Dec 2026 14:43:09 GMT</pubDate>
-      <description>20 دلار API دسترسی به DeepSeek V4.1 Flash 1214 این آزمایشگاه کانادایی، 20 دلار اعتبار ارائه میده.این اعتبار تقریباً برای 10 میلیون درخواست ورودی و 10 میلیون پاسخ خروجی کافیه. ثبت‌نام کنید → ایمیل خود را تأیید کنید → یک کلید API ایجاد کنید. Base URL: https://api.cql.ca/v1 Model: DeepSeek-V4.1-Flash-1214 ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/lmtSUIXqgbSMCTpqPmS1qtPMCQJR0sCMtVAirVsIbHYIvVif0AXzBsMo7vDB9JaZCKcBkjxNvS35d3be4NCynCfPDVU96iPd4ka0EN9W9WGMeP7lYXgUk4iiwZaCNl6q6iJ7C7-guwRddwNQ6ib7fKjnyzRsIeVD1f8KjMW1lqAmXeWMu0m0Yp7keQSMxL_B9zahS3x6EF4aLVnjktQ5DyHcb7ytEfNiWu1waKnOtxvvBraQ5j4m2VUr5vgI5ubqKnFkuSLLnn9GAB9F5kh9dLDUESjp1nxxkJmhiCUxKN1KTrEunmV-DMp1TT3GhEk3LnncBapYyU5LlfYgKMmN-w.jpg" type="image/jpeg" length="0"/>
+      <title>و یک موضوع دیگه‌ای هم که باید بگم ، مهارت کامل نمرده؛ فقط اجرای مهارت ارزان‌تر ش…</title>
+      <link>https://t.me/ArchiveTell/9135</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9135</guid>
+      <pubDate>Wed, 16 Dec 2026 11:41:22 GMT</pubDate>
+      <description>و یک موضوع دیگه‌ای هم که باید بگم ، مهارت کامل نمرده؛ فقط اجرای مهارت ارزان‌تر شده، شما بدون نستن پایه‌ها و اساس اون کار نمی‌تونید با ابزارهایی که در اختیارتون هست پول بسازید. فرض کنید یه خونه سه طبقه دارید که هر طبقه اگر نباشه طبقه بعدی هم نیست. اینجا هم با یک مثال میگم تا قابل درک‌تر باشه : ۱. مهارت پایه: اصول گرافیک، ترکیب‌بندی، رنگ، تایپوگرافی. اینو باید بلد باشی، وگرنه نمی‌فهمی خروجی مدل خوبه یا چرته. ۲. قضاوت و سلیقه: از بین ده خروجی مدل، کدوم برای این مخاطب و این هدف درسته. این روی مهارت پایه سوار میشه. ۳. دارایی: کانال، مخاطب، سبک و اعتماد. این روی قضاوت سوار میشه و سفارش میاره. کسی که اصول رو بلد نیست، خروجی بد مدل رو هم تشخیص نمی‌ده.</description>
     </item>
     <item>
-      <title>&amp;rlm; 🧩 ابزار Baku؛ سپردن کارهای Blender به ایجنت‌ها ⠀ &amp;rlm; 🤖 این ابزار متن‌ب…</title>
-      <link>https://t.me/ArchiveTell/9102</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9102</guid>
-      <pubDate>Tue, 15 Dec 2026 13:38:03 GMT</pubDate>
-      <description>&amp;rlm; 🧩 ابزار Baku؛ سپردن کارهای Blender به ایجنت‌ها ⠀ &amp;rlm; 🤖 این ابزار متن‌باز، Blender رو بدون رابط گرافیکی اجرا می‌کنه تا ایجنت‌ها مدل سه‌بعدی بسازن، صحنه بچینن و اشیا رو متحرک کنن. ⠀ &amp;rlm; 🔵 ایجنت‌ها از راه MCP یا رابط خط فرمان به ابزار وصل می‌شن &amp;rlm; 🔵 کدها با زبان Psychoscript، بر پایهٔ JavaScript و با دسترسی به رابط برنامه‌نویسی Blender نوشته می‌شن &amp;rlm; 🔵 از وضعیت صحنه اسنپ‌شات می‌گیره، موقع خطا تغییرات رو برمی‌گردونه و Blender رو بین درخواست‌ها باز نگه می‌داره ⠀ &amp;rlm; 📋 سازگاری و برنامهٔ توسعه &amp;rlm;— روی Windows، Linux و macOS کار می‌کنه &amp;rlm;— سازنده‌ها قصد دارن Python رو برای بهبود عملکرد حذف کنن ⠀ 📌 سایت رسمی و دانلود Baku ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/m14SaimKUGBvqokgYQ7TrlFKG-NnZIEek-T6mpuKGaCW9rzRcbqrfFz8I2VqVyufh4pQvH7dp27lXDO1DXeGdF9a4NeYXcNK7X5e5r5B8hIjpqPS-7mvYMGLh1sD9YrtxcHtya0gLQ_iT59kVOg_t9sOzKkWhnKhoR-HQ7VAL7yA0FvO_Re7wxHe5eHKo1JZN4Yxsu7cKSLiDNWxABGSObisyZOFECc1WHmWsJb9s8Yj3y1fUp4Wq91-Ef0HMqVtvXaKbr8Q_h6qOBU74t_CrkFK2AxNnm5DVI1qgCc33D9s5zU02JfQ9yQ8aVhq1ctkWdxIxQu-KBQt4nLXQpkopw" type="image/jpeg" length="0"/>
+      <title>یک سوال خیلی رایجم این هستش که خب ما الان چی رو یاد بگیریم؟ از هر متخصصی تو هر ص…</title>
+      <link>https://t.me/ArchiveTell/9134</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9134</guid>
+      <pubDate>Wed, 16 Dec 2026 11:37:17 GMT</pubDate>
+      <description>یک سوال خیلی رایجم این هستش که خب ما الان چی رو یاد بگیریم؟ از هر متخصصی تو هر صنفی پرسیدم گفتش که ما هم نمی‌دونیم دقیقاً چی رو باید یاد بگیری، چون معلوم نیست تا ۶ ماه آینده چه اتفاقی بیفته یا سال بعدی چه مدل‌هایی عرضه بشن. هر کسی هم الان می‌بینید مهندس یک شرکتی است یا یک جایی دستش بنده صرفاً و صرفاً به خاطر اینه که از قبل یک رزومه کاری ریزی داشته و قبل از تمام این تحولات مهارت‌های لازمش رو در حد نیاز کسب کرده ، و شرکت‌ها حاضر شدند اون رو برای استخدامی به کار بگیرند. تا به الان هنوز هیچ اطلاعاتی از هیچ شرکتی نداریم که بهمون بگه عملاً چه چیزهایی باعث میشه توی دنیای امروز بتونیم شغل متناسب با خودمون پیدا کنیم.</description>
     </item>
     <item>
-      <title>😎 مدل جدید NAMVIS فقط با یک عکس، اشیا را بازسازی و کامل می‌کند.این مدل در کنفرا…</title>
-      <link>https://t.me/ArchiveTell/9101</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9101</guid>
-      <pubDate>Tue, 15 Dec 2026 12:26:48 GMT</pubDate>
-      <description>😎 مدل جدید NAMVIS فقط با یک عکس، اشیا را بازسازی و کامل می‌کند.این مدل در کنفرانس NeurIPS معرفی شد. 🔵 هوش مصنوعی با داشتن تنها یک تصویر، زاویه‌های جدیدی از شیء را در مدت ۰.۶ ثانیه با حفظ فرم و جزئیات تولید می‌کند. 🔵 شبکه‌های عصبی مشابه، تصویر را از نویز تصادفی می‌سازند، اما NAMVIS بیشتر شبیه به یک هنرمند عمل می‌کند: ابتدا خطوط کلی شیء را شکل می‌دهد و سپس جزئیات را اضافه می‌کند. 🔵 در آزمایش‌ها، NAMVIS بین ۳ تا ۲۸ برابر سریع‌تر از پنج نمونه‌ی مشابهِ تست‌شده ظاهر شد. 🔵 این مدل توسط محققان از شرکت‌های T-Technologies، Skoltech، AIRI و KAUST توسعه یافته است. 🔵 کد و وزن‌های آن به‌صورت متن‌باز منتشر شده و مستندات بسیار کاملی نیز در گیت‌هاب همراه با نمونه‌های خروجی قرار دارد، بررسی کنید و آثار هنری خلق کنید. ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/CxKpUsJG5piaziqp83Zkia6ca_-h9818bWaewk1isMAK5qBbACaPlcITxYi0qqfl3s2DlXyb2u1zQICOQ50wsLNv_1PplZr7380mdkc7k6lmyTr4Y6xH6s0hegZBJFZWwVGFfYIFOJ57BVxX2gDGLE-yzIkN3YonGyUtSI3aJD_G-romCbtSdGVi0Z_oroglvO-puZOFsSMk3WGcIWjmEbm0DWAMjTZxnmZglLikdC2Xmx7emb8vvJlnPS4DjZODPeqwkYQLaSvijN2d3DQjOpJNx_tTcda4IJfytflk_BlodJmRWSFNzjIf_uMIU0S94UOlhhdLn1URwIH2zwGcEw.jpg" type="image/jpeg" length="0"/>
+      <title>خلاصه : اجرا رو بده به ماشین، قضاوت و دارایی و مشتری رو نگه دار دست خودت. این حد…</title>
+      <link>https://t.me/ArchiveTell/9133</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9133</guid>
+      <pubDate>Wed, 16 Dec 2026 11:34:48 GMT</pubDate>
+      <description>خلاصه : اجرا رو بده به ماشین، قضاوت و دارایی و مشتری رو نگه دار دست خودت. این حداقل چیزیه که شاید تا یک سال آینده جواب بده، اما یادتون نره یه چیز همیشه می‌مونه: دارایی‌ها ، حتی اگر سبک کاریتونم عوض بشه بازم داراییتون پابرجا می‌مونه. پس روی این موضوع واقعاً تمرکز کنید. مثل من اشتباه نکنید و دارایی‌هاتونو از دست ندید.</description>
     </item>
     <item>
-      <title>🤖 دسترسی رایگان به DeepSeek-V4.1-Flash-1214 در Opencode ✈️ @ArchiveTell</title>
-      <link>https://t.me/ArchiveTell/9100</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9100</guid>
-      <pubDate>Tue, 15 Dec 2026 11:51:44 GMT</pubDate>
-      <description>🤖 دسترسی رایگان به DeepSeek-V4.1-Flash-1214 در Opencode ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn4.telesco.pe/file/aSHJqz0KpsmYR9dnuGY4Q3ULWnAOtv-mR9iMLCpyNK92QkC01yqpLmBmeuJYy9m2KvQ-AN_9m-UZV8cXyfUjQP2W9kDsxb5q6Lo5QSjD1MWHMGspAMWBqtql-4eZuaFRU4gPULAK17EBPV6JksJNxZL4ahLMIPLUYn8AVGyITCfxEJQpBylIJ_3TGKV4JyUAW_Bbg6FUl0Nm7BcgRKXzYR8AJGZSfuhzZ3x3T1-H90qGc1WqTrV43GhUtykLqp7ju_6bMMtDnuj6VYiun96KdeILhXuLVXbVNmtrSeV58jsJEXK4zbokGwxegJ4KyytfNUyBVgBQ8jIVUaSMdVXtTw.jpg" type="image/jpeg" length="0"/>
+      <title>۳. سیستم بسازید کارهای تکراری رو خط تولید کنید و بدید به مدل تا انجام بده. مثلا،…</title>
+      <link>https://t.me/ArchiveTell/9132</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9132</guid>
+      <pubDate>Wed, 16 Dec 2026 11:33:00 GMT</pubDate>
+      <description>۳. سیستم بسازید کارهای تکراری رو خط تولید کنید و بدید به مدل تا انجام بده. مثلا، می‌تونید دیگه دستی پردازی نکنید با کمک ابزارها ط چیزی که می‌خواید رو بهش بگید تا اون براتون ایده‌ها رو بیاره یا بسازه، دیگه دستی فونت انتخاب نکنید با کمک مدل‌ها فونت مناسب کارتون انتخاب کنید و خیلی چیز های دیگه که مدل‌ها می‌تونن توش بهتون کمک کنند. از طرفی دیگه نگران نیستید وقتی مدل عوض شد، قطعه عوض میشه و سیستم پابرجا می‌مونه. ۴. یک حلقه لاگ یا خطا داشته باشید. توی هر شغلی که هستید وقتی دارید با ai می‌سازید سعی کنید این روند رو تکرار کنید : بسازید، منتشر کنید، آمار بگیرید،از آمار درس بگیرید ،اصلاح کنید و دوباره همین چرخه رو تکرار کنید تا بهتر بشید. در واقع این چرخه‌ای که گفتم همون چرخه‌ای هستش که ai داره باهاش ترین میشه و یاد می‌گیره چطوری بهتر و بهتر بشه، مغز و سیستم عصبی هم به همین صورت کار می‌کنه و براتون ایده‌های جدید تولید می‌کنه. مثال به‌جای یه ماه تمرین تئوری، هفته‌ای چند خروجی واقعی با مدل بساز و ببین کدوم سبک دیده میشه و داده جمع کن ببین مخاطب کدوم سبک رو بیشتر از همه می‌پسنده.</description>
     </item>
     <item>
-      <title>&amp;rlm; 🧩 گالری Mezzotint برای مدیریت خصوصی تصاویر ⠀ &amp;rlm; 🔒 این برنامهٔ متن‌باز…</title>
-      <link>https://t.me/ArchiveTell/9099</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9099</guid>
-      <pubDate>Tue, 15 Dec 2026 11:30:02 GMT</pubDate>
-      <description>&amp;rlm; 🧩 گالری Mezzotint برای مدیریت خصوصی تصاویر ⠀ &amp;rlm; 🔒 این برنامهٔ متن‌باز، مجموعه‌های بزرگ عکس را بدون حساب یا سرور، روی دستگاه مرتب و جست‌وجو می‌کند. ⠀ &amp;rlm; ⚡️ به گفتهٔ سازنده، شبکهٔ تصاویر با بیش از ۵۰ هزار عکس هم روان می‌ماند &amp;rlm; 🔍 جست‌وجوی آفلاین با رنگ، متن، تصویر نمونه و شباهت ظاهری؛ عکس‌های تقریباً تکراری را هم پیدا می‌کند &amp;rlm; 💾 پوشه‌های معمولی روی دیسک را حفظ می‌کند و کتابخانه را می‌شود موقع ذخیره رمزگذاری کرد &amp;rlm; 📸 از GIF، WebP، APNG و JPEG XL، اسلایدشو، کلاژ و بزرگ‌نمایی محلی ۲ یا ۴ برابر پشتیبانی می‌کند ⠀ &amp;rlm; ⚙️ سیستم‌های پشتیبانی‌شده &amp;rlm;— مک فقط با تراشه‌های اپل؛ برنامه با شناسهٔ توسعه‌دهندهٔ اپل امضا نشده &amp;rlm;— لینوکس فقط روی x86_64 با glibc ۲.۳۵ یا جدیدتر &amp;rlm;— نسخه‌ای برای ویندوز، اندروید و iOS معرفی نشده ⠀ &amp;rlm; 📂 برای آرشیوهای چندهزارعکسی به کار میاد. ⠀ &amp;rlm; ✴️ گیت‌هاب پروژه ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WgmCD5sbvhdKEHYeV0QJExqLkIZMXKPaErcp2vZk_QBfQLykMUgfPcA9vsVFwDEffgk4NEPiOgHlBF8b3AFv5O2KQ2p-5Jf0UO966W7uglgxFRYusFoWWABKVeXVVXqWwTOUActOgXAPnDct-uCyjVlDekoTja086HGsxR6ScbqI4KwwE0mYgooKTv9eXKxbdili7w_o4IbEvRguxXTzQDOP39V-SNaSQgcaT_pdl4r7GiHbWpOKb1MvmEqHR-oX1LwPBkpwKggMgve0uWBzgYc39_jPnOg09B5pXCtPW54FEHGaBDJR7CMkjk5FHSJRE6K5JDneAcdbBWQ8cFcMOw.jpg" type="image/jpeg" length="0"/>
+      <title>۲. دارایی بسازید مخاطب، برند، مشتری ثابت و سبک شخصی برای خودتون داشته باشید. یک …</title>
+      <link>https://t.me/ArchiveTell/9131</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9131</guid>
+      <pubDate>Wed, 16 Dec 2026 11:24:07 GMT</pubDate>
+      <description>۲. دارایی بسازید مخاطب، برند، مشتری ثابت و سبک شخصی برای خودتون داشته باشید. یک مثال دوباره میزنم تا بیشتر متوجه بشید : فرض کنید دو طراح هستن، هر دو دقیقاً با یک سبک عکس سر و کار دارند و کیفیت کارشون هم یکیه. طراح اول کانال داره، مخاطب داره، سبکش شناخته‌شده‌ست ، توی شغلش آدم برند و مطرحی هست. مردم کارشو دیدن و بهش اعتماد دارن. وقتی یه فروشگاه پوستر می‌خواد، اول یاد اون می‌افته و بهش پیام میده. طراح دوم فقط مهارت داره؛ نه کانال، نه مخاطب، نه سبک شناخته‌شده. کارش خوبه ولی هیچ‌کس نمی‌بینتش. برای گرفتن همون سفارش باید با هزار طراح دیگه که اونا هم همون مدل رو دارن رقابت کنه و قیمتش رو پایین بیاره تا مشتری ازش بخره. یعنی وقتی ابزار برای همه یکیه، خودِ مهارت دیگه تفاوت نمی‌سازه؛ چیزی که تفاوت می‌سازه دیده‌شدن، اعتماد و سبک شخصیه. مهارت شرط ورود به بازیه، ولی سفارش رو دارایی می‌گیره: مخاطب، برند و مشتری.</description>
     </item>
     <item>
-      <title>🔥 اتصال مستقیم به وارپ کلادفلر داخل v2rayNG! نسخه 2.4.6 برنامه v2rayNG در ۱۳ دس…</title>
-      <link>https://t.me/ArchiveTell/9098</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9098</guid>
-      <pubDate>Tue, 15 Dec 2026 11:14:05 GMT</pubDate>
-      <description>🔥 اتصال مستقیم به وارپ کلادفلر داخل v2rayNG! نسخه 2.4.6 برنامه v2rayNG در ۱۳ دسامبر منتشر شد و از قابلیت‌های جذاب زیر پشتیبانی می‌کنه. 🔹 پشتیبانی از پروتکل MASQUE (+WARP) 🔹 اتصال به وارپ رایگان کلادفلر بدون نصب اپلیکیشن جداگانه 🔹 پشتیبانی از HTTP/3 روی QUIC و HTTP/2 روی TCP 🔹 امکان وارد کردن کانفیگ‌های خروجی سفارشی از JSON ⚠️ چند نکته مهم این نسخه هنوز آزمایشی (Pre-release) هست. برای اتصال به وارپ، کانفیگ مخصوص MASQUE لازمه. کلیدهای کانفیگ‌های قدیمی WireGuard با MASQUE سازگار نیستن. 📥 دانلود نسخه 2.4.6 از گیت‌هاب رسمی #V2rayNG #WARP #MASQUE #Cloudflare ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WE2Al6EGLmzVheeMQMhoeZQDcipqs_RT-A-K18qYDtFI-x7WYuYlCTt268PU-X2GMlUiDPu3zKU9S-e8pgjOuSEXVgkS3cysQ2GbileF-qFJ6HV6DF9c9V4U8T6T0ncrz1zgxv9L8K7r6HIdpqxPdYWvPRPq7GfHvM-hJzB9Uiu3KlrVjSvF1nb5vXWSl0kGuLoMWKWo-VRjhZ6U64JFzG0h9U8YAWBwLaNIlv0vFHttjno99mhCAOHHr08zan6t7MSiWgRTjuz5l94i2xvTBYl1Lx5zNHekKEFfUuSPtdIEemdpRc4X5uV3hZHp1w8l6ANBKPWZ-TfKtL_55CJ7tQ.jpg" type="image/jpeg" length="0"/>
+      <title>۱. از «اجرا» برید سمت «قضاوت» اجرا ارزون شده؛ قضاوت نه. درحال حاضر ( بنظر من ) ۳…</title>
+      <link>https://t.me/ArchiveTell/9129</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9129</guid>
+      <pubDate>Wed, 16 Dec 2026 11:16:11 GMT</pubDate>
+      <description>۱. از «اجرا» برید سمت «قضاوت» اجرا ارزون شده؛ قضاوت نه. درحال حاضر ( بنظر من ) ۳۰ الی ۴۰ درصد شرکت های ایران دیگه دستی کد نمیزنن دستی دیباگ نمیکنن و... درحال حاضر Ai همه‌ی کار هارو میکنه و انسان صرفا به عنوان یک ناظر کد رو یه بررسی میکنه تا جایی خطایی رخ نده، اون ۶۰ ۷۰ درصد باقی مانده هم هنوز نمیدوند چخبر هست اما شرکت های پیشرو مثل درحال حاضر از این سیستم دارن بهره می‌گیرند، کد رو قضاوت میکنند! یه مثال ملموس تر دیگه : ساخت یه پوستر با مدل‌های مختلف مثلا Gpt چند ثانیه‌ست، ولی اینکه کدوم پوستر برای کدوم مخاطب جذاب تر هست، سلیقه و قضاوته. طراح برنده کسیه که انتخاب می‌کنه.</description>
     </item>
     <item>
-      <title>کاربران در اینترنت در حال رای‌گیری هستند که کدام کشور باید از سیاره ما حذف شود. …</title>
-      <link>https://t.me/ArchiveTell/9096</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9096</guid>
-      <pubDate>Tue, 15 Dec 2026 10:06:01 GMT</pubDate>
-      <description>کاربران در اینترنت در حال رای‌گیری هستند که کدام کشور باید از سیاره ما حذف شود. - توسعه‌دهندگان یک بازی به نام &quot;آخرین کشور باقی‌مانده&quot; ساخته‌اند. در ۲۴ ساعت اول، اسرائیل با اختلاف زیادی در صدر قرار گرفت، و پالائو (?) در رتبه دوم قرار گرفت. در مجموع، ۷۰۸,۵۸۶ نفر در این بازی شرکت کردند. علاوه بر رای‌گیری، می‌توانید حدس بزنید که کدام کشور در مرحله بعدی حذف خواهد شد. https://lastcountry.pages.dev/ ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn1.telesco.pe/file/EsrZKQfbyOh6ZUwRnXdMZ_v23VZk6fzuLaYZjtZzBpWmb_Yt8zrt2CrCf30u8Io7KClcdQFdX1ywwdLpjqSLrEyIgEvXSF_JIzvysNPncOmFzmxWhuYK3RV9y8kvHRpmVsiR-YMjLfMssCDPixO610hCCpNkldqjAE9tYVgCokQenC8qtc2_B5RQiv9rXkzy-O0aXEjVKlfiwYxa4KUgw_ZI6CjKXO0v6RGjdtpUEjcKhNwTB8RI67hURwWKbFrADS6PrnJQ-Y8ugwugn92XXageUMaBLjAwH_6EAAlx4bHBb5O0mtxS1-PSMNywMUyWiNN9WnZxJXL98Rmooxf7tw.jpg" type="image/jpeg" length="0"/>
+      <title>یک جمله طلایی میگم، هرکس فهمید نوش جونش: توی این عصر برنده کسی نیست که تندتر مید…</title>
+      <link>https://t.me/ArchiveTell/9128</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9128</guid>
+      <pubDate>Wed, 16 Dec 2026 11:09:02 GMT</pubDate>
+      <description>یک جمله طلایی میگم، هرکس فهمید نوش جونش: توی این عصر برنده کسی نیست که تندتر میدوه ، برنده کسیه که روزی زمین، سفت وایساده. این طوفان به شما فرصت جلو رفتن نمیده هرچقدر بخوای جلو بری کار رو برای خودت سخت میکنی، و ممکنه عقب‌تر پرت شی. توی پست بعدی خدمتتون با دیتیل میگم که باید چیکار کنید ، این رو به عنوان یک تشبیه خواستم توی ذهنتون داشته باشید.</description>
     </item>
     <item>
-      <title>&amp;rlm; 🖥 کنترل رایانه با Skydive در ChatGPT ⠀ &amp;rlm; 🤖 این قابلیت صفحه و صدا رو …</title>
-      <link>https://t.me/ArchiveTell/9095</link>
-      <guid isPermaLink="true">https://t.me/ArchiveTell/9095</guid>
-      <pubDate>Tue, 15 Dec 2026 09:54:02 GMT</pubDate>
-      <description>&amp;rlm; 🖥 کنترل رایانه با Skydive در ChatGPT ⠀ &amp;rlm; 🤖 این قابلیت صفحه و صدا رو پیوسته دریافت می‌کنه و با فرمان نوشتاری یا صوتی روی رایانه کار می‌کنه. ⠀ &amp;rlm; ⚡️ در حالت عادی ۱۷ برابر سریع‌تر از ابزار قبلیه &amp;rlm; 🎬 به‌جای اسکرین‌شات، تغییرات صفحه رو به‌شکل ویدیو دنبال می‌کنه &amp;rlm; ✏️ می‌تونه کلیک کنه و با نوشته، طراحی و نشانه‌گذاری، کار با اپ‌هایی مثل Photoshop رو آموزش بده &amp;rlm; 💸 سهمیه‌اش با ChatGPT و Codex مشترکه؛ Pro ۱۰۰ تا ۵ ساعت و Pro ۲۰۰ تا ۱۰ ساعت استفادهٔ هفتگی داره ⠀ &amp;rlm; 🔐 حریم خصوصی &amp;rlm;— OpenAI می‌گه صدای خام و تصویر ذخیره یا برای آموزش استفاده نمی‌شه &amp;rlm;— اگر بررسی‌های ایمنی موردی رو علامت بزنن، متن گفت‌وگو، خلاصهٔ صفحه و سابقهٔ کارها ممکنه نگه‌داری بشه ⠀ &amp;rlm; ✅ برای آموزش اپ‌های پیچیده و افرادی که کار با ماوس یا کیبورد براشون سخته کاربرد داره. ⠀ &amp;rlm; 📌 گزارش معرفی Skydive ⠀ &amp;lrm; ✈️ @ArchiveTell</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CpOWrbQqlM-gHY66oToXQ0fGFhjdmM0b3d_y8LRycEDDVtGYOEZBJ8EE9zBedMp0rVDe4_ZqyGfc_7H1AIaAk-UPto4tlVDEDo-Z2j4JKg5kYQbgla8qt8TgVV_UxKr1nn4h7DVt9nlQhR9O0wJOqH0bQkuordgXMJ_rYbCqOCeIf1L6_myId5nsQK1hQbiWrtBAQIZqVscWpL6edo6t5ZHPM_6FkqkVi087E61I5_wVoa1zkKjUV-Nt8rD3b_WwktxWSZkhP67US-l0VAtFvyfzb8h4xzOuCkw0kO52WuH_h8Q8BM-XUOJAtUYbAxwwYxBEzBb214FBVc3IQ1Tcdw.jpg" type="image/jpeg" length="0"/>
+      <title>آروم آروم جلو میریم از اینجا شروع میکنیم که سرعت تغییر یعنی چی؟ قبلاً یه مهارت ی…</title>
+      <link>https://t.me/ArchiveTell/9127</link>
+      <guid isPermaLink="true">https://t.me/ArchiveTell/9127</guid>
+      <pubDate>Wed, 16 Dec 2026 11:02:36 GMT</pubDate>
+      <description>آروم آروم جلو میریم از اینجا شروع میکنیم که سرعت تغییر یعنی چی؟ قبلاً یه مهارت یاد می‌گرفتین و سال‌ها باهاش پول درمی‌آوردین. مثلاً فتوشاپ یاد می‌گرفتین طراحی میکردید بابت طراحیتون پول میگرفتید و سال ها با همین شغل نون در می‌آوردید. ترندها و ابزارها آروم عوض می‌شدند و تو فرصت داشتی خودتو برسونی و آپدیت کنی! ولی الان همه چیز فرق کرده! سه تا اتفاق همزمان دارن رخ میدن: ۱. مدل‌ها هر چند ماه قوی‌تر میشن، کاری که پارسال سخت بود، امسال شده یه دستور به کلاد یا GPT. ۲. ابزارها روی مدل‌ها سوار میشن همون کار هارو سریعتر از انسان و با کیفیت بالاتر و توی فرصت کمتر انجام میدند. ۳. قیمت بازار سریع واکنش نشون میده؛ وقتی تولید همون بنر یا لوگویی که طراحی میکردی با هوش مصنوعی ارزون بشه، مشتری دیگه برای پوستر معمولی پول قبل رو نمیده. «سرعت تغییر از یادگیری ما بالاتر زده» یعنی قبل از اینکه یه مهارت ( مثل کدنویسی یا دیزاین ) رو کامل یاد بگیری و ازش پول دربیاری، ابزار جدید اومده و ارزش اون مهارت رو نصف یا کمتر کرده. 😁 چرخه یادگیری انسان ماه‌ها طول می‌کشه، چرخه مدل هفته‌ها.</description>
     </item>
   </channel>
 </rss>
