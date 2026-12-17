@@ -2,7 +2,8 @@
 <html lang="en" dir="ltr" data-theme="dark">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
 <title>Telegram Explorer</title>
 <meta name="description" content="Search and discover public Telegram channels and groups - Explore Telegram like Instagram">
 <meta property="og:title" content="Telegram Explorer">
@@ -20,7 +21,7 @@
 <link rel="preconnect" href="https://cdn4.telesco.pe">
 <link rel="preconnect" href="https://wsrv.nl">
 <link rel="dns-prefetch" href="https://cdn4.telesco.pe">
-<meta name="theme-color" content="#0088cc">
+<meta name="theme-color" content="#0f1621">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="TG Explorer">
@@ -33,44 +34,44 @@
  * ============================================================ */
 
 :root {
-  /* Surface & Canvas (Telegram themeParams mapping with fallback) */
-  --bg-primary: var(--tg-theme-bg-color, #ffffff);
-  --bg-secondary: var(--tg-theme-secondary-bg-color, #f4f4f5);
+  /* Surface & Canvas (Telegram themeParams mapping with refined light surface hierarchy) */
+  --bg-primary: var(--tg-theme-bg-color, #f8fafc);
+  --bg-secondary: var(--tg-theme-secondary-bg-color, #eef2f6);
   --bg-card: var(--tg-theme-bg-color, #ffffff);
-  --bg-hover: rgba(0, 0, 0, 0.04);
-  --bg-input: var(--tg-theme-secondary-bg-color, #f0f0f3);
-  --bg-overlay: rgba(0, 0, 0, 0.45);
+  --bg-hover: rgba(15, 23, 42, 0.045);
+  --bg-input: var(--tg-theme-secondary-bg-color, #eef2f6);
+  --bg-overlay: rgba(10, 15, 26, 0.52);
 
-  /* Typography Colors */
-  --text-primary: var(--tg-theme-text-color, #0f1419);
-  --text-secondary: var(--tg-theme-hint-color, #545b61);
-  --text-tertiary: #5c636a;
+  /* Typography Colors (WCAG AA+ contrast) */
+  --text-primary: var(--tg-theme-text-color, #0f172a);
+  --text-secondary: var(--tg-theme-hint-color, #475569);
+  --text-tertiary: #64748b;
   --text-inverse: #ffffff;
 
-  /* Accent & Interactive (Single Brand Accent) */
-  --accent: var(--tg-theme-button-color, #0e6eb8);
-  --accent-light: rgba(14, 110, 184, 0.08);
-  --accent-hover: color-mix(in srgb, var(--accent) 85%, #000000);
-  --accent-strong: var(--tg-theme-button-color, #0e6eb8);
+  /* Accent & Interactive (Crisp Telegram Sky-Ocean Blue) */
+  --accent: var(--tg-theme-button-color, #0b6bcb);
+  --accent-light: rgba(11, 107, 203, 0.10);
+  --accent-hover: color-mix(in srgb, var(--accent) 88%, #000000);
+  --accent-strong: var(--tg-theme-button-color, #0b6bcb);
   --on-accent: var(--tg-theme-button-text-color, #ffffff);
-  --accent-gradient: var(--accent);
+  --accent-gradient: linear-gradient(135deg, #0b6bcb, #0284c7);
 
   /* Borders & Separators */
-  --border: rgba(0, 0, 0, 0.08);
-  --border-subtle: rgba(0, 0, 0, 0.06);
-  --border-medium: rgba(0, 0, 0, 0.14);
+  --border: rgba(15, 23, 42, 0.09);
+  --border-subtle: rgba(15, 23, 42, 0.06);
+  --border-medium: rgba(15, 23, 42, 0.16);
 
-  /* Shadows (Flat by default) */
-  --shadow: none;
-  --shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.10);
-  --shadow-sheet: 0 -4px 24px rgba(0, 0, 0, 0.12);
+  /* Shadows */
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --shadow-sheet: 0 -8px 32px rgba(15, 23, 42, 0.14);
 
   /* Radius Ladder */
-  --radius-xs: 4px;
-  --radius-sm: 8px;
-  --radius: 12px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
   --radius-full: 9999px;
   --text-base: 14px;
 
@@ -92,44 +93,47 @@
   --duration-sheet: 260ms;
   --transition: var(--duration-fast) var(--ease-out);
 
-  /* Typography Stack */
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
-  --max-w: 1100px;
-  --header-h: 52px;
-  --nav-h: 54px;
+  /* Typography Stack (Bilingual Latin + Persian/Arabic optical fallback) */
+  --font: "Inter", "Vazirmatn", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Tahoma", system-ui, sans-serif;
+  --max-w: 1180px;
+  --header-h: 54px;
+  --nav-h: 56px;
   --gradient: var(--accent);
-  --success: #34c759;
-  --error: #ff3b30;
-  --warning: #ff9500;
+  --success: #16a34a;
+  --error: #ef4444;
+  --warning: #d97706;
 }
 
 [data-theme="dark"] {
-  --bg-primary: var(--tg-theme-bg-color, #17212b);
-  --bg-secondary: var(--tg-theme-secondary-bg-color, #232e3c);
-  --bg-card: var(--tg-theme-bg-color, #17212b);
-  --bg-hover: rgba(255, 255, 255, 0.05);
-  --bg-input: var(--tg-theme-secondary-bg-color, #232e3c);
-  --bg-overlay: rgba(0, 0, 0, 0.65);
+  --bg-primary: var(--tg-theme-bg-color, #0f1621);
+  --bg-secondary: var(--tg-theme-secondary-bg-color, #182232);
+  --bg-card: var(--tg-theme-bg-color, #151e2d);
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  --bg-input: var(--tg-theme-secondary-bg-color, #182232);
+  --bg-overlay: rgba(5, 10, 18, 0.72);
 
-  --text-primary: var(--tg-theme-text-color, #ffffff);
-  --text-secondary: var(--tg-theme-hint-color, #9ea6ad);
-  --text-tertiary: #949da6;
-  --text-inverse: #0f1419;
+  --text-primary: var(--tg-theme-text-color, #f1f5f9);
+  --text-secondary: var(--tg-theme-hint-color, #94a3b8);
+  --text-tertiary: #7e8da1;
+  --text-inverse: #0f1621;
 
-  --accent: var(--tg-theme-link-color, #58b8ff);
-  --accent-light: rgba(88, 184, 255, 0.14);
-  --accent-hover: color-mix(in srgb, var(--accent) 85%, #ffffff);
-  --accent-strong: var(--tg-theme-button-color, #0e6eb8);
+  --accent: var(--tg-theme-link-color, #4db5ff);
+  --accent-light: rgba(77, 181, 255, 0.14);
+  --accent-hover: color-mix(in srgb, var(--accent) 86%, #ffffff);
+  --accent-strong: var(--tg-theme-button-color, #0b6bcb);
   --on-accent: var(--tg-theme-button-text-color, #ffffff);
-  --accent-gradient: var(--accent);
+  --accent-gradient: linear-gradient(135deg, #0ea5e9, #2563eb);
 
-  --border: rgba(255, 255, 255, 0.08);
-  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.085);
+  --border-subtle: rgba(255, 255, 255, 0.055);
   --border-medium: rgba(255, 255, 255, 0.16);
 
-  --shadow: none;
-  --shadow-lg: 0 4px 24px rgba(0, 0, 0, 0.35);
-  --shadow-sheet: 0 -4px 32px rgba(0, 0, 0, 0.45);
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.24);
+  --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.45);
+  --shadow-sheet: 0 -8px 36px rgba(0, 0, 0, 0.55);
+  --success: #22c55e;
+  --error: #f87171;
+  --warning: #f59e0b;
 }
 
 /* Base Reset & Native Mobile Directives */
@@ -138,6 +142,16 @@ html {
   scroll-behavior: smooth;
   -webkit-tap-highlight-color: transparent;
   height: 100%;
+}
+::selection { background: var(--accent-light); color: var(--accent); }
+[dir="rtl"] body, [dir="rtl"] .hero h1, [dir="rtl"] .logo { letter-spacing: 0 !important; }
+button, [role="button"], .nav-tab, .cat-chip, .lang-chip, .etype-chip, .fav-tab {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.stat-value, .home-stat-num, .filters-count-badge, .explore-list-count, .card-members {
+  font-variant-numeric: tabular-nums;
 }
 body {
   font-family: var(--font);
@@ -189,7 +203,9 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
   position: sticky;
   top: 0;
   z-index: 100;
-  background: var(--bg-primary);
+  background: color-mix(in srgb, var(--bg-primary) 86%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
   height: var(--header-h);
   display: flex;
@@ -641,16 +657,40 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
   flex-wrap: wrap;
   align-items: center;
 }
-.etype-chip {
+.etype-bar.feed-toolbar {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.chip-scroll-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   flex: 1;
-  min-width: 72px;
-  min-height: 44px;
-  padding: 8px 12px;
-  border-radius: var(--radius-sm);
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  padding: 2px 0;
+}
+.chip-scroll-group::-webkit-scrollbar { display: none; }
+.toolbar-sep {
+  width: 1px;
+  height: 20px;
+  background: var(--border);
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+.etype-chip {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
   border: 1px solid var(--border);
   background: var(--bg-secondary);
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
   transition: all var(--transition);
@@ -659,8 +699,11 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
   align-items: center;
   justify-content: center;
   gap: 4px;
+  white-space: nowrap;
 }
-.etype-chip:hover { border-color: var(--accent); color: var(--text-primary); }
+@media (hover: hover) and (pointer: fine) {
+  .etype-chip:hover { border-color: var(--accent); color: var(--text-primary); }
+}
 .etype-chip.active {
   background: var(--accent-strong);
   color: var(--on-accent);
@@ -843,7 +886,9 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
   object-fit: cover;
   transition: transform var(--transition);
 }
-.explore-item:hover img { transform: scale(1.03); }
+@media (hover: hover) and (pointer: fine) {
+  .explore-item:hover img { transform: scale(1.03); }
+}
 .explore-item-head {
   position: absolute;
   top: 0;
@@ -856,6 +901,19 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
   padding: 6px 8px 14px;
   background: linear-gradient(to bottom, rgba(0, 0, 0, 0.65), transparent);
 }
+.explore-head-badge {
+  margin-inline-start: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-full);
+  background: rgba(0, 0, 0, 0.48);
+  color: #fff;
+  flex-shrink: 0;
+}
+.explore-head-badge .ui-icon { width: 14px; height: 14px; }
 .explore-item-avatar {
   width: 22px;
   height: 22px;
@@ -867,6 +925,27 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
   font-weight: 700;
   color: #fff;
   flex-shrink: 0;
+  overflow: hidden;
+  position: relative;
+}
+.explore-item-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.explore-item-avatar .av-initial { position: relative; z-index: 0; }
+.explore-item-avatar img.img-loaded { z-index: 1; }
+.feed-avatar-sm { position: relative; overflow: hidden; }
+.feed-avatar-sm img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.card-catalog-meta {
+  display: flex !important;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+.card-meta-handle {
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.88);
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 .explore-item-name {
   font-size: 11.5px;
@@ -897,6 +976,7 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
   max-height: 88dvh;
   max-height: 88vh;
   overflow-y: auto;
+  overscroll-behavior-y: contain;
   border-top: 1px solid var(--border);
   box-shadow: var(--shadow-sheet);
   animation: slideUp var(--duration-sheet) var(--ease-sheet);
@@ -960,10 +1040,10 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
 .modal-body { padding: 12px 20px 20px; }
 .modal-desc { color: var(--text-secondary); font-size: 13px; line-height: 1.5; margin-bottom: 14px; }
 
-/* Stat Strip (Modern Inline 4-item strip) */
+/* Stat Strip (Responsive 5-card strip) */
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
   gap: 6px;
   margin-bottom: 16px;
 }
@@ -1392,7 +1472,9 @@ img.img-dead { display: none !important; }
   object-fit: cover;
   transition: transform var(--transition);
 }
-.feed-item:hover > img { transform: scale(1.03); }
+@media (hover: hover) and (pointer: fine) {
+  .feed-item:hover > img { transform: scale(1.03); }
+}
 .feed-item-overlay {
   position: absolute;
   inset: 0;
@@ -1957,7 +2039,17 @@ body[data-fs="large"] .home-feed-text-clamped { -webkit-line-clamp: 3; }
 
 /* Misc Feedback, Setup, PWA & Footer */
 .empty-state .empty-icon { font-size: 48px; margin-bottom: 12px; }
-.skeleton { background: var(--bg-secondary); border-radius: var(--radius); height: 220px; }
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-secondary) 25%, color-mix(in srgb, var(--bg-secondary) 80%, var(--text-tertiary) 12%) 50%, var(--bg-secondary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: var(--radius);
+  height: 220px;
+}
 .test-result { padding: 12px 14px; border-radius: var(--radius-sm); font-size: 13.5px; font-weight: 500; display: none; align-items: center; gap: 10px; margin-top: 10px; }
 .test-result.show { display: flex; }
 .test-result.success { background: rgba(52, 199, 89, 0.14); color: var(--success); border: 1px solid rgba(52, 199, 89, 0.35); }
@@ -2171,8 +2263,8 @@ body { overflow-x: clip; }
     gap: 6px;
   }
   .etype-chip {
-    min-height: 44px;
-    padding: 6px 8px;
+    min-height: 36px;
+    padding: 6px 12px;
     font-size: 12px;
   }
   .view-toggle button,
@@ -2457,6 +2549,23 @@ function ensureChannelsLoaded() {
   });
   return _channelsLoadPromise;
 }
+let _avatarsHooked = false;
+function hookAvatarsReady() {
+  if (_avatarsHooked || typeof CHANNEL_AVATARS !== 'undefined') return;
+  _avatarsHooked = true;
+  const avEl = document.querySelector('script[src="avatars.js"]');
+  if (!avEl) return;
+  avEl.addEventListener('load', () => {
+    _allChannelsCache = null;
+    _sortedDefaultExplore = null;
+    try {
+      if (typeof CHANNEL_DB !== 'undefined') {
+        if (state.currentTab === 'explore' && !state.searchQuery && !window._sharedFolder) loadExplore();
+        else if (!window._sharedFolder) renderResults();
+      }
+    } catch (e) {}
+  }, { once: true });
+}
 let _postsLoadPromise = null;
 function ensurePostsLoaded() {
   if (typeof CHANNEL_POSTS !== 'undefined') return Promise.resolve();
@@ -2484,7 +2593,7 @@ function ensurePostsLoaded() {
 // ============================================================
 // INIT
 // ============================================================
-document.addEventListener('DOMContentLoaded',()=>{applyTheme(state.theme);window._appliedLang='en';if(state.lang!=='en'){applyLang(state.lang);document.getElementById('langSelect').value=state.lang}if(state.fontSize&&state.fontSize!=='medium')applyFontSize();readUrlFilters(false);if(location.search)syncUrlFilters(false);renderFilterChips();renderFilterBar();if(state.searchMode==='posts')setSearchMode('posts');showApp();setTimeout(()=>{initTelegramWebApp();watchTgBackButton();if(!state.workerUrl&&!localStorage.getItem('tgexp_setup_hint')&&!localStorage.getItem('tgexp_setup_skipped')){localStorage.setItem('tgexp_setup_hint','1');setTimeout(()=>toast(t('proxy_hint')),3500)}bindEvents();registerSW();registerPeriodicSync();syncWatchList();checkPWA();checkSharedFolder();checkSharedChannel();initNotifs();initNetStatus();window.addEventListener('popstate',()=>{readUrlFilters(true);renderFilterChips();renderFilterBar();applyFiltersToView()})},0)});
+document.addEventListener('DOMContentLoaded',()=>{applyTheme(state.theme);hookAvatarsReady();window._appliedLang='en';if(state.lang!=='en'){applyLang(state.lang);document.getElementById('langSelect').value=state.lang}if(state.fontSize&&state.fontSize!=='medium')applyFontSize();readUrlFilters(false);if(location.search)syncUrlFilters(false);renderFilterChips();renderFilterBar();if(state.searchMode==='posts')setSearchMode('posts');showApp();setTimeout(()=>{initTelegramWebApp();watchTgBackButton();if(!state.workerUrl&&!localStorage.getItem('tgexp_setup_hint')&&!localStorage.getItem('tgexp_setup_skipped')){localStorage.setItem('tgexp_setup_hint','1');setTimeout(()=>toast(t('proxy_hint')),3500)}bindEvents();registerSW();registerPeriodicSync();syncWatchList();checkPWA();checkSharedFolder();checkSharedChannel();initNotifs();initNetStatus();window.addEventListener('popstate',()=>{readUrlFilters(true);renderFilterChips();renderFilterBar();applyFiltersToView()})},0)});
 
 // ============================================================
 // EVENTS
@@ -2520,7 +2629,7 @@ document.getElementById('langFilter').addEventListener('click',e=>{const chip=e.
 // ============================================================
 // THEME & LANG
 // ============================================================
-function applyTheme(theme){if(document.documentElement.getAttribute('data-theme')!==theme)document.documentElement.setAttribute('data-theme',theme);const tb=document.getElementById('themeToggle');if(tb&&tb.dataset.theme!==theme){tb.dataset.theme=theme;tb.innerHTML=theme==='dark'?"<svg class=\"ui-icon\" viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"10\" r=\"3.5\"/><path d=\"M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4\"/></svg>":"<svg class=\"ui-icon\" viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.5 11.5A6.5 6.5 0 0 1 8.5 3.5a6.5 6.5 0 1 0 8 8z\"/></svg>"}try{if(window.Telegram&&Telegram.WebApp)Telegram.WebApp.setHeaderColor(theme==='dark'?'#17212b':'#ffffff')}catch(e){}}
+function applyTheme(theme){if(document.documentElement.getAttribute('data-theme')!==theme)document.documentElement.setAttribute('data-theme',theme);const tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',theme==='dark'?'#0f1621':'#f8fafc');const tb=document.getElementById('themeToggle');if(tb&&tb.dataset.theme!==theme){tb.dataset.theme=theme;tb.innerHTML=theme==='dark'?"<svg class=\"ui-icon\" viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"10\" r=\"3.5\"/><path d=\"M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4\"/></svg>":"<svg class=\"ui-icon\" viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.5 11.5A6.5 6.5 0 0 1 8.5 3.5a6.5 6.5 0 1 0 8 8z\"/></svg>"}try{if(window.Telegram&&Telegram.WebApp)Telegram.WebApp.setHeaderColor(theme==='dark'?'#0f1621':'#f8fafc')}catch(e){}}
 const DESKTOP_TG_PLATFORMS=new Set(['tdesktop','web','weba','webk']);
 function isDesktopTelegram(){
   if(!window.Telegram||!Telegram.WebApp)return false;
@@ -2891,7 +3000,7 @@ function renderPostSearchResults(){
       if(h.post.date)metaParts.push(escHtml(h.post.date.slice(0,16).replace('T',' ')));
       if(vStr)metaParts.push(escHtml(vStr+' '+t('views_unit')));
       return '<div class="psr-hit" tabindex="0" role="button" onclick="openPostModal(\''+g.username+'\')" onkeydown="if(event.key===\'Enter\'){openPostModal(\''+g.username+'\')}">'+
-        '<div class="psr-hit-text">'+snippet+'</div>'+
+        '<div class="psr-hit-text" dir="auto">'+snippet+'</div>'+
         '<div class="psr-hit-meta">'+metaParts.join(' · ')+'</div></div>';
     }).join('');
     return '<div class="psr-group"><div class="psr-channel" onclick="openChannel(\''+g.username+'\')">'+
@@ -3347,14 +3456,16 @@ function feedTypeBarHtml(){
   const curSort=state.feedSort||'default';
   const ranges=[['24h',t('range_24h')],['7d',t('range_7d')]];
   const sorts=[['newest',t('sort_newest')],['views',t('sort_views')]];
-  return '<div class="etype-bar" id="feedTypeBar" style="margin-bottom:10px;flex-wrap:wrap">'+
+  return '<div class="etype-bar feed-toolbar" id="feedTypeBar">'+
+    '<div class="chip-scroll-group">'+
     types.map(ty=>{
       const on=(active.length===0&&ty[0]==='all')||active.includes(ty[0]);
       return '<button class="etype-chip'+(on?' active':'')+'" data-type="'+ty[0]+'" aria-pressed="'+on+'" onclick="toggleFeedType(\''+ty[0]+'\')">'+ty[1]+'</button>';
     }).join('')+
-    '<span style="width:1px;height:18px;background:var(--border-subtle);margin:0 4px"></span>'+
+    '<span class="toolbar-sep" aria-hidden="true"></span>'+
     ranges.map(r=>'<button class="etype-chip'+(curRange===r[0]?' active':'')+'" data-feed-range="'+r[0]+'" aria-pressed="'+(curRange===r[0])+'" onclick="setFeedDateRange(\''+r[0]+'\')">'+escHtml(r[1])+'</button>').join('')+
     sorts.map(s=>'<button class="etype-chip'+(curSort===s[0]?' active':'')+'" data-feed-sort="'+s[0]+'" aria-pressed="'+(curSort===s[0])+'" onclick="setFeedSort(\''+s[0]+'\')">'+escHtml(s[1])+'</button>').join('')+
+    '</div>'+
     viewToggleHtml()+
     '</div>';
 }
@@ -3454,16 +3565,19 @@ async function appendFeedPosts(){
 
 function feedItemHtml(p,i){
   const initial=(p.channelTitle||p.channel||'?')[0].toUpperCase();
+  const chObj=getAllChannels().find(c=>c.username===p.channel);
+  const chAv=(chObj&&goodImg(chObj.avatar))||'';
+  const avHtml=`<span class="feed-avatar-sm" style="${avatarGrad(p.channel)}">${avatarInner(chAv,p.channelTitle||p.channel,56)}</span>`;
   const img=goodImg(p.image);
-  const rawText=String(p.text||'').trim();
+  const rawText=cleanPostText(p.text||'').trim();
   if(!img&&!p.hasVideo&&!rawText)return '';
   if(!img&&!p.hasVideo){
     const excerpt=rawText.length>180?rawText.slice(0,180)+'…':rawText;
     return `<div class="feed-item feed-item-text" tabindex="0" role="button" onclick="openFeedPost(${i})" onkeydown="if(event.key==='Enter'){this.click()}" data-index="${i}">
-      <div class="feed-item-text-body">${escHtml(excerpt)}</div>
+      <div class="feed-item-text-body" dir="auto">${escHtml(excerpt)}</div>
       <div class="feed-item-text-foot">
         <div class="feed-channel-chip">
-          <span class="feed-avatar-sm" style="${avatarGrad(p.channel)}">${escHtml(initial)}</span>
+          ${avHtml}
           <span>@${escHtml(p.channel||'')}</span>
         </div>
         <span class="feed-type-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="14" rx="1.5"/><path d="M7 7h6M7 10h6M7 13h4"/></svg></span>
@@ -3472,16 +3586,16 @@ function feedItemHtml(p,i){
   }
   const imgHtml=tileImg(img,p.channel,initial,{w:240,eager:i<3,priority:i===0});
   const videoBadge=p.hasVideo?`<div class="feed-video-badge"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="11" height="11" rx="1.5"/><path d="M13.5 8.5l4-2.5v8l-4-2.5"/></svg></div>`:'';
-  const text=rawText?rawText.substring(0,80)+(rawText.length>80?'...':''):'';
+  const text=rawText?rawText.substring(0,80)+(rawText.length>80?'…':''):'';
   return `<div class="feed-item" onclick="openFeedPost(${i})" data-index="${i}">
     ${imgHtml}
     ${videoBadge}
     <div class="feed-item-overlay">
       <div class="feed-channel-name">
-        <span class="feed-avatar-sm" style="${avatarGrad(p.channel)}">${escHtml(initial)}</span>
+        ${avHtml}
         @${escHtml(p.channel||'')}
       </div>
-      <div class="feed-post-text">${escHtml(text)}</div>
+      ${text?`<div class="feed-post-text" dir="auto">${escHtml(text)}</div>`:''}
     </div>
   </div>`;
 }
@@ -3577,29 +3691,33 @@ function renderExploreView(container,items){
   const renderExploreCard=(ch,i)=>{
     const posts=getChannelPosts(ch.username);
     const post=posts[0]||null;
-    const img=goodImg((post&&post.image)||ch.image)||ch.avatar||'';
+    const avSrc=goodImg(ch.avatar)||'';
+    const img=goodImg((post&&post.image)||ch.image)||avSrc||'';
     const initial=(ch.title||ch.username||'?')[0].toUpperCase();
     const chName=escHtml(ch.title||ch.username);
     const onclick=posts.length?`openPostModal('${ch.username}')`:`openChannel('${ch.username}')`;
-    // Channel header (circular avatar + name) shown on top of every card
-    const head=`<div class="explore-item-head"><div class="explore-item-avatar" style="${avatarGrad(ch.username)}">${escHtml(initial)}</div><div class="explore-item-name">${chName}</div></div>`;
+    const badgeHtml=post?`<span class="explore-head-badge" aria-hidden="true">${post.hasVideo?'<svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="11" height="11" rx="1.5"/><path d="M13.5 8.5l4-2.5v8l-4-2.5"/></svg>':(post.image?'<svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="14" height="13" rx="1.5"/><circle cx="7.5" cy="7.5" r="1.2"/><path d="M17 13l-3.5-3.5L6 16.5"/></svg>':'<svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="14" rx="1.5"/><path d="M7 7h6M7 10h6M7 13h4"/></svg>')}</span>`:'';
+    // Channel header (circular avatar + name + non-overlapping media badge) shown on top of every card
+    const head=`<div class="explore-item-head"><div class="explore-item-avatar" style="${avatarGrad(ch.username)}">${avatarInner(avSrc,ch.title||ch.username,64)}</div><div class="explore-item-name" dir="auto">${chName}</div>${post&&(post.image||post.hasVideo)?badgeHtml:''}</div>`;
     // Text-only post: centered, larger text in the card body
     if(post&&!post.image&&!post.hasVideo&&post.text){
-      const textMax=420,more=post.text.length>textMax;
+      const cleanTxt=cleanPostText(post.text);
+      const textMax=420,more=cleanTxt.length>textMax;
       return `<div class="explore-item explore-item-text" tabindex="0" role="button" onclick="${onclick}" onkeydown="if(event.key==='Enter'){${onclick}}" style="aspect-ratio:3/4">
         ${head}
-        <div class="explore-item-textbody"><span>${escHtml(post.text.slice(0,textMax))}${more?' …':''}</span></div>
+        <div class="explore-item-textbody"><span dir="auto">${escHtml(cleanTxt.slice(0,textMax))}${more?' …':''}</span></div>
         <div class="explore-item-foot"><span class="feed-type-badge"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="12" height="14" rx="1.5"/><path d="M7 7h6M7 10h6M7 13h4"/></svg></span><span style="font-size:11px;color:var(--text-secondary)"> ${escHtml(ch.members||'0')}</span></div>
       </div>`;
     }
     const curImgIdx=img?imgIdx++:999;
-    const imgHtml=tileImg(img,ch.username,initial,{eager:curImgIdx<3,priority:curImgIdx<3,w:180});
-    const previewText=post&&post.text?post.text.slice(0,90):'';
+    const imgHtml=tileImg(img,ch.username,initial,{eager:curImgIdx<3,priority:curImgIdx<3,w:240});
+    const cleanPreview=post&&post.text?cleanPostText(post.text):'';
+    const previewText=cleanPreview?cleanPreview.slice(0,95):'';
+    const catalogMeta=!post?(ch.description?cleanPostText(ch.description).slice(0,72):''):'';
     return `<div class="explore-item" tabindex="0" role="button" onclick="${onclick}" onkeydown="if(event.key==='Enter'){${onclick}}" style="aspect-ratio:3/4">
       ${imgHtml}
       ${head}
-      ${post?`<div class="feed-type-badge text-preview-badge">${post.hasVideo?'<svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="11" height="11" rx="1.5"/><path d="M13.5 8.5l4-2.5v8l-4-2.5"/></svg>':(post.image?'<svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="14" height="13" rx="1.5"/><circle cx="7.5" cy="7.5" r="1.2"/><path d="M17 13l-3.5-3.5L6 16.5"/></svg>':'<svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="12" height="14" rx="1.5"/><path d="M7 7h6M7 10h6M7 13h4"/></svg>')}</div>`:''}
-      ${previewText?`<div class="card-text-preview">${escHtml(previewText)}${post.text.length>90?' …':''}</div>`:''}
+      ${previewText?`<div class="card-text-preview" dir="auto">${escHtml(previewText)}${cleanPreview.length>95?' …':''}</div>`:(catalogMeta?`<div class="card-text-preview card-catalog-meta" dir="auto"><span class="card-meta-handle">@${escHtml(ch.username)} · ${escHtml(ch.members||'0')}</span>${escHtml(catalogMeta)}${cleanPostText(ch.description||'').length>72?' …':''}</div>`:`<div class="card-text-preview card-catalog-meta"><span class="card-meta-handle">@${escHtml(ch.username)} · ${escHtml(ch.members||'0')}</span></div>`)}
     </div>`;
   };
   container.innerHTML=toolbarHtml+searchHtml+'<div class="explore-grid" id="exploreGridChunk">'+filtered.map((ch,i)=>renderExploreCard(ch,i)).join('')+'</div>'+more;
@@ -3628,7 +3746,7 @@ function postItemHtml(p,ch,username,autoplay){
   return `<div class="post-feed-item">
     ${mediaHtml}
     ${dateTxt?`<div class="post-modal-date"> ${dateTxt}</div>`:''}
-    ${text?`<div class="post-modal-text">${escHtml(text)}</div>`:''}
+    ${text?`<div class="post-modal-text" dir="auto">${escHtml(text)}</div>`:''}
     <div class="post-modal-actions">
       <button class="modal-btn modal-btn-primary" onclick="openChannel('${username}')"> ${t('open_telegram')||'Open in Telegram'}</button>
       <button class="modal-btn modal-btn-secondary" onclick="window.open('https://t.me/${username}/${p.id}','_blank')"> ${t('watch_post')}</button>
@@ -3648,9 +3766,9 @@ function renderPostModal(){
   const {username,ch,posts}=ctx;
   document.getElementById('postModalHead').innerHTML=`
     <div class="post-head-link">
-      <div class="modal-avatar" style="${avatarGrad(username)}">${(ch.title||username)[0].toUpperCase()}</div>
+      <div class="modal-avatar" style="${avatarGrad(username)}">${avatarInner(ch.avatar,ch.title||username,120)}</div>
       <div>
-        <div class="modal-title post-title-click" title="${escAttr(t('view_channel'))}" onclick="closePostModal();openChannel('${username}')">${escHtml(ch.title||username)} ↗</div>
+        <div class="modal-title post-title-click" dir="auto" title="${escAttr(t('view_channel'))}" onclick="closePostModal();openChannel('${username}')">${escHtml(ch.title||username)} ↗</div>
         <div class="modal-user"><span class="post-user-click" title="${escAttr(t('view_channel'))}" onclick="closePostModal();openChannel('${username}')">@${escHtml(username)}</span> <span class="post-modal-members">${escHtml(ch.members?(' '+ch.members):'')}</span></div>
       </div>
       <button class="fs-toggle" id="fsToggleBtn" title="${escAttr(t('font_size'))}" onclick="cycleFontSize()">A</button>
@@ -3884,7 +4002,7 @@ async function openChannel(username){
   const posts=getChannelPosts(username);
   const postsEl=document.getElementById('modalPosts');
   if(posts.length){
-    postsEl.innerHTML=posts.slice(0,5).map(p=>'<div class="post-card"><div class="post-text">'+escHtml((p.text||'').slice(0,120))+'</div>'+(p.image?'<img class="post-img" src="'+thumbUrl(p.image,400)+'" data-fb="'+escAttr(p.image)+'" loading="lazy" onerror="imgFail(this)">':'')+'</div>').join('');
+    postsEl.innerHTML=posts.slice(0,5).map(p=>'<div class="post-card"><div class="post-text" dir="auto">'+escHtml((p.text||'').slice(0,120))+'</div>'+(p.image?'<img class="post-img" src="'+thumbUrl(p.image,400)+'" data-fb="'+escAttr(p.image)+'" loading="lazy" onerror="imgFail(this)">':'')+'</div>').join('');
   }else{
     postsEl.innerHTML='<div class="empty-state" style="padding:20px"><div class="empty-icon"></div><p>'+escHtml(t('no_posts'))+'</p></div>';
   }
@@ -4390,7 +4508,7 @@ function renderFolderPickerList(){
   const fp=window._fp||{};
   document.getElementById('folderPickerLabel').textContent=fp.label||'';
   const list=document.getElementById('folderPickerList');
-  if(!state.folders.length){list.innerHTML='<div class="folder-picker-empty">هنوز فولدری نساخته‌اید — از پایین بسازید</div>'}
+  if(!state.folders.length){list.innerHTML='<div class="folder-picker-empty">'+escHtml(t('none_folder'))+'</div>'}
   else{
     list.innerHTML=state.folders.map(f=>{
       const has=folderHas(f.id,fp.type,fp.username,fp.postId);
@@ -4714,7 +4832,7 @@ function favStatsHtml(){
   const v=posts.filter(p=>p.hasVideo).length;
   const im=posts.filter(p=>!p.hasVideo&&p.image).length;
   const tx=posts.filter(p=>!p.hasVideo&&!p.image).length;
-  return '<div class="fav-stats"><span> '+chs+' کانال</span><span> '+posts.length+' پست</span><span> '+v+'</span><span> '+im+'</span><span> '+tx+'</span></div>';
+  return '<div class="fav-stats"><span> '+chs+' '+escHtml(t('channels'))+'</span><span> '+posts.length+' '+escHtml(t('posts'))+'</span><span> '+v+' '+escHtml(t('clip'))+'</span><span> '+im+' '+escHtml(t('image'))+'</span><span> '+tx+' '+escHtml(t('text'))+'</span></div>';
 }
 
 
@@ -4724,10 +4842,10 @@ function favStatsHtml(){
 function folderChannelCardsHtml(items,folderId){
   const known=items.filter(it=>it.type==='ch').map(it=>({username:it.username,ch:getAllChannels().find(c=>c.username===it.username)})).filter(x=>x.ch);
   const unknown=items.filter(it=>it.type==='ch').map(it=>({username:it.username,ch:getAllChannels().find(c=>c.username===it.username)})).filter(x=>!x.ch);
-  const rm=folderId?'<button class="card-action-btn" title="حذف از فولدر" onclick="event.stopPropagation();removeFolderItem(\''+folderId+'\',\'ch\',\'{u}\',null)"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M8 6V4h4v2M6 6v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6"/></svg></button>':'';
+  const rm=folderId?'<button class="card-action-btn" aria-label="'+escAttr(t('toast_removed_folder'))+'" title="'+escAttr(t('toast_removed_folder'))+'" onclick="event.stopPropagation();removeFolderItem(\''+folderId+'\',\'ch\',\'{u}\',null)"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h12M8 6V4h4v2M6 6v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6"/></svg></button>':'';
   let html='';
-  if(known.length)html+='<div class="folder-sec-title"> کانال‌ها</div><div class="results-grid">'+known.map(x=>'<div class="channel-card" tabindex="0" role="button" onclick="openChannel(\''+x.ch.username+'\')" onkeydown="if(event.key===\'Enter\'){this.click()}"><div class="card-banner"><div class="card-banner-overlay"></div><div class="card-avatar" style="'+avatarGrad(x.ch.username)+'">'+(x.ch.title||x.ch.username||'?')[0].toUpperCase()+'</div></div><div class="card-body"><div class="card-title">'+escHtml(x.ch.title)+'</div><div class="card-username">@'+escHtml(x.ch.username)+'</div><div class="card-footer"><div class="card-members"> '+(x.ch.members||'0')+'</div><div class="card-actions">'+(folderId?rm.replace('{u}',x.ch.username):'')+'</div></div></div></div>').join('')+'</div>';
-  if(unknown.length)html+='<div class="folder-sec-title"> کانال‌های خارج از دیتابیس</div><div class="results-grid">'+unknown.map(x=>'<div class="channel-card" tabindex="0" role="button" onclick="openChannel(\''+x.username+'\')" onkeydown="if(event.key===\'Enter\'){this.click()}"><div class="card-banner"><div class="card-banner-overlay"></div><div class="card-avatar" style="'+avatarGrad(x.username)+'">?</div></div><div class="card-body"><div class="card-title">@'+escHtml(x.username)+'</div><div class="card-username" style="color:var(--text-secondary)">خارج از دیتابیس</div><div class="card-footer"><div class="card-members">—</div><div class="card-actions">'+(folderId?rm.replace('{u}',x.username):'')+'<button class="card-action-btn" title="باز کردن در تلگرام" onclick="event.stopPropagation();window.open(\'https://t.me/'+x.username+'\',\'_blank\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3L2.5 9l5 2 2 6.5 2.5-3.5 3.5 2.5L17 3z"/></svg></button><button class="card-action-btn" aria-label="کپی لینک" title="کپی لینک" onclick="event.stopPropagation();copyLink(\''+x.username+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 11.5l3-3M7 13l-1.5 1.5a2.5 2.5 0 0 1-3.5-3.5L3.5 9.5a2.5 2.5 0 0 1 3.5 0M13 7l1.5-1.5a2.5 2.5 0 0 1 3.5 3.5L16.5 10.5a2.5 2.5 0 0 1-3.5 0"/></svg></button></div></div></div></div>').join('')+'</div>';
+  if(known.length)html+='<div class="folder-sec-title"> '+escHtml(t('channels'))+'</div><div class="results-grid">'+known.map(x=>'<div class="channel-card" tabindex="0" role="button" onclick="openChannel(\''+x.ch.username+'\')" onkeydown="if(event.key===\'Enter\'){this.click()}"><div class="card-banner"><div class="card-banner-overlay"></div><div class="card-avatar" style="'+avatarGrad(x.ch.username)+'">'+avatarInner(x.ch.avatar,x.ch.title||x.ch.username,120)+'</div></div><div class="card-body"><div class="card-title" dir="auto">'+escHtml(x.ch.title)+'</div><div class="card-username" dir="ltr">@'+escHtml(x.ch.username)+'</div><div class="card-footer"><div class="card-members"> '+escHtml(x.ch.members||'0')+'</div><div class="card-actions">'+(folderId?rm.replace('{u}',x.ch.username):'')+'</div></div></div></div>').join('')+'</div>';
+  if(unknown.length)html+='<div class="folder-sec-title"> '+escHtml(t('channels'))+'</div><div class="results-grid">'+unknown.map(x=>'<div class="channel-card" tabindex="0" role="button" onclick="openChannel(\''+x.username+'\')" onkeydown="if(event.key===\'Enter\'){this.click()}"><div class="card-banner"><div class="card-banner-overlay"></div><div class="card-avatar" style="'+avatarGrad(x.username)+'">?</div></div><div class="card-body"><div class="card-title" dir="ltr">@'+escHtml(x.username)+'</div><div class="card-username" style="color:var(--text-secondary)">—</div><div class="card-footer"><div class="card-members">—</div><div class="card-actions">'+(folderId?rm.replace('{u}',x.username):'')+'<button class="card-action-btn" aria-label="'+escAttr(t('open_telegram'))+'" title="'+escAttr(t('open_telegram'))+'" onclick="event.stopPropagation();window.open(\'https://t.me/'+x.username+'\',\'_blank\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3L2.5 9l5 2 2 6.5 2.5-3.5 3.5 2.5L17 3z"/></svg></button><button class="card-action-btn" aria-label="'+escAttr(t('copy_link'))+'" title="'+escAttr(t('copy_link'))+'" onclick="event.stopPropagation();copyLink(\''+x.username+'\')"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 11.5l3-3M7 13l-1.5 1.5a2.5 2.5 0 0 1-3.5-3.5L3.5 9.5a2.5 2.5 0 0 1 3.5 0M13 7l1.5-1.5a2.5 2.5 0 0 1 3.5 3.5L16.5 10.5a2.5 2.5 0 0 1-3.5 0"/></svg></button></div></div></div></div>').join('')+'</div>';
   return html;
 }
 function parseJinaFirstPost(md){
@@ -4982,7 +5100,7 @@ function renderFavFiltered(){
   const tmp=document.createElement('div');
   if(state.exploreView==='list')renderListView(tmp,sortChannels(list));else renderGridView(tmp,sortChannels(list));
   wrap.innerHTML=tmp.innerHTML;
-  if(!list.length)wrap.innerHTML=renderEmpty('','موردی یافت نشد');
+  if(!list.length)wrap.innerHTML=renderEmpty('',t('no_match'));
 }
 function renderFavorites(){
   const content=document.getElementById('content');
@@ -5036,18 +5154,20 @@ html+='<div class="folder-rule"><div class="folder-rule-head"> فیلتر خود
     return;
   }
   if(tab==='folder'){
-    const tiles=state.folders.map(f=>'<div class="folder-card" onclick="state.openFolder=\''+f.id+'\';renderFavorites()"><div class="folder-card-icon">'+f.icon+'</div><div class="folder-card-name">'+escHtml(f.name)+'</div><div class="folder-card-count">'+f.items.length+' آیتم</div></div>').join('');
-    const newForm='<div class="folder-smart"><button class="modal-btn modal-btn-secondary" onclick="createSmartFolders()"> فولدر هوشمند — اخبار فارسی · تکنولوژی · ورزش</button></div><div class="folder-new-form"><input id="folderNewInput" placeholder="نام فولدر جدید..." onkeydown="if(event.key===\'Enter\')createFolderFromTab()"><button class="modal-btn modal-btn-primary" onclick="createFolderFromTab()"> ساخت</button></div>'+folderIconRow();
-    if(!state.folders.length){content.innerHTML=toggleHtml+renderEmpty('','هنوز فولدری نساخته‌اید')+newForm;return}
+    const isFa=state.lang==='fa';
+    const tiles=state.folders.map(f=>'<div class="folder-card" onclick="state.openFolder=\''+f.id+'\';renderFavorites()"><div class="folder-card-icon">'+(f.icon||'#')+'</div><div class="folder-card-name" dir="auto">'+escHtml(f.name)+'</div><div class="folder-card-count">'+f.items.length+' '+(isFa?'آیتم':'items')+'</div></div>').join('');
+    const newForm='<div class="folder-smart"><button class="modal-btn modal-btn-secondary" onclick="createSmartFolders()">'+(isFa?'فولدر هوشمند — اخبار فارسی · تکنولوژی · ورزش':'Smart folders — News · Technology · Sports')+'</button></div><div class="folder-new-form"><input id="folderNewInput" class="sug-field" style="flex:1;margin-bottom:0" placeholder="'+(isFa?'نام فولدر جدید...':'New folder name...')+'" onkeydown="if(event.key===\'Enter\')createFolderFromTab()"><button class="modal-btn modal-btn-primary" style="flex:0 0 auto;padding:10px 18px" onclick="createFolderFromTab()">'+(isFa?'ساخت':'Create')+'</button></div>'+folderIconRow();
+    if(!state.folders.length){content.innerHTML=toggleHtml+renderEmpty('',t('fold_empty'))+newForm;return}
     content.innerHTML=toggleHtml+'<div class="folder-grid">'+tiles+'</div>'+newForm;
     return;
   }
   if(state.favPost){
-    if(!state.postFavs.length){content.innerHTML=toggleHtml+renderEmpty('','هنوز پستی ذخیره نکرده‌اید');return}
+    const isFa=state.lang==='fa';
+    if(!state.postFavs.length){content.innerHTML=toggleHtml+renderEmpty(t('no_favorites'),t('no_posts'));return}
     const pfList=sortPosts(state.postFavs.filter(pf=>state.favPostType==='all'||favTypeOf(pf)===state.favPostType));
-    if(!pfList.length){content.innerHTML=toggleHtml+favStatsHtml()+favPostTypeHtml()+renderEmpty('','پستی با این فیلتر یافت نشد');return}
+    if(!pfList.length){content.innerHTML=toggleHtml+favStatsHtml()+favPostTypeHtml()+renderEmpty('',t('no_results'));return}
     const pfHtml=(state.exploreView==='list'?'<div class="explore-list">'+pfList.map(savedPostRowHtml).join('')+'</div>':'<div class="explore-grid">'+pfList.map(savedPostTileHtml).join('')+'</div>');
-    content.innerHTML=toggleHtml+favStatsHtml()+favPostTypeHtml()+favSortHtml('post')+'<div class="folder-export-row"><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="exportPostsTxt()"> فایل متنی</button></div><div style="display:flex;justify-content:flex-end;margin-bottom:10px">'+viewToggleHtml()+'</div>'+pfHtml;
+    content.innerHTML=toggleHtml+favStatsHtml()+favPostTypeHtml()+favSortHtml('post')+'<div class="folder-export-row"><button class="modal-btn modal-btn-secondary" style="flex:1;padding:10px;font-size:13px" onclick="exportPostsTxt()"> '+(isFa?'خروجی متنی (.txt)':'Export TXT')+'</button></div><div style="display:flex;justify-content:flex-end;margin-bottom:10px">'+viewToggleHtml()+'</div>'+pfHtml;
     return;
   }
   if(!state.favorites.length){content.innerHTML=toggleHtml+renderEmpty(t('no_favorites'),t('no_favorites_desc'));return}
@@ -5064,7 +5184,7 @@ html+='<div class="folder-rule"><div class="folder-rule-head"> فیلتر خود
         '<div class="explore-item-overlay"><div class="explore-item-info"><div class="explore-stat">'+escHtml(lp.channelTitle||lp.username)+'</div><div class="explore-label">'+(lp.text?escHtml(lp.text.slice(0,28)):'')+'</div></div></div></div>';
     }).join('')+'</div>';
   }
-  content.innerHTML=toggleHtml+'<input id="favSearch" class="sug-field" style="margin-bottom:10px" placeholder=" جستجو در کانال‌های ذخیره‌شده..." oninput="renderFavFiltered()">'+favSortHtml('ch')+'<div style="display:flex;gap:8px;align-items:center;margin-bottom:10px">'+viewToggleHtml()+'</div><div style="display:flex;gap:8px;margin-bottom:12px"><button class="modal-btn modal-btn-primary" style="flex:1;padding:10px" onclick="fetchFavNewPosts()"> پست‌های جدید</button></div>'+liveHtml+'<div id="favGridWrap">'+tmp.innerHTML+'</div>';
+  content.innerHTML=toggleHtml+'<input id="favSearch" class="sug-field" style="margin-bottom:10px" placeholder="'+escAttr(t('instant_search'))+'" oninput="renderFavFiltered()">'+favSortHtml('ch')+'<div style="display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px"><button class="modal-btn modal-btn-primary" style="flex:1;padding:10px" onclick="fetchFavNewPosts()"> '+escHtml(t('latest_live'))+'</button>'+viewToggleHtml()+'</div>'+liveHtml+'<div id="favGridWrap">'+tmp.innerHTML+'</div>';
 
 }
 
@@ -5177,11 +5297,11 @@ function homeFeedItemHtml(x){
   const longText=x.text&&x.text.length>260;
   if(longText)window._homeTexts[x.username+'_'+x.id]=x.text;
   const openTxt='event.stopPropagation();openHomeFullText(\''+x.username+'\',\''+x.id+'\')';
-  const textHtml=x.text?'<div class="home-feed-text'+(longText?' home-feed-text-clamped':'')+'" style="cursor:'+(longText?'pointer':'inherit')+'" onclick="'+(longText?openTxt:'')+'">'+escHtml(x.text.slice(0,600))+(longText?' …':'')+'</div>'
+  const textHtml=x.text?'<div class="home-feed-text'+(longText?' home-feed-text-clamped':'')+'" dir="auto" style="cursor:'+(longText?'pointer':'inherit')+'" onclick="'+(longText?openTxt:'')+'">'+escHtml(x.text.slice(0,600))+(longText?' …':'')+'</div>'
     +(longText?'<button class="post-text-more" style="margin:0 14px 12px" onclick="'+openTxt+'"> '+t('show_more')+'</button>':''):'';
   return '<div class="home-feed-item" onclick="openHomePost(\''+x.username+'\',\''+x.id+'\')">'+
-    '<div class="home-feed-head"><div class="home-feed-avatar" style="'+avatarGrad(x.username)+'">'+escHtml((ch.title||x.username)[0].toUpperCase())+'</div>'+
-    '<div class="home-feed-title">'+escHtml(ch.title||x.username)+'<div class="home-feed-user">@'+escHtml(x.username)+'</div></div>'+
+    '<div class="home-feed-head"><div class="home-feed-avatar" style="'+avatarGrad(x.username)+'">'+avatarInner(ch.avatar,ch.title||x.username,96)+'</div>'+
+    '<div class="home-feed-title" dir="auto">'+escHtml(ch.title||x.username)+'<div class="home-feed-user" dir="ltr">@'+escHtml(x.username)+'</div></div>'+
     (dateTxt?'<div class="home-feed-date">'+dateTxt+'</div>':'')+'</div>'+
     media+
     textHtml+
@@ -5625,7 +5745,7 @@ function imgFail(el){
   const p=el.parentElement;
   if(p)p.classList.add('no-media');
 }
-let _allChannelsCache=null;function getAllChannels(){if(_allChannelsCache)return _allChannelsCache;const chs=CHANNEL_DB;if(typeof CHANNEL_AVATARS==='undefined')return chs;_allChannelsCache=chs.map(ch=>ch.avatar?ch:{...ch,avatar:CHANNEL_AVATARS[ch.username]||''});return _allChannelsCache}
+let _allChannelsCache=null;let _allChannelsWithAvatars=false;function getAllChannels(){if(_allChannelsCache&&(_allChannelsWithAvatars||typeof CHANNEL_AVATARS==='undefined'))return _allChannelsCache;if(typeof CHANNEL_DB==='undefined')return [];const chs=CHANNEL_DB;if(typeof CHANNEL_AVATARS==='undefined'){_allChannelsCache=chs;_allChannelsWithAvatars=false;return chs}_allChannelsCache=chs.map(ch=>ch.avatar?ch:{...ch,avatar:CHANNEL_AVATARS[ch.username]||''});_allChannelsWithAvatars=true;_sortedDefaultExplore=null;return _allChannelsCache}
 function getLocalExplore(category){const all=getAllChannels();const f=filterState();let out=all;if(category&&category!=='all')out=out.filter(ch=>(ch.tags||[]).includes(category));else if(f.cats.length)out=out.filter(ch=>f.cats.some(c=>(ch.tags||[]).includes(c)));if(f.langs.length)out=out.filter(ch=>f.langs.includes(ch.lang||'en'));return out}
 
 // ============================================================
@@ -5637,7 +5757,25 @@ function goodImg(u){return u&&!/\/img\/emoji\//i.test(u)?safeMediaUrl(u):''}
 function goodVideo(u){return safeMediaUrl(u)}
 const DATE_LOCALES={en:'en-GB',fa:'fa-IR',ar:'ar-EG',zh:'zh-CN',ru:'ru-RU',es:'es-ES',fr:'fr-FR'};
 function dateLocale(){return DATE_LOCALES[state.lang]||'en-GB'}
-function escHtml(str){return String(str==null?'':str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function cleanPostText(str){
+  return String(str==null?'':str)
+    .replace(/&(rlm|lrm);/gi,'')
+    .replace(/&nbsp;/gi,' ')
+    .replace(/&zwnj;/gi,'\u200c')
+    .replace(/&zwj;/gi,'\u200d')
+    .replace(/&ndash;/gi,'–')
+    .replace(/&mdash;/gi,'—')
+    .replace(/&hellip;/gi,'…')
+    .replace(/&laquo;/gi,'«')
+    .replace(/&raquo;/gi,'»')
+    .replace(/&(ldquo|bdquo);/gi,'“')
+    .replace(/&rdquo;/gi,'”')
+    .replace(/&(lsquo|sbquo);/gi,'‘')
+    .replace(/&(rsquo|apos);/gi,'’')
+    .replace(/&(bull|middot);/gi,'·')
+    .replace(/[\u200e\u200f]+/g,'');
+}
+function escHtml(str){return cleanPostText(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 // Escape for both HTML attribute values and the single-quoted JS strings
 // inside inline onclick handlers. Backslashes must be doubled first, or a
 // title ending in "\" escapes the closing quote and breaks the handler.
@@ -6175,14 +6313,14 @@ Object.assign(window, {
   <div class="modal" style="max-width:420px">
     <div class="modal-header">
       <div class="modal-avatar" style="background:var(--accent-strong)"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4h3.2l1.8 2h6A1.5 1.5 0 0 1 17 7.5v7a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 14.5v-9z"/></svg></div>
-      <div><div class="modal-title">افزودن به فولدر</div><div class="modal-user" id="folderPickerLabel"></div></div>
+      <div><div class="modal-title" data-i18n="save_folder">Save to folder</div><div class="modal-user" id="folderPickerLabel"></div></div>
       <button class="modal-close" aria-label="Close" onclick="closeFolderPicker()"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
     </div>
     <div class="modal-body">
       <div id="folderPickerList"></div>
-      <div class="folder-new">
-        <input id="folderNewName" placeholder="نام فولدر جدید..." onkeydown="if(event.key==='Enter')createFolderFromPicker()">
-        <button class="modal-btn modal-btn-primary" onclick="createFolderFromPicker()"> ساخت</button>
+      <div class="folder-new" style="display:flex;gap:8px;margin-top:12px">
+        <input id="folderNewName" class="sug-field" style="flex:1;margin-bottom:0" placeholder="Folder name..." onkeydown="if(event.key==='Enter')createFolderFromPicker()">
+        <button class="modal-btn modal-btn-primary" style="flex:0 0 auto;padding:10px 18px" onclick="createFolderFromPicker()">+</button>
       </div>
       <div id="folderIconRowPick"></div>
     </div>

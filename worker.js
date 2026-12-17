@@ -796,15 +796,29 @@ function extractNumber(t) { const m = t.match(/([\d,.]+[KkMm]?)/); return m ? m[
 // Decode the named entities last: `&amp;` must be expanded after the others
 // or "&amp;lt;" would be decoded twice and become "<".
 function decodeEntities(s) {
-  return s
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"')
-    .replace(/&#x27;/gi, "'")
-    .replace(/&#39;/g, "'")
-    .replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(Number(n)))
-    .replace(/&amp;/g, '&')
+  return String(s || '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&(rlm|lrm);/gi, '')
+    .replace(/&zwnj;/gi, '\u200c')
+    .replace(/&zwj;/gi, '\u200d')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&mdash;/gi, '—')
+    .replace(/&hellip;/gi, '…')
+    .replace(/&laquo;/gi, '«')
+    .replace(/&raquo;/gi, '»')
+    .replace(/&(ldquo|bdquo);/gi, '“')
+    .replace(/&rdquo;/gi, '”')
+    .replace(/&(lsquo|sbquo);/gi, '‘')
+    .replace(/&(rsquo|apos);/gi, '’')
+    .replace(/&(bull|middot);/gi, '·')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#x([0-9a-f]+);/gi, (m, h) => { try { return String.fromCodePoint(parseInt(h, 16)); } catch { return ''; } })
+    .replace(/&#0?39;/g, "'")
+    .replace(/&#(\d+);/g, (m, n) => { try { return String.fromCodePoint(Number(n)); } catch { return ''; } })
+    .replace(/&amp;/gi, '&')
+    .replace(/[\u200e\u200f]+/g, '')
     .replace(/\n/g, ' ')
     .trim();
 }
