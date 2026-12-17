@@ -7,6 +7,53 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>مدل DeepSeek V4.1 Flash؛ دسترسی رایگان به یک مدل کدنویسی از طریق OpenCode پروژه …</title>
+      <link>https://t.me/devtwitter/14390</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14390</guid>
+      <pubDate>Thu, 17 Dec 2026 12:46:01 GMT</pubDate>
+      <description>مدل DeepSeek V4.1 Flash؛ دسترسی رایگان به یک مدل کدنویسی از طریق OpenCode پروژه OpenCode دسترسی رایگان به مدل DeepSeek V4.1 Flash 1214 را برای مدت محدود فراهم کرده است. این دسترسی فعلاً از طریق خود OpenCode امکان‌پذیر است. نکته قابل توجه، نتایج منتشرشده این مدل در دو بنچمارک مرتبط با کدنویسی و تعامل با محیط کامپیوتر است. ️ مقایسه امتیازها با Claude Opus 5.5: بنچمارک| DeepSeek V4.1 Flash| Opus 5.5 Terminal-Bench| 61.1| 66.4 OSWorld V2.1| 83.3| 87.2 این نتایج نشان می‌دهند فاصله عملکرد دو مدل در این آزمون‌ها محدود است؛ البته امتیاز بنچمارک به‌تنهایی معادل عملکرد یکسان در پروژه‌های واقعی نیست. محدودیت‌های دسترسی رایگان: پنجره کانتکست: ۲۰۰ هزار توکن نسخه پولی: پشتیبانی از کانتکست یک میلیون توکنی دسترسی رایگان: فقط از طریق OpenCode و برای مدت محدود ️ روش استفاده: ۱. ابزار OpenCode را اجرا کنید. ۲. دستور &quot;/models&quot; را وارد کنید. ۳. مدل &quot;DeepSeek V4.1 Flash Free&quot; را انتخاب کنید. این امکان فرصتی برای آزمایش مدل در پروژه‌های واقعی کدنویسی و ارزیابی عملکرد آن بدون پرداخت هزینه توکن است. منبع خبر و جزئیات بنچمارک: https://alphasignal.ai/news/opencode-silently-upgrades-deepseek-v4-1-flash-to-83-3-osworld-score-for-free @DevTwitter | &lt; Abbas Bahadori Pour /&gt;</description>
+    </item>
+    <item>
+      <title>بازی ساخته شده شمشیر زنی فارسی با astra 6.3 با الهام از انیمه شیطان کش https://k…</title>
+      <link>https://t.me/devtwitter/14389</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14389</guid>
+      <pubDate>Thu, 17 Dec 2026 11:44:57 GMT</pubDate>
+      <description>بازی ساخته شده شمشیر زنی فارسی با astra 6.3 با الهام از انیمه شیطان کش https://kage-blade-of-night.copperzebra22.chatgpt.site/ اوپن سورس https://github.com/tohid-ab/kage-blade-of-night-anime @DevTwitter | &lt;Tohid/&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/seT-tZEHxCQpeMg122frOrtVsFNPJbF3HmPN0l5DPG5u0MpmioCGOGOR1FtBpOnehJ30qDyV5h518Yu7bzvRVoNMpJ-HDYIFla_2VgBbF-ae1w48UmuosRMQNnwk7-83ynPM2H12yFkXDITWSFV9QUFSNohP78wrs4wbuzaydjpPXkWYbMjw8xzBT-iJ3tmiLjo2hD2W1utlLeHj3tX-pDqFpcoY7xM1n7FlJlgyU-3JacA450KpouQW7DnwOUJrNvjsQhnN0fYo5YIfWIRJmAhd_De02S1-Oh0OXqM5I8QEsLhu3iPDWDWcjzoKAzZek2TK3wgFLms8ycrkbPEbSQ" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>بچها، contributions خیلی خفنه نه؟ حالا اگر یک app مستقل بود چی؟ یه پروژه دارم که…</title>
+      <link>https://t.me/devtwitter/14388</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14388</guid>
+      <pubDate>Thu, 17 Dec 2026 10:32:48 GMT</pubDate>
+      <description>بچها، contributions خیلی خفنه نه؟ حالا اگر یک app مستقل بود چی؟ یه پروژه دارم که contributions گیت-هاب رو به یک app مستقل تبدیل میکنه نوشته شده با Rust، قابل شخصی سازی پایه ای داره اما خودم ازش استفاده میکنم و واقعا عاشقشم! فعلا نسخه لینوکس و appimage داره https://github.com/MortalSyndrome/heatmap-desktop @DevTwitter | &lt; Mortal Syndrome /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/kDVJgWv2f2zXXxBPognG7y7B9G0wf2DlfISvDfgS2nf_vcr-QDgaoLEgsTNZDl5GJMSxSFCqH3tkiqNWKsbtv_6suxOKL-V4UUCu2dqJbaHiK3k6hJ9RBvXk-T1ScA7cMgNBF9Mf4C6DVwpCbjGp0JrNGxLmH2AUbTrcQQzMTAfxLJpFq7KkXyBsJdIGvnYUNZzQ1-nSiAE4TrbrFtMzuBTYUkuUwvMKa6aojyfbdI5vHpb2hxjbmLEQOT1FadToOzTwcszClksmxf6KjJLxI2C2629w5g7bh1rUT8J65QZoyPxk2vApPLbgDxQMc62VOYu21d0FC3a9sxJhVHZfKg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>اکانت Claude بن شد؟ 😕 مثل علی‌بابا، جاباما و باقی سازمان های بزرگ از تارس، کلاد…</title>
+      <link>https://t.me/devtwitter/14387</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14387</guid>
+      <pubDate>Thu, 17 Dec 2026 08:33:01 GMT</pubDate>
+      <description>اکانت Claude بن شد؟ 😕 مثل علی‌بابا، جاباما و باقی سازمان های بزرگ از تارس، کلاد رو بگیر با تارس Claude رو با تا ۹۰٪ تخفیف و پرداخت ریالی استفاده کن؛ GPT، Gemini، DeepSeek، GLM و بقیهٔ مدل‌ها هم همینطور. ✅ تا ۹۰٪ ارزون‌تر از قیمت رسمی ✅ بدون کارت ارزی، شارژ با کارت بانکی ✅ بدون محدودیت ۵ ساعته ✅ تضمین بن نشدن ✅ تضمین بازگشت وجه ؛ راضی نبودی، اعتبار مصرف‌نشده‌ت برمی‌گرده ✅ چت، API، Claude Code و Codex همین حالا ثبت‌نام کن و اعتبار بخر ⬅️ https://tars.chat/s/dzgq9c</description>
+      <enclosure url="https://cdn4.telesco.pe/file/DyRFSqgrybPdajh3EqKQ8WNyJN9FN1vl0-jigdFLWiL9PFuOEcPAvfZRaDhGpvUzE8BCyZy7q9o2m7BrqUAIZPbXVuGx2X6gL7eN_cgioA84ShblmFc7XcwVl739M8t2INGObJowdyoQkY6HJvL1xasOZVLX-ns_xuUZfYOKPtgc4BUZg3IouZkh0B8oqKZLtGh9hQwbx1D2aCEwyg1ux8vwKvxF7nWW4MWspTF0B4kDuPgTgY-l42P6RAwQTy5huTc6B-Kb4xgUrumy_RlFCI_xgIYYJQadXr38Pv1HmN6AYbMApV5NdaEoHcSYV4N_1OR7Ob60LqJhTcSFxePglQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>یکی از باحال‌ترین تست سرعت تایپ‌ها https://rive.app/realm/?post=hot-keys-aoxnto …</title>
+      <link>https://t.me/devtwitter/14386</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14386</guid>
+      <pubDate>Thu, 17 Dec 2026 07:40:57 GMT</pubDate>
+      <description>یکی از باحال‌ترین تست سرعت تایپ‌ها https://rive.app/realm/?post=hot-keys-aoxnto @DevTwitter</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Yx2TYoVJNJovdUHHd4b1MMG7YteRj1CsrFx_yzm3U2M_DKJVJIli7D83dve5cvEkeildCjR1OBjgTM0RtIQVWUcnhZBwTsIF9j2hTSwTBMQ5at9div6YafIGkfrsIHhqCR1QE3VrfXkGm3Kymf4RrLSe3ICgy2-wbK2G4A8OSPUj0Twdgm599YGBynVzuSvPiEVwuwaYfvRRHGjweRTjSsKT2HUL_Infq4uw1d6RvigTOgHVc2QAQtHkM8R69fhpTVk9UYPQnePvwknHNObJ4f13UjzZ3lXAp458-ztX64WPN4M0eCxyA8VTv5vP6zeilcuqcYJd8yKKYAxpi-z0-Q" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>دیگه وقتشه با Task Manager ویندوز خداحافظی کنید! چینی‌ها با Rust یه ابزار ۱۰ مگا…</title>
+      <link>https://t.me/devtwitter/14385</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14385</guid>
+      <pubDate>Thu, 17 Dec 2026 06:43:53 GMT</pubDate>
+      <description>دیگه وقتشه با Task Manager ویندوز خداحافظی کنید! چینی‌ها با Rust یه ابزار ۱۰ مگابایتی به اسم Argus ساختن که روی GPU اجرا می‌شه و ۱۵ برابر سریع‌تره؛ قفل فایل، پورت باز، تاریخچه ۳۰ روزه و AI هم داره. یه تکون دیگه بدن خود ویندوز رو هم جایگزین می‌کنن! argustask.com/en/ @DevTwitter | &lt; Elsiom /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/afh2sdWQmTRLFoDSreREoWD1Ieb2BzGPAIolzyyxWUerp0jhCkne1qRBPUD7ehlNaPLfL2MD-7HdtpYRrTsRykFZJRl9360NEHUP0u6MlAKqt8SGxJLwPHH4a5DYvkrB1CusmP82R0R30IwxdI7xz-b3ZL1usOh0qDu33bYwgS2xQ9PB-KftKCHTZZjEUhxlExHJZAqOCL8BqNrAwfAMylFas3rvwtTbBPr7I_n7XPPHgeGv2qaut3aeh0q1MPwSQE5X6zq3tgNch-kmN0cd5J99gVCLCs4arXfKRTD4YJdtqUdKn1cueePgP3kI1UQlxve79BYyRaUKTYs2hYhUkg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>✨ تولید عکس و ویدیو با پارس جی‌پی‌تی و مدل‌های جهانی 🎬 استودیوی کامل تولید عکس …</title>
       <link>https://t.me/devtwitter/14384</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14384</guid>
@@ -108,7 +155,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14372</guid>
       <pubDate>Wed, 16 Dec 2026 12:34:14 GMT</pubDate>
       <description>پروژه SecLab رو با هدف آموزش تعاملی و عملی مباحث امنیت اطلاعات توسعه دادم. توی این پروژه می‌تونید مفاهیم امنیتی، رمزنگاری و انواع آسیب‌پذیری‌های وب رو در محیطی آموزشی و شبیه‌سازی‌شده تجربه کنید. مشاهده پروژه: https://seclab-delta.vercel.app سورس کد در گیت‌هاب: https://github.com/7Na7iD7/seclab @DevTwitter | &lt;Na7iD/&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/sgYK_JfjNu64VXF5JmuvGLkTJN586mxKvjqvwVcLTBcEuz6m3Ho_y9HaAGttjrU5viwo_aZe_yoLogjV_vo9btfTkki_FsmW1AKipijAuOOc03bWpRtBhEMAN7L5yRQynZ7CauYR98HRvu8aDoGj6Z8jJiVj8yuYgAAGguRI8OE06q4kRNra1h9xf75sRs9P6QepPUS5Gudu8QzFDpD6y6FvdE7vQq55ud9vtsmreWVyaiEEXhkYWDyiZxxfEeRRonO4EYTgvYHj0KhNPcg8QBz8kDPe4LarNGzbT9JpZAGUu_uzmw9BATez8ke0OuH39Tk5nJourOzGrhM3Wmc8YQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Ra75QYQQMpooXLhWIlhqE-OGCR12KdWNSmZ1t3JF6RGWt6k9MuA4F9z1QHt5fGNCbkPvY1P_p8SSnQzR5CV44vjsZ_nn7I_Qf2Bd05vxrW1bHIt8zIlwdSX7VtH5tF5NX3WZAp8hEUN4Dc1cOKofu87EcCggoAQnt8XLAGB2RJvJ4AuwBQ6UhRWdOMsnkTpTIr9_g68JGy6oU-YuQx9obXmAJiAUBb59IuEjAPpK3W5nuOq0C2VJvAjMh8KqqXJBtWKgx2GSUQxj-RnsTm_0JnIY9RC7pOP1DI7I1R5nXYNidEqGbp8rfGfRoXTBMFFsGaQcaCmFx2vt4Hlry_2x5g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🍉 به مناسبت یلدا، ۹۹ درصد تخفیف روی مینی‌دوره فرندز! 🎁 تا ۳۰ آذر شما می‌تونین،…</title>
@@ -116,54 +163,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14371</guid>
       <pubDate>Wed, 16 Dec 2026 10:34:49 GMT</pubDate>
       <description>🍉 به مناسبت یلدا، ۹۹ درصد تخفیف روی مینی‌دوره فرندز! 🎁 تا ۳۰ آذر شما می‌تونین، مینی‌دوره آموزش زبان انگلیسی با سریال فرندز (Friends) لینگانو رو با ۹۹٪ تخفیف تهیه کنین. 🤩 مزایای این دوره: ✅ ۴۰ جلسه آموزشی با دیالوگ‌های سریال فرندز ✅ آموزش کاربردی لغات، گرامر، تلفظ و اصطلاحات ✅ تقویت همزمان هر ۴ مهارت ✅ یادگیری مکالمات طبیعی و اصطلاحات پرکاربرد انگلیسی ✅ دسترسی مادام‌العمر به دوره ✅ پشتیبانی نامحدود و ۲۴ ساعته اساتید لینگانو همین الان با پرداخت فقط ۸۵ هزار تومان ، مینی‌دوره آموزش زبان با سریال فرندز رو از طریق لینک زیر تهیه کنین. 👇🏼 🔗 خرید مینی‌دوره فرندز با ۹۹ درصد تخفیف از این فرصت جا نمونین. 🔥️</description>
-      <enclosure url="https://cdn4.telesco.pe/file/O5A63Q9ZqzgmthjMAXYSWAnLr2rex4SbOevixffYa0jz3VmximVAxhVAhvJsVblm6g-qTiwMTKkeycnEJUeGSiXOGCXBvM4OkUd00AFLvS3oVq0P5s-Ml5bkpll5q_6N2qafGOiHzRO-TM3FzN2EkvC7IJlti-R29KIFx4rIJwisriNYWXGAazU_AsmKeVRqFcEDU2NwHGeP7LXEW1RCYHU-W5A2TJo03pTjUoU_5wKdsuCburMfhNDINAZQACXqhezSamtK9Mbf1H0PEYBXtFc50n8prtu-UTYeDh3CyqJd_UVFnt8jm7KOXTQ-ZXtXL2uA7sIi9hMIn2ZmVldDbQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>سوایپ تمیز https://adityaraotole.com/playground/swipe-buttons @DevTwitter</title>
-      <link>https://t.me/devtwitter/14370</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14370</guid>
-      <pubDate>Wed, 16 Dec 2026 10:15:16 GMT</pubDate>
-      <description>سوایپ تمیز https://adityaraotole.com/playground/swipe-buttons @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QTCHSpaJdp1Sr1Feo4ocs0XIruFVAI1LTv6f8G7b02Nnou89mvVd4BR5K_E707BS5wO7hdNX21w3sR17GviYhDifH_a7dgMX3IVRFPZxBMWraT1qLUfExJ9TWKnZSBQSElqA9vVVdGwlRb9NZystInYfjJ7nrYHvwoWBb75XR8QJrTunJNwhM0z9LgQYCRCMb4xODAFn0vZERPn4bSs1d54DdXI4ZYQy8FFIjVzZ8Z9Ty7Y9fx43pjaELWEbVgCrq-ZDVHR9WxVgOwcjv9xbdEDwFLAr7yftpbPb0U0N4AQZQdCntaYnmlS3twzKuN4pIqwfUsj_rLgN1yInRYFwdg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>عجب وضعی شده ورژن جدید Chat GPT Astra 6.3 میتونه تکه‌های کاغذی که خرد و ریز شده …</title>
-      <link>https://t.me/devtwitter/14369</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14369</guid>
-      <pubDate>Wed, 16 Dec 2026 09:43:01 GMT</pubDate>
-      <description>عجب وضعی شده ورژن جدید Chat GPT Astra 6.3 میتونه تکه‌های کاغذی که خرد و ریز شده را دوباره بهم متصل کنه و نوشته‌ها یا شکل روی کاغذ را دوباره بازسازی کنه! @DevTwitter | &lt; عصب کُش اعظم /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ukiKI9a2H13ph6ks7za_invXznv5B01lGviOT6lpdhOUeNFGR7nCm6_MS8y_tnuL0oe9MvhMO3iY9NutT8bbnJHcD8oBEYojwp9IpQQoPhWY9vMjGcfeHHAuX3orDAI6w3EPMEIfcWtGEkJFX7DbZB49NOluwJrKBdeirzyEQK0xK1247kUa6Nd7rlvlJnDqgF_xBnPxjamvM3ZIiYbFdVu5lPT4EdfEs89uc1-L48OMxS3aONDcZ46GzQHlfMTffv9FspNcQchbbh-ZEBNwGvKRegXPkL4CiOTFK6KX3anOBsL9FDdoue9SdSz4xwItpvEfvRYKdQijfNJVJCafSA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>توی این سایت ۱۲۴ کتاب در ۱۳ حوزه مختلف ریاضی و در ۳ سطح، از دبیرستانی تا پیشرفته…</title>
-      <link>https://t.me/devtwitter/14368</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14368</guid>
-      <pubDate>Wed, 16 Dec 2026 08:42:01 GMT</pubDate>
-      <description>توی این سایت ۱۲۴ کتاب در ۱۳ حوزه مختلف ریاضی و در ۳ سطح، از دبیرستانی تا پیشرفته، جمع‌آوری شده. می‌تونید بین کتاب‌ها بگردید، کتاب موردنظرتون رو پیدا کنید و مطالعه‌ش کنید. لینک ( https://abakcus.com/book-lists/free-math-textbooks ) @DevTwitter | &lt; Reza Jafari /&gt;</description>
-    </item>
-    <item>
-      <title>اگه برای تست Github Actions مدام push میکنید سخت در اشتباهید. با greenci میتونید…</title>
-      <link>https://t.me/devtwitter/14367</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14367</guid>
-      <pubDate>Wed, 16 Dec 2026 07:41:01 GMT</pubDate>
-      <description>اگه برای تست Github Actions مدام push میکنید سخت در اشتباهید. با greenci میتونید workflowها رو روی سیستم خودتون اجرا کنید و بعد از fixهم، از همون step شکست خورده ادامه میده. با Rust نوشته شده و MCP هم داره. https://github.com/EL4CTEO/greenci @DevTwitter | &lt; Mohsen Khodabakhshi /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Bq_YRZk7pAP1DR3GLDGSE-577dNeC2dXv4QGfxW_92-McYBV1HyokPIndB5TqOh7OJyfZYqKviQJase6HE6nwXRRWLJX4mXQKmo27whtzZbCIsvfSEMeDEWUozzJROU-7IyVYn_fMFTH9wfgCHnE_JUiCHsm9ONYw1rjH_SG0vXRNuA89xZej2lbU9X2Kp6UV112WvCroXZpRQ9fD-6wTNBmhvjMluWlSEPWIcfD_3zzpMJJaME3Byk4Cyeq64HtMneHr1zD5NfGmXCZI_2wb3dJuHVAEJS5sScgqQchUc2_R0tvTc7yqdLTvgAxTn4twqoTICCB1pXGU8P41MULIg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>مدل persian-v3-turbo برای تبدیل صدای فارسی به متن واقعا خفن بوده تا اینجا، و کام…</title>
-      <link>https://t.me/devtwitter/14366</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14366</guid>
-      <pubDate>Wed, 16 Dec 2026 06:35:37 GMT</pubDate>
-      <description>مدل persian-v3-turbo برای تبدیل صدای فارسی به متن واقعا خفن بوده تا اینجا، و کاملا لوکال روی لپ تاپ خودم(مک M5 و خیلی از لپ‌تاپ های دیگه) اجرا می‌شه. ببینید من قبلش با Whisper large-v3 کار میکردم و مدل سنگینی بود و همه اش لپ تاپم داغ میکرد. اما اینو که کلاد بهم پیشنهاد داد خیلی عالی بود که الان میگم چرا: طبق آماری که ایجنتم درآورد، Whisper large-v3 با اینکه خیلی سنگین‌تره (۳ گیگ در برابر نیم گیگ)، تقریبا دو برابر بیشتر غلط داشت: از هر ۱۰۰ کلمه حدود ۳۳ تا غلط، در حالی که persian-v3-turbo فقط حدود ۱۶ تا. تازه ۴ برابر سریع‌تر هم هست. نیم‌فاصله‌ها و املا رو درست می‌نویسه، لحن خودمونی رو هم دست نمی‌زنه. نه اینترنت می‌خواد، نه هزینه. تنها ضعفش اسم‌های انگلیسیه که هنوز گاهی قاطی می‌کنه. اینم لینکش: https://huggingface.co/givia/whisper-large-v3-turbo-persian @DevTwitter | &lt; Matin SenPai /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/A9GgGgXFYJ6UHWVU_L3Oq7zps85--_CU91Xwm7nrd1dKZLFPIJBDtU7i5B7rOMLHC7LBXSAgtfxV94yIuKzjKRuP_1AgGQgEqKFYnr_l7W-17eLEWvaCJxOVVmoFUcGxuX-zqBFOndM6e9G4LYeyZ1Sk_8eGUwpHRwzzzDTsTqzW5VtdhXpIVTGKWYeOOBP9C_m_5dHn2XJ8oehqofaQhUOeoIo07clCB9mXM-TesabMUWTaqVCW5uxLS-DwOKQKFhCXDbCjBLHJA_-OKdMtARYGE3z-SJMKGNGE7bxvLa7mehhLz9dBOssMBYp54fBqPsDiGGFIBvHAhxSWZ3EgVA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔥 آفر ویژه ChatGPT Plus با Codex فعال اگر قصد خرید اشتراک پلاس را داشتید، الان …</title>
-      <link>https://t.me/devtwitter/14365</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14365</guid>
-      <pubDate>Tue, 15 Dec 2026 19:30:00 GMT</pubDate>
-      <description>🔥 آفر ویژه ChatGPT Plus با Codex فعال اگر قصد خرید اشتراک پلاس را داشتید، الان فرصت مناسبی برای تهیه آن با قیمت پایین‌تر است. 🖥 امکانات اشتراک: • دسترسی به مدل‌های پیشرفته ChatGPT • کدنویسی، توسعه و دیباگ با Codex • تحلیل فایل‌ها، تصاویر و اسناد • تحقیق، تولید محتوا و انجام پروژه‌های تخصصی و مهم تر از همه دسترسی به مدل Astra 6.3 😄 💰 قیمت قبلی: ۳٬۵۸۰٬۰۰۰ تومان قیمت ویژه: فقط ۲٬۱۶۴٬۰۰۰ تومان ⏳ موجودی این آفر فقط ۵ اکانت است و پس از اتمام موجودی، پیشنهاد پایان می‌یابد. ❗️ برای خرید و ثبت سفارش، همین حالا به @Dai_senpai پیام دهید. SENPAI ROAD | سنپای رود 💎 سفارشات و پشتیبانی @Dai_senpai 💎 نظرات مشتریان @senpiroadtrust</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pQtZVUyZmbrOkUP46wIrxt3Juj8feQFZzrDVrWEfnYqA4W4wu3c8L3r2PsnGAEXSjqtRg2oEeT3Rb6hG37jxh61LIzWLvUVr9miOzeNM-tYXrJ7Tnvp0vVeUWK3gnV3tRVPQ0BZ1lIU89qTNoogfC8O3a2uvcB-3qFhcqAVV1lDZbP5ZpoScN_q2h_Ej3-Dg57HAzLgY9CEewQ6C4Bop1QmLm83cbNzfwhrAauJegL38AU8V_vVsTQEiX34PoNpxL1gu8E03YPdscsGAKbN_zA31nY8hN1BocfsKuz_SWYKBqqG8K5wp5okrPXX2JAalDABHtHWlR20p34UCOuB_3g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/AE3bCeNlEhXtClDGDfUg60MtmjRGY3wFtjOij7GXYlTYxoMZzlSsUcs4VJW-HnmDOEOsXzOjaws9I5SZXOkClPr_n50yH_tsCecjQ7C4bAoP4YVoGeuoWIyj3WJRkllPPHLAzIW2YhA-LTdRRM3A7gIEajjMFzVhRIWZv74Ofp1cKE5huHpv9-25prxLuPMHE385fzDB5kxxubts9aSnRtXf47PJku5YgaBnwhhKmgwESJB_UfKeZRIAahk8-z8hX05J9xXdT_kpBX4WXIg-vpfy6f9Px6vf9friyF5njky1H6N-XQLbl-eC-q9-r0VqEf-mrr2QrAYHu1dobxWU7w.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

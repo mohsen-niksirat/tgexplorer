@@ -7,6 +7,14 @@
     <description>Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488</description>
     <language>zh</language>
     <item>
+      <title>QuietAX: 隐藏 macOS 系统保护图标的菜单栏工具 • 自动隐藏「系统与 App 保护覆盖」菜单栏图标 • 监听解锁和图标重建事件，及时重新隐藏，部分…</title>
+      <link>https://t.me/zhetengsha/7786</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7786</guid>
+      <pubDate>Thu, 17 Dec 2026 10:01:14 GMT</pubDate>
+      <description>QuietAX: 隐藏 macOS 系统保护图标的菜单栏工具 • 自动隐藏「系统与 App 保护覆盖」菜单栏图标 • 监听解锁和图标重建事件，及时重新隐藏，部分场景下图标可能短暂闪现 • 支持后台运行和一键恢复图标，使用时需授予完全磁盘访问权限 https://github.com/maxchang3/QuietAX 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #macOS #菜单栏 #开源工具 😊 折腾啥｜海外云服务器</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Xvpbri_TlZAwddAzPQqICjDUBSuu8elm1KoTJ5D7Yd1AhRoTcuElEDjHNDlR1j66GeZPi36gThtiMx0m0TCoTsWcfD0I8_uHWzIJwWcN828JXYhLkIAAeMpKC8VXOp21Yf596whswQwfHM0IJdJMMccArFifeEU9HvxCdCVAwYklCSklfpna_yuQe1wHdq2j52-agxLvY-L9esrWZJiEI12ZBIDbu1Qcl_YpGss4og2T4nnpqS9fzcBGSL9xbCJ-E4KsEk7Iiv73aRvIgkZIG726Y83Ylw0OIeCIOLexhkjlevd4oqtV-oYf6iW6r_hOGeYYSJh0UMLCCMkZGretvQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>⚠️ 涉及剧透 ⚠️ 涉及剧透 ⚠️ 涉及剧透 酌情观看娱乐一下 复仇者联盟5毁灭日 比复联5好看 ▎ Source 🧐 合集 💬 群组 😄 恰饭 🥰 …</title>
       <link>https://t.me/zhetengsha/7785</link>
       <guid isPermaLink="true">https://t.me/zhetengsha/7785</guid>
@@ -36,15 +44,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7782</guid>
       <pubDate>Wed, 16 Dec 2026 13:03:01 GMT</pubDate>
       <description>vm2api: 基于虚拟机隔离的 AI 订阅转 API 网关 • 支持将 Claude 和 ChatGPT 订阅接入标准 API，兼容 OpenAI 与 Anthropic 协议 • 在虚拟机或容器中运行官方客户端，支持独立硬件指纹与网络出口 • 提供多账号调度、配额管理和租户密钥，商业使用需取得书面授权 https://github.com/dofastted/vm2api 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #AI #API #虚拟机 #Claude #ChatGPT 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/TGy4mV-N-SdIGr1UIsKTMjJmGJg-FyugBV51JRX-YXvVYxVR7gF2DsSt4WW4t4e976HxoD5w_aMlODIauncL58bAUnhgNkvS3qsvhilR3ZYAP3lVldFdDPZ7rGfHMWh4lh1-qxhx2YeHJ0ougxUDBPSEBOjkMPPBXBq-JKEswOm7MP1C0jgWurUK9OufNFfUi9JArz0ueHSwhF-oPjYMWpf5qRdwQDpIrmRUTr15DzEUnr5FJgRSHRJp4HCLy4QVysq5FWQJperTxRrh_Y57XZ88ObxoQZmGV9gDjZNOBrjqQ4X3d47W83AkDvFdVYmYcvg2HCAg7raa31_8DZNULg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>anclav: 刚开源的 AI 编程智能体轻量级微虚拟机沙盒 • 基于 Rust 开发的新项目，支持 macOS (Apple Silicon) 与 Linux…</title>
-      <link>https://t.me/zhetengsha/7781</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7781</guid>
-      <pubDate>Wed, 16 Dec 2026 12:02:50 GMT</pubDate>
-      <description>anclav: 刚开源的 AI 编程智能体轻量级微虚拟机沙盒 • 基于 Rust 开发的新项目，支持 macOS (Apple Silicon) 与 Linux (KVM)，约 0.5 秒为每个项目拉起独立 Linux 微虚拟机，适配 Claude Code、Codex、OpenCode 与 Antigravity • 内置 smoltcp 用户态网络栈：每个环境独立绑定 WireGuard / SOCKS5 / Tor 与本地 Fake-IP DNS，隧道断开即 fail-closed 断网，绝不回退宿主机 IP • 编辑器留在宿主机，代码双向同步并自动隔离 .git/hooks；API Key 仅存于宿主机加密 Vault 由代理注入，提供桌面端、CLI 与 MCP 接口 github.com/anclav-dev/anclav · 官网下载 #AI智能体 #Rust #MCP #Linux #macOS #开源工具</description>
-      <enclosure url="https://cdn5.telesco.pe/file/gEVfsc3kECRatyp7SDBf2gvuHDD9uuPe-xsY7h2WMbqpoqVv--1fQ8aRL5i-LwPfn7ukYF0hKSEHRbq3vdhAaM6l41GgeYaB5aFfZCe3HZTw1HrEClGUK9H1aWwLJIpm61ubLxD9-AF0rljYovK2VIs05N6GLyIXNIxU4l1bUWEqhI3GVYqxEZyPy0SeDdiQJ3SCVTv1MUKpd0jFgoex4xwvjs9AFzmTQGbUWPNwrYTOVXeVqJovSytWJaSiuq6L_PzSTfqsY1nHTpxgwwMqCiswnPiYGqIaTxTwH6Vj4GN9kdcYSAR85OPV184s0WHDdo96aXJMI_g11odfPsQz8g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/SuMH85vVvGyqpMNVb-pJGZSOJVwl-s7LrODPvy885LcEAhyI2cG5-hokVr9QimFzsAmnwVneRGsp3_cVNTlx4hguDIYUbWhmIFeJVx4LrMD45HarHbNkjczLBcyFol45uI96V1qp_ORrBiKL6velg2kq4ERzMald3oivb8JlyLdULVag8hOtRQ9VmbbpUf6qBsAamGaT5KBX4whkBfnbiN2oDdpEPBme3btgHmpgRKxKyxFp59r7QMavYgY3ecX-kagRr-UjEdzjmH9V7Q5ayjWGgry2u4xBl1GzRH3_Bbf_KyDvlUydITR2VJCPVPnmjSIrlcEDzDrBAKgJC3Nj8Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>#互推 【音声&amp;涩涩】 永不消逝的音声 【科技分享】 折腾啥 【小说分享】 日更100 刺猬猫菠萝包起点飞卢小说有声书txt分享 【苹果限免】  App St…</title>
@@ -59,7 +59,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7779</guid>
       <pubDate>Wed, 16 Dec 2026 10:08:53 GMT</pubDate>
       <description>好好好 终于看到了消息里的智能回复 太智能了 🤣 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #AI #Apple #iOS #苹果智能 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/NHM_RTvCql4vDbTkt7H82LCro-eL02iBV7wSByQ2dJplRU6j5JZ3MHdywWWmgzGBTkuhaOQmo9Cnt2ogb49MsPbGLMbP4l34A64pEP92i4i84qxAZxZt5LcqeOwOG6yDOoZ9Iv0ZsGJH8YDXwdV23FFoPuBQtE8hpvz-gJBNV5dLJAHmmPQpo6Dv6Mvad7md14iIj2cACxf7k0nT7dZIciZVKyQGjPe0QmgbgsfYT1glLs4fssk9Mibv5NgpwtsNUDViL7kzNSS8EmdIfkJXKy1zseUuKIUb4M0LBBKKhs7pG39vkgny5L6P5cxWgYYFE0EjnrHGQHhQ2-YMvV4KgQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/Zx36bzOCeDVM9IoYWh3iu5dUIOISPNPjniHvbZbMwfayrQhD9LjaOpt2LgmLwx9zYNNpd-skttec5HB9uk7uPbzqL0J-4AqLIfd1js5MvwJZq4UTuApCH5ESlSQ-3L5BWxPgqAdb-titsCsL2pn0t-lKYOG3_z9Xbm2wDv7ZVx1kyhEeQxdxnu5AFQ_qnwZgkomgoo2x6G6KXydXrlH7EorWwttjq74xldI-z70r0f4aK17jmy5dcEHM8kEFDqTbwuqSEIF2IZwZdQaGNO7uEIqnyqiknvRx3VQP7404qavIgGyZNgc0UhtNLrtExRxgmrajN8MTvQqnei8ZsA8Vsw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MicMask: 开源免费的 Android 端实时 AI 变声工具 • 基于 RVC 在手机本地转换音色，录音全程留在本机 • 通过 Shizuku 注入麦克…</title>
@@ -67,7 +67,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7778</guid>
       <pubDate>Wed, 16 Dec 2026 10:02:21 GMT</pubDate>
       <description>MicMask: 开源免费的 Android 端实时 AI 变声工具 • 基于 RVC 在手机本地转换音色，录音全程留在本机 • 通过 Shizuku 注入麦克风，支持 QQ、微信和游戏语音，免 Root 使用 • 支持导入音色模型、音效包送麦和文字转语音，骁龙 8 Gen 3 实测端到端延迟约 300 毫秒 https://github.com/Taocrypt/MicMask 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Android #AI #实时变声 #本地推理 #开源工具 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/gowUafeKGWzsEB7XUcNn6CnFOriY72rf35AgyCuJDw4z663Ymjbf7pHHOadVzr3s5eGFgeC9kPZdzWU5Ql3MzGryC0inWAEEK-PjuHAEnnxzUkZXxJ_wYJhDAxMHQU-esOJUP-nd5cUChsySkmWzPsK0XaVwmZ42PGWdyJGcJEWWdqfzzQ29MrNa4Z1TvP1oB9hlVeaPnQYyqR_OI1Nl__HpnabidIgq9XQkpv5z_JdDdP-4PCReNQnLiaO9gbAVNgKJXHdALYHlHeGAAWVERAA_Guql2pjKR_VgTLz1ahrNcXe_D5PFGuUlaD2hzdvnGmCu5RNwMi-yU9b8-p6vVQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/jpt4RyL6dDgRezQGF7fD4Hfbuso67B6VIbkN7TgIeULCyhFEr-DLJ9tAtKtXcgym3aqwA0sDVKGzWoAus1NmuXN_uEkHd0AXY05yp2xvMIGMnXsXqflWgWelZAjZobo_mwQ4bitvmQkpFSw1UZ7RrFq_5Ebl1s7KVwo4qHas72lkRr1cqoX14sdt_h3XQdjkA7VORovFKSarRq210xpKIhMNDbBsyInGjWlhpzZY7J9KA33SgXaBwZiFKVgT2HkcdznKQSxQkzbITOl-OVidJMy1ZNbuciMRCkAm2Mhkp00nkeW4D4WTRgf5aGtLbSn8hnZ7By2sjb1teOdnqG1ALw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Bettbox Smart 接管模式 https://t.me/appshub_channel/623 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰…</title>
@@ -75,7 +75,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7777</guid>
       <pubDate>Wed, 16 Dec 2026 07:15:22 GMT</pubDate>
       <description>Bettbox Smart 接管模式 https://t.me/appshub_channel/623 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Bettbox #mihomo #Smart #代理 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/mbaace0UGKv8_zrc3G0iRZ8j0Jv_XqL6m9UdCY6TlA7ExknDw8FxMkDYopcaaDOWUdN4VRAdiuh0aMmHcAVa_-XuHWG5KztVhZJ0nGNLBgoPeqSAcoKmr1ohyEKUmIHkiFahQ49qA8lUDNU3yK_2ecrpnZ6NR7X6eHU5h_ugmyG_P38e-T1duOKQF53BVYbXOYhKPvzOOjCOkYhTlnvsxBFkdTEdEkhljLGYedXb9_NQdFmdUmeIf5JQupPMePKqSfH1zgHStHkCqcGHR-PmM4FSR7v2ZxrKhKvQ9rPcpprXM0cEZn1vET5UxusXW01QKjRR5LF62jHkyD82A9QuMA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/YNLlsrGEWRloYuHxAmGftAJX1RkoyciqPZ9uxmEQZxB5JsO-2AIImvDr_NNfnkhQVpEOqowbeiPci38Mj-JPjpjHghxYOMKbRwpw4kVQ30aq7VeNxVrCkK2J1AwNQPQDgSwhL9lqoLY0uG0fdal1HMHOuxTsqttP3fKzJw9r7tQAa7grW5yWpw27CFV5ZtI3W9SL91ZZZhcDQ2kQsF4e6OiX7y4GFtpGWILh23zZXUmyEcnJADtyerFrp2ZB05qG2ddz_F_HbivpRE0Cx5hwdtJtEs2VRdNMDgABpuhIJSuJO0JQR5GjTV0yafU1T9ha3lZWH-eW1msTH42Nli6bJw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Opusetta: 面向 Android 的设备地区与环境伪装模块 • 支持按应用配置运营商、语言、时区、定位和设备型号等环境信息 • 提供启动前风险检测、本机…</title>
@@ -98,7 +98,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7773</guid>
       <pubDate>Tue, 15 Dec 2026 13:05:32 GMT</pubDate>
       <description>Mosaic: 实验性的跨操作系统应用运行与兼容平台 • 支持在 iPadOS 上运行部分 macOS 应用和命令行工具，已验证 FreeCAD 等应用 • 提供应用加载、虚拟文件系统、图形与兼容层，并按需进行架构转换 • Windows 主机兼容支持正在开发，Linux 和 Android 等平台列入规划 https://github.com/CTRLZer0/Mosaic 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #跨平台 #应用兼容 #iPadOS #macOS #Windows #开源 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn4.telesco.pe/file/C4pVX08AISUiCcU_jIJTEQdrsrdDKHzwmJ6MDPEVw_nt1U0LULOczTDOzL3r5gt1JrDxcKCWUIaBEVynEY5Nh4L-NhaOFEhU-jpTVgx9XBWMcNFzKJkgD6GkuoUOCm3_oVmJhQ2JUDqDSc8vW-6FsoCuNa4pwgnb3SyEwPU439Le8z-F1_0pZL90UZ90nrPIcJ5hB3JlsEsi6NHlaS529QIbFux1YNpeA0RsYaAG3ij3Rvi1OyOT3xQEi1f_Mjp3is-JqBi0Poo0djhnZLXcu4X-xC6zuKG--WsokMMOu4H1GW1sADH4pNNSzFjDsK7VFtm-yjs900x4q1knXYBFZw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/jc32vvgII5FV78jAF45xKn5QxV2QxVzwMARCAIAjmNUdaW7UTr3UDc_5-nuFWqFTXSb-nUmKwevO8GgXOrEwTdkn6s3q--1uhDXpK8-PxW1DHouYcfAWR9a2vIO81NQNa6s380XI7_ROgTghR5IUZsj8BoDcwtj2Fsh6HLrsD4zMKWgh421gh42iMuH0Souw9ZT8M0bsaz35WuFu4WA3io65_BIbH8MSxY95C8aOJ3tbfrtZz93EXyY2UayLhY0mYPxBoGaT4EikaZgcp1U4go7y9eEpJ5-HdmVJPq4HLQ7_kNQyV4NSmF4J34VdPLoAGkez9p4t5LgbB6nAiR5IAw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>SnowAir 轻雪: 轻量化 Windows 截图与效率工具 • 支持区域截图、长截图、录屏和贴图，内置箭头、画笔、马赛克等标注工具 • 提供 OCR 文字识…</title>
@@ -106,7 +106,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7772</guid>
       <pubDate>Tue, 15 Dec 2026 10:02:57 GMT</pubDate>
       <description>SnowAir 轻雪: 轻量化 Windows 截图与效率工具 • 支持区域截图、长截图、录屏和贴图，内置箭头、画笔、马赛克等标注工具 • 提供 OCR 文字识别、翻译与演示画布，支持按需安装离线组件 • Lite 版约 4 MB，单文件免安装；专业版提供屏幕镜像、AI 大模型等功能 https://github.com/CM-idea/SnowAir 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Windows #截图 #录屏 #OCR #效率工具 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/vLZ8I7TXsPpC68PKPDJfnypeQxMbOU1gheXpheXIM_mqAPvLHHrbhQ2qm88YmJw8-4TfM4JXc366SS1t1qQ4YNt7n9Bh49aX8PIAyhWoN0g6LD4aGsz9AElc3RqkwKmLFwDovWBuryWsqey8tTlXBNYRvgMNBaGYxiYApdqE63K0SNMpaywNWnm6sCP10laJ2v074X2hWMHya5mbCS5ZcppTobedAsSJSDERHUfH2yq1trbvHOTwsk8FqqqwrOIAk8DEDrkgeEq9ZITicgUg4cZyMOSryj-qmz6PolDhlsCznpQDB5_YaQv0PfurL7fMmMjR-wyxNDgYDgTHy4r6SA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/g6vtdJuBejrVeVs1ArZaDp12zxgtuM-0EP2MynS88ZUbAhvQIUnK4l1ZbTsp7nSB0fl-GNEovDP7XMZDPRk-U11ssCEKBZoHEofyzURoKK4ibW1GCOHqh5hvgtLzGeu7taRScxoxY1vF8h1bVfgeTnO8aIdM3_sbO6--rkiojFL1TG0SdhazrG6RHQr2wp9TUI69_7ra4zcS11ft5IzkoQUd8nQ3Dio5UTYGhU58fo13wAS5_WY2iaKUGIPJmqnVphto78M_mJmn4z43WI2R2Y-fVaEWAQPOqSIhfX5QnDu786riVhOVwY5Pze1lXDhgcq6lB4e0VwrtXEW3Drox-g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Awesome Zhuiju Free: 免费无广告影视资源精选平台 • 人工精选，提供免费且无广告的影视资源 • 每天自动检测资源状态，实时显示可访问/受限/…</title>
@@ -122,15 +122,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7769</guid>
       <pubDate>Mon, 14 Dec 2026 13:05:46 GMT</pubDate>
       <description>Hentai-Park: 跨平台成人内容聚合客户端 • 多站聚合搜索与榜单浏览，覆盖本子、里番、JAV、写真、小说与游戏 • 漫画阅读、视频播放、小说朗读一体化，支持离线下载与进度同步 • 隐私优先设计：应用锁、无痕模式、封面模糊、防截屏与加密备份 https://github.com/twobirdsfly/Hentai-Park 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #成人内容 #聚合客户端 #跨平台 #Android #iOS #Windows #Linux #TypeScript #Rust #Kotlin #Swift #AGPL -3.0 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/O4B4npWdk5PobuedkkhDgr_tqg_3drx3amtLbTkNTTuvZefSrzIg8qH2Oysvm2cQ5uqM4fcfSZMUvNQWxb3lOvAmFm1j13HF7hspBPw9JD-jHKGx-xtRIGM6WVPR3GBYNYP7mTeAW4GN9vLMG6kDeemDQcnJtrIP5MMAqccirokmq78l2u2xE4LqYXs8oYKZh2vmVkmpJFDikzUPYEGQBS2H1u8PzZ5_0xOq3oi_-hwRO1zYzTALepSH0rH7ZMCBZhPkHQv2VWOol7tbHlr69GGQbgWNkcsJX6WRdEay7BPRF3OeCIW2CFOYF4-KukinEZCRztG4Vz1b56cmOD9gKg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>太空王标题 logo 浮雕钥匙扣 整了一个小活 使用上面提到的 Sculta 制作 https://makerworld.com.cn/zh/models/34…</title>
-      <link>https://t.me/zhetengsha/7766</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7766</guid>
-      <pubDate>Mon, 14 Dec 2026 10:04:00 GMT</pubDate>
-      <description>太空王标题 logo 浮雕钥匙扣 整了一个小活 使用上面提到的 Sculta 制作 https://makerworld.com.cn/zh/models/3458930-tai-kong-wang-biao-ti-logofu-diao-yao-chi-kou 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #3D #太空之王</description>
-      <enclosure url="https://cdn5.telesco.pe/file/gjlXefgPvhfJV7gUNyjRBHySCvKZ95vZPNvaRAyQ_2dxXXg_lin-cdhKOI1yOzAfe6IRVOSI57q57MSCmE3Zd1g999LImHUEmDW3Nmzie-0FQ1pbMRfo2RbLxz5Fonxqdzql12rEtdUnYA_i5BjGie1VSJSE7sbZA-t5W5_MnusUuy3cklXNFad9nZFtDjWb6z_0--h1dbT5j5Dw4NYThJW3r7jcizq8PVhydZkECmvmHajIaUhcpz7Am3CRbDIonykzyuRyjAQXu-1P1L50PiFiYdyn8ISHqnmlA0UoAzGoW0vnf0OOsCkJbED46NnwsaSD1Iy5-YfaA0BNPBWS-w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/G31yIunnK_Vhe8Ap_4N5Lqm2ivF4mrZG2YpddhPrJSQE9dyYqvRTf15JIZRY_T1d-qh5E_F-rt69wgjfP3goGGAmHMukUyoQ8Vjuo4A_Br2c776e49RxBEBvHcdHcn5pNM8rcSWCDGOKJ1L9XaJCMSWF37AEJc8zpnDwS8LLhkONp_TkLqJCeADTPMgG_oNysiiZ5BkG-_lFvykIk8h22UuWgc2QUia7gDKu2vnQakgDMc0pdPMJrI4b532gTFANlXj-6kEWUlyClBdhsR958icE_YiOgar0VPyQk_pd2JpIMdWRBeRWjDtV_Icj_OT15cD-ImJcz9yLJJmbvqwchg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,45 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Вайб-кодинг #4685</title>
+      <link>https://t.me/vibecoding_tg/4685</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4685</guid>
+      <pubDate>Thu, 17 Dec 2026 11:59:49 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Google представила Gemini Titanium — новую передовую модель для кибербезопасност…</title>
+      <link>https://t.me/vibecoding_tg/4684</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4684</guid>
+      <pubDate>Thu, 17 Dec 2026 09:59:49 GMT</pubDate>
+      <description>Google представила Gemini Titanium — новую передовую модель для кибербезопасности, рассчитанную на решение наиболее сложных задач в области информационной безопасности. Модель демонстрирует высокие результаты в семи ключевых направлениях: - Поиск уязвимостей. - Эксплуатация уязвимостей. - Тестирование на проникновение. - Исправление уязвимостей. - Обратная разработка вредоносного ПО. - Операционная безопасность. - Red Team-тестирование систем ИИ. В ExploitBench PLUS модель набрала 63,5%. Этот тест оценивает способность ИИ-агентов эксплуатировать известные уязвимости в JavaScript-движке Chrome. В CWE-bench v2 Titanium показала результат 77,1% pass@1 при исправлении уязвимостей. Как и в случае с Claude Mythos, свободного доступа к модели не будет. Получить к ней доступ смогут только одобренные участники через специальную программу Fairwind Beacon, предусматривающую предварительную проверку и строгие меры безопасности. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</description>
+      <enclosure url="https://cdn4.telesco.pe/file/lA6WaufDRY26rOSCd2wuINeCao5RM7zQlwGQ986X6BYeZoOUTCm-JKchqyuEVYZIeb3hFS0Ss-ChBeFLW1uH_VZyoc1R2euDE8OzbU4fDhhrErr5fuh1p_Q7O4gfmH0vUTloFmG3cDmGM7PgN3_rjg2M8aMCI3bYmco8igIsCh6cN9kGjU3Du5xqPw0QvPhGhvKYDb-YogJ1GSFSuLbCkFXtnD8sIRFVMHL73AlXHXMz6bLxkGIS9JS90JF31pxUCYi0uMp7vzXCHwmFjgta-oLPeGvVmNPfIaQWp8KjA__qhd40TmuOPvI5CrUJpRC0ZwOQPq5qkcFl26Y4cJA4fg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>В настольном приложении Claude появился бета-режим Broadcast. 🦀 Он скрывает кон…</title>
+      <link>https://t.me/vibecoding_tg/4683</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4683</guid>
+      <pubDate>Thu, 17 Dec 2026 07:59:49 GMT</pubDate>
+      <description>В настольном приложении Claude появился бета-режим Broadcast. 🦀 Он скрывает конфиденциальную информацию на экране, включая адреса электронной почты, IP-адреса, платёжные данные, сведения о последних входах и API-ключи. Защита распространяется даже на ключи, вставленные непосредственно в чат. При этом разработчики предупреждают, что режим может распознавать и скрывать не всю конфиденциальную информацию. Включить Broadcast можно в настройках настольного приложения Claude.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/foH8i1ltPYpxzXwKNJVsELPlUgaREbET5VtXJtozGzM2GJmIjZaSPeEFq0qUjRpmm8K3OejRNr_TJYo5Slf-DX9vHGdBkQf4RbJ5DjrkEhHKYKG7pia3m6bPFgjvWtk2Qzf_V-eXgBAxDk-fM-uA-eiJTH2uTEBI7Mghl_FnTNNJtwVCrSB5OyAMxnCI05eMdxjGKIj9CwKpQHOhroCXW6ZytVQx_CMAoNRpmgr2fxZq2-Vfr81qP-plQJIG37G1beeFosWm9ToVXxOHotRa5ivJTYVWdz8oQcbFX0UiOVECYL6xlORKRgIJ4VeEpf-9dG0qglPHbOsSVMGdKVQ04A" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Представлена Gemini Decision 2 — новая флагманская модель Google для принятия ре…</title>
+      <link>https://t.me/vibecoding_tg/4682</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4682</guid>
+      <pubDate>Thu, 17 Dec 2026 07:05:13 GMT</pubDate>
+      <description>Представлена Gemini Decision 2 — новая флагманская модель Google для принятия решений, поддерживающая изображения, аудио, видео, PDF и текст. Основные характеристики: - Поддержка мультимодальных входных данных: изображения, аудио, видео, PDF и текст. - Стоимость входных токенов — $0,10 за 1 млн токенов. - Выходные токены бесплатны. - Доступен бесплатный тариф для начала работы. - Задержка обработки запросов составляет 120–170 мс. - Контекстное окно — 256 000 токенов. С момента запуска первой модели Decision в прошлом месяце через API было обработано более 30 миллиардов запросов на принятие решений. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</description>
+      <enclosure url="https://cdn4.telesco.pe/file/rdX2cW8AfsY8dbMUntMoNVcp1eNZPmbVEsiQu7JQh_l1UfP6l2aBkQnThMYX_hl3uhxulLE-DIj0wnEEr6zdKwByMuIF6e4wOJl2nU9e8n6TzWJ0mABaQdSQqSbhmNCLUfMA9Ar4vcK2RLQTWoIY5QlDJJ_y8D4DoFxLf41F5Nh33OyKeOlgxgw5bLslsU6m2azN6_dGAryqxpBBSiUaSXCMY3_yN8WZNhuI2q8llUnxj35OUcA8QsWnX8VpBnc7QP8QHsNiN6CbzYjT_yftFFvcR-gCFmOmLYhlfVi-i9GRJyWjPwLKdVLiEmXVagXZAyeBxyRNMT2OItpZJr4uYA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Вышли новые модели Gemini Live 1 и Gemini Live Duplex 1 — новейшие модели Google…</title>
+      <link>https://t.me/vibecoding_tg/4678</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4678</guid>
+      <pubDate>Thu, 17 Dec 2026 06:04:41 GMT</pubDate>
+      <description>Вышли новые модели Gemini Live 1 и Gemini Live Duplex 1 — новейшие модели Google для преобразования речи в речь в реальном времени. Среди них совершенно новая полнодуплексная модель, которая может одновременно видеть, слушать и говорить 🍿 Gemini Live 1 поддерживает 70 языков и 2000 голосов и уже готова к использованию в производственной среде. Особенности тарификации Gemini Live Duplex 1: - $0,09 за минуту аудио и $0,105 за минуту аудио с видео, пока сессия активна. - Токены рассуждений оплачиваются отдельно: $1,50 за миллион входных и $7,50 за миллион выходных токенов. - На кэшированные входные токены действует скидка 95%. - Для работы через AI Studio требуется платный API-ключ. - Режим ожидания за $0,02 в минуту пока недоступен. p.s. тарификация продолжается даже во время пауз и молчания, если сессия остаётся активной. Поэтому не забывайте закрывать неиспользуемые соединения, иначе можно незаметно потратить деньги, даже не общаясь с моделью. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</description>
+      <enclosure url="https://cdn4.telesco.pe/file/lThtEAnNsSvPOeEpeRxHZcCfjxKyLXRqn-ZAEMXbhsdeg-P4Pj6k4wJsE3JPT4Na4Gs1LCbSb3w7PTcKRu1rKYa8TdogU3KcPzpI6Rw7PIdrMdreazHS0ipG4OF5KA1ToQkr0wWYVnFncIxyEjkjC9o3rMwAWVUZP0SNRkbnrfmerUIOpo_a8HQd0NJ3aWzFkAWlywuuZZbvBI9Y_Wkxy3f9M7B2G-niojJHukL9flYKHs_Tq94y2WwdguUQd0oOI32Ma-aY7SOrOiFbjF6ypdqJlFaKkDnQ76_A6_HaxZ7nFBwTvcBN-tJ6HMm4FJeWdam2V6zluensIdij7jNKRw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Всего через день после выхода Skydive разработчики уже начали создавать альтерна…</title>
       <link>https://t.me/vibecoding_tg/4677</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4677</guid>
@@ -44,7 +83,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4673</guid>
       <pubDate>Wed, 16 Dec 2026 08:15:53 GMT</pubDate>
       <description>DeepSeek почти вдвое обошёл GPT-6 Sol в бенчмарке по кибербезопасности Новый DeepSeek-V4.1-Flash-1214 занял первое место в WebExploitBench Public-5 – бенчмарке, оценивающем способность ИИ-агентов автономно обнаруживать и эксплуатировать веб-уязвимости в условиях &quot;чёрного ящика&quot;. Результаты моделей: – DeepSeek V4.1 Flash 1214 – 57,14%; – Kimi K3.1 Pro – 46,43%; – Amazon Ergo – 42,86%; – GLM-5.3 Flash – 35,71%; – GPT-6 Sol – 32,14%. При этом DeepSeek имеет всего 16 млрд активных параметров на этапе декодирования, а веса модели распространяются под лицензией MIT. Выборка пока небольшая – 28 задач, включающих 0-day, 1-day и синтетические уязвимости, однако результаты весьма показательны. Ещё один аргумент в пользу использования DeepSeek для дополнительного аудита безопасности кода, сгенерированного другими LLM 💻</description>
-      <enclosure url="https://cdn4.telesco.pe/file/si3rGrltcnDqloUV3mmREHABmtZHqYkbZ1T1Pp4m80ZKBoXZ9mTR1gGbEk5cYSy2S6BoiMXbJD9HPH5ewY7SCnvnIOO4qKjslDoFuYVv6a-K3KAGEIQ2kQaoIO27Dyv923vfve3_qgUPvNUYAK3ZiA8YTjmWbcAkKHYXYPqDYi3gXYwnpUnTdHbTldNKfgEdIkfW4Jj-nLb7bsjcpHfP31U2NZxMckZ5HPvrDTUJZ3NoP40A6VaLNsjUKtVYbPgCewBaKRUCIFSXCVGbi1GT6kkYw7BGif-9vawsLTdCWz2xEK1qnD5VFkq6KbW9F-zCW2mJqPi9alJUMyMHFzGncA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/BjpL1dJwZViDnyAxxbuWolqo1NUS9bK7U_WFvc3RwTrA3MThWFOkQyhPkaXPzcuVrhAUF25EcRG8fJGa5Qs31HLLNw2SiAWxz-AoX9sMvnp5CksgqlsjRLqcDmYGn0NtMIMWfxLtaZ-e8oylMsvT-s9HzSB2aVhrnf8uu6nYHxzdlqXu4pLvBkWlnAFiDWB-MqUkO18bhJhoxZCD0Kb1DLbz8FRXjW5I9jaED0JHQvkEUj52Iih693haGgW2MtXZH8453iuAsqxYu2VJRr33XhN2xH0ZBrOWKnndiuKL2CUcqkAte9zp64cDPjYopoB2Rs9cFrCI0EZuQIn7psp7RA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>У вашего Dot теперь есть собственный почтовый адрес. 😎 Dotmail позволяет поруча…</title>
@@ -52,7 +91,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4672</guid>
       <pubDate>Wed, 16 Dec 2026 07:32:53 GMT</pubDate>
       <description>У вашего Dot теперь есть собственный почтовый адрес. 😎 Dotmail позволяет поручать ИИ-агенту задачи прямо через электронную почту. Можно отправить ему письмо, переслать сообщение или добавить его в копию переписки. Агент выполнит задачу и ответит уже со своего…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/gpeB914oW4X1zbkLXtY1BHSbplw2YRgv8eKffKApNu5qDsjlaXsR0eiC6mXSjmzxlrbHTUEBm7R6JEm2-utmezkxPtLOkmw1xIfI0H5Dw1CNvSeelEVkkGkZy8lphyRLqiV7fSNADC6reGusDKCs1gaOUTPaRan10MOC5lcfv7OQsTT0S4ycGH8vJJZRf9etN8NYWjDMNO2ACwB8z6F2bMPPQJ_f_7txXdof4hyYREUjCu-iLz0hc7mz9xVKGEfgEhxCsPzQWlqONS_y5prJwgduo8uo0b5SXGfXPHkG3Koma_ztKADZQxugSHUrplONpp8kw0R70Mi4Nc8jeLoxdw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qXWNi1Tde0KU7M4lSIP0856A6bB4-W1dau4jYFP3dZ4eUUtD2teIeN5HzwMT-BHeeCutgbxVPMiH3oYoGleXlmaqrgb_adifhZ_8aMVipypcKCmsVaQxyjKueYDQ9RCMhQf2O-uH5C6zm71VzLu4MBKquXiDG7Q5L0gD8IPgnkW3iWJIXpIHEWTcLLQM8HcnHxgbiyuhAxGb6h-CAW4vMf4CmXWnzqCDX9o8s_59K2mlOL-AgPKZg1LED680vEBHGloODbmfTwVCOMUHbViDgWZNTWoamumemSIU276eaqMiyp-Y6zydVQd_y0_7hRcppys0eMByl387i8M7pSU7Rw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>OpenAI урезали возможности ChatGPT Pro 🔪 После объединения ChatGPT и Work на эт…</title>
@@ -60,7 +99,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4669</guid>
       <pubDate>Wed, 16 Dec 2026 06:32:53 GMT</pubDate>
       <description>OpenAI урезали возможности ChatGPT Pro 🔪 После объединения ChatGPT и Work на этой неделе компания пересмотрела лимиты на тарифах Pro: – Убрали безлимитную генерацию изображений; – Убрали безлимитный голосовой режим (GPT-Live-1.1); – Убрали отдельные лимиты на GPT-6 Pro и GPT-5.6 Sol Pro. Теперь использование этих моделей, голосового режима, генерации изображений и Codex расходует единый недельный лимит тарифа.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/re025tmYkeiojo56GNv_4rkcyzmJ0VYXh_5qHWYpIWhtMI_gvMz9q6BSTC2GeyiLwVgr920Vs7KUy6SjQB_GXdGi8u_0pgo6X7tfq3fRMABIfJyZlhFJ9Gfwp2-wNXjNWZEFppLwoRMwQGeDWUJjmnHpJft7u4AtnwEzutgvHN9eQozf6AmcprirLJpbosFIQiQsFA3bbG8LbbmSnjHptHHqLC2M4MncWtwtRQZEWd9GGD4yIacZZW0mffHzlZWBH5EKlZP1RV-KvS0VhphCf9h8V5BSnd6fQcps3l5iBUFHXnLFHicFTHx7QVyJCgn52rXbbtY0-Gppb-4FrYwnMA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/puzitAhQiaRAxFd-GY_YMDNlrIzPGdrsKD1d6mnDN65Qu7omI1vlSxn2dj5OKxfag3kXrRYyblmjavbA2xSUq8smyfxBYzFkpkCd0U1gn6kzVzz2s-6-e5aOIEZDl8g0r5Dlw2wtf8vydWf9SjKhRtHjoP88nVuhzRnVldn9vnut-ibiieueOoRxdflTBlUagN5xxGoxyZXXYD0y9Rq_NItyajLvdgHQJ_2kwDZ__ss6dVggcJeoniLJR3uwD8Wp-QrDajT__tbH2AKMluH-k_94fGM_iloaWBb3onBQhHfQGdgICBAO8pDpcMYnxHlkku5mhLXaU0mFRvvFOJqiHA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>В Claude Code появились голосовые диалоги 🎅 Нажмите на кнопку со звуковой волно…</title>
@@ -100,7 +139,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4664</guid>
       <pubDate>Tue, 15 Dec 2026 13:07:26 GMT</pubDate>
       <description>Умение работать с ИИ становится базовым навыком разработчика 😎 По данным 2026 года hh​.ru, за последний год спрос на разработчиков упал вдвое, а требования к кандидатам заметно изменились. На этом фоне число упоминаний ИИ-агентов в вакансиях выросло в 7,5 раза, а LLM — в 3 раза. Умение работать с нейросетями постепенно становится такой же компетенцией, как знание языков программирования. При этом важно не просто генерировать код, а уметь оценивать его корректность, безопасность и производительность. Меняется и сама роль разработчика: всё больше ценится способность видеть за кодом конечный продукт, понимать потребности пользователей и влияние технических решений на бизнес. И разработка здесь не исключение: ИИ постепенно становится частью рабочих процессов во многих профессиях. Какие ещё карьерные тренды стоит учитывать в 2027 году →</description>
-      <enclosure url="https://cdn4.telesco.pe/file/MFY3QI5_Xm8HFIoPgWfJFANQF2V3x6j4cBHD-5jD9xu0ePby5qZ1kye2Rm0XWKoHrzrodA1sNSM9UKl4EJulMPucoWyEJO8kJIXotd6sMXrRPahh2HFooga2W_vbVryuQjb2tp2dBQAKOYF4qz0c-eV-yssBRZheRa3f9Rv590uRcgzR97zqRV4Sz60bUgcd0CM59Nw2PN8viOgIgfNJTsObyD9oB1e5YfTVxmRErrZTwl44hg9lgN06r6l86zQuiXN3AQQUVCHWY29TyE3aMuXFEE3C6cyLuNHg4fq-v2_zi5IEHFxlPrFTrsScB0Z5vpxwrRsqr_kuKsb5lMQUrw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/hAnKH6DFsyC8kB8-yHwA41Fj2ElKZC1faX8FupYb_AlVJl7M683xHkyLTYyBqCwvij399Rp9-mDRysh7cnGZTe8DfNCFekenGUx0F7FYybrfNOsZ3IZkIhVDdCm95ubBS9-_SAp5oyFxYkZ3u0gQqXc8bacyppke6276PKhe2NqR8CN6TKlpp-55YonnTReJ9M3KnE--uFv3I_aQno0BhI9D0gBGSrU7Pdhgx8s5tr0ALglB5bTWB22pjfAYsWwDiMFLrc61hCe_yBUIvfU4KhJt_eii7cV9U8AWpKf64XAGsQtZ5leMh_FZ0_leg3I3VBnTwuO9M31ZXSNCq_bDLA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>OpenAI Skydive воссоздал Apple Notes с помощью Claude Code всего за 50 минут Раз…</title>
@@ -108,7 +147,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4663</guid>
       <pubDate>Tue, 15 Dec 2026 09:01:53 GMT</pubDate>
       <description>OpenAI Skydive воссоздал Apple Notes с помощью Claude Code всего за 50 минут Разработчик попросил Skydive клонировать Apple Notes с помощью Claude Code и ушёл готовить ужин. Спустя 50 минут он получил точную копию приложения. Без какого-либо контроля со стороны человека. Skydive открыл Apple Notes, прокликал интерфейс, изучил весь функционал, составил невероятно подробную спецификацию, поручил Claude Code реализовать приложение, протестировал его и продолжал итеративно дорабатывать вместе с Claude, пока копию стало практически невозможно отличить от оригинала. Более того, новое приложение ощущается даже быстрее, поскольку построено на более современном стеке. Что это значит для разработчиков? Теперь даже не нужна сложная инфраструктура для работы ИИ-агентов. Достаточно ИИ, который видит экран, взаимодействует с интерфейсом и делегирует задачи другим ИИ. По мнению автора, грядёт масштабное переписывание всего программного обеспечения, когда-либо созданного человеком</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Tei_KinM0c40FIbGxH4Gk1K9-KgvzB4D9Fd0DWczYEObNB_RmGe6VXswaynjh5hRgrp6nEmHZhW0e_W1lUixEeSap9LvBGe6xCTEL2RHthL-IeqnC3w-FXMnInq-hzv6fQPWDA13BIeA6BtXVvjRTInjJNq-h1ZjyrvFpgo7IDoL4zRCVq6iw01YFkEGI7yL_2Dueab--DYMuLxQYR2bd7QTO5X7rdWuoOC59IjRYs0sAI0wxdrl8p7eB-LiNKTCCf6ZXBCT30AOVTXGS-Gyl7OiXgKNJuU3ljcnVcPWj-mvIKebtZ6uAC2OTHj3EWn9-r9B_bhY_mlDW1_ylvvViw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/pDLs1HcuO0DOymPnnK1wk97q7x7rJ0zkSguj4KhZ1pRtVu-Lx30dsRp3BuIGo5h82TqkI78AtWSMQpVOs2jnSIPbb8a3-dJHrTapUeDRAsdmOaKM_lvmJIuvQ3fEgTbDLO8_NFpqFsbNP1K8WE5Ej0esv_KTf0rk0xFVgNptGjrOOlUSEXBDmySU1zUxCh9LrucaW7J7PNlzGjaVOlEydEQeEdQAVAZMd5rfNc0aMddT4wBn3jIQoX7wL88nj1NMolNf_4SDiIuHZJ41g6uEjAyYWUNWdf8rPxnEPfLCVeScMksMZu4tknpB5BDErbeHIvMJF69SUTLh_RpP7fzM_Q" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Claude научился создавать виджеты для смартфонов по промпту Достаточно описать, …</title>
@@ -116,7 +155,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4662</guid>
       <pubDate>Tue, 15 Dec 2026 07:38:53 GMT</pubDate>
       <description>Claude научился создавать виджеты для смартфонов по промпту Достаточно описать, что хочется видеть на главном экране, например, заметки к предстоящей встрече или счёт спортивного матча. Claude самостоятельно создаст виджет. Виджеты могут получать данные из подключённых приложений и автоматически обновляться. На Android также поддерживаются свайпы и ввод текста прямо внутри виджетов. Функция уже доступна в бета-версии для пользователей Pro, Max и Ultra на iOS 26.4+ и Android 12+. https://claude.com/resources/articles/make-widgets</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BVRPV02pxE-1OBr9PtsQantLKdyUsv2KxcqrMTcYiD8KJ7asQXh4Y2PrwFOkdtJDulZ3N5ZNPidTxfhEdVWhzigEa7FFAzjDVYEO3NASbxciTwFofKPg-i6izrdi1RYFIXPB-ubH_iByjO89_sKsS0Hm-c4xue04Zd_wjMGEyL-F8sCn2GMHRxwD3vs0M_Ja_8ngFj_bggzCygW59a2SHMfr_0f-adcoa52Ibwi9nm1yTodn_HbHc8V2gG5uslpiY4ZUA0krsKCyBBO7PTjrKPsNjW27Ho_aShS2e2tLyoeiS3u3tqx_70Tn49MkOJ4jZo8r4VmUb40J3n2UXOFGtw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/FxeA3sED5bL-GlP2PbpaVzCVWrSmAYHQd4zhOmXveLt4HVmLG0khZesC7zpmYzuzJI97J_fIDxSe9r5Yw3GzD2cgP2AFQyaj0NMz_2egociB9lcIj9enfxaGR279-t9rTlcsaks3Jg3qqBMNQjZNpP0R1E1twk4rEn_-BzEemJCUhuMoWGKe4sYxrkEBPF1ENRc3wz7h6dOHCz2PqCvk1N-X_1gpiPEPVOcyJswLZHs_7Ae6gBQFVgV8dL9kNe3B6gHcbXkMk3HZk1Kdxssj_qX5hqOSjveT6HljpMrLIoOFtlHb8toVfFoXbd5MRZ9LKhZVTE1ff5WItzjQHiHGiQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>OpenAI представили Skydive – Computer Use нового поколения Теперь ChatGPT может …</title>
@@ -125,46 +164,6 @@
       <pubDate>Mon, 14 Dec 2026 19:51:31 GMT</pubDate>
       <description>OpenAI представили Skydive – Computer Use нового поколения Теперь ChatGPT может управлять компьютером практически в реальном времени: достаточно голосом описывать задачу, а агент начнёт выполнять её ещё до того, как вы закончите говорить. Для этого OpenAI полностью переработали стек Computer Use. Вместо последовательного анализа скриншотов модель получает непрерывный видеопоток с экрана, одновременно воспринимает голосовые команды и выполняет действия. Под капотом – GPT-6.1 Terra. По сравнению с предыдущей реализацией Computer Use скорость реакции выросла в 17 раз в стандартном режиме и в 26 раз в режиме Fastest. При этом точность выполнения задач осталась примерно на том же уровне. В бенчмарке OSWorld 2.1 среднее время выполнения задачи сократилось с 11 до 2 минут. Skydive уже доступен в десктопном приложении ChatGPT для macOS на тарифах Pro и Business Premium. В зависимости от подписки – от 5 до 25 часов в неделю. Поддержку Windows добавят позже. - Официальный анонс - Демонстрация</description>
       <enclosure url="https://cdn4.telesco.pe/file/eCx45TKeHTgsoH07n86OizbVC1KeCxhPg976Lkl7x-krp_wkhT5ug9ZQ-1Z5bVsMzL1Y6i8VTV4JncYulOKrKQSNFMpd17Vvhj-IIzI4lpo7SheVdh_gYLD0qAAK9UHBuJTbWkyLLyRwVhwNqujRur2mCnMcrZtZKckTfIEOYwNumafJgWKTtaL3m9j8VwcT_5c4vuA4Uh-Z0aaFZiTuQZGhBegiylkcY23G3Bey7AyttUkwjzOL6I5BeHctruHceALZB47DcoYfIvQLUYXcNZ64KdceC4ZhAzmsbw8T18TDIRweNrGtjDMXXrNzMYWmYL7wz4JYUCehsviZIQN4gg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Чувак выпустил irodori-cpu — среду выполнения, которая позволяет запускать Irodo…</title>
-      <link>https://t.me/vibecoding_tg/4660</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4660</guid>
-      <pubDate>Mon, 14 Dec 2026 17:19:57 GMT</pubDate>
-      <description>Чувак выпустил irodori-cpu — среду выполнения, которая позволяет запускать Irodori-TTS вместе с Muse на высокой скорости даже без GPU. https://github.com/nyosegawa/irodori-cpu Достаточно попросить Muse установить её, и можно сразу генерировать речь. Пример запроса для Muse: «Прочитай фразу “Сегодня прекрасный день” с помощью https://github.com/nyosegawa/irodori-cpu». Возможности: - Можно прикрепить аудиозапись, и модель будет озвучивать текст вашим голосом. - Можно создать голос, просто описав его, например: «Создай спокойный мужской голос с низким тембром». - Длинные тексты автоматически объединяются в один аудиофайл. - В связке с Muse генерация происходит со скоростью около 1,3 секунды аудио за одну секунду работы.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YZdk6vLdnvJxeGbzUR1p7Ya9sxCznrpVpA1iavchAInmpeb-VRI2oeDD0fGQdJQSn5_eEsoxs8WDEum8-QhudVyvFev4HvebVBNcfBDs89hogPFeL1no3vHwR3BAfBcn_SFhUJMJu5a_FIGpkqAS-4XC8XJam_b-R_aZzAOxUL2O8JUHU8lm3db5IA0JaIQMgz8GYtNubvvAx1qpB9TMFCXKopCPR1rEEjOlyDKoyj-bO4OLEXkHNPgujMWGgRfjLo-_sEEmIhDYxgYfCkllUS5K0ueIonpOwdgZ688eexJpKG23h4t3HpHbpT1YWYNXJXMmEurzzpZNaAcY6LlcPw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>DeepSeek обновила V4.1 Flash 🐋 Модель стала эффективнее: расходует меньше токен…</title>
-      <link>https://t.me/vibecoding_tg/4659</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4659</guid>
-      <pubDate>Mon, 14 Dec 2026 15:56:02 GMT</pubDate>
-      <description>DeepSeek обновила V4.1 Flash 🐋 Модель стала эффективнее: расходует меньше токенов и при этом заметно обходит предыдущую версию по бенчмаркам. Похоже, сейчас это одна из сильнейших моделей с открытыми весами. Обновлённая версия уже доступна в чате DeepSeek, через API и для локального запуска. https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</description>
-      <enclosure url="https://cdn4.telesco.pe/file/r5gNZ8nyAWy_IyabaHzpVEOraJjmBuOn79XLzjOA42M6lFKPupNMXoLX3MlklcjIe7b3wzyl25XlfmTvoX08YgQFAJR0Vz9VY82K7VkMkYwpyRv4pYI0S0XsgPNAAt4WEGjBvyym08i4unsCooy4p41Y-nbPxJCpKSH_sv1cORAZo3tH5RkUS2OJfjA-5LfsbgSZXS9i7-zUmPcKYatTU6gxt1HGi6-J90Nu37TS2LVVJcJCeXf8BPOoqC5E4AnOAW-wNbgyb2a35WARroF7hjQtWvdqmQ3xtPbn6_0na-s9wOD_4_BMnif9Ezpk1Ji6xYjNYV9vO1OJ0GaIyrEW8A.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Если вы запускаете Claude Code на macOS с несколькими постоянно работающими аген…</title>
-      <link>https://t.me/vibecoding_tg/4658</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4658</guid>
-      <pubDate>Mon, 14 Dec 2026 13:53:58 GMT</pubDate>
-      <description>Если вы запускаете Claude Code на macOS с несколькими постоянно работающими агентами в режиме 24/7, убедитесь, что Spotlight не переиндексирует непрерывно папку ~/Code . Разница колоссальная (смотрите на скриншот). В настройках Spotlight можно добавить ~/Code в список исключений из индексации. Это позволит значительно снизить нагрузку на процессор при высокой нагрузке на систему.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/h54E_z-L436ShdLgbHBBrUETSS7Z7BovXG6rWH0TUx-wwwvupHZpaAqWVFt4sykhNLt8zJyh6BFsGqspQmZotzCb49NA9rQNWsvQs-w2CJ5CxDy24nVTlx1OLI_MxN8wbClWFsNt9COn0OhBu3VtR0c-d__kDQj6m4TWOXiDKExRxTCq0g3L0HiXU16vYe1PKHhYLlnwogMG-YHNGOmgnltjEocp1EP5mGF2F0VLQMQyfecLyMb-CeZhIvXV5Oxz8wTCsClCaOLIScQw2pAd4WV8ZgbGaQcQ4wXm53dmgDxzjYHARO0CxG289Nvqh7W-rxZKwRQz3LBnBstRvhvHaw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Если вам надоело, что ChatGPT и Claude отказываются выполнять ваши запросы, и вы…</title>
-      <link>https://t.me/vibecoding_tg/4657</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4657</guid>
-      <pubDate>Mon, 14 Dec 2026 09:44:55 GMT</pubDate>
-      <description>Если вам надоело, что ChatGPT и Claude отказываются выполнять ваши запросы, и вы хотите получить ИИ без ограничений прямо на своём устройстве, обратите внимание на инструмент all-uncensored-ai. Одной командой он просканирует ваше устройство, подберёт самую мощную модель без ограничений, которая подходит вашей видеокарте, скачает её и выполнит настройку. Инструмент работает полностью автономно, без подключения к интернету и регистрации аккаунта. https://github.com/51bodila/all-uncensored-ai</description>
-      <enclosure url="https://cdn4.telesco.pe/file/m6zijv5E56otV8ASxYOZXHqaCwvig27ZmEMrcyeaBT30XPEAHyk0JMTZrcUf_LfvHtNgqvzGT1Zi9vLrJikm-kCqQVkmMHkNOQTyaZLeu83ZqmzYyJjrl_wqsIaRTPdK_Rv_sdVKv5sIEhEl5nwJ4vYJJMZcGB6o6ldtSdmF_YH1X4DxKQV8dblZErZASyDOJmNQ3Q0AhHiKNMwI6t1CI1f6WA9Z04vf2jNAC_M2DL27Qwt8XCS9D2AJcZKzEURLZ8qsxNX0a9o0S8OZd_7_ArFwrCkLyll8Ou98ZfqJYHIgvsI24xyc6sllQRCk7we01XygyUpiGfdEMeqYhYPFAg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>От оценки здоровья в зеркале или банкомате до Physical AI и технологий на МКС! �…</title>
-      <link>https://t.me/vibecoding_tg/4656</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4656</guid>
-      <pubDate>Mon, 14 Dec 2026 08:45:22 GMT</pubDate>
-      <description>От оценки здоровья в зеркале или банкомате до Physical AI и технологий на МКС! 🛰 А за каждой технологией — исследователи и инженеры, которые выдвигают новые гипотезы снова и снова, пока новая передовая технология не станет реальностью. В видео рассказали о них и о том, как любопытство, эксперименты и настойчивость помогают создавать технологии, которые меняют жизни миллионов людей на Земле (и не только 😉 ). Хотите узнать больше о команде исследователей Сбера? Переходите по ссылке !</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eiXPg42ZJFYsTdCA_mclVU2-z2wLKr1bd91X4VFO6tQd8JYZD5n3YkBbvab9QB9jLN_sm6Q9Ol2a4g6tZdg5K588nBo5unEgaRbWp72XyXI1u9xa9pZh_12Ia_F5CSAI4PCIWucVnbVUhKp9AQwOy5P3D_D5zOW_dJ2pIy-5M6VVcb0PLEyJPxgTwv_VpvaDJU8PDkDE6_31HJFILXZSD1bAJeSmCgDsMBO7LwCM2-ZfRBcn_GFWO53ZkfwSWHg4LeAc-jd21-1PYPzCJxy-aOIzWCnTrk8qT38CXBHbWWAJil8W4oGKSsxI7ufidw0d40z7JwtCFSVfqD6c3nU7bg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

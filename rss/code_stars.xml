@@ -7,6 +7,14 @@
     <description>Track GitHub repos gaining stars in real time. Discover trending projects in AI, Python, JavaScript, React, and DevOps before they go viral. Updated hourly.</description>
     <language>en</language>
     <item>
+      <title>lymvista/DeskDive Open-source ~17 MB Rust alternative to OpenAI Skydive for Linu…</title>
+      <link>https://t.me/code_stars/16824</link>
+      <guid isPermaLink="true">https://t.me/code_stars/16824</guid>
+      <pubDate>Thu, 17 Dec 2026 08:16:46 GMT</pubDate>
+      <description>lymvista/DeskDive Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. Language: Rust Total stars: 1588 #rust #codex , #computeruse , #computeruseagent , #deepseek , #desktopagent , #desktopautomation , #geminilive , #guiagent , #linux , #macos , #mcp , #ollama , #openaiskydive , #rust , #skydive , #skydivealternative , #voicecontrol , #windows</description>
+      <enclosure url="https://cdn4.telesco.pe/file/DtCSUQ76DHGYA73-03r-42Sw6SaAKhVb21lKqz0OulPAhyll58OXEq2l8slSS_0AIQf-k6aL6p_zigSbwkK9VlS5m5rFmTGgysqb9gWbpKiVn5GJ3XPCXRQW6SR6RtPeSr_1DLYs6RRCCacEhzMrzZnHCgMQOjg27pc3Z2GgMlBRkb5Bj3Flrw_ZP-5GfcV1rkeVZeYAYLXEzvThzysFUJPM02QIgpIaxq3ueKM_lGh2hjjLuANCqwLIxsF8CnhnrD5Puu1P1-fC6dhP4jhLDzrcxFRSVXCBTtFkoK0rGheu5fYerxZF6P4ZOVEuIx6pk-BRCHixi2q6L9JA7E4Nag.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>azakhary/humanoit Open-source 3D character editor for body and face sculpting, s…</title>
       <link>https://t.me/code_stars/16823</link>
       <guid isPermaLink="true">https://t.me/code_stars/16823</guid>
@@ -60,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16817</guid>
       <pubDate>Wed, 16 Dec 2026 09:16:39 GMT</pubDate>
       <description>Hithink-Tech-Org/Financial-API 同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development. Language: HTML Total stars: 6120 #html #ashare , #aiagent , #chinastockmarket , #cli , #duckdb , #financialdata , #mcp , #npmpackage , #quantitativefinance , #restapi</description>
-      <enclosure url="https://cdn4.telesco.pe/file/omV9RgVFQ82WrQvmMdZTwSvZ0N4p4Mr7zipMEfkvKphhdcmsrvqvuNi58jo69moxDG8x9N-a0rWfgskstvCIUZ70V9339cXaN7dlD1Od1XyfUSor8DLvVzOebz8zWQ-lXkNsa061eqriXVaYV2gEHR6p8AuZK7D6saJ7Eyoo9tlROvyrpxV2IZoXg1VaFtSnwP9SYzjNHcZf6yrAOX9EfYS876M1_KjfHiiFKU6jJxWngdRxsV-VVzUKmcruW0zOxCXAubrozPY9cKwtF5ONQL3OOJBTKdBK2KItFIvELSt5E38aq6ckYpRCju5rjImYGnnkmW9SaCFqNDemUYP05w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/kP6ugr6vS69LJzC1Gp3q21m_Ow6Ct9ldYc4NmbMeodTNRzoO6dMukHpPn7LGxk4xt0WRMx8bEnw0_SofTt65HSfFoceYllZFklZ3-Pd_-nB8WtUdqT_umxDGVGJ-kuthbqCz7Anj9hiykCDLNs1eR9GvD06N0fCPSWYQm4ist3nyhdJyfij5gNlbmjDimb1P8Q1q0ONpNJt-L_R81zGIfNKBjwKHxbtPjD2Nq0J33tKUTiFUJ3b7a7SOj1hQ-3i1Zv2HrLXq_UuY0lX4DOGdiuQQ7BH1K2hxUdKcqWrikNqcJMZzcxW7TxyM3Zn1SwiucNWQRVoiyLhwaEhuCVAfow.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>doorlessai/explainer-video Recreate the visual styles of 100+ viral YouTube 3D &amp;…</title>
@@ -68,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16816</guid>
       <pubDate>Wed, 16 Dec 2026 08:16:32 GMT</pubDate>
       <description>doorlessai/explainer-video Recreate the visual styles of 100+ viral YouTube 3D &amp; animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown &amp; more) in pure Three.js &amp; Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity &amp; Cursor. Language: HTML Total stars: 2109 #html #agentskills , #claudecode , #claudeskills , #codeanimation , #codex , #codexskill , #cursor , #datavisualization , #explainervideo , #facelessyoutube , #googleantigravity , #manim , #mcpserver , #motiongraphics , #productlaunch , #remotion , #threejs , #videogeneration , #webgl , #youtubeautomation</description>
-      <enclosure url="https://cdn4.telesco.pe/file/DiB25j8S-7xlFAYIeT0wzSg1Tn4SakftZxk3GTcMNx5ZWsi0dPhRpCERsP_duchgWVdczJthKIAO7OXohoPQcyye2UBOVUTCr4ojXz7qFTrHBwihDulIZXMIM6t3cTMAep7SW0t822fCHWm3xD5Q8Ue9v29cBygS-Pwe2oXWYHg35nRTOPWZ8FnDxBXrqhXYhaD7RvaXno-YQh1MR7mAMdyeEWfzGMg_IcJm5Nsrw6985NxCVyBRj0tJRRyBbghmZoISQs5Alp5RMFdS9MudPMu-Y5rmB9oALUxE11tL293NQzpiUiDiBh6e1U1--_KfLfY8D6GYic0CrRSC-JgtVA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/MR5MAM_yXQEIvYYtoJ1eXyYHw_dXI0Djc1dCJQ-48rFuQLpUZvhAga4ldPXn8ehPKwZ2q0nVgq4a3F9G7-IAjtJb3jj7WMrVAFZNbfIzcRBLF6_07GzrzmlQFftJ806QuTmQBeTr0Gnhv1Lsg-WcGMFYWQW1Aksvrds1ONAfQG5Cz0RJXmyvx3ea8uRdZeqcm96an6LACQubMBhlthpjcM6Iz1oRFv7ci9sDIxxIqpR5P6yCwA5rFj4URBYDED-IYsVXf6bkQs1Luqtrp7Oi3rL9ISq6xerWuSDW4uYpu835X6TgMQs3kdYMjKQgB-bpA9yMmar0uJ0ivIflm0396Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>danieldaeschle/rusty-teams A fast, native Microsoft Teams chat client. Language:…</title>
@@ -92,7 +100,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16813</guid>
       <pubDate>Tue, 15 Dec 2026 13:16:53 GMT</pubDate>
       <description>walidboulanouar/freefall The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. Language: Python Total stars: 2294 #python #aiagent , #claude , #computeruse , #gemini , #llm , #macos , #mcp , #opensource , #openai , #swift , #swiftui , #voiceassistant</description>
-      <enclosure url="https://cdn4.telesco.pe/file/l_prqMhBJoZKqt87isXWV1TfoIgwElWvTB0kiLN9OR4KCto5ydW_acKnkWpz7opxc1fxCdF4IizAgHCRVuxlnxhB8DdJgmmGudpa68MlSDarjXwp0MeRp3rqBXYvTWO--1WRpjXpJzuM9yK5L0q9CQDNTc2K4k4hZfDreOk6-M4E0knsCbQfHd5tquLyzxJlmdDhP0duGNILXEJ96wj5GjURKJujwVxLmP0udiwc3kETry4m7V9nJSiFv_G662AgJPejHBrpiKGrCou7CAtKKSJysVCoBmQXmFVsDp7lwhpw2lqRCAeapQHtaU7ezYeQOl6l_FNWs2zXsvbHT-6csg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/pokm973cIjE47FDHJnXVLFuu7EasbNes5IOWTCtgd4mmSl5ocND8LT6D-XqaZUet72f_stuIDzOdK6eIVWLCC0XLqmvBvo4GZVTucx_RyigmU2oD9SYTMD8JfTWiI9xSRWVD5Fu1Rb6lKaj2UtNnROjbXMtxgnleZe0hTI-csvAlT_oiC7goXL30fAFE_AtPvEJvMG4mGVZJP-yuz_-JDra2wucjGDmQyCTyfls9dunVAzYRLvnaEcOA9g9A7s2ZHub_yH6OVsirOsSv5haGIxIa3rnvxJkQSDglo_pzzowbB-Jvou_ncofeEb5pGHxYA6rljCkDGSp1PsWZL3MVhg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>juansebsol/re-pixel RePixel is an open-source desktop application for AI image u…</title>
@@ -100,7 +108,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16812</guid>
       <pubDate>Tue, 15 Dec 2026 09:17:06 GMT</pubDate>
       <description>juansebsol/re-pixel RePixel is an open-source desktop application for AI image upscaling, enhancement and restoration, written in Rust. Language: Rust Total stars: 1169 #rust #esrgan , #imageenlarger , #imageupscalerfree , #kandinsky , #noisereduction , #rust , #upscalephoto</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dW1oi4lYMUDkoxRGt4GdwWAsjMIKos341ZysFPzYkntNvkFsBdZ7MzCR-b4jqpdUpmbdv76b9DlJGB3Dt3qLu-wmv3j3T4VgmtISgjOX3mhzGn5g1CYE3FgWidyJpWBT-SELJtRO7XXk-NSN73Xfs3dSYlHHRZitTOfLDZBoaEXen5ONlXhswtvCzG7fPj-KsZKKhtXz_KAg-D8mamg0k45rdHmXdVOb4jpVoAjXJ8fowKe_3l9sKF9qf0AMYdD5L64oS6lEtIx9TLF1qXDEoOUgQV_Ki11gu3DQPH9YKmmb0IYEWPsJ2biqKwtKtJc1GWRC-PssKpujJYh2_r6T8g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/WgUpLN4-qWsC29VMlSRAKrp9zlJLjoKiiPuN1IlYZftAbM2VM_HUNaz_1OiwVLYWUp2SECsCjogdu07_BjB45a8mBg3ifMXy37SS49s5Sok005-y0WC9NoR7mczb4qwwZGEhuNm8owXCRJDVKlPN8166LTWekzp2po-PR0QaC5Hd-eDaVSXxT2Ps9rDZ4WyQxV72x892IblMZVX89EAyIQyeirEfDIx8x_0qMXlygkRFwjccn0dzl3hCFElU7pFZ5tADFtNHzXvtRrN-k1BLoArhSS1dglouPGmEEIiooMcx4kPK9GMUo6kZ7Ce-jEk6IIQADKDMb_morO5CsRkTyw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>philschmidd/veyra-wallet Veyra — A cryptocurrency wallet prototype featuring pos…</title>
@@ -125,14 +133,6 @@
       <pubDate>Mon, 14 Dec 2026 17:16:57 GMT</pubDate>
       <description>petergpt/cpp-3d-styles Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene. Language: C++ Total stars: 1584 #cplusplus</description>
       <enclosure url="https://cdn4.telesco.pe/file/uYWc5ed4jGhvq20YfFrA_3Z2QsHc1Y7M08I2GWBMdoCXr71SP9j0aJKwS6KgAVSj3piHROQv4D5Vxb45LzV15XWTlZeAlPrgmerPks6ZgY_0YW7vZP7FS5pQ-B8C3zObM3hVQ-A9IsFcWVvHlIiXXCu46MeWaldXQ5BMZzPy0l-cgg1nkoaQYi2KlsU0R0OHWxTn2F-YVRUbFBF8gf7L4dha6hxnFVM_fggvlb8uop_i-QxzxvnigPFUlz95TnSjQa4AaXX9OavYuExWWnzaRhSFURyv9vJ-SLjI8-44gO4sxd8JUFiScOmMYiZjtpwjOrfzPb5GrjvPPpHk9BMJQQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>LewisOrton/tailremote 0.5 MB native remote desktop (mac+win+linux/omarchy), ultr…</title>
-      <link>https://t.me/code_stars/16808</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16808</guid>
-      <pubDate>Mon, 14 Dec 2026 08:16:37 GMT</pubDate>
-      <description>LewisOrton/tailremote 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale. Language: C Total stars: 2870 #c #hevc , #hyprland , #linux , #lowlatency , #macos , #omarchy , #remotedesktop , #screensharing , #selfhosted , #tailscale , #virtualdisplay , #webrtc , #windows</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XvyJ6JYYpPWq_YaA2roJX8vSTnJcjxegARus-Ad8WNEiyDFYiPGvTQs4cexM4bs-3WceZabOe9uUbCFgNH8d120EyVyrG5Bf_VPm4-Gp7_Hopgbj4nW-V5pnu476fJKyhq9hu-KndGKTCyMNylStSBGsgG-mh5VpWa9lYCiHdicKPWS-s-Pr4VBtBgRuZGVbO9xtWU9N7zjFn7t-FmYzRSXRuyjTkldZZg0QHO4rfxVj-RWzwRSMiQNSfsCW-gwj3fwOubFoFAX5X0EGlkNAeOM1iQRZLgUZiDOhcvjoWpesdF5R44aVFt5V5cd_oFeTF824BS3lX38HMmu5F3q7QQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
