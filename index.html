@@ -5233,21 +5233,22 @@ function renderHomeFeedChunk(reset){
 }
 function homeFeedGridItemHtml(x){
   const ch=getAllChannels().find(c=>c.username===x.username)||{username:x.username,title:x.channelTitle};
-  const img=goodImg(x.image);
-  const rawText=String(x.text||'').trim();
-  if(!img&&!x.hasVideo&&!rawText)return '';
+  const img=goodImg(x.image)||goodImg(ch.avatar)||'';
+  const rawText=cleanPostText(x.text||'').trim();
+  if(!goodImg(x.image)&&!x.hasVideo&&!rawText)return '';
   const initial=(ch.title||x.username||'?')[0].toUpperCase();
-  if(!img&&!x.hasVideo){
+  if(!goodImg(x.image)&&!x.hasVideo){
     const excerpt=rawText.length>180?rawText.slice(0,180)+'…':rawText;
     return '<div class="feed-item feed-item-text" tabindex="0" role="button" onclick="openHomePost(\''+x.username+'\',\''+x.id+'\')" onkeydown="if(event.key===\'Enter\'){this.click()}">'+
-      '<div class="feed-item-text-body">'+escHtml(excerpt)+'</div>'+
+      '<div class="feed-item-text-body" dir="auto">'+escHtml(excerpt)+'</div>'+
       '<div class="feed-item-text-foot"><div class="feed-channel-chip"><span class="feed-avatar-sm" style="'+avatarGrad(x.username)+'">'+escHtml(initial)+'</span><span>@'+escHtml(x.username)+'</span></div>'+
       '<span class="feed-type-icon" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="14" rx="1.5"/><path d="M7 7h6M7 10h6M7 13h4"/></svg></span></div></div>';
   }
   return '<div class="explore-item" tabindex="0" role="button" style="aspect-ratio:3/4" onclick="openHomePost(\''+x.username+'\',\''+x.id+'\')" onkeydown="if(event.key===\'Enter\'){this.click()}">'+
     tileImg(img,x.username,initial,{w:240})+
     (x.hasVideo?'<div class="feed-video-badge"><svg class="ui-icon" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="11" height="11" rx="1.5"/><path d="M13.5 8.5l4-2.5v8l-4-2.5"/></svg></div>':'')+
-    '<div class="explore-item-overlay"><div class="explore-item-info"><div class="explore-stat">'+escHtml(x.channelTitle||x.username)+'</div><div class="explore-label">'+(rawText?escHtml(rawText.slice(0,28)):'')+'</div></div></div></div>';
+    (rawText?'<div class="card-text-preview" dir="auto">'+escHtml(rawText.slice(0,95))+(rawText.length>95?' …':'')+'</div>':
+    '<div class="explore-item-overlay"><div class="explore-item-info"><div class="explore-stat">'+escHtml(x.channelTitle||x.username)+'</div></div></div>')+'</div>';
 }
 
 function homeHeaderHtml(all){
