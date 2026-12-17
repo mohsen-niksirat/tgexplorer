@@ -608,9 +608,15 @@ There are **no cookies, no user accounts, and no ad trackers**. Third-party netw
 - The worker uses the **free tier** (100,000 requests/day)
 - Consider adding your Telegram API credentials to the worker for better rate limits
 
+## ☕ Support
+
+If you find Telegram Explorer useful and want to support its development, you can buy me a coffee via Telegram / TON Wallet:
+
+- **TON / Telegram Wallet:** `UQDSQXPiZAMpSj46Or7NQtj6qwUZjFh-_Pfp01z_Q9JHB79r`
+
 ## 📄 License
 
-No `LICENSE` file is currently tracked in this repository.
+This project is licensed under the [MIT License](LICENSE).
 
 ## 🙏 Credits
 

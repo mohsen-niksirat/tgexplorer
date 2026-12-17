@@ -44,40 +44,61 @@ export function folderExportJson(id) {
   window.toast(' ' + t('toast_folder_saved', f.name));
 }
 
-function buildPdf(lines) {
-  const esc = s => String(s).replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
-  const enc = new TextEncoder();
-  const byteLen = s => enc.encode(s).length;
-  const body = lines.slice(0, 48).map((l, i) => {
-    const safe = String(l).replace(/[^\x20-\x7E\xA0-\xFF]/g, '?').slice(0, 95);
-    return `BT /F1 11 Tf 40 ${750 - i * 16} Td (${esc(safe)}) Tj ET`;
-  }).join('\n');
-  const objects = [
-    '<< /Type /Catalog /Pages 2 0 R >>',
-    '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
-    '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>',
-    '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>',
-    `<< /Length ${byteLen(body)} >>\nstream\n${body}\nendstream`,
-  ];
-  let pdf = '%PDF-1.4\n';
-  let bytes = byteLen(pdf);
-  const offsets = [];
-  objects.forEach((o, i) => {
-    offsets.push(bytes);
-    const chunk = `${i + 1} 0 obj\n${o}\nendobj\n`;
-    pdf += chunk; bytes += byteLen(chunk);
-  });
-  const xrefPos = bytes;
-  pdf += 'xref\n0 ' + (objects.length + 1) + '\n0000000000 65535 f \n';
-  for (const off of offsets) pdf += String(off).padStart(10, '0') + ' 00000 n \n';
-  pdf += `trailer\n<< /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xrefPos}\n%%EOF`;
-  return pdf;
+function escPdfHtml(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function buildPrintablePdfHtml(title, lines) {
+  const isRtl = state.lang === 'fa' || state.lang === 'ar';
+  const rows = (lines || []).map(l => {
+    const txt = String(l == null ? '' : l).trim();
+    if (!txt) return '<div class="sp"></div>';
+    if (txt === '—') return '<hr>';
+    return '<div class="line" dir="auto">' + escPdfHtml(txt) + '</div>';
+  }).join('');
+  return '<!DOCTYPE html><html lang="' + escPdfHtml(state.lang || 'en') + '" dir="' + (isRtl ? 'rtl' : 'ltr') + '"><head><meta charset="UTF-8"><title>' + escPdfHtml(title) + '</title><style>' +
+    '@page{size:A4;margin:16mm;}' +
+    'body{font-family:"Vazirmatn","Tahoma","Segoe UI",system-ui,sans-serif;color:#111827;font-size:12.5px;line-height:1.75;margin:0;}' +
+    'h1{font-size:17px;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid #e5e7eb;}' +
+    '.line{margin:4px 0;word-break:break-word;break-inside:avoid;}' +
+    '.sp{height:8px;}hr{border:none;border-top:1px solid #e5e7eb;margin:10px 0;}' +
+    '</style></head><body><h1>' + escPdfHtml(title) + '</h1>' + rows + '</body></html>';
+}
+
+function openPrintPdf(title, lines) {
+  const html = buildPrintablePdfHtml(title, lines);
+  window.__LAST_PRINT_HTML__ = html;
+  try {
+    const iframe = document.createElement('iframe');
+    iframe.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden';
+    iframe.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(iframe);
+    const doc = iframe.contentWindow && iframe.contentWindow.document;
+    if (doc) {
+      doc.open();
+      doc.write(html);
+      doc.close();
+      setTimeout(() => {
+        try {
+          iframe.contentWindow.focus();
+          iframe.contentWindow.print();
+        } catch (e) {}
+        setTimeout(() => { try { iframe.remove(); } catch (e) {} }, 2000);
+      }, 100);
+      return;
+    }
+  } catch (e) {}
+  downloadBlob(html, title.replace(/[^\w\u0600-\u06FF-]+/g, '_') + '.html', 'text/html;charset=utf-8');
 }
 
 export function folderExportPdf(id) {
   const f = state.folders.find(x => x.id === id);
   if (!f) return;
-  downloadBlob(buildPdf(folderExportLines(f).split('\n')), 'tgexplorer-folder-' + f.name.replace(/[^\w\u0600-\u06FF-]+/g, '_') + '.pdf', 'application/pdf');
+  openPrintPdf(f.name, folderExportLines(f).split('\n'));
   window.toast(' ' + t('toast_folder_saved', f.name));
 }
 
@@ -92,10 +113,10 @@ export function exportPostsTxt() {
 
 export function exportPostsPdf() {
   const items = state.postFavs || [];
-  const lines = ['Saved posts — Telegram Explorer', ''];
-  for (const it of items) lines.push('@' + it.username + '/' + it.postId + ' ' + (it.text || '').replace(/\s+/g, ' ').trim().slice(0, 90));
+  const lines = [];
+  for (const it of items) lines.push('@' + it.username + '/' + it.postId + ' — ' + (it.text || '').replace(/\s+/g, ' ').trim().slice(0, 160));
   if (!items.length) lines.push('(no saved posts)');
-  downloadBlob(buildPdf(lines), 'tgexplorer-posts.pdf', 'application/pdf');
+  openPrintPdf('Saved posts — Telegram Explorer', lines);
   window.toast(' ' + t('toast_post_saved'));
 }
 

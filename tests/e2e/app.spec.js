@@ -692,8 +692,19 @@ test.describe('Telegram Explorer - e2e', () => {
     await page.evaluate(() => { setNetBanner('offline', 'offline'); });
     await expect(page.locator('#connBadgeText')).toHaveText(/Offline|آفلاین/);
 
-    // Broken PDF export buttons are hidden; Text & JSON exports remain available
-    await expect(page.locator('button[onclick*="folderExportPdf"], button[onclick*="exportPostsPdf"]')).toHaveCount(0);
+    // Persian RTL PDF export supports >48 lines without garbling Unicode
+    await page.evaluate(async () => {
+      state.postFavs = Array.from({ length: 55 }, (_, i) => ({
+        username: 'bbcpersian',
+        postId: String(1000 + i),
+        text: 'خبر فارسی شماره ' + (i + 1) + ' — آزمایش خروجی پی‌دی‌اف',
+      }));
+      await window.exportPostsPdf();
+    });
+    const printHtml = await page.evaluate(() => window.__LAST_PRINT_HTML__ || '');
+    expect(printHtml).toContain('dir="rtl"');
+    expect(printHtml).toContain('خبر فارسی شماره 55');
+    expect(printHtml).not.toContain('????');
   });
 
   test('Explore defers posts.js on initial load, while Posts and direct channel links load post data', async ({ page }) => {
