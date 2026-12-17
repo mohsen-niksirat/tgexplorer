@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🎮 Horizon Rewrites Minecraft 26.3 in Rust Horizon is a from-scratch Rust rewrit…</title>
+      <link>https://t.me/Freelancer/1156</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1156</guid>
+      <pubDate>Thu, 17 Dec 2026 14:01:33 GMT</pubDate>
+      <description>🎮 Horizon Rewrites Minecraft 26.3 in Rust Horizon is a from-scratch Rust rewrite of Minecraft 26.3 that plays on existing worlds and servers. It is not an official Minecraft product. The project&apos;s own benchmarks claim a 3.5x faster start than modded Java and 38% more FPS than Java with Sodium. They ran on a Ryzen 7 9800X3D with an RTX 5080. ✔ Opens your existing saves as they are ✔ Plays on vanilla servers, Horizon servers and LAN ✔ Own mod system, plus shader packs ✔ Needs your own copy of Minecraft: Java Edition ✔ Windows, macOS and Linux ✔ LGPL 3 or later for the original code ▶ Open on GitHub Download only from playhorizon.dev or the repo&apos;s Releases. 💻 @internet</description>
+    </item>
+    <item>
       <title>🛡 Investigation: Kryptos Logic Code Powered Predator Spyware An investigation w…</title>
       <link>https://t.me/Freelancer/1155</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1155</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1154</guid>
       <pubDate>Tue, 15 Dec 2026 15:20:22 GMT</pubDate>
       <description>🛠 macOS Kernel Runs as a Linux Kernel Module xnulinux loads XNU, the open-source kernel of macOS, into an unmodified arm64 Linux kernel as a module called xnu.ko . macOS processes run natively beside Linux processes on the same CPUs, with no hypervisor between them. Linux lends XNU memory, timers, files, network and GPU through a small module, fki.ko . ✔ insmod xnu.ko boots a macOS 27 disk to the desktop ✔ Tested on Apple Silicon Linux VMs and NVIDIA DGX Spark ✔ Needs arm64 Linux, 4K pages and 16 GB of RAM ✔ You supply your own macOS install, no Apple binaries included ✔ AMFI is patched and SIP is relaxed ▶ Open on GitHub For kernel tinkerers with a spare arm64 machine. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🆓 Free Claude Code Runs Coding Agents on Free Models Free Claude Code is a loca…</title>
-      <link>https://t.me/Freelancer/1153</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1153</guid>
-      <pubDate>Mon, 14 Dec 2026 15:05:27 GMT</pubDate>
-      <description>🆓 Free Claude Code Runs Coding Agents on Free Models Free Claude Code is a local proxy that points Claude Code, Codex, OpenCode and 9 other coding agents at models from other providers. The README lists 61 providers, free, paid and local, with 1.3B+ free tokens per month. Add a provider key in the admin page, pick a model, then run fcc-claude . ✔ 12 supported agents, including Aider and Cline ✔ Works from terminal, VS Code, JetBrains or browser ✔ Control it from Discord or Telegram ✔ Automatic retries and model fallback ✔ Free-tier limits are set by each provider and may change ▶ Open on GitHub For developers who want to try coding agents without paying for a plan. 💻 @internet</description>
     </item>
   </channel>
 </rss>
