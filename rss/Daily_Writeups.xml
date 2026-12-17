@@ -7,164 +7,164 @@
     <description>Daily Bug Bounty / Cybersecurity Writeups Source Code : https://github.com/Spix0r/writeup-miner</description>
     <language>en</language>
     <item>
-      <title>⤷ Title: TryHackMe: Room 404 — Walkthrough ve Öğrenme Notları ══════════════════…</title>
-      <link>https://t.me/Daily_Writeups/143408</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143408</guid>
-      <pubDate>Wed, 16 Dec 2026 23:06:20 GMT</pubDate>
-      <description>⤷ Title: TryHackMe: Room 404 — Walkthrough ve Öğrenme Notları ════════════════════════ 𐀪 Author: HermesS55 ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 21:51:05 GMT ════════════════════════ ⌗ Tags: #tryhackme_writeup #ctf #tryhackme #cybersecurity #infosec</description>
-      <enclosure url="https://cdn4.telesco.pe/file/rGnp9IqO_2HGlOdelNq8O9FD2e4mUVVZyBV5WGpPaCpg7S0XGojrVPbk4yxsqRW-MZSzBhnmsvKLycjlKdbUQKGy6U9ZayKc805mceR4zC8HVrItzLWcPHzlJBi2VDokVmaEvQwvdlmapazOnFaalhoUa_6WP3gL3nyWBUUxRwUDx2ve9woEsC9B_tKLgi11Fp5nN29u80SB4cSGVIS4nJnCIZ3c8adSGIWq28nGqMy55cQ9B9rvWYDgtCjd5k_aItGx0qON7EuxKAL0zlbJ7sHva_Sa0yUVyd8E3X-IbgxHiDLar4L2x4u_l3EPnTXuFav4clNr8bRkXvomJlgptA.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: The JWT checks most APIs skip ════════════════════════ 𐀪 Author: Moham…</title>
+      <link>https://t.me/Daily_Writeups/143438</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143438</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:55 GMT</pubDate>
+      <description>⤷ Title: The JWT checks most APIs skip ════════════════════════ 𐀪 Author: Mohammed Khaled | Dr. Angular ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:24:28 GMT ════════════════════════ ⌗ Tags: #jwt #authentication #nodejs #api_security</description>
+      <enclosure url="https://cdn4.telesco.pe/file/RIsnayceo_GAXbhJOk4kUS_2s7zBw59qrbqpVJIHJty40paK5jc2mG3_NM1Ua_qmqpLOQUYxAao1GREWGBqMAJ2TJlL6zwhIGw5-F-muLOOzanYLtFO1-J3-r8ZoXxLYi65m3koxbVXAKqdG68tvjAjSUGV7hpZZLTDy_y_KZtFxk_DzoICheWvl5ykWJKzoSUTYnXtKhnHlCyaLvphwNFcfiW0ywwLX1dTuGvW-SWQmDKsVftwP-IJH2cqr1E3bxkc9uvcYewJCJkbXqFUtcT8sdMe9QlWQmAFC9QPGjt6XlasavFmqCwxXxxxAa_4HNdB7DBOJWfswVLiNct4nrg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: How I Stole Bob’s Cookies: A Stored XSS Walkthrough ═══════════════════…</title>
-      <link>https://t.me/Daily_Writeups/143407</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143407</guid>
-      <pubDate>Wed, 16 Dec 2026 23:06:17 GMT</pubDate>
-      <description>⤷ Title: How I Stole Bob’s Cookies: A Stored XSS Walkthrough ════════════════════════ 𐀪 Author: Sanaullah Aman Korai ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 21:26:01 GMT ════════════════════════ ⌗ Tags: #code_review #application_security #information_security #pentesting #cybersecurity</description>
-      <enclosure url="https://cdn4.telesco.pe/file/RrpHdUcwCHLmt1gALxue1h6Mm2W9FsLq14Sq5pcE9aInn8FX2-iJJBMqY6wj2GT5NmVZeEURtYaY_oqNyVCh1pvTT6lcXya7tDuuQ1GCAJwxE_Dv34AFctSV5ChrKWblDdxUCpU3QSBmGgpNjTgCWZFyELUaXQjOhrMiR8GVEfIrME5C9MgtNmQdQpeAPCXLINM7ZjbUXG4J_G5EgE3o8VRzv0JTplZQIqpVMIaV9Lw6-A2Omij5PteoZrKYKuvO3HOHbToKWN28O9I_iJEa85GT0tIyF1HQUsVU_ofTDCzWsimkE7wLrjkCWlAijlvTTn9KX8nXKvxGiBzAcP5Ndw.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: A 9.5-Rated Vulnerability Is Putting Backup Infrastructure at Risk ════…</title>
+      <link>https://t.me/Daily_Writeups/143437</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143437</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:52 GMT</pubDate>
+      <description>⤷ Title: A 9.5-Rated Vulnerability Is Putting Backup Infrastructure at Risk ════════════════════════ 𐀪 Author: Alex Joy ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:37:25 GMT ════════════════════════ ⌗ Tags: #ethical_hacking #information_security #cyber_security_awareness #vulnerability_management #ransomware</description>
+      <enclosure url="https://cdn4.telesco.pe/file/nzMAHM23Wxw9Fl7huz63au6N9P-L72UXtNzHJiZUY_OsSqeRMZx5urPopuarOVSWHFEhaocUFtyVtQ1tNyfPXkyZnyUAddYgoecFu0yhQXoUv5BR33EOUKlMwNe33GaKNkt50nKWX_tNgMeRXDtYCc7st44EpYeTeXTFpf-Ghv9ZYvGmucQKyrsT00iAvwEi8xi6nehJaCcSD7ftrwYm7RtG5GbSvJMPtZ3UjLzf3v2XOWD0ljN5qp-ksMe6Hir0nNoUglDCJyBJ5A2tCIKMnRw-SN-TVLMyYtRGB3WmGuZKVds5vUvwtJiHyneS12l33dnG4R4u19L1hZkN9J0lcA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: TA393 Credential Phishing Targets Gulf Energy and Finance ═════════════…</title>
-      <link>https://t.me/Daily_Writeups/143406</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143406</guid>
-      <pubDate>Wed, 16 Dec 2026 23:06:14 GMT</pubDate>
-      <description>⤷ Title: TA393 Credential Phishing Targets Gulf Energy and Finance ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 11:46:01 +0000 ════════════════════════ ⌗ Tags: #Cybercriminals #Bahamut #Credential Phishing #Cyber Espionage #evilginx #Proofpoint #TA393</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ik9Q6UgX-Mj0ZaTuuR4Iws8-v1qRpg4LCMVC5O4JWWe3IYlC17QtgOodpuo3ze5f-mS8VxnO1shQ9JHQ0ysrE1Ui4WM96Pb9Ko-VXnOGDQl7wXlX_qBHZr4JCzzEpGpLhFM9lodoXl5yAR2W9DFnH0u4ikmyAkFcSdf-drRCMQ72tBH0mxJI-aT5nE3qYNianRuuA7nekG4EhZ1YRFozAObRP2QT4PEwBF1l3v5gKishX3_NVLCCxoGY_3XJAv2aFyqnEAyp8WCoRyabtpX3ogkDRjYe6RRa8u0YtUEQX4xY4WZ4tUwovPnRUVzon-BqIomBo7ALmjMB7mALJVMUHw.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Building a Home SOC Lab with Splunk ════════════════════════ 𐀪 Author:…</title>
+      <link>https://t.me/Daily_Writeups/143436</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143436</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:49 GMT</pubDate>
+      <description>⤷ Title: Building a Home SOC Lab with Splunk ════════════════════════ 𐀪 Author: Shaik Abbas Hussain ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 05:00:10 GMT ════════════════════════ ⌗ Tags: #ethical_hacking #splunk #cybersecurity #soc #cyber_security_awareness</description>
+      <enclosure url="https://cdn4.telesco.pe/file/KIl73A6Vj4IAltWqP2A4HJ7uJqdggKNiiRzaDDZ7e4Yprprv3YwGDqteYRHUbeI78QEpGEQWa2QDe1iOK2mm9usm96FqhtJnEnXFDdq1UkpAXjSqW7y--3WGsCS9NcGBFgmT38t0BSuG1JaSMKZu1335R4qnnc7c69F1T8qDtKa4g4XieGHhl0-UMVPQRxFkz2BU1qB26Alun0NGl_kBIW6CZFaEJEEY4HcLx9PbZ4UtdeqGVxkkxhhtYqQpXqr5a9uEV8G573vP3USpd_T4ZX7oJx-66w-P9JkwNo-FY-5ea3EI0YNBt5BVXYgt5D1j5st5V0CZTfy84mpxddNljA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Ex…</title>
-      <link>https://t.me/Daily_Writeups/143405</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143405</guid>
-      <pubDate>Wed, 16 Dec 2026 23:06:10 GMT</pubDate>
-      <description>⤷ Title: Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk ════════════════════════ 𐀪 Author: cybernewswire ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 12:35:23 +0000 ════════════════════════ ⌗ Tags: #Press Release</description>
-      <enclosure url="https://cdn4.telesco.pe/file/NdrD-_KNGh71Uez_3nImFFecBykeCFFUydGwQafDWjPM-pjgXOMwO6xsDMtQfcGM__kjPGSRS0AUZMAPnE2kJj8lyGrvkNmTjxKW0v4Cj_4iPr2p1TpxrPy3_LykUgnWate0atbY_aKY4MXXS5zC36PxUVamdje0s7k-6fSPEch3VPAwKgPvDDeuf3wNfGsEhi6Q8gRIWH0etwXOSjCmvTcDS5uzCguV5DCUR6jWAW-D6Hmxn0Rp9b5ulRL9Px4-a9aU98XJBvMEKktqsSOsMuLfk0AZM91SfzZ9uGoKQXYUoO8hOfZtJTrUfIbxAZEO4hzDvmSxsKLw_HoLB-w1pA.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Why Choosing the Right Penetration Testing Firm in Bangalore Matters fo…</title>
+      <link>https://t.me/Daily_Writeups/143435</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143435</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:45 GMT</pubDate>
+      <description>⤷ Title: Why Choosing the Right Penetration Testing Firm in Bangalore Matters for Business Security ════════════════════════ 𐀪 Author: Prapradeep ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:49:48 GMT ════════════════════════ ⌗ Tags: #ethical_hacking #cipher_trivia #penetration_testing #cybersecurity #penetration_testing_firm</description>
+      <enclosure url="https://cdn4.telesco.pe/file/WLkgyLz-fO8_QlkEq31WPwC7aH52JlwSg5zR2lIw8ugODmuIqofLKK4kDt4tfUyyYSn7ZpJIy6HaB7iOQjfaCn5oS7EfH1T4O062PXgf5XAusl8ajHkvEZxGfnGa51NTCmTurfafoCMi8V7CMoarGwZREUQS9iSgpodyW-VVxX94BuBAWS9rq9h6in59NTRhnjfo32c3MDr-6nN2wN671y69jtNhodDfOyC2udpKr2-Esgsob-slvB0AUr_vUs5XhiijhGIpvZNBNXpuTKgYvGxS5rxuMdNeICS3FhczIgjSkgENyPDPuW-51lclTkWOSoVitvBBJkrEoOj4HNuQJw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: CVE-2026-120017: SAP ABAP Auth Bypass Actively Exploited, Patch Now ═══…</title>
-      <link>https://t.me/Daily_Writeups/143404</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143404</guid>
-      <pubDate>Wed, 16 Dec 2026 23:06:07 GMT</pubDate>
-      <description>⤷ Title: CVE-2026-120017: SAP ABAP Auth Bypass Actively Exploited, Patch Now ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 14:31:36 +0000 ════════════════════════ ⌗ Tags: #Vulnerability News #Actively Exploited #Authentication Bypass #CVE_2026_120017 #Onapsis #SAML 2.0 #SAP #SAP NetWeaver</description>
-      <enclosure url="https://cdn4.telesco.pe/file/r99XE7fXr4Vml7rCTIGcrZRuLvk_MF8b0k114tYLN4WsPCLZbuvmJnlevu5Y5mXEsjcdLD-lAVjeWqKd5r47AKUntkUFD1yZ61ZGv2X9OoE9N0uPo_HFPFKo4TAIqmNntZWiT2lYj7SzBtZ4vbTpZCz99VQaL05BkBshA8vLzt_zSAaxsPFsXU3y91pwRhHqLNtUx6nMnD59j2rusYWqIhz9wG2UFAbLdY6-GD5IN-EcxdCyzwRlXWpn3JfbgJeRfXAFh90ciyTHUDUX0nnGdYN7hTlBk2nL7YXImy-J8XuXp4_vEXSak_vR3XDcJieKrJa_ryVQrEGfdnjCy-S0Bg.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: How to Block Rogue AI Agents on macOS Golden Gate 27.3 ════════════════…</title>
+      <link>https://t.me/Daily_Writeups/143434</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143434</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:42 GMT</pubDate>
+      <description>⤷ Title: How to Block Rogue AI Agents on macOS Golden Gate 27.3 ════════════════════════ 𐀪 Author: Digiglitch Official ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 03:38:53 GMT ════════════════════════ ⌗ Tags: #macos #infosec #apple #ai_agent #cybersecurity</description>
+      <enclosure url="https://cdn4.telesco.pe/file/KTuECmTc1tC506MaPdmoGRk6_n_xgps8PuKqeejiHxWcD69i8O8LLB2JC0muA4r9lzIP7fasC3IIeX8LgnqFcYfOfImE-FKr6dvW4Fcou9GVTOX1EjG4U2pQ19Ettv5qUA_PI5H-vtr3XgC2E2cEy6O5BHfr7SH9aoavUrd_refJ2YY3F-r07EGr3Fz0G67nxIEqAZlj0ikzqk4OMxHzvQubYKseOrCxjG3-6mlm_MlCvNAmmM-y4Y-rjX-n2nXNW8J9uH5gLtLm9p9NdpT3Pm2WtAycCkiqSfm8rxH8hf0wD-uAOacVgXO1e-YkLj9G_TcOL2qIiqd8djZr5UG9Bg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: CVE-2026-131524: Cisco ASA/FTD RCE Actively Exploited, Patch Now ══════…</title>
-      <link>https://t.me/Daily_Writeups/143403</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143403</guid>
-      <pubDate>Wed, 16 Dec 2026 23:06:04 GMT</pubDate>
-      <description>⤷ Title: CVE-2026-131524: Cisco ASA/FTD RCE Actively Exploited, Patch Now ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 16:27:18 +0000 ════════════════════════ ⌗ Tags: #Vulnerability News #Actively Exploited #Authentication Bypass #cisco #Cisco ASA #Cisco FTD #CVE_2026_131524 #CVE_2026_131525 #CVE_2026_131527 #Remote Code Execution #SSL VPN</description>
-      <enclosure url="https://cdn4.telesco.pe/file/HtBEJQkaHhS4v8Nxff_Shk4vmb5ST354ZgbGJfcMhwEAgkAOx1D7gcuobAzblxfza84OLHFYDCoZWhONRH1GU5s2YIYYuajf0rbRuqyt27su92szQQyLmutE3LYplWPBGOzWhSigd_V_1Gvs3IlnChnNHJ8oSPcOy_DWoSd4RYwyXlif8hARD--bZV-5t7C0F0CpVzGUwKGfsmsts4weRN0SoKnx9R-BJifeP6wEHQswP32IxKKStgDPGPvowehPJckJuC6w4CgE6ESNQog776CAvMSgtpPyGk8nF6yud1weElJ0CbL59TVtFHL3gsRB0_Ws1kOOs7F14zrR1d-gPQ.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: The Silent Patch Log — Entry #5 ════════════════════════ 𐀪 Author: Sha…</title>
+      <link>https://t.me/Daily_Writeups/143433</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143433</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:39 GMT</pubDate>
+      <description>⤷ Title: The Silent Patch Log — Entry #5 ════════════════════════ 𐀪 Author: ShadowScanner ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:15:27 GMT ════════════════════════ ⌗ Tags: #responsible_disclosure #cybersecurity #infosec</description>
+      <enclosure url="https://cdn4.telesco.pe/file/DdBIfUxUnLnPtarVC2vQc_8pz3mpJb8jOkWNtdu7OTbQLozW9J7OM4z3Wuj4Jf2PMhYfnIKeXkFMR6vXbulycOzlFODaIV6hhEgHIZ2FchnACuaBx75dkHIr5P_y9qOMP5PZsOtrCPnRUrHVuPbpT0Exc02mZ1_iNhR5TQ1iRPWt5leo0geM5Trv2wtyP_Pf0fW88CYpNF8Q_Cyn7XhvR8A-IwOvz--MGruoizo3Vkd3PcgVCt9TXmeGRzFRPqwIWbK1FlinwQ20Xl36qgMFheCbIE5fpGf4UwpZ5xAr8aF7FTaf7MlBgR0HXXWqkx1xqpLRxXXrRudElh22CVnE9A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: Linux Dirty Wrap Privilege Escalation (CVE-2026-145930): PoC Published …</title>
-      <link>https://t.me/Daily_Writeups/143402</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143402</guid>
-      <pubDate>Wed, 16 Dec 2026 23:06:01 GMT</pubDate>
-      <description>⤷ Title: Linux Dirty Wrap Privilege Escalation (CVE-2026-145930): PoC Published ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 18:20:47 +0000 ════════════════════════ ⌗ Tags: #Vulnerability News #CVE_2024_0646 #CVE_2026_145930 #Dirty Wrap #docker #kTLS #Linux #Linux Kernel #privilege escalation</description>
-      <enclosure url="https://cdn4.telesco.pe/file/sOdEN0VZnJTLh8AxJBy9GkOVtoPgTgnJlWtx-5NYMYdIVEr6TfYV16yPC8Hjv4GP2BDgfVvFa0F_TQShJkCPnlzhvPpsuuQd4cDIdvPDA96ciScpV9UXNKIZAERwUbN2-WNxxYnDRimaFlfr6I2Vj6G4FUH-7j9m_wV4te3x3uZwOx7CkwJmv2188ApBWwSJXnMUcERkuIIwbqGXYOEyFSoNzQ-VmDET_61VZZqUYhnjtoBfRDDvjaAbZBfsS_Xugw1f6qUZu4B67Ki1X8Ox1HRC0LdgXgEXQ4el_bKJvqqm0FRzfAvYhj-zeuiRsRFLgnmM4lnhi7zk2XptHOeFuA.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: TryHackMe Advent of Cyber 2026 — Day 14: The Pickpocket ═══════════════…</title>
+      <link>https://t.me/Daily_Writeups/143432</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143432</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:36 GMT</pubDate>
+      <description>⤷ Title: TryHackMe Advent of Cyber 2026 — Day 14: The Pickpocket ════════════════════════ 𐀪 Author: The RootShell Cyber ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:49:58 GMT ════════════════════════ ⌗ Tags: #malware #tryhackme #infosec #advent_of_cyber_2026 #cybersecurity</description>
+      <enclosure url="https://cdn4.telesco.pe/file/l5amE1C7Y2JLcRKnMToZkjWkDzWCkYY_sbRIpX1oRazOajKTj1fEqjwFkHm-GgqdxxIYWQUUcDtTAzTpdSr2kZX71DbfahW2Pbpy_ZaAi6qbNhAAjEFcoENM_8eq1_-DsM7RPFXAEw-16DWhbO36f7K8GgtC77igHZj9TgHj8KjTBU8uNfxyKPzLldFBTn8m3zfXp3huRVaVR732d8F4_EGhy_GaUlXO8WhyAlgghXEG6heqKT7_OlcP_TTMptIU-0rsrC5DDuwxFyE3pOCtDG6fR91K5WDk6mXiAeG_1p_svUQI2QCYi6v3ccJ_Xk1qqKCtKNCSbGn1zepwqJJRVw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: The Blind Spot in Rapid Releases That Leaves Apps Exposed ═════════════…</title>
-      <link>https://t.me/Daily_Writeups/143401</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143401</guid>
-      <pubDate>Wed, 16 Dec 2026 23:05:57 GMT</pubDate>
-      <description>⤷ Title: The Blind Spot in Rapid Releases That Leaves Apps Exposed ════════════════════════ 𐀪 Author: Owais Sultan ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 21:10:00 +0000 ════════════════════════ ⌗ Tags: #Technology #Artificial Intelligence #AI #AI Agents #APPS</description>
-      <enclosure url="https://cdn4.telesco.pe/file/L-EvGIVMWK3EkW-8Our63aZQk_GgwBexfhL8FBgX6jxBS68sYnwRXtG91XuKkruGVzIb1pv0Hxn251J0WE5zDT_3Ve-4dxHd6k6EhPdfLBmHQO7oM2Wjb6mdHszRz_AZmvTG1txT4O-ICR0LVP7TDgRRvmbgblM-ZtFLh4Fa0ICkY8n84FP3k8EwIzDTzASaEEs7tZarkvK8npYW1Nyzp_56CfHoVmlkU2WtQWiXbxCX1rosC3eEbjAUXI0yXZVyBa3NHGFMeAQnqdmCSoQQRXnTkthw5jXETTPOmiNsjH9eDkvjH9XYzBGmR-wTCbGOyuP6K-L0JmZ6LTwe2GkCDQ.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Citrix NetScaler CVE-2026–141111: Understanding the Vulnerability and I…</title>
+      <link>https://t.me/Daily_Writeups/143431</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143431</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:32 GMT</pubDate>
+      <description>⤷ Title: Citrix NetScaler CVE-2026–141111: Understanding the Vulnerability and Its Security Risks ════════════════════════ 𐀪 Author: Naga Jaswanth Bommi ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 03:32:03 GMT ════════════════════════ ⌗ Tags: #application_security #network_security #cybersecurity #vulnerability_management #citrix_netscaler</description>
+      <enclosure url="https://cdn4.telesco.pe/file/CLpf-khZGD-QeM-8GK-gt_hByFjJ1HIhbFqThJ9GBoSYvRWiLyqDGqiRGRa1p3Tqha-8TsNCDDzu4SNvXj0HWlBB6zylDvzydepol3fytw3eCYH7sUXkvw6Js2xrIlBZrMjRB4Xhpu5zjVK7e0GLbxVPtFE9v4Sm8eCJur731n1Y2EG2kLjGQBgmIdncUXOwk-n1Lotuud0-GHOoanxH5XXfEmxcyIbQBvMsTEuOOQo1w6JZHkd2AyQzLdfkgaHsvSNvQ2_MGUgPgN-e8NJNXWWMIALBUWwQMB7eV9CJZQQdW5KI--fpooHB4i2kKNBY9euZUt0OK2QY0kq4jax3zA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: How to Get More Likes on X Posts as a Small Brand ═════════════════════…</title>
-      <link>https://t.me/Daily_Writeups/143400</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143400</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:48 GMT</pubDate>
-      <description>⤷ Title: How to Get More Likes on X Posts as a Small Brand ════════════════════════ 𐀪 Author: AutoLike49 ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 15:31:01 GMT ════════════════════════ ⌗ Tags: #small_business #social_media_marketing #branding #xs</description>
-      <enclosure url="https://cdn4.telesco.pe/file/vzA1Ehwnni9M1XGnIKYo_J9mmVLMG0TFRv2ycRGP-dBiLTwKDQ_NEgs-TDvVRnjwSprdanswkGRaqViXyfxjYQVsS5TVXI40D_mDNNql_qdHgvXFYmbKxNjRPsmMfU7_muRtm7od4cES2VcZAVVGZnUji6QSeRwHumCKd1fNGqiTyRG-SKkoqI5vUOOrJ4EcRcLiq6qUlSF_kxv6h3YQUt-9VS0s35cZCavmTLLD-DXXlTinGNk9knzpBqLmUE5HvDtDJaXWG4YlYYyX3uU6OPcXd70hxtwZTk-2h-dtF5fzQ2Ky9npNNJXiZ99bo9KD2YgA84a1xY2fLlxEk9PNxA.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Your AI-Generated Code Passed Testing. But Is It Secure? ══════════════…</title>
+      <link>https://t.me/Daily_Writeups/143430</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143430</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:29 GMT</pubDate>
+      <description>⤷ Title: Your AI-Generated Code Passed Testing. But Is It Secure? ════════════════════════ 𐀪 Author: Hamna Riaz ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 03:33:07 GMT ════════════════════════ ⌗ Tags: #programming #cybersecurity #software_security #application_security #artificial_intelligence</description>
+      <enclosure url="https://cdn4.telesco.pe/file/kPF0F9rwgERyKhpNDM3Gt9wqNbxHwI-O6PDHrlMrhaPRN_IBMw63oaJwBAsSeOXx8NDVZvzvalM4n6-ohmLDY3Vpvy95j7MakP90CO7MMhOPaFlHYvFkcD9U4crqvHg2ZjGi4wjWQHh1n05DzWBCLr6UIrykle_dXe-fWwkxtUecPGcsth7DFx9w_XWyKjFayvIPrrt_p4uAjAK6HYokv_AjG3WQf8i66lshOsDbjhf83gbZfXd1qlBUG10uUYAGRcyCO7cf8QWmyxDMSaXPztITLulF4LJE0x5XDWbieA2kIBitlq8Ly0IVk6mUN9nX8xBwGBW1W_UAPVyIT-OwkA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: Cybersecurity Is Becoming a PowerPoint Profession. And Nobody Wants to …</title>
-      <link>https://t.me/Daily_Writeups/143399</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143399</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:44 GMT</pubDate>
-      <description>⤷ Title: Cybersecurity Is Becoming a PowerPoint Profession. And Nobody Wants to Admit It. ════════════════════════ 𐀪 Author: Yua Mikanana ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 12:16:41 GMT ════════════════════════ ⌗ Tags: #technology #ethical_hacking #cybersecurity #information_security #hacking</description>
-      <enclosure url="https://cdn4.telesco.pe/file/KrIR8EYnAvaxwyisZDEBw2UkkCCqb-6JJkm6T7tSIpQDgv6woVrNE-ouejsCbWIjifgZylTKd2uXcNY50lKRITkDAf5sKpDneQMyWYwX3x8dmNSY8Qs_VAxKnHpZiRB-FpV8W5uRaCRDDS_OEvDTqbm_Ct7zLsjhRaM8p2npr_2Pp1J0fQ5LkHwR6Xwzu3-YSUSO5K1tRSebNsQorpOIdLITyc4_wUtEX4Wx8T5sJwNZmz37X6xWFkh0UrqZcUpUlbWCnZJDr91KY8pWJC7zgM1nNkEHkPRmK8jN0JDFNUEY4FOkXgCRCBYm-NkPR_4UtPNdnusdnlzapxI2V5Yu9g.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Getting Started with SDR in India: RTL-SDR, HackRF, and Your First Proj…</title>
+      <link>https://t.me/Daily_Writeups/143429</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143429</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:26 GMT</pubDate>
+      <description>⤷ Title: Getting Started with SDR in India: RTL-SDR, HackRF, and Your First Projects ════════════════════════ 𐀪 Author: Vigneshkumaroffsec ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 03:20:36 GMT ════════════════════════ ⌗ Tags: #bug_bounty #cybersecurity #security #penetration_testing</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ZfXA5rRABsK_pJIquEY3xh93XS2CYpYLSZt4ZsV5wAGYdZ8G8izqDeXneiVZS9xrOdN-iNYJpY889rb6I19o16IAyh66rjltV0VhxRfzuso82FxTWEdOA8gAl7Inyn6A2lk1m8jnqVj2hWvG31tCIAunILypszJREEDUV9thtt_nL5ceKfCoVVv0ZiwsriiT2R-a0wH8pdHEQZNEIIlIjjykd9x6SlVs0hiqu8UTIrpspXG1K93alcUuUVjbP8H1vW-fEKs2aytkL0_2ZV4oC8yuHoFyPSjx0pjREeT-Izt-I83H3cAmG-Bt65zI65X9L1iH-gbpBi42h5oVkCBTxw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: I Changed One Header. The Cache Remembered It for Everyone. ═══════════…</title>
-      <link>https://t.me/Daily_Writeups/143398</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143398</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:41 GMT</pubDate>
-      <description>⤷ Title: I Changed One Header. The Cache Remembered It for Everyone. ════════════════════════ 𐀪 Author: Fateyaly ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 12:49:56 GMT ════════════════════════ ⌗ Tags: #ethical_hacking #technology #programming #cybersecurity #coding</description>
-      <enclosure url="https://cdn4.telesco.pe/file/JYWtppyH9RQbDDHJGPj1msWMZZ6pCRqwoaPhcRsHEZqeC5O0UPYpw8swaUmBgFwTPfdk2p0-gnWcaezCJFskgTrFJC1jIYLY7hnyOwOO-NRfR2zwh46UCx7x2CigV-8A26fXTF0wgPtdJDVf8qCjDeBUtaUvojIc0L5BdwNIQA2yy6BqGzP0TO7oH6Ksr3jmHQs7D_xkooLFJjfEqjKDo03hHVryN8Y2D2nN9m5BVglwxEHNzKkIW8LhKGZ-5vDR9W2YxXG8GTGDS_WelYyyOVFcy7KD8GkEkeX0KtWv9mYY6qXItZbRetApgqdP2gU0YoP3__0iOHJrb2zbrsMwww.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: He Sent Math to a Google Form and Earned $75,000 ══════════════════════…</title>
+      <link>https://t.me/Daily_Writeups/143428</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143428</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:22 GMT</pubDate>
+      <description>⤷ Title: He Sent Math to a Google Form and Earned $75,000 ════════════════════════ 𐀪 Author: Raj Namdev ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:20:16 GMT ════════════════════════ ⌗ Tags: #bug_bounty #google #ethical_hacking #web_security #cybersecurity</description>
+      <enclosure url="https://cdn4.telesco.pe/file/tEo0YBrpro55tDPQyRAJ4r77Zeh8E3MqVMnmwGZWwKi23p-9U3hUT4O3Dkmxyk33rB1P_UgjnEMR9G1_8XlaDxUmjPwPKGK2nmecryRBUp7tvVrvfZRMsYdk05chVTWAnmQjjQwOpNCTwAniSVlwUzQlTAB0BNuW7QC-dWA0yo6jEoI8-iVbUQmW4JQKZ1UTi9fmXSNiRQXaKnLGSxO68n9EdruGqA-v9Iccib2FOwVsEqrGX3TJrlYfI8OpTLl_aGNug8SK7Mu4hCf-j4ey1_xdy_JxO7JckBErFddAfr9bs6b73GV2WqlhSEPqiFBO3Bd6uW4P7oS6Xs7E_tN_vg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: THM Walkthrough: Forward ════════════════════════ 𐀪 Author: Indigo Sha…</title>
-      <link>https://t.me/Daily_Writeups/143397</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143397</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:38 GMT</pubDate>
-      <description>⤷ Title: THM Walkthrough: Forward ════════════════════════ 𐀪 Author: Indigo Shadow ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 12:58:59 GMT ════════════════════════ ⌗ Tags: #thm_walkthrough_forward #active_directory #bloodhound #constraineddelegation #ethical_hacking</description>
-      <enclosure url="https://cdn4.telesco.pe/file/J7MiQC1FU1Dz2EmZD7LS4AviVduJt_7Ut4Vqf2gwHoPmBHx8dtnlzzN4OACVepANZJh_tN6Pa7e9zTIKvJjOnG2Z0_CJwhC1DMES54AXth5O518zS9XeenFyoF51m4YGplBmhY4w_B_pC6xaO4tOqBSMoq1pQUeCrXdCsjUuLI2McssF0n1fhbzeYQ5AgSJfbTnZQigQMShqD5AQl_GHofpJ9eNVulWjbZmBs12uXyzJvDPhCUAsawh757mDH1OIemp22a-7oehhBcasGWUGx7CsJXG8dIW04aevnx1zAtcNFSp4c70gh4nhBx9uN0YXbPQtOUuiOuvaZ3eBjkh6lA.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: YouTube CSRF: The $6,000 Fake TV That Stole Private Videos ════════════…</title>
+      <link>https://t.me/Daily_Writeups/143427</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143427</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:19 GMT</pubDate>
+      <description>⤷ Title: YouTube CSRF: The $6,000 Fake TV That Stole Private Videos ════════════════════════ 𐀪 Author: Muhammad Asim Shahzad ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:43:25 GMT ════════════════════════ ⌗ Tags: #youtube #application_security #bug_bounty #cybersecurity #csrf</description>
+      <enclosure url="https://cdn4.telesco.pe/file/mrATwMSNfTpPGARpyJ0lD9rdv3TO5qMlW5IgA7Vr-psqNkZadHd0O-wAn9vS0wvIxMQEqXx6oBsA_WwrNPy7JZlUJVd_HD88Of4AFu0_a5lQllKNmfZQbdOoHlZRXZz_jcjwySpGBLny7T5Er3X6vEbbvEvSZhCy3smwcO0DAK_0tuUEgmc2UVrZlaELJbIZPeWBC7CaLSPLG8Dgo1jsF_QVK9FhJLd99FNRZQBQNnlMj0eF2hQK0QzN0JcMjYloQCzrQh4LY7w3uVtHPpPu9-0TsWpxAqOEVVR4-HNI_3rljLHqKs01MZl15rCU95OyCGYMj9E2bKqAgK2OmxWhEQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: Beyond the Flags: My TCS HackQuest Season 11 Experience ═══════════════…</title>
-      <link>https://t.me/Daily_Writeups/143396</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143396</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:34 GMT</pubDate>
-      <description>⤷ Title: Beyond the Flags: My TCS HackQuest Season 11 Experience ════════════════════════ 𐀪 Author: Vignesh G ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 15:18:42 GMT ════════════════════════ ⌗ Tags: #information_security #cybersecurity #ethical_hacking #web_security #capture_the_flag</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CmMrGE9hiSszM3h3NB6ag7popI-wIyt1smfTmCUQz1lbXAi0dUuHEg2j6PM78tBaOPcrZJN3bQJdCxG0vRA54eWDoBJObCGmaEEQHMDVWra_2wxmwZjXuwew7FUidLayVOnAVWrTf7fLUvGCmOD_4nWWa5BrnjhIkSYhCgmKLdYgBBIAD2PIpIADB1TafT41WsMoZmv6MeuHXCzHeghhydIvDLODwbE-1ZU8pIthyfhCkeLVYyKAgO1rGFpTPj8-a-68wL-Mu3l3ZBn_A1bxkC6oUEnDRMBFjOuWs1Zfp_CP7CPmBYBCO1IUPWV06TIPq--h9a4d9rFApTGNAhLtSQ.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Instagram Privacy Bug: $15,000 to Unmask Any User ═════════════════════…</title>
+      <link>https://t.me/Daily_Writeups/143426</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143426</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:16 GMT</pubDate>
+      <description>⤷ Title: Instagram Privacy Bug: $15,000 to Unmask Any User ════════════════════════ 𐀪 Author: Muhammad Asim Shahzad ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:47:38 GMT ════════════════════════ ⌗ Tags: #instagram #bug_bounty #cybersecurity #application_security #privacy</description>
+      <enclosure url="https://cdn4.telesco.pe/file/njmcdhRz77pCdqut9jF8FcXTpNzVZI1DVudE7e25JD104W3WKZaDbfb4v6Uo6GE812Yko1g802XQYv9wCfmKX6coPVlKSWpU4QrH-V5-1jNob0Tgtg7NUeeLUS49DuPoVIKruMXsTqXneyUgnFot8QQRGQoGTJc2p8J3dwTxxSdJZvuyWA-rYvjuM2mY1MJxl-1SuLGzPHXkZfeGy6u3KrQLwytYcD6krN5runJ8W1s2-sKIwKT9r8-2OsNHvVr4ujr-YXjkBnEv26FPFJULk-WIkOFsnhhR3u3HcoiijSgNn_PvVGeGkAL6rcsfbGdaWhGO4x6woDcZ4LE26bcGEQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: NemesIIS CVE-2026–142748: AI-Assisted Cyberattacks Target Microsoft IIS…</title>
-      <link>https://t.me/Daily_Writeups/143395</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143395</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:31 GMT</pubDate>
-      <description>⤷ Title: NemesIIS CVE-2026–142748: AI-Assisted Cyberattacks Target Microsoft IIS Servers ════════════════════════ 𐀪 Author: Xpert4Cyber ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 16:25:26 GMT ════════════════════════ ⌗ Tags: #cybersecurity #information_security #ethical_hacking #microsoft_iis #artificial_intelligence</description>
-      <enclosure url="https://cdn4.telesco.pe/file/oqOsT2tuWAUaLDZEJpaWz2dCZj1vzUz1a9lN5ZapeWIXOvmWWCADw36EcCIVHPoSczTe1C6MpusO1CjfHPv0fWcpZKeQNdHjSYgHokl1ezEkre74W7iOxOVaFfUmUQXaW8McQyQ2Co6ZMQgLprEQta-kRsus-EhGrTXg9WGBWih9ySqLA9uYfQBdW6F72XQPxk4xGERyjvWZvLzVxakz0J27OUaSMc2w7Jm48SAEObhgfEKC1ltlTvi2dkMmIEmESkwFjdxJURNbIyJjxhpR6Kq7O-enRxigWYmw33P5ll__k4RSroNXhRLzMuW8r6v3A7TgIslHayqkUoZ7ticCYw.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: GitHub Actions DoS: The $5,000 Commit Hash Collision ══════════════════…</title>
+      <link>https://t.me/Daily_Writeups/143425</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143425</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:12 GMT</pubDate>
+      <description>⤷ Title: GitHub Actions DoS: The $5,000 Commit Hash Collision ════════════════════════ 𐀪 Author: Muhammad Asim Shahzad ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:53:09 GMT ════════════════════════ ⌗ Tags: #cybersecurity #devsecops #github #bug_bounty #supply_chain_security</description>
+      <enclosure url="https://cdn4.telesco.pe/file/lBfLlU5joMsLc9ozgOcd00MKf6TTECJd1B3qMtOmyhVhLlfdsx5_S2kiZDCaCQEfB6mRvxXJ2lpRvdiX7_AXNP0Zlbxe5doQSXNIjWlSy6ZEfrjfsFEb7i-UaO8RRW0P5smayN1antaDR5jmYQrjAgKt614BLeTTjI056AA5lgF01I1jqsrt0Cvr0bqnNGkGkfKwfMNTPGG_8L5xn0VVUDzoF17me9F5IYBYkDcZOEQ5g-KDhhwfr55xXuB6xMCUi0EjGuL5Q9wiIC2LvenPtwkWBWLVCmnXMjHzGGbanhqmEYxAYS6qH_3u4krH_ebB70Xsmukxgm1_6IUEuTDgQA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: Spindle HTB Writeup: Escape from Docker ════════════════════════ 𐀪 Aut…</title>
-      <link>https://t.me/Daily_Writeups/143394</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143394</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:28 GMT</pubDate>
-      <description>⤷ Title: Spindle HTB Writeup: Escape from Docker ════════════════════════ 𐀪 Author: Arima ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 13:11:42 GMT ════════════════════════ ⌗ Tags: #htb_walkthrough #hackthebox_writeup #htb #htb_writeup #hackthebox</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qQiimGE9_3s5XgAO-HjJBY6iJkgXefFyBY-clOigATAiLGwMa_Q2S9H-l2ZQUBi6V0W2deWgtWZ0VfJbJDY9mIz2g5CSzl6jB3xHSbkjjzsvkTPRjxrlkkJaonX8sV4vnOlF90cbbuqWbBpvYmAiPRi-ixqHAYRRB6E674dcPxau8G4spSYyxcLd6dmFvdP4MwA6TRNFAmSh0C_mHm658IJovCAKr70Mt-IgnlA6UlDj6nLCc-FhnJnlv2UcpQ80lD2e9_J1_OJ8W2DpjAOPa87peHKbLpFDhobrmvH46RTrZztk_Q1GN3cdlr68kF95vRcyirtqinc3I0kjPS1zog.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Redis Security Incident Exposes CI/CD Secrets and Backups ═════════════…</title>
+      <link>https://t.me/Daily_Writeups/143424</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143424</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:08 GMT</pubDate>
+      <description>⤷ Title: Redis Security Incident Exposes CI/CD Secrets and Backups ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 03:46:52 +0000 ════════════════════════ ⌗ Tags: #Data Leak #Aikido Security #CI /CD #cybersecurity #Data Breach #GitHub Actions #Redis #security incident</description>
+      <enclosure url="https://cdn4.telesco.pe/file/poOqI510jy0S60vJdwGH9RYHILv501HSp5fxcBx3PujAV76lJDYf71hlqVCiELDV6ZC4UbmGMGvU-a7HDeDx7ENWqmp5WEjcNllopaOaPFAa4-bNa_Lv7t6FYHpxMLXqrQzu54ZBVcNDJced7QVIuSgLb6gVj4iJYpzZvG-9tmBJgnT90Ac5s-3kGn8AlQ2DFaMWapY3S1acgcHTf9itFkTlGIEf2PMzzIXqw4R4DvOMOh--SKlREdID4W8dp0QQex9JD-cpbZNJtEC6KnGxfnHF_tK8Pqc6IRG3MGfPYU0PUZnUfBdTf3pTKuygSjQ-5Mpno_QFFiZcHBm9nqY9jw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: TryHackMe JPGChat: CTF Walkthrough — From Command Injection to Root ═══…</title>
-      <link>https://t.me/Daily_Writeups/143393</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143393</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:24 GMT</pubDate>
-      <description>⤷ Title: TryHackMe JPGChat: CTF Walkthrough — From Command Injection to Root ════════════════════════ 𐀪 Author: Geetanjali Jhade ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 11:36:25 GMT ════════════════════════ ⌗ Tags: #tryhackme #walkthrough #cybersecurity #hacking #ctf</description>
-      <enclosure url="https://cdn4.telesco.pe/file/c4sTtE53CfbDNg3gbeuehrYibW8Rxi6qnYyrSo4-l0zAQuO19ofYzbXDzdDGpPFqeRlhb5I_fbqF-H9OXzNS-VmV9B_IQibpttr9wworQrPOI0_UqZ84xek3XrSrwuGpnXhXkjQBNmiAobtw2LKm3J81kSRY5KVpJJ_rLwzhRok0uofzAFQZI4zUg6ZbqPUPdCLS3XnOwiqJCSiv9uM-LdGHaGzJ4trqsWlnLH-J8KbjqaqnEWYwMBb5hXOWcrvcNHcvSEwvo46qvyEzS43tLpWS3pIVK0cOwTwYo2kbNm-AT1ICksCPZJGt8dMCIZT39HmYOcdjEbK75jTYMt67ww.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Install Kali NetHunter on a Samsung S10 with Internal WiFi Injection ══…</title>
+      <link>https://t.me/Daily_Writeups/143423</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143423</guid>
+      <pubDate>Thu, 17 Dec 2026 05:06:05 GMT</pubDate>
+      <description>⤷ Title: Install Kali NetHunter on a Samsung S10 with Internal WiFi Injection ════════════════════════ 𐀪 Author: mh ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 04:26:59 +0000 ════════════════════════ ⌗ Tags: #NetHunter Hacker #Wi_Fi #Galaxy S10 #Hijacker #Kali Linux #NetHunter #nexmon</description>
+      <enclosure url="https://cdn4.telesco.pe/file/IfcbtXqmD2ag0KQy1eDkHFnDse5TYNBS-Cw0C3PqO5IktngpeVnMxpDpAV9q5sHBJ2U5Hgu5Hq_OW4Y4aBtU9qs5BdLotMUmok9ziuZWkJ1MxdVDqccrf405UlaBPkadbtUzooUKb11Ue4CtF7iShb0nFioFYE1GA3jS502W46_TJ97mSXc9d-FmsdqkqW-6hJ-awrLkdnZ_QS0G672NviS8737WUWmsMqebPXtLS5B6SZm2i4tLkEfD5gWyT4pUYxoxd8_ijMMFTzbTanqiuH6tQie2Syg00m9MxCK-yejSYd7cg_4YZpLw22a9HOsB3SV9UiuyUNj4q9UuEI80VA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: TryHackMe Advent of Cyber 2026 Day 15: Who Turned Out the Lights? ═════…</title>
-      <link>https://t.me/Daily_Writeups/143392</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143392</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:21 GMT</pubDate>
-      <description>⤷ Title: TryHackMe Advent of Cyber 2026 Day 15: Who Turned Out the Lights? ════════════════════════ 𐀪 Author: ShardNet Shadow ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 14:41:48 GMT ════════════════════════ ⌗ Tags: #advent_of_cyber_2026 #network_traffic #cybersecurity #wireshark #tryhackme</description>
-      <enclosure url="https://cdn4.telesco.pe/file/HZcSga0uM5TgDoxkv_X49do6gpln6vWA8gwFIx8gpYrVLq7N8GJLu0VUIjVLaDitZ66VxqtS3Pgb4Q5lj9Vzrg-T14NceWP5wbajHLtP6gXND4mHgyBjOY54eCU9GDxvOF3iCJzOhyjvjJ44G6JV7mieJP2Y3Oq80AiNmJZ8qfzyrlHlemipTqI3_RrrFEHOxUcd1YW0IGtBJNoJ2kOQ32-uwQnGpqsHdpU1yTyMUkYtlctU1LxS6FdLzR9hCpZsuLLdQvWNlzHb8dtqbEVIZIbTCiWMkkbXjEjRCBRUvBhWxXO6oHWwYm5DGXW-NFnRqkO9_2DYOamPKLuQBg_5BQ.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Day 17 — Case Closed: Santa Claus Is Elon Musk ════════════════════════…</title>
+      <link>https://t.me/Daily_Writeups/143422</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143422</guid>
+      <pubDate>Thu, 17 Dec 2026 03:06:22 GMT</pubDate>
+      <description>⤷ Title: Day 17 — Case Closed: Santa Claus Is Elon Musk ════════════════════════ 𐀪 Author: Tomoharu Arata ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 02:01:02 GMT ════════════════════════ ⌗ Tags: #santa_claus #conspiracy_theories #xs #henngeadvent2026 #just_for_fun</description>
+      <enclosure url="https://cdn4.telesco.pe/file/q1sZyrPDBmLRY2bXKh76NUAmzFK_JOGcfo04tAhgj0mcTPEzCzTQ5PAuU9Pyd-TRhAhsCHYUQu7vfFCUomXMwOuCtY1UrfdRu-JZVZB0PWmP7-I4ddqDIhVWyHFtgzD-1_1iaNZl0ST2qGVlfnUOMXyZF7m4FQbwtFZ2G9nqRtxMmyYTYZTl0-U2lVgGXzZW7zn7hEumo-fx85_D5UEpKlrra_pMkWxxQhy57HiP8i67KtVcxTL_bM5YDuGwcNlCpWaNX9CpLmQJM6KByheYNYw0qUxf7GSffkMzVkfCqueNcWsD39JtPw3PpdhRpLmY5MKjApbqdcWSNWYU26_1FA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: Footprints in the Snow Advent of Cyber Day 16 ════════════════════════ …</title>
-      <link>https://t.me/Daily_Writeups/143391</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143391</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:18 GMT</pubDate>
-      <description>⤷ Title: Footprints in the Snow Advent of Cyber Day 16 ════════════════════════ 𐀪 Author: Subbaiahdurai ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 17:21:50 GMT ════════════════════════ ⌗ Tags: #walkthrough #ctf #advent_of_cyber_2026 #tryhackme #tryhackme_walkthrough</description>
-      <enclosure url="https://cdn4.telesco.pe/file/K8bukexOwJPgIESQLzdQvkPJ45Y7mVSp7nPZYubvwgFf3OPj9WrGQsMS7ok1ps5jC1DKTrLxVUoQ4wmCKmxaWaECfSAH8Cxd8n986Te8coW7UeydiLwmGUzP61PafIe9_MC1uSmIAdAkgyh1nUmpV4Doq6oHJUsp_OkQLzpJlxk6Af5BVbDwoVlU1YzpDFQCZFp2SgAxOnFlgc57m6p9hMve7xTx3ZT6s7UrWFoW8bz77GH1abBlaMPAi5-YWTzzmsAoD1wkkoIfbnHJi6c3vkFSIV4L6Z38V7PVGeEaCq7hKuRylSv9lyC7xxEbUFqPzgFMQK55sraSA9TLvYNExw.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: The Old Docs Site Was Deleted. The DNS Record Still Pointed at It. ════…</title>
+      <link>https://t.me/Daily_Writeups/143421</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143421</guid>
+      <pubDate>Thu, 17 Dec 2026 03:06:19 GMT</pubDate>
+      <description>⤷ Title: The Old Docs Site Was Deleted. The DNS Record Still Pointed at It. ════════════════════════ 𐀪 Author: Tanmay Joshi ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 02:02:46 GMT ════════════════════════ ⌗ Tags: #cybersecurity #dns #web_security #penetration_testing #devops</description>
+      <enclosure url="https://cdn4.telesco.pe/file/JtfRqqDCg1RM3jutD-9N6ELwecUEf7HHqChV4e_CN6jAb_7_2BLglg1oztk4yOQyBBOblmLPgyNN_ENegF-Sj4JA3SwGKGZHZ_FTgQvmcltFVxrsrSBVzO-myo7TmHfntSh5nj9wyJ6TS9LYOCa_G6ArlPTO84mY38H8qfk13pmtVaBYu_t-tpDX-W5qoURJEqdCrGEGkBLJve05kEiLujdqxGSMqz3tP6DU4vfdwSKQF7w2mejCl9qtPsUMiHFKN0nUfEykpeuzYlsO0ABU3eXXzq6WBaUYmKfTlfArpXNsVATr-ns3GzQkGojO2xqKtfXEHFPW4h3dL-oTSeml8A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: Footprints in the Snow | TryHackMe Advent of Cyber 2026 Day 16 Walkthro…</title>
-      <link>https://t.me/Daily_Writeups/143390</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143390</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:14 GMT</pubDate>
-      <description>⤷ Title: Footprints in the Snow | TryHackMe Advent of Cyber 2026 Day 16 Walkthrough ════════════════════════ 𐀪 Author: CipherNode ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 17:33:39 GMT ════════════════════════ ⌗ Tags: #linux #tryhackme #cybersecurity #ethical_hacking #advent_of_cyber_2026</description>
-      <enclosure url="https://cdn4.telesco.pe/file/k97gI7jjheOC99xDHPaPMjG2L9NAwK-rnSmzMLoDGPP7DTDSvJX5xAHUboTt8_SkFCtpDBa_F-pyF8RZQtkq3pYCE1Re_l6P8gH7WjtXdOLZbumK4_OpY9LQ7uxnQKakyvceGUWj68n33Pz25IQa_JAvNHiQd7SrGsoNGHgC_nlvaAz4OominFDAjpQDXWtQO7v569XLlbS4S-MN2Y4CQrwrjsJJ1x5JkNcdhdXluE0hf2b93IhiCihzmIXamX5MWxHmMe0lVQStpEqwPm-0niGWghhX_y26b4hqizUs9UdCHUD_IqicE3KE7v0qCRndo1uPLANiXoAvNO8cN6FN5g.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Penetration Testing for Beginners: A Practical Roadmap ════════════════…</title>
+      <link>https://t.me/Daily_Writeups/143420</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143420</guid>
+      <pubDate>Thu, 17 Dec 2026 03:06:15 GMT</pubDate>
+      <description>⤷ Title: Penetration Testing for Beginners: A Practical Roadmap ════════════════════════ 𐀪 Author: Aswin Govind ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 01:31:15 GMT ════════════════════════ ⌗ Tags: #jobs #cybersecurity #money #hacking #bugbounty_writeup</description>
+      <enclosure url="https://cdn4.telesco.pe/file/jwIVTCpfmc1GCezLM5OhwBzBtF_kV60ZiCLIJz6yVXq56Ba2mSiKTKbP_KBv_4i9tyokABphnQ0vbWQOIaDbceNT3Gtzd956mcYSk60KnJmulw3emWs6iPiB78RPH9bwDbtqOiwsFQIkUVtgGEN1BFBP0Mo3H_p9tbV1nOa65Z2_NIVz1MEumY3CmkiN5anS0sB2Fd9nki-tTt9D5tTxIsS2BTl1T5TQirEPE12NQxGPgZvmArRnpCqHy1op-q1mL3Ze7rdnFZnlfgUP6sCzihALcwC8_hZ837kDFyFTWIoIPnNXGuogerFtMPCoolxMFRe2ZqOr0ToOmisUPP9Hdw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: TryHackMe Advent of Cyber 2026 — Day 14: The Pickpocket (Walkthrough &amp; …</title>
-      <link>https://t.me/Daily_Writeups/143389</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/143389</guid>
-      <pubDate>Wed, 16 Dec 2026 21:09:11 GMT</pubDate>
-      <description>⤷ Title: TryHackMe Advent of Cyber 2026 — Day 14: The Pickpocket (Walkthrough &amp; Writeup) ════════════════════════ 𐀪 Author: Vishweshdangeti ════════════════════════ ⴵ Time: Wed, 16 Dec 2026 17:39:49 GMT ════════════════════════ ⌗ Tags: #advent_of_cyber #tryhackme #cybersecurity #tryhackme_walkthrough #malware</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ItY__4IfW08r0mTgC863mP704QP07kDv159t3pZLKc2Mdb2uo6nbhDaPFYPE7lVRuJ5fVpSiv9U4bsbUDNKtpJb-qYJMaMzDj7JzSwuRKC-HNXM4DL0zkt-OZj7axeOM63zJmGZpwaUkNQZmAap-LDea92ftDNJBilwqkFwBt1RF6Hg5Y1J4PiyvVY1J-wuSCEYDX4G5T2j8QT6gxVPQIFUbgZOeME5n8fsDARd8yCS45DV9_gMccXarPbf43_ebZb5lCSJflWXlhWDVXGB78wbDK8KN2c0AH31WdXYhBqOCUZvRQDZWPKBk5kUQhEGrynKEW3a-Ztksqvf0eoBOyw.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Dell ThinOS 10 2609 Fixes 1,354 Flaws, CVE-2026-138734 RCE CVSS 9.9 ═══…</title>
+      <link>https://t.me/Daily_Writeups/143419</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/143419</guid>
+      <pubDate>Thu, 17 Dec 2026 03:06:12 GMT</pubDate>
+      <description>⤷ Title: Dell ThinOS 10 2609 Fixes 1,354 Flaws, CVE-2026-138734 RCE CVSS 9.9 ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Thu, 17 Dec 2026 00:30:53 +0000 ════════════════════════ ⌗ Tags: #Vulnerability News #CVE_2026_103716 #CVE_2026_103741 #CVE_2026_138734 #dell #Dell ThinOS 10 #DSA_2026_477 #Remote Code Execution #Wyse</description>
+      <enclosure url="https://cdn4.telesco.pe/file/k3ElTvs-7zMBk9v_iWI-GU9OqOEgp5OrzjjbAQ12RXH0vokgQbxzcdFAOo9SCpJ7Ia4lERVpUA4jNFxFxc7YKVj28xiHEe0oFMf_MgPy-InKynj9eKdQfgtbP493XF91kNeRLemlkUQeyGp-lLSowfXFcUL5RAT54yUrGzlXKRcIkDMA8SYf3EER4pj9bBT2zMw2PMKJHRd57pu4sql5sa3DkM-91gXnTnAecUjlTnYsA2P5HIHt3HQFoM4kNKCZz32qZoBysExnOHDWdAk7nDr8SOfa_cxKZcTafr7pw7pszTXEtf05QfqVtuOmFj9onN6F2HXFRYUARN6dNMV2Vw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

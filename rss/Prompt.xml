@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔒 DOJ now says a Singapore &quot;cloud provider&quot; was a front for routing Nvidia serv…</title>
+      <link>https://t.me/Prompt/1334</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1334</guid>
+      <pubDate>Thu, 17 Dec 2026 05:45:15 GMT</pubDate>
+      <description>🔒 DOJ now says a Singapore &quot;cloud provider&quot; was a front for routing Nvidia servers to China Prosecutors charged Shuwei &quot;Sam&quot; Shao, who allegedly paid for GPU servers on Megaspeed&apos;s behalf through his own companies. Customers in China reportedly included a…</description>
+    </item>
+    <item>
+      <title>🔓 OpenAI&apos;s GPT-6 Cyber got code execution on NGINX HTTP/2 in every trial, where…</title>
+      <link>https://t.me/Prompt/1333</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1333</guid>
+      <pubDate>Thu, 17 Dec 2026 02:44:15 GMT</pubDate>
+      <description>🔓 OpenAI&apos;s GPT-6 Cyber got code execution on NGINX HTTP/2 in every trial, where a conventional exploit kept failing OpenAI calls it dynamic weird machine programming. The model reads leaked heap contents from the live target and rewrites its payload on the fly, so one exploit no longer has to fit every config. OpenAI says defenders should revisit CVSS scores, but the model itself stays gated.</description>
+    </item>
+    <item>
       <title>🎬 Meta&apos;s Muse Video 2 makes up to 30 seconds from a single prompt Meta released…</title>
       <link>https://t.me/Prompt/1332</link>
       <guid isPermaLink="true">https://t.me/Prompt/1332</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1314</guid>
       <pubDate>Tue, 15 Dec 2026 04:13:29 GMT</pubDate>
       <description>📚 Meta planned to buy millions of books, scan them, and shred the originals Unsealed court documents show Meta&apos;s &quot;Project Vellum&quot; pivoted from torrented books to a Texas &quot;supersite&quot; meant to scan at least 3 million of them, per 404 Media . Meta told executives it had &quot;maxed out&quot; the commercial scanning industry, so it weighed buying small book chains or private libraries and hiring an &quot;army of contractors.&quot; The reason was a ruling in the Anthropic case that suggested buying and scanning books is legal, while pirating them might not be.</description>
-    </item>
-    <item>
-      <title>🧩 41 AI-written proofs pass Lean&apos;s kernel, but every name in them is random gib…</title>
-      <link>https://t.me/Prompt/1313</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1313</guid>
-      <pubDate>Tue, 15 Dec 2026 01:12:45 GMT</pubDate>
-      <description>🧩 41 AI-written proofs pass Lean&apos;s kernel, but every name in them is random gibberish MIT&apos;s Andrew Sutherland ran independent checks on 15 anonymous Lean projects, 14.6M lines in all. All 41 of Alpöge&apos;s published statements, abc included, check out on Lean&apos;s three standard axioms. But the definitions are renamed to things like w682678, and the files to P/M00248.lean. Anthropic&apos;s name isn&apos;t on the MIT page, so the attribution is inferred.</description>
-    </item>
-    <item>
-      <title>🔒 Meta is locking outside AI assistants out of WhatsApp, and Muse gets the chat…</title>
-      <link>https://t.me/Prompt/1312</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1312</guid>
-      <pubDate>Mon, 14 Dec 2026 22:11:29 GMT</pubDate>
-      <description>🔒 Meta is locking outside AI assistants out of WhatsApp, and Muse gets the chat to itself Meta confirmed general-purpose assistants are off the WhatsApp Business API. • Cutoff is Dec. 14, in every market except Europe, Brazil and Turkey • Instinct is named…</description>
     </item>
   </channel>
 </rss>
