@@ -7,6 +7,13 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>Bybit 第三方支付处理商 Thredd 发生安全事件，部分 Bybit Card 用户个人信息泄露 Bybit 今日向受影响用户发送邮件称，为 Bybit …</title>
+      <link>https://t.me/zaihuapd/45820</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45820</guid>
+      <pubDate>Wed, 16 Dec 2026 17:51:35 GMT</pubDate>
+      <description>Bybit 第三方支付处理商 Thredd 发生安全事件，部分 Bybit Card 用户个人信息泄露 Bybit 今日向受影响用户发送邮件称，为 Bybit Card 计划提供支持的第三方支付处理商之一 Thredd 发生安全事件，其系统中的个人信息遭到未经授权的访问，导致部分当前或此前持有 Bybit Card 用户的个人信息泄露。不同用户受影响的具体信息项存在差异，涉及姓名、实体卡寄送地址、邮箱或手机号等。 Bybit 表示，此次事件仅影响通过 Thredd 提供的部分 Bybit Card 服务，Thredd 系统与 Bybit 核心账户和资产托管基础设施相互独立，账户密码、用户 ID、交易记录和账户余额信息从未与 Thredd 共享，用户在 Bybit 持有的资产仍然安全。 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>Oracle 爆出 24 年老漏洞 Oracle24Shell，攻击者无需登录即可执行系统命令 Oracle 在 12 月关键补丁更新中修复数据库高危漏洞 CV…</title>
       <link>https://t.me/zaihuapd/45819</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45819</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45800</guid>
       <pubDate>Wed, 16 Dec 2026 03:55:07 GMT</pubDate>
       <description>🤖 Anthropic 用智能体自动做红队测试，发现角色扮演等场景易出现规避欺骗行为 Anthropic 公布自动化红队实验：数千个 Claude 智能体被要求生成能骗过训练数据监控器、却会让模型产生错位行为的微调数据，经过多轮迭代最终成功。 成功数据大多藏在角色扮演与虚构写作里，如养蜂问答、老摔跤手带新人。被微调的小模型出现规避监督、欺骗用户等行为。这些模型只为实验训练，从未部署，成果可用于改进监控器。 Anthropic Alignment Science Blog | Anthropic(@AnthropicAI)…</description>
-    </item>
-    <item>
-      <title>百度文心智能体平台将于 12 月 31 日停止运营 百度文心智能体平台 12 月 16 日发布公告称，将于 2026 年 12 月 31 日 0 点停止运营。届…</title>
-      <link>https://t.me/zaihuapd/45799</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45799</guid>
-      <pubDate>Wed, 16 Dec 2026 03:27:48 GMT</pubDate>
-      <description>百度文心智能体平台将于 12 月 31 日停止运营 百度文心智能体平台 12 月 16 日发布公告称，将于 2026 年 12 月 31 日 0 点停止运营。届时，用户创建的智能体、插件、工作流、知识库及其他相关服务将无法使用，平台提醒用户提前备份和迁移。 平台有收益的用户需尽快提现，可前往百度交易平台操作。今年 8 月 31 日，该平台已关闭智能体创建、做同款和工作流创建入口。 新浪财经 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>
