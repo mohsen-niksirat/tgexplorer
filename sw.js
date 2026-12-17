@@ -12,9 +12,11 @@ const DATA_CACHE = 'tgexplorer-data';
 const STATIC_ASSETS = [
   './',
   './index.html',
+  './css/app.css',
   './manifest.json',
   './js/i18n.js',
   './js/state.js',
+  './js/search.js',
   './js/worker-code.js',
   './js/compare.js',
   './js/export.js',
