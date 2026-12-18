@@ -547,33 +547,39 @@ button:active, .cat-chip:active, .lang-chip:active, .channel-card:active, .explo
 .lang-badge.fa { background: rgba(255, 71, 87, 0.12); color: #ff4757; }
 .lang-badge.en { background: rgba(72, 187, 120, 0.12); color: #2f9e5f; }
 
-/* Filter Bar */
+/* Filter Bar (Compact & Minimal) */
 .filter-bar {
   display: none;
   align-items: center;
   gap: 8px;
-  flex-wrap: wrap;
-  padding: 8px 12px;
-  margin-bottom: 14px;
+  flex-wrap: nowrap;
+  padding: 6px 10px;
+  margin-bottom: 10px;
   background: var(--bg-secondary);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  font-size: 12.5px;
+  font-size: 12px;
 }
 .filter-bar.show { display: flex; }
 .filter-bar-label { font-weight: 700; color: var(--text-secondary); white-space: nowrap; }
-.filter-summary { flex: 1; min-width: 120px; color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+.filter-summary { flex: 1; min-width: 0; color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
 .filter-btn {
   background: var(--bg-primary);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  min-height: 44px;
-  padding: 8px 16px;
+  min-height: 34px;
+  padding: 4px 10px;
   font-size: 11.5px;
   font-weight: 600;
   color: var(--text-secondary);
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: all var(--transition);
+}
+@media (max-width: 600px) {
+  .filter-bar-label { display: none; }
+  .filter-bar { gap: 6px; padding: 5px 8px; }
 }
 .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
 .filter-btn.primary { background: var(--accent-strong); color: var(--on-accent); border-color: var(--accent-strong); }

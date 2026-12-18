@@ -2627,7 +2627,7 @@ function homeHeaderHtml(all){
   const today=all.filter(p=>{if(!p.date)return false;const d=new Date(p.date);return d.getFullYear()===now.getFullYear()&&d.getMonth()===now.getMonth()&&d.getDate()===now.getDate()}).length;
   const type=homeType();
   const types=[['all',t('all')],['video',t('clip')],['image',t('image')],['text',t('text')]];
-  const chips='<div class="etype-bar">'+types.map(x=>'<button class="etype-chip '+(type===x[0]?'active':'')+'" onclick="setHomeType(\''+x[0]+'\')">'+x[1]+'</button>').join('')+viewToggleHtml()+'</div>';
+  const chips='<div class="etype-bar feed-toolbar"><div class="chip-scroll-group">'+types.map(x=>'<button class="etype-chip '+(type===x[0]?'active':'')+'" onclick="setHomeType(\''+x[0]+'\')">'+x[1]+'</button>').join('')+'</div>'+viewToggleHtml()+'</div>';
   const stats='<div class="home-stats">'+
     '<div class="home-stat"><div class="home-stat-num">'+state.favorites.length+'</div><div class="home-stat-lbl">'+t('channels')+'</div></div>'+
     '<div class="home-stat"><div class="home-stat-num">'+total+'</div><div class="home-stat-lbl">'+t('home_total')+'</div></div>'+
