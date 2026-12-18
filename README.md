@@ -10,14 +10,18 @@ Search and discover public Telegram channels and groups — like Instagram Explo
 [![Languages](https://img.shields.io/badge/languages-7-0088cc.svg)](#-supported-languages)
 [![No cookies](https://img.shields.io/badge/cookies-none-48bb78.svg)](#-privacy)
 
-![The Explore grid](docs/grid.png)
-
-
 ## ☕ Support
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-TON_Wallet-0088cc?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](ton://transfer/UQDSQXPiZAMpSj46Or7NQtj6qwUZjFh-_Pfp01z_Q9JHB79r)
 
 If you find Telegram Explorer useful and want to support its development, you can buy me a coffee via Telegram / TON Wallet:
 
 - **TON / Telegram Wallet:** `UQDSQXPiZAMpSj46Or7NQtj6qwUZjFh-_Pfp01z_Q9JHB79r`
+
+<p align="center">
+  <img src="docs/grid.png" width="840" alt="Telegram Explorer — Desktop Explore Grid">
+</p>
+
 ## 💡 Why Telegram Explorer?
 
 Telegram's own search finds **messages**, not **channels** — you need to know
@@ -37,10 +41,18 @@ one actually posts — so you can find a channel by *topic*, *language* or
 | Know the channel is still alive | ❌ | ✅ (re-verified daily) |
 | Works without an account, without a proxy | partially | ✅ |
 
-<p align="center">
-  <img src="docs/mobile.png" width="280" alt="The app on a phone">
-  <img src="docs/channel.png" width="480" alt="The channel profile">
-</p>
+<table>
+  <tr>
+    <td align="center" width="38%">
+      <img src="docs/mobile.png" width="240" alt="Mobile Explore View"><br>
+      <sub><b>Mobile View</b></sub>
+    </td>
+    <td align="center" width="62%">
+      <img src="docs/channel.png" width="380" alt="Channel Profile & Activity Chart"><br>
+      <sub><b>Channel Profile &amp; Activity</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## ✨ Features
 
