@@ -7,6 +7,14 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Emailflare — самостоятельная платформа для отправки электронной почты на основе …</title>
+      <link>https://t.me/github/12037</link>
+      <guid isPermaLink="true">https://t.me/github/12037</guid>
+      <pubDate>Thu, 17 Dec 2026 21:45:10 GMT</pubDate>
+      <description>Emailflare — самостоятельная платформа для отправки электронной почты на основе Cloudflare Email Sending — REST API, пользовательский интерфейс администратора, шаблоны, управление доменами, ключи API с областью действия — все в одном Docker-контейнере. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/XBScZ9R7d8zpIrVdgeNYepDvrj27UDJTz0mKcw-Nm5JlcOZ3kFpjzkU4jIz3dAmCWf0NlnxqBuI3IPfS7kXlC0PSiVOrti7obQyaFgNhdImJMAAQPRNbxplBq9BHhX5RDkp9tiIBtfHzRRcz2VF6kSeQ3UhTfIIPtZOp6gifWdT_MC6RzXjkgaiTKor22g4wbjIRnzneWO2T0oN_T5zw64SHilCoTNGlgl4dpsh6uTWXqZaRARtSznjgRVbWQW8nG4R6cm48GM16iKku9rPMw73UJXxm8QzlDhlQcBYvI66zrvOKvpzbNvRotv8ozViHd8jB47nLRzs7GZLmCpC1Tg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>SysWatch — диагностика системы в вашем терминале. Изучите использование ресурсов…</title>
       <link>https://t.me/github/12036</link>
       <guid isPermaLink="true">https://t.me/github/12036</guid>
@@ -60,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12030</guid>
       <pubDate>Wed, 16 Dec 2026 21:45:17 GMT</pubDate>
       <description>Helmor — запускает множество агентов для написания кода параллельно, каждый из которых работает в своем изолированном рабочем пространстве git — общение, сравнения, редактор, терминалы и действия по публикации в один клик в одном окне.Все хранится локально в ~/helmor/ . 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ptu3dgxbLrieYRg4lLNpDs3ZQXEWaZlyjxrTOY4UyLbt6jVrhakXutubrRqaLu6nDdiGvpnw8VdsvWv-3osC7h_nL63s36dr907Vzanf9eRdEVtCYLacmEEUHAJ44_fsjEBGdtlrCefw24aIuOetIiZleoZQjbjX6Lg6BMD238YmBw7G5zuGECA_xxAw1LtVDDThBYRX4zZqsrxQKawIvSen8sjEXlO3kCQhUg22IzKrn74vbBOe3UV7GuYpOMvYwZBbFELdh2M24DN0CT7nYbvjNgXbSTXjDQQBQHEveSzqUehYnGzkVKm2anP3WQqOFAvq75bzgOHLfdY9XwdRXQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/pyJJCNgw_kYOrbFHuTpSMJR2cVy9hY-iwJ92YRYkBnTVXN5pGYPhXVkSfc-h7xAhfy76Pu4i75I32V6i2eEIN1sp5lHoFESsNwKe4n8PSjVABJ-zTpzjEC4ENcmDP6n39nuppGf913Ql6PPgGM8-GleAwxVBEalljQ2CHQgOJhLAfTTv1V5Az6zZ3q-z_lnXrCJGmV1IJa2i07C8XMjpJaJ1nThIHXmvtxGdGDs8xxNmi5CjJCFsN3MXIgNNps1djqJf4xQnTp4ENiuuvrvb2-nkGHFhviHlM3xxWISLJ1wyZNQ70id3gAspmSvEag0ZFpJjl2uYA4xtzRid3U8EwA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Obscura — это безголовый браузерный движок, написанный на Rust для веб-скрапинга…</title>
@@ -132,7 +140,7 @@
       <guid isPermaLink="true">https://t.me/github/12021</guid>
       <pubDate>Tue, 15 Dec 2026 21:45:14 GMT</pubDate>
       <description>Numa — портативный DNS-преобразователь в одном бинарном файле. Блокируйте рекламу в любой сети, указывайте свои локальные сервисы ( frontend.numa ), переопределяйте любое имя хоста с автоматическим возвратом к исходному имени и, при желании, шифруйте каждый исходящий запрос с помощью ODoH (RFC 9230) , чтобы ни одна сторона не знала, кто вы и что вы запрашиваете. Все это работает на вашем ноутбуке, без облачной учетной записи или Raspberry Pi. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/IepA3IT5BJBLs94WRaj6zp7l6QNctl7zpE7UsXRY7DjR0EsFEiLjpbWiRKNroqqs1_c3T9wigdsdTkJc5X6h4BE8_19G_FL6-RYwTCYNSbTCpPcnigNn_-xZ-hUPfcXx_Ea59wCLAeXLQEg2QlJlWDiuVGJz74RLxJTmE87Jw7Ex7FdLi7HDWUN4maflqgPRJRL0eq4BKWsRoBUb_7-wT79zfBjDA-3yOw_BCVTEBCCc9irzWn2FDk2PQ4t81Yq01XRC34PCFarodf5OEj2PqxCc3t6oTUpKsHaXtcNX4yrBzQqql43bC_g5Euq_92uoMv1Xk5-wRJJp_W43RIT-kg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/IyEjxdicA8YxPVPWA5bRwnsbWtP6Bq9VNpB9kClFYA4tu-RJ6DvBwlKLpMFaMGLsTDfSxoV5pPAlYWYcWcweJlMhhWVbl-WFjFmI2QdouixZVH2UrqqrtwYvbsXDS34G7iCTngn85m9ucbHVLT3viJJy2GpqtLr_HL3-sxprzxHLD6lcKKfPwQ8hryEj8p75fPeLMM7E36nFTxYUxpEEo4t1xJnAaX333Kms7gnGzjoJNcVzbsTjywcu2sv8Rw_kekWqGZv6NbR0eXtn543I2snN7sPWGPSB5v9LpBm-oLYhtdfjcwbSGpICsY5jD9RA1M6wWl4NaJonNlMEYFzktQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Auto_XDP — брандмауэр с поддержкой сервисов для Linux Разрешите доступ к сервиса…</title>
@@ -157,14 +165,6 @@
       <pubDate>Tue, 15 Dec 2026 14:30:54 GMT</pubDate>
       <description>Scarf — нативное приложение для macOS и iOS для агента Hermes AI — многооконное, многосерверное (локальное + удаленное через SSH). Чат, панель управления, сеансы, память, cron, MCP и многое другое. 🐱 GitHub</description>
       <enclosure url="https://cdn4.telesco.pe/file/HxeGk5FbBuY4PRoVggUzXE1gHpiWmki1JSdk3MNY9BmZXzQYmF-EG4VyGsf8-KJ_JjCujCIkGnq6vFpfc5EXDmwr1D_Hdlw_p0pDWZhSlEkJd6HB3PZLAyQdronX4Y1ZUpvmPyOTdjLrJnpfBANfTTJ8S3Bq4_HimZZpCclDZGQO9gbgmTPi9pjk3DiBys2iQsxrWJcDO1Ba-9x_xXssGgNxxIhpfrENgmQWA7PuAVbN2Ubr4Q-z8D-QcUS_uiOM617qOVnByQr5kzsVgRfeztZqMDPdQPZwsazlt4edaj9Mla1FMO0dS5bkbaBEhE0BfWSS2-E6O7qkEDZZudx7zA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Cairn — это универсальная поисковая система на основе искусственного интеллекта,…</title>
-      <link>https://t.me/github/12017</link>
-      <guid isPermaLink="true">https://t.me/github/12017</guid>
-      <pubDate>Tue, 15 Dec 2026 11:34:22 GMT</pubDate>
-      <description>Cairn — это универсальная поисковая система на основе искусственного интеллекта, впервые протестированная на автономном тестировании на проникновение. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/N4N-m_yRDA8bqzKDSZp00BTG7y25S3aDRQmGBDErrRLz5vHfcG2ar5k0ds8tcbcJRM14QzjiVmFVhTcaFrzLTl-8SeEn9V-6rpPmJNdQnTgCwU2vftjegFDHRA6jZf2QB8_E1KEa-kdaTtZWOV2ztLDtKzJ_HDQQ16HUchgSsaL9jAIbgilndxH9qgx2_WaFKix4B4aJ52fdGH9sDHmB_GZWj2ICFua9v0gImxjdOP4iQvhUux7uOlJsQeW-0OuYKfEH47sM_uL2025QX0JETnjOyQm-xlQYMbcc3Vrq3-R5O5WjFhskxdj_SfHdRk2GNc9pF9oCZuEUyPi-uc_kuA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

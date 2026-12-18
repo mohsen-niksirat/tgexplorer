@@ -7,6 +7,29 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
+      <title>做了一个前端UI组件网站，里面有很多免费组件。 https://121.36.88.58/ 1. 标签 / 分类前缀 / 组件库总表 ： https://121…</title>
+      <link>https://t.me/linuxdoit/420015</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420015</guid>
+      <pubDate>Thu, 17 Dec 2026 22:23:05 GMT</pubDate>
+      <description>做了一个前端UI组件网站，里面有很多免费组件。 https://121.36.88.58/ 1. 标签 / 分类前缀 / 组件库总表 ： https://121.36.88.58/api/v1/tags 2. 分页获取组件列表（支持搜索、标签、编号前缀筛选） ： https://121.36.88.58/api/v1/components?limit=50&amp;offset=0 ● 按编号前缀： https://121.36.88.58/api/v1/components?code=UI-SHADCN- ● 按标签筛选： https://121.36.88.58/api/v1/components?tag=按钮&amp;limit=20 ● 关键词搜索： https://121.36.88.58/api/v1/components?q=accordion&amp;framework=react 3. 一次获取全部 20,749 个组件目录（带预压缩缓存与 ETag） ： https://121.36.88.58/api/v1/components?all=1 4. 按编号查单个组件元数据 ： https://121.36.88.58/api/v1/components/UI-SHADCN-0001 5. 按编号获取单个组件完整可运行源码（含依赖与 Demo） ： https://121.36.88.58/api/v1/components/UI-SHADCN-0001/code 6. 批量获取完整源码（ POST ，单次 1–50 个编号） ： POST https://121.36.88.58/api/v1/components/code/batch 有什么问题可以反馈的 我还准备了给AI访问的接口，可以直接访问。 公益站模板 （点击了解更多详细信息） 11 个帖子 - 11 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Mos)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/XUGz_2WSgpjohaF6mlfARhTXojPFi1cGtIZxLTe4QqEnIIWLTybrf1Mkny-wPb2BekIW82-NTdBUNYxnfRIirwT9dUuyeIQAO43Wc7rntGCljSuZrW9fXwJTtlqXFkW5AsGq-fueGbaP88IgeQilxSOt1Hp824rI4p2JIhfKCWJb7E_Yuw_2Wdz7ar7iZ0ffNZ9ykZvr7LkYHuv3l8AKHdEtZEVne9LxI45j0P1_yCZ9K0UKPNOEJTJL-HbzOcsvGltrBArVdo4XxFk17eyX_OUrDu0ZdjYi5yHdTPSjFdcOBMe0-PPa1YATVrhjAD9qo5Oe1AqOUwaFcsVw2EJkPg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>营销号说gpt可以破解马赛克？ 我只想说这些营销号，李涯，你根本不懂录音机的基本原理，但凡了解一下图片基本原理，都不信这个，图片大部分是由像素点构成，马赛克又是…</title>
+      <link>https://t.me/linuxdoit/420014</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420014</guid>
+      <pubDate>Thu, 17 Dec 2026 22:23:04 GMT</pubDate>
+      <description>营销号说gpt可以破解马赛克？ 我只想说这些营销号，李涯，你根本不懂录音机的基本原理，但凡了解一下图片基本原理，都不信这个，图片大部分是由像素点构成，马赛克又是一个新的像素点，这不是你以为装修房子粉刷。刮开腻子粉就还原了。 114 个帖子 - 70 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: xiaobai888)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/QQYkpV-OwZQdSajjlbcA6HPfhXt490V4toqIWnpNJ6hVu0eu4x_ZbPt0Cns0KhzKFFYOvvIL-gILUF6OxLsMUcSa71DM3ReEw8_RNWfGV-LY_yKNyYYYrQDP83bx7LB8RMgb2Nb19d4ByHuYk4wWaTTmILV0IDfuohICQfb4bEZHFUGRzob02_iqUg6it-d7fBctdBM5nH49-ZJ1DaOMEri5F2P2IkZodUbE2RcNfnqw1nFGPbkkbjoke03TMeYTmSSW4t4EPdTaEXdYAG7ctW8zjCNhMW_CAyAoijNppVXs2FMAARgM_iZHXB06mQvNt9jwyiqMvaF9nGcqSzqOQQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月18日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘…</title>
+      <link>https://t.me/linuxdoit/420013</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420013</guid>
+      <pubDate>Thu, 17 Dec 2026 22:03:01 GMT</pubDate>
+      <description>最新话题 - 2026年12月18日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
       <title>【L站专属福利】限时10天！磐石 API 注册送30测试金，再抽20位佬友每人100测试金！ 官网入口： https://panshiapi.com 坚如磐石，…</title>
       <link>https://t.me/linuxdoit/420012</link>
       <guid isPermaLink="true">https://t.me/linuxdoit/420012</guid>
@@ -131,30 +154,6 @@
       <guid isPermaLink="true">https://t.me/linuxdoit/419991</guid>
       <pubDate>Thu, 17 Dec 2026 16:01:02 GMT</pubDate>
       <description>热门话题 - 2026年12月18日00:00摘要 (近24小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 热门话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>被GitHub零通知ShadowBan半年后，给所有开源作者提个醒 via LINUX DO - 热门话题 (author: SuperDAJB)</title>
-      <link>https://t.me/linuxdoit/419990</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419990</guid>
-      <pubDate>Thu, 17 Dec 2026 13:20:12 GMT</pubDate>
-      <description>被GitHub零通知ShadowBan半年后，给所有开源作者提个醒 via LINUX DO - 热门话题 (author: SuperDAJB)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/N1G65A9mrqd4fSXH75IQcyYG7Bdxcwm39DmigpXRtNB7m0BjcfvR8uwB1Eh-NA8GRZma9YtqzSzB1eC4avZtP0aIPREcdkJmNIxMm-2J4BGtRXx7z_GMWSdCvIVOZ8ViGqG4-RHlx010jyA13dWQ0YTUwsTJyDvCE7pgzhwL0LF6xRHIUArUa3-enco5LUsGBxX6j2A6C3Hl4N6iXTKIPFZXztRAJO6rjUsqNEWkNjdGYDHFksGUv8odZP2JL1yaS17MbetRNT8qzKS2iat5acNFpUplpx9GE_mEXko1rHAxZo3_HSNfvEb8Jzg2lYcjvQhuPxRnEHCX3t1HTP0xAQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>做了一个神秘小网站 ai.qqgg.cc.cd DeepThink · 完全免费的 AI 助手 完全免费 · 无需登录 · 不限次数 · 全部功能开放 至于有多…</title>
-      <link>https://t.me/linuxdoit/419988</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419988</guid>
-      <pubDate>Thu, 17 Dec 2026 13:20:08 GMT</pubDate>
-      <description>做了一个神秘小网站 ai.qqgg.cc.cd DeepThink · 完全免费的 AI 助手 完全免费 · 无需登录 · 不限次数 · 全部功能开放 至于有多神秘呢，那只能佬友们自行探查了喵 57 个帖子 - 57 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: pikanyanya)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dhAIm-KpW12-0WjYuvFOAYj4kwGoq43elB1wD-ZieZl5MtwvIrIglZ0Qamx2kF8GpozO78LeLeTMib7ekmbp0Tz2s2j9GLBYsYLwSBS3rCOeTkm_02SVPNQb5P83b-t4-vWOGoEwkUyDSqgepjSGTxjKwAclIEz0MjS8g7OyZEsufoGIUYlI5P1M4JAbDZ5kCm7qL9lkMoThEkHbQHoTr6Ik4rx8ptV23NY3pR2VjoYjs0kude8NPdkRvJLzLkhlzSH__AxfjGSrxekECD-3wBQoQ_QUl0vv2FororiCJHCCbRSnAjeszU7-R0tW90U1G-edwXIPNGwuUjB8NRDdZQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>【S2API 皮皮工艺站】香港CN2线路安排上，速度直接起飞！ 共享sub2api开放注册！低成本维护自己的号池！ via LINUX DO - 热门话题 (a…</title>
-      <link>https://t.me/linuxdoit/419987</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/419987</guid>
-      <pubDate>Thu, 17 Dec 2026 13:20:08 GMT</pubDate>
-      <description>【S2API 皮皮工艺站】香港CN2线路安排上，速度直接起飞！ 共享sub2api开放注册！低成本维护自己的号池！ via LINUX DO - 热门话题 (author: picpi)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/NzELxOzU0prIr-QrMrcy5KntTfuuwmxtvxBH1uqg6P1T1pVc0wJJLqSO-BpFfS8HrqVZRWJAAb68z6TbC_DOOfFruNEEqdFisZqgr_hRzau3cusqy1TaOPi4VysCPLZVJAYJzYrEBmoR_zOlwUYKw35xGEtp39Di4Xok0sKW_kx_iy8TwtW2oiIcYUTxsSWNKPbNsyl4xfacbQPVkvgDkJTg__stU_jSkoBFLCRB2bS5br44qXzEb_0WIkNIcVqVD5Au4kug6JKNbrqRgw8dv29LavaqS4VglCu4bvHIP8qzsbFaXoj_t5x7snSITM3sAoIa3cNAsaoXGiX9mP6Nag.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

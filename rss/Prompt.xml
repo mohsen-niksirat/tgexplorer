@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧬 Google&apos;s EmbeddingGemma for Biomedicine puts X-rays, clinical notes and singl…</title>
+      <link>https://t.me/Prompt/1343</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1343</guid>
+      <pubDate>Thu, 17 Dec 2026 23:14:15 GMT</pubDate>
+      <description>🧬 Google&apos;s EmbeddingGemma for Biomedicine puts X-rays, clinical notes and single-cell data in one vector space Google released an open model built on Gemma 4 that runs offline, with 270M params for text only or 440M with images, and compressed versions under 200 MB. It beats baselines on 32 of 33 benchmarks in its model card, and paired with MedGemma 2 it hit 95.0% on a synthetic health-record QA test using just the top five retrieved records.</description>
+    </item>
+    <item>
+      <title>📈 Epoch spent $4.5M on Erdős problems and inference scaling still hasn&apos;t platea…</title>
+      <link>https://t.me/Prompt/1342</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1342</guid>
+      <pubDate>Thu, 17 Dec 2026 20:13:15 GMT</pubDate>
+      <description>📈 Epoch spent $4.5M on Erdős problems and inference scaling still hasn&apos;t plateaued Epoch AI gave GPT-6 Astra and GPT-6.2 Astra 32x the default budget, up to $9,600 per problem, and each 10x of spend solved about as many new problems as the last. Six open problems fell, all verified in Lean. Independent attempts stalled around $1,500 to $2,500, but a single $300 run of the newer model (12%) still beat the older one at full budget.</description>
+    </item>
+    <item>
       <title>🧩 41 AI-written proofs pass Lean&apos;s kernel, but every name in them is random gib…</title>
       <link>https://t.me/Prompt/1341</link>
       <guid isPermaLink="true">https://t.me/Prompt/1341</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1323</guid>
       <pubDate>Wed, 16 Dec 2026 03:15:15 GMT</pubDate>
       <description>⚡️ OpenAI&apos;s Jalapeño chip beats Nvidia Blackwell on perf/W SemiAnalysis ran OpenAI&apos;s in-house inference silicon (built with Broadcom) against Blackwell in their InferenceX benchmark. Jalapeño wins across almost all scenarios, low-latency AND high-throughput…</description>
-    </item>
-    <item>
-      <title>🧮 OpenAI says it proved Beal&apos;s Conjecture, the $1M problem that swallows Fermat…</title>
-      <link>https://t.me/Prompt/1322</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1322</guid>
-      <pubDate>Wed, 16 Dec 2026 00:14:15 GMT</pubDate>
-      <description>🧮 OpenAI says it proved Beal&apos;s Conjecture, the $1M problem that swallows Fermat&apos;s Last Theorem OpenAI&apos;s preprint leans on computation, with a bound of 2^57 in some cases and exhaustive search below it. Nobody outside the lab has checked it yet. It&apos;s the fourth big AI math claim in a few weeks, so the bottleneck is now referees, not provers.</description>
-    </item>
-    <item>
-      <title>🎵 Google&apos;s Lyria 4 plans the whole song first, then lets you rewrite just one s…</title>
-      <link>https://t.me/Prompt/1321</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1321</guid>
-      <pubDate>Tue, 15 Dec 2026 21:13:15 GMT</pubDate>
-      <description>🎵 Google&apos;s Lyria 4 plans the whole song first, then lets you rewrite just one section DeepMind launched its new music model, which builds around your own recordings and swaps single instrument stems without regenerating the track. It also analyzes audio into timestamped sections with BPM, instruments and lyrics. It&apos;s live in Flow Music, AI Studio, the Gemini API and the Gemini app, but only for eligible Google AI Ultra subscribers for now.</description>
     </item>
   </channel>
 </rss>
