@@ -719,7 +719,18 @@ function openRandomChannel(){
 const EXPLORE_PAGE=12;
 // Show the next page of the Explore grid.
 function showMoreExplore(){
-  state.explorePage=(state.explorePage||EXPLORE_PAGE)+EXPLORE_PAGE;
+  const prev=state.explorePage||EXPLORE_PAGE;
+  const next=prev+EXPLORE_PAGE;
+  state.explorePage=next;
+  const grid=document.getElementById('exploreGridChunk');
+  const list=window._exploreRenderedList;
+  if(grid&&Array.isArray(list)&&typeof window._renderExploreCard==='function'){
+    const chunk=list.slice(prev,next);
+    if(chunk.length)grid.insertAdjacentHTML('beforeend',chunk.map((ch,i)=>window._renderExploreCard(ch,prev+i)).join(''));
+    const moreBtn=document.querySelector('#content .explore-more');
+    if(moreBtn&&next>=list.length)moreBtn.remove();
+    return;
+  }
   renderResults();
 }
 // Back to the first page (used when a filter or the sort changes).
@@ -1027,6 +1038,7 @@ function renderExploreView(container,items){
   if(state.exploreView==='list'&&state.exploreSearch){const q=state.exploreSearch.toLowerCase();filtered=filtered.filter(ch=>(ch.title||'').toLowerCase().includes(q)||(ch.username||'').toLowerCase().includes(q));}
   const page=state.explorePage||EXPLORE_PAGE;
   const totalFiltered=filtered.length;
+  window._exploreRenderedList=filtered;
   const isMobile=typeof window!=='undefined'&&window.matchMedia&&window.matchMedia('(max-width:768px)').matches;
   const shown=filtered.slice(0,page);
   filtered=shown;
@@ -1077,6 +1089,7 @@ function renderExploreView(container,items){
       ${previewText?`<div class="card-text-preview" dir="auto">${escHtml(previewText)}${cleanPreview.length>95?' …':''}</div>`:(catalogMeta?`<div class="card-text-preview card-catalog-meta" dir="auto"><span class="card-meta-handle">@${escHtml(ch.username)} · ${escHtml(ch.members||'0')}</span>${escHtml(catalogMeta)}${cleanPostText(ch.description||'').length>72?' …':''}</div>`:`<div class="card-text-preview card-catalog-meta"><span class="card-meta-handle">@${escHtml(ch.username)} · ${escHtml(ch.members||'0')}</span></div>`)}
     </div>`;
   };
+  window._renderExploreCard=renderExploreCard;
   container.innerHTML=toolbarHtml+searchHtml+'<div class="explore-grid" id="exploreGridChunk">'+filtered.map((ch,i)=>renderExploreCard(ch,i)).join('')+'</div>'+more;
 }async function openPostModal(username, idx){await ensurePostsLoaded();
   idx=idx||0;
