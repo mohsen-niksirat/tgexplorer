@@ -17,6 +17,7 @@ const STATIC_ASSETS = [
   './js/i18n.js',
   './js/state.js',
   './js/search.js',
+  './js/ui-helpers.js',
   './js/worker-code.js',
   './js/compare.js',
   './js/export.js',
