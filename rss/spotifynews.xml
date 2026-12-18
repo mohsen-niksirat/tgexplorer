@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/spotifynews.xml" rel="self" type="application/rss+xml"/>
     <description>Spotify news and updates</description>
     <language>en</language>
-
+    <item>
+      <title>From band practices to voice notes worth keeping, your personal audio now have a…</title>
+      <link>https://t.me/spotifynews/277</link>
+      <guid isPermaLink="true">https://t.me/spotifynews/277</guid>
+      <pubDate>Fri, 18 Dec 2026 08:56:50 GMT</pubDate>
+      <description>From band practices to voice notes worth keeping, your personal audio now have a home on Spotify. We are rolling out a upgraded Local Files experience, where you can now bring your audio directly to your Library to listen across all your devices.</description>
+      <enclosure url="https://cdn5.telesco.pe/file/a8ybn_abxzzHpgVpS_PItFYz_HJebddEuZfYCWYZlCzi9jGy4cAJ25zxoWaAmWUxO6yLkCb9fXkwHb5Z9Ii6qbFxmhdmUniZSB5dCfskMOG1lWQ2caefZHRcQCUJ4UY_OHXO7Is3v2oMpcRgsl8LGs3qvleuZQEuOOPYHCrRT9vL1MGIQPVbjscP75WI6bfFcve6qekMyYm2bN4tNAkOOn4FPD2eurSTYKRbhkthPnLcobHDMCHin2CbELE2Wq46_ZcWJjMh_MRXibYblwDp4B5HOpkCH4EM3K2QcKt8zEdNeaF3tCUAK8qhHplEr1gY3lPFkmBBS5DiLyJtx2mpng.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

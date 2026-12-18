@@ -7,6 +7,61 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>رزومه می‌فرستی و هیچ خبری نمی‌شود؟ نه تماس، نه حتی یک «نه»؟ بیشتر وقت‌ها مشکل از…</title>
+      <link>https://t.me/devtwitter/14403</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14403</guid>
+      <pubDate>Fri, 18 Dec 2026 08:33:50 GMT</pubDate>
+      <description>رزومه می‌فرستی و هیچ خبری نمی‌شود؟ نه تماس، نه حتی یک «نه»؟ بیشتر وقت‌ها مشکل از سابقه نیست، از خود فایل رزومه است: قالب شلوغی که نرم‌افزار غربال (ATS) نمی‌تواند بخواند، دستاوردهایی که عدد ندارند، یا یک رزومهٔ ثابت که برای همهٔ آگهی‌ها می‌رود. خبر خوب این‌که درست‌کردنش خرجی ندارد. در career.ir همهٔ این‌ها رایگان است: ✅ ساخت رزومهٔ فارسی و انگلیسی ✅ آوردن رزومهٔ قبلی از PDF یا Word؛ لازم نیست از صفر بنویسی ✅ امتیاز ۰ تا ۱۰۰، با راه‌حل مشخص برای هر ایراد ✅ همهٔ قالب‌ها ✅ دانلود PDF با فونت فارسی ✅ لینک اختصاصی رزومه برای فرستادن رایگانِ واقعی: مهلت آزمایشی ندارد و برای همیشه رایگان می‌ماند. فقط با شماره موبایل وارد می‌شوی. یک بار رزومه‌ات را بده امتیاز بگیرد؛ ببین چند می‌شوی 👇 🔗 career.ir</description>
+      <enclosure url="https://cdn4.telesco.pe/file/r0gIKRzmqaqvQ2P5uZFmLISaksxFjcMd4BGGRTnMXe_Xljejb1TmlSZ3J1AwG4FEtNiwRutUpPl5kW67H5jCMHN4l4fvw_NJFEd-oGVo-7jsQI4GCvfE628igFy80f2VUmble5SH-RP6JXyXypRTTezPYrNd-P2VZbC4GPA4o4b-9JWOIEr5JRQU8rpRXZVeQpCSbBUu6gB0G5lh81gK5bMOGZQHITxySmAWR9j4DvrJ2X8qtg6MXG60oDit5A85x0JggrvR60ZEhMhmz3nOgQLHQ4NmaVedlccA27QpUyXk3kQxLnKQqpskwZ296HemCk6L_MHT6TrK87egHUBK_g.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>وقتی توی یک سامانه بانکی ایرانی، کد ملی رو با «اعداد فارسی» وارد می‌کنی! در همین…</title>
+      <link>https://t.me/devtwitter/14402</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14402</guid>
+      <pubDate>Fri, 18 Dec 2026 08:15:11 GMT</pubDate>
+      <description>وقتی توی یک سامانه بانکی ایرانی، کد ملی رو با «اعداد فارسی» وارد می‌کنی! در همین یک اسکرین‌شات، ۳ تا درس واقعی از دنیای QA و امنیت بک‌اند یکجا جمع شده: 1- نبود یک نرمال‌سازی ۳ خطی (Input Normalization): توی یک فرم فارسی، اعداد فارسی (۰-۹) قبل از ارسال به بک‌اند به انگلیسی تبدیل نشده و سرویس با 400 Bad Request کرش کرده! 2- افشای معماری داخلی در پیام خطا (Information Disclosure): به‌جای یک پیام ساده مثل «کد ملی نامعتبر است»، کل Exception خام بک‌اند مستقیم توی صفحه کاربر چاپ شده و عملاً کل زیرساخت لو رفته: - استک فنی: Java + Axon Framework (CQRS / Axon Server) - نام پکیج و سرویس داخلی استعلامات - حتی نام Pod کوبرنتیز روی سرور! 3- و طنز تلخ ماجرا: فونت صفحه توی همون باکس خطا، اعداد انگلیسیِ کد خطا و نام سرور رو فارسی کرده (AXONIQ-۵۰۰۱)، ولی اعداد فارسیِ ورودی کاربر رو انگلیسی نکرده! یادآوری برای تیم‌های فنی: نمایش Raw Exception به کاربر نهایی (حتی روی خطاهای 400) هم تجربه کاربری رو نابود می‌کنه و هم جزو ریسک‌های امنیتی OWASP حساب میشه؛ حتماً خطاها رو قبل از ارسال به کلاینت Map و تمیز کنید. @DevTwitter | &lt; Yones Saeedi /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/G9mzXdxKA__ox9oUY6wVJ8rmgBwVd8UDZhG5ZAJUo-Q9Gg3DkN1wOM8-aOhZ5ivFw2F2VBhda8EMm1IAquQfx-rhUR0GKsVsfX3hspPe_hU3S-ygPoLhOHHHGDxQfIoIKW5Ln674QILSCkrcWj_Wn5_HG7AWFNw5n07i5NqZovq3AB4s59WiraBj1j6jyGetl5zja8tOkzwDhezA35Q6b7D4eAVRzdl1pY6c3xJdc2XnJRbc93iDTv4H2ja_IHOxcWGHfFtv4PKwXpuWbHDxCjTQByD2KJ0ecsp3MfQkcp16qjBsQZgCeqkkGaLsq1Y_bHkj-iqQ7OxtfdvCP8pPgQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>️فقط یه پنجره از مک مینی‌ات رو بیار روی مک‌بوک؛ نه کل دسکتاپ رو Wormhole دقیقاً …</title>
+      <link>https://t.me/devtwitter/14401</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14401</guid>
+      <pubDate>Fri, 18 Dec 2026 08:03:00 GMT</pubDate>
+      <description>️فقط یه پنجره از مک مینی‌ات رو بیار روی مک‌بوک؛ نه کل دسکتاپ رو Wormhole دقیقاً همینه: پنجرهٔ Xcode یا ترمینالِ مک دیگه‌ات مثل یه اپ واقعی اینجا باز می‌شه، با آیکون جدا توی Dock، سوییچ با ⌘Tab و وضوح کامل Retina. نه عکس کوچیک‌شدهٔ کل صفحه مثل Screen Sharing. روی هر دو مک نصبش کن و با کد ۶ رقمی جفتشون کن؛ اتصال مستقیم و رمزنگاری‌شده‌ست، بدون اکانت و سرور واسطه. مک مینی بدون مانیتور هم کار می‌کنه و کلیپ‌بورد بین دو دستگاه می‌چرخه. اما رایگان نیست: پلن رایگان ۱ دسامبر تموم شده. الان ۳۵ دلار یک‌باره‌ست (فقط ۵ لایسنس تا ۴۵ دلار)، بدون اشتراک، برای هر تعداد پنجره روی حداکثر ۳ مک و ۳۰ روز ضمانت برگشت. فقط مک‌به‌مک و macOS 14 به بالا. سایت رسمی Wormhole https://wormhole.buildmac.app/ @DevTwitter | &lt; Abbas Bahadori Pour /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/g9mVrrdZIuk2XzdmhohL4MOvYkaWzfw1wOn9vI-QMDJm2BLcjuzd9ti6ZCyqKdRv7qx8KP7vyKNZgp8f4XE3RL1Z_Zr2wOyJ8OgEy_FERkU4dO9bm6yrY1HOOrW8EKvWTId3ZP0yEwXfERWpy1sG9iisgzmPA36e5HSqov7dyX8f9nE9E01RHVVj5Bj6XOnkIsJylBsuUW_1aoyx5Fg21cgX2NPTn501BIBiXVAX4Ynck8Fp6qGkwrnpglFH8h8YkBp1gra-7heaGhiHF3dzuKqNDW3PXg0Exb4v6QoYwpkYzkkT7a-959HbOXj8CSkqqeP40pkjpF7IYlYrIoV4_Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>✈️ شروع ثبت‌نام &quot;بوت‌کمپ هوش مصنوعی&quot; مکتب شریف؛ با همراهی استخدام! 😍 در دومین ب…</title>
+      <link>https://t.me/devtwitter/14400</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14400</guid>
+      <pubDate>Fri, 18 Dec 2026 07:32:07 GMT</pubDate>
+      <description>✈️ شروع ثبت‌نام &quot;بوت‌کمپ هوش مصنوعی&quot; مکتب شریف؛ با همراهی استخدام! 😍 در دومین بوت‌کمپ هوش مصنوعی (AI) مکتب شریف، نه فقط آموزش می‌بینی، بلکه مسیرت تا استخدام قطعی هموار میشه. از صفرِ شروع کن و متخصص وارد بازار کار شو! 🦾 👌 مشاوره و ثبت‌نام در 👇 maktabsharif.ir/login ❗️ گفتگو با مشاور ثبت‌نام هوشمند‌‌‌‌ مکتب 🔽 🆔 @MaktabSharif_Admin 📱 وبسایت | 📱 کانال تلگرام | 📱 اینستاگرام</description>
+      <enclosure url="https://cdn4.telesco.pe/file/jmh83pA0MSLk4Kdi-mCch3xensPuM6ShmsM2dh0bn_3dXTHQ4gjOJXtM8_YJH_YC4HbR6DxgpxgqzgWTTWL40up1-D1Fl4N4bwMJCuCEhH3ned-x9pid-jxRpgJria7knXtZLMATacXGEp7roDWbq_XXUvJj_Fl4gWSLi-vYwGj0QnKEHHrJejVjNDKstKCKM37BKeOGhuQDidgIQ1diGquX9r2zc3-Ld1Y28CjNT-eNs5yIWYL8U84EgALQq0HoXNacvT-UOyQ0XSjMIARmjIQNkw8L0uoKrbkeaMDf-MzXT5UyrmCZ55uD4XMA_Q4RFE6cvl1bKEEffFHGrlbFiw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>برای بعضی از سناریوها میتونیم به‌ جای اضافه کردن Message Broker هایی مثل RabbitM…</title>
+      <link>https://t.me/devtwitter/14399</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14399</guid>
+      <pubDate>Fri, 18 Dec 2026 06:40:11 GMT</pubDate>
+      <description>برای بعضی از سناریوها میتونیم به‌ جای اضافه کردن Message Broker هایی مثل RabbitMQ به زیرساخت پروژه، از همون دیتابیسی که داریم استفاده کنیم. مثلا برای ارسال پیامک تایید سفارش یا ارسال اعلان، میشه کارهای در انتظار پردازش رو توی یه جدول ذخیره کرد تا Worker ها اون‌ ها رو بگیرن و اجرا کنن. یکی از مزیت‌ های این روش در کنار ساده‌ تر شدن زیرساخت، امکان استفاده از یه transaction مشترکه. مثلا ثبت سفارش و ایجاد درخواست ارسال پیامک میتونن توی یه تراکنش انجام بشن تا یا هر دو موفق بشن یا هیچکدوم (شبیه پترن Transactional Outbox). دیتابیس‌ های مختلف هم قابلیت‌ هایی دارن که پیاده سازی این معماری رو ساده‌ تر میکنن. مثلا تو PostgreSQL و MySQL میشه با &quot;FOR UPDATE SKIP LOCKED&quot; از دریافت هم‌ زمان یه Job توسط چند Worker جلوگیری کرد. قابلیت‌هایی مثل &quot;LISTEN/NOTIFY&quot; در PostgreSQL و Change Streams در MongoDB هم میتونن نیاز به Polling پشت سر هم رو کاهش بدن. در SQL Server هم قابلیت Service Broker امکان ایجاد صف و پردازش غیرهم‌ زمان پیام‌ها رو به صورت داخلی فراهم میکنه. البته با استفاده از یه جدول به‌عنوان صف، مسئولیت پیاده‌سازی مکانیزم‌هایی مثل Retry و بازیابی Job ها در صورت خرابی Worker به خودمون منتقل میشه. احتمال پردازش تکراری Job ها و نیاز به Idempotency هم باید در نظر گرفته بشه. از طرفی با افزایش حجم پردازش‌ ها، مدیریت صف ممکنه روی عملکرد سایر عملیات های دیتابیس تاثیر بذاره. توی این شرایط یا زمانی که به قابلیت‌های تخصصی مثل Routing و Pub/Sub نیاز داریم، استفاده از یه Message Broker جدا میتونه انتخاب بهتری باشه. @DevTwitter | &lt; Farhad Bagheri Moghadam /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/u_jdFX-1l_XG0htEDUgBXv2XdVmddktJgytUiJWU4KkMbqytRfHNBEg6yOfpik8bi0tqsrnNiKGLoTG61z9gjSvlNxn5cDKPg30JX5gMgDZKmztQhe49DUZghr8d4SP1sbiQb15r28JGvm3xlKlp3eh6kST0t2VDUQ_LSj_mVFuxD4hwNwauk6b9lxDNaey3dKNAqntfFIY491kpiYC7Q655UZ3wkZr0cYW8w81k3iYQo2b5FIy2eLi5uDYUfEfMvW8dPV2HqNnUM3lIihFNbDopoc3LIyKHgVy80UOeRYzy5To_EIMBhepfwjl9Sxy6FHTTfe4SFRwZobXfKvfptA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>چند روز پیش تیم Go مطلب جالبی منتشر کرد در مورد چالش‌هایی که با فراگیر شدن استفا…</title>
+      <link>https://t.me/devtwitter/14398</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14398</guid>
+      <pubDate>Fri, 18 Dec 2026 06:02:26 GMT</pubDate>
+      <description>چند روز پیش تیم Go مطلب جالبی منتشر کرد در مورد چالش‌هایی که با فراگیر شدن استفاده از LLMها برای مشارکت در توسعه‌ی Go به وجود اومده. تعداد تغییرات ارسالی به پروژه‌ی Go در سه ماه گذشته نسبت به بازه‌ی مشابه سال قبل، بیش از دو برابر شده! یه نکته‌ای که توی این مطلب بهش اشاره شده و برام خیلی جالب بود اینه که تا قبل از LLMها، معمولاً هزینه‌ی پیاده‌سازی یک تغییر بیشتر از هزینه‌ی Review کردنش بوده و همین موضوع یه تعادل طبیعی بین این دو ایجاد می‌کرده. حالا من می‌تونم با چند دلار هزینه‌ی توکن، چند ساعت از وقت شما رو برای Review کردن کدی بگیرم که حتی خودم هم نخوندمش! تیم Go یه سری Policy هم برای مواجهه با این مسئله اعلام کرده که به نظرم برای تیم‌های توسعه‌ی نرم‌افزار هم می‌تونه مفید باشه. مثلاً فارغ از اینکه کد رو کی نوشته، قبل از درخواست Code Review باید خودتون تغییرات رو Review کرده باشید، بتونید تک‌تک خطوطی که تغییر دادید رو توضیح بدید و مهم‌تر از همه، بتونید توضیح بدید که چرا اساساً این تغییر ارزش انجام دادن داشته. حتی توصیه کردن که خلاصه‌ی تغییرات رو ترجیحاً خودتون بنویسید. پیشنهاد می‌کنم مطلب رو بخونید: https://go.dev/blog/llm-era @DevTwitter | &lt; Hossein Nazari /&gt;</description>
+    </item>
+    <item>
+      <title>۱۰۰ برابر سریع‌تر! Electron حذف شد حالا OpenCode 2.6.0 رفت روی Rust نیتیو با Run…</title>
+      <link>https://t.me/devtwitter/14397</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14397</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:55 GMT</pubDate>
+      <description>۱۰۰ برابر سریع‌تر! Electron حذف شد حالا OpenCode 2.6.0 رفت روی Rust نیتیو با Rune؛ فقط ۴۰ مگ CPU، اینستالر تا ۴۰٪ کوچیک‌تر و دیگه Chromium موقع اجرا نیست. @DevTwitter | &lt; Spaceman /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/YjD1zXTmEWMzGUzpvmUyisnV3B5l3bvWZK8x-eTR2cRpqkf8DHqxS1j5e_LnzGAiwaMIPkrWfnojY0yzn9vWZzjbEXxomR5OIZQwYFx2lmsQfSTbXBCXm51BP7CoMG4HbjZsxBIlYJW0z5AaOyq6L2e3e-AlJ_DJqUlAPane4SoYpaU9ASogSkV4T_f5Xy4R24b0S_WS8sphLT1gqS4WmwbwSR2_8MaL4XFA98tyvqEpvKI5L5fk7-QSQmS2HUqSFpNhScmJfgKNmu_Z-LMvwBnA66RD011sx7tXGfUWS6csmohWxxDyEpmJPNrTgSUmOICVD9mMsRZy9Fe-SefDnw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>✨ پلن های API مخصوص توسعه‌دهندگان 💻 دسترسی به API مستقیم و اختصاصی توسعه‌دهندگا…</title>
       <link>https://t.me/devtwitter/14396</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14396</guid>
@@ -83,7 +138,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14387</guid>
       <pubDate>Thu, 17 Dec 2026 08:33:01 GMT</pubDate>
       <description>اکانت Claude بن شد؟ 😕 مثل علی‌بابا، جاباما و باقی سازمان های بزرگ از تارس، کلاد رو بگیر با تارس Claude رو با تا ۹۰٪ تخفیف و پرداخت ریالی استفاده کن؛ GPT، Gemini، DeepSeek، GLM و بقیهٔ مدل‌ها هم همینطور. ✅ تا ۹۰٪ ارزون‌تر از قیمت رسمی ✅ بدون کارت ارزی، شارژ با کارت بانکی ✅ بدون محدودیت ۵ ساعته ✅ تضمین بن نشدن ✅ تضمین بازگشت وجه ؛ راضی نبودی، اعتبار مصرف‌نشده‌ت برمی‌گرده ✅ چت، API، Claude Code و Codex همین حالا ثبت‌نام کن و اعتبار بخر ⬅️ https://tars.chat/s/dzgq9c</description>
-      <enclosure url="https://cdn4.telesco.pe/file/DyRFSqgrybPdajh3EqKQ8WNyJN9FN1vl0-jigdFLWiL9PFuOEcPAvfZRaDhGpvUzE8BCyZy7q9o2m7BrqUAIZPbXVuGx2X6gL7eN_cgioA84ShblmFc7XcwVl739M8t2INGObJowdyoQkY6HJvL1xasOZVLX-ns_xuUZfYOKPtgc4BUZg3IouZkh0B8oqKZLtGh9hQwbx1D2aCEwyg1ux8vwKvxF7nWW4MWspTF0B4kDuPgTgY-l42P6RAwQTy5huTc6B-Kb4xgUrumy_RlFCI_xgIYYJQadXr38Pv1HmN6AYbMApV5NdaEoHcSYV4N_1OR7Ob60LqJhTcSFxePglQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/JZWXs6NquA1sopLIWh-udNwbPU-2762gbRvZLlHmV7B2vQSo1f8-Z-BijV_-OI49SP4m3LxQHGtosXYGGLtsUdV7VsEH38w60pY9MeJaX5sKsk0hzdDVhtHzTTUuK5qMcvDIGDoywtRF3AbBoSY2TikTXKCI0ZBm1RCemw6kyAZ9Mj5pzsoDOXwasRyDpFjbIKuIBA8JpHGKydH-IyemTw3-sazWZlTU3mrN1nhDja-8_k_cCk1HvxqQhkp66PbVb-7Gr_mq1ualGxON1pk4jSN5FaoShKj6OIJ_QVSZ4CHVHHnX4K6jGD0Z8BqmkNa7s6oBf0v0oDpIJhiFsN1tig.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>یکی از باحال‌ترین تست سرعت تایپ‌ها https://rive.app/realm/?post=hot-keys-aoxnto …</title>
@@ -91,7 +146,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14386</guid>
       <pubDate>Thu, 17 Dec 2026 07:40:57 GMT</pubDate>
       <description>یکی از باحال‌ترین تست سرعت تایپ‌ها https://rive.app/realm/?post=hot-keys-aoxnto @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Yx2TYoVJNJovdUHHd4b1MMG7YteRj1CsrFx_yzm3U2M_DKJVJIli7D83dve5cvEkeildCjR1OBjgTM0RtIQVWUcnhZBwTsIF9j2hTSwTBMQ5at9div6YafIGkfrsIHhqCR1QE3VrfXkGm3Kymf4RrLSe3ICgy2-wbK2G4A8OSPUj0Twdgm599YGBynVzuSvPiEVwuwaYfvRRHGjweRTjSsKT2HUL_Infq4uw1d6RvigTOgHVc2QAQtHkM8R69fhpTVk9UYPQnePvwknHNObJ4f13UjzZ3lXAp458-ztX64WPN4M0eCxyA8VTv5vP6zeilcuqcYJd8yKKYAxpi-z0-Q" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/eWejyzTrl8lh1tCE_RMNcW351AxMqQh-N1k6YcDX4unI5826QQB5-Sg_dbeMu-v-bBkm_WDydvGPGRlp_pgvCpLWQDC8A34cQWEp6tHT_cJfLrdB-WaKYIUQnwZO8mocdI5Kj838sOgMy4gVnV8Oy5focUr4PBbqgNWVzF89LVknzDZwYKfgLtCDEwFmpZq10Rx3TeFq1Qmp9G2bC1rN7OLNJvCgsPno8ZinsTk2ya-nrzAgEAs08rA9ctlHSO6488W9X2MEDlkjEbyYNex1A37EPSPWWIr_X1yP8ozd78viP11B4V_uXkm465KSBosWFYNVa1PUdObpGIejgg3R1Q" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>دیگه وقتشه با Task Manager ویندوز خداحافظی کنید! چینی‌ها با Rust یه ابزار ۱۰ مگا…</title>
@@ -99,7 +154,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14385</guid>
       <pubDate>Thu, 17 Dec 2026 06:43:53 GMT</pubDate>
       <description>دیگه وقتشه با Task Manager ویندوز خداحافظی کنید! چینی‌ها با Rust یه ابزار ۱۰ مگابایتی به اسم Argus ساختن که روی GPU اجرا می‌شه و ۱۵ برابر سریع‌تره؛ قفل فایل، پورت باز، تاریخچه ۳۰ روزه و AI هم داره. یه تکون دیگه بدن خود ویندوز رو هم جایگزین می‌کنن! argustask.com/en/ @DevTwitter | &lt; Elsiom /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/afh2sdWQmTRLFoDSreREoWD1Ieb2BzGPAIolzyyxWUerp0jhCkne1qRBPUD7ehlNaPLfL2MD-7HdtpYRrTsRykFZJRl9360NEHUP0u6MlAKqt8SGxJLwPHH4a5DYvkrB1CusmP82R0R30IwxdI7xz-b3ZL1usOh0qDu33bYwgS2xQ9PB-KftKCHTZZjEUhxlExHJZAqOCL8BqNrAwfAMylFas3rvwtTbBPr7I_n7XPPHgeGv2qaut3aeh0q1MPwSQE5X6zq3tgNch-kmN0cd5J99gVCLCs4arXfKRTD4YJdtqUdKn1cueePgP3kI1UQlxve79BYyRaUKTYs2hYhUkg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/q61Mi6bj3f54rYuHZiQOo4IKkvWHoddCmGqeFzJxvWoj-wjynCuuPRRTJMA3ZFCJQ50ixxckzdGVPxJPM0KyL7qB6NtHdbxIWZd1LypVgyfa9gBIsG5lIjUZgIEXuLkkXPrkPyVKQ5gX0tcz3iPixEU-gb1Mio_Gih0jRZifbdfmyrqiNbvED9ltiIqmFEt9X_FabWSz1SCIHx8ZJfFCEI2krmOXUGU7IccEcLZPvrgpAAu2D9eXuGkfQLdKFcfXqXz5FzlcF-4dwkvg4ozTcTlBc9HRBymIm-s8ByP7CplK08hjgqOzm1nPdTc-8REwJKFgiZcfi-suHwxxK35Ueg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>✨ تولید عکس و ویدیو با پارس جی‌پی‌تی و مدل‌های جهانی 🎬 استودیوی کامل تولید عکس …</title>
@@ -108,62 +163,6 @@
       <pubDate>Wed, 16 Dec 2026 19:33:32 GMT</pubDate>
       <description>✨ تولید عکس و ویدیو با پارس جی‌پی‌تی و مدل‌های جهانی 🎬 استودیوی کامل تولید عکس و ویدیو با ParsGPT و برترین مدل‌های جهان ✨ ♾️ تولید عکس نامحدود و رایگان با مدل اختصاصی ParsGPT 🖼 مدل‌های برتر تصویرسازی جهان: Midjourney v8.2 &amp; Niji 7، ChatGPT Image 2.6، Nano Banana 3 و Seedream 5.5 🎥 غول‌های ویدیوسازی هوش مصنوعی: Google Veo 3.1، Kling v4، Seedance 2.5، Grok Video 1.5 و Wan 3.0 🪄 قابلیت ویرایش لایه‌به‌لایه عکس، کنترل حرکت دوربین و ریمیکس ویدیو 💰 ۱۰٪ تعرفه کمتر نسبت به سرویس‌های اصلی، بدون نیاز به کارت ارزی و تحریم‌شکن ⏳ اعتبار بدون تاریخ انقضا و قابل استفاده روی تمام مدل‌ها 🚀 رندر سریع با کیفیت تجاری و سینمایی 🛒 مشاهده پلن‌ها و شروع ساخت: https://parsgpt.ai 💵 امکان خرید در ۴ قسط 🎁 کد تخفیف ۲۰٪ به مدت محدود: dev-twitter-img 🔥</description>
       <enclosure url="https://cdn4.telesco.pe/file/Y8SdyTMRKz7wqyW1ENkKB5wd-gsqNU0uBQqbs9hAlaDMRobaQhvmM7aRz-MdNPDtlz-_HmMXJINWJiMFu_FbEfZdh_ysyuJvMMhV4ciCL4-ctIx10WgAn8Fl6GJctPdTUFtbRg32Hjy6AFNhwho8ioNS_ZK03eysx_5RSC1kP8OOJpHLBOAB4r0gmxVEXH3Lk8UN72a0_M0pldovbDn28efZe_wbvsUzTHNTvxel54pfjumIcdDSNsYv7h2vXeQgINfyvfFO62XRWDtRBQ-iiegbA7kFCl8zuCmDRiaQJAGJTZIDDlmcSR3CrryBMpygCy8h0lwsg3nzGpx-fULAmQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یک Skill جدید از MIT با نام NB3-Pixel-Character-Craft معرفی شده که تصاویر تولیدش…</title>
-      <link>https://t.me/devtwitter/14383</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14383</guid>
-      <pubDate>Wed, 16 Dec 2026 19:10:22 GMT</pubDate>
-      <description>یک Skill جدید از MIT با نام NB3-Pixel-Character-Craft معرفی شده که تصاویر تولیدشده با Nano Banana 3 را به Sprite Sheetهای کاراکتر دوبعدی آماده استفاده در بازی تبدیل می‌کند. این ابزار برای ساخت کاراکترهای بازی و آماده‌سازی انیمیشن آن‌ها طراحی شده و با موتورهای بازی‌سازی زیر سازگاری دارد: - Godot - Unity - Phaser نکته جالب اینکه این Skill از CC0 Mannequins هم پشتیبانی می‌کند؛ یعنی می‌توان از مدل‌های پایه کاراکتر با مجوز عمومی CC0 برای طراحی شخصیت‌ها استفاده کرد. در واقع، هدف این ابزار تبدیل تصاویر تولیدشده با هوش مصنوعی به دارایی‌های گرافیکی کاربردی برای توسعه بازی‌های دوبعدی است. لینک GitHub: https://github.com/cayden970207/nb3-pixel-character-craft @DevTwitter | &lt; Yarad /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ityzseGlZuiroAXtfoEynYeDT07IO78_QzmKve4Ah_zcnF3gp0YTpQp3sqnjmMlcGSlqayWAMxTYufF9PdYejudgTJuXzp8Lk8LqS1iB950GxuY7BHkRADiYtDwaKnl3yxlqVeCh2Krr_9sVTsYl3PcQSZbUuEX-x678-n-23xOloPgYsdRZ82VKnoKegxosU5NEcw69xuoTGoUPPWnqeg6Jx0sEQjdpMdG1byS27dZf-8QLefSIa2uRtbk6YrcTiPXjEkiISYYKPF1vhKXU9hPnDh4uB7XO4a_VJpH1rWocwgBXp0vy4Z5Pji8VbnGsTyLQ_Feo27QdRSDptHjUKw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>داریم به کجا می‌ریم؟! تیم LoyalAI مدل Qwen3-27B علی‌بابا رو از 53.8 به 6.16GB رس…</title>
-      <link>https://t.me/devtwitter/14382</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14382</guid>
-      <pubDate>Wed, 16 Dec 2026 19:03:52 GMT</pubDate>
-      <description>داریم به کجا می‌ریم؟! تیم LoyalAI مدل Qwen3-27B علی‌بابا رو از 53.8 به 6.16GB رسوند؛ تازه تو بنچ مارک دستورپذیری، ابزار، تکمیل‌کار و حافظه بهتر از اصلی‌اش شد. یعنی دیگه حتی 30Bپارامتر. هم GPUمجزا نمیخواد؛ وبا CPU+RAM لپ‌تاپ یا کارت 8GB کامل اجرا میشه https://huggingface.co/LoyalAI/loyal-6gb @DevTwitter | &lt; EDro /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/EnQ23YpZSZwvdnMB-BXwg3Lhnl5iLrkWbOKY-cyXy3uT0K0ZWcTWIFljuqEdmRI5IFjQsbWCRTbgInckeWvt6YmSU_lyWDoLPSXvin3tgjLpw0HfRY1otfxF5dnPpjsCXb0vn4_XLk7w8PuyQJYWDPyFbGxOJFbFAkFtj9TB4f3ZX-OW_GfSoBJ5dGucDBPg5TfYKopeFOkZrRtf3PXTEGMN2UrmlewqzxOfnQcuyXvxnjva9gO5uX5yioXoxobvBoN-6zevopm6-fTHjRrm5XMt_bta9giUyrpis43VJ7ynGTYQQPpGg5X2NLJ9FwOElAJYJLr-kW0kPQafaQ8WXQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔥 مدیریت محصول در عصر AI؛ از شناخت نیاز کاربر تا عرضه محصول به بازار! 🧑‍💻 توی…</title>
-      <link>https://t.me/devtwitter/14381</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14381</guid>
-      <pubDate>Wed, 16 Dec 2026 18:03:48 GMT</pubDate>
-      <description>🔥 مدیریت محصول در عصر AI؛ از شناخت نیاز کاربر تا عرضه محصول به بازار! 🧑‍💻 توی مینی‌کمپ AI Product Management کوئرا یاد می‌گیری چطور از هوش مصنوعی در فرایند مدیریت محصول استفاده کنی و محصولات مبتنی بر AI رو توسعه بدی. ✨ از تحقیقات بازار و تدوین استراتژی تا اولویت‌بندی فیچرها، نمونه‌سازی با AI و تحلیل عملکرد محصول. 🎁 ٪۱۰ تخفیف ویژه ثبت‌نام زودهنگام 💳 امکان پرداخت قسطی ✅ مشاهده سرفصل‌ها و ثبت‌نام اولیه: 🔗 https://quera.org/r/mii7n</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ahLqBRosI1WeMBm6WcEt6E0YOt9dsA5F_mf8k_2FiZr_dUKXDNXQlWICY2qgEvqSaovENC0NP_Qmewh7BacvYvL_6xVf6a-HBRCt71gj5TodnLpnAabVUnLsXhzM6GAn8xKHWVBo_VmLxqFab2QJ6QsXNlhMr1WrbeMW42gM0R5Hddk_fiCjANkOxGF8L0gzJLZypvpg2j_nLVWZ5uJ-CqKZM5SaUoRxZUT8O5k3_Xeqq1F41HCf3YWuYWvIGvBmJgt02MR1EqxawGchZhqBcW6b7XOmEncZlVeFedhLBMXi0FAnVKi1nm1mqScbq7E2xEjlzUoazyymWl9jtjwPmg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یه اپ ویندوزی متن‌باز ساختم برای خوندن و پرسیدن از مقاله‌ها یا هر فایل PDF - چت …</title>
-      <link>https://t.me/devtwitter/14380</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14380</guid>
-      <pubDate>Wed, 16 Dec 2026 17:51:01 GMT</pubDate>
-      <description>یه اپ ویندوزی متن‌باز ساختم برای خوندن و پرسیدن از مقاله‌ها یا هر فایل PDF - چت با مقاله و ارجاع دقیق به متن - اجرای مدل‌ها لوکال یا با API - امکان OCR با 5 مدل متفاوت آماده دانلود - نمایش چانک‌ها و تست بازیابی - این فقط برای زبان انگلیسی است. https://github.com/Ho3seinTork/RAG-System-for-PDF-Article @DevTwitter | &lt; Diss Obedience /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/r6RQJFZ6l52Kvga41WGe_q1geFFHKkfEGftyvlSN9m3ZEtHZ2OXQc44AYKPm5fQhfqeQZzMih5a25fVnwGNpE_fzc1p9dqrrYIBLCJvg8U54CRFn-GeEoPeFC1IvQ-KjEfUy3a74kEW7W7H9r2ejhdoDW0_wEzYVnXhgIV5y-8QlcfWcScDDpReLJ_89z0rGEHc_glTaMAND4BUec1gXv_3Mqyt2FJeI8CUsdYhgnjFY4u1Dc3c0PwfUUq2z6Ei-x_RRWgxO2yrvRJ79uSb2976F2idIX_NrdPsXvdLCCMEzZ98hCIt1-fVQlhnMOJ3tey9fe1r1AphfXIK9zXqQVA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>به ایجنت‌های هوش مصنوعی چهره و احساس بدید! پروژۀ اوپن‌سورس Visi، با کمک React به…</title>
-      <link>https://t.me/devtwitter/14379</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14379</guid>
-      <pubDate>Wed, 16 Dec 2026 17:45:22 GMT</pubDate>
-      <description>به ایجنت‌های هوش مصنوعی چهره و احساس بدید! پروژۀ اوپن‌سورس Visi، با کمک React به دستیارهای صوتی و مدل‌هایی مثل OpenAI Realtime و ElevenLabs، آواتار متحرک میده تا در لحظه با حرکات سر، چشم، بدن و تغییر حالات چهره (شادی، تعجب و...) به مکالمات واکنش نشون بدن https://github.com/joshkim456/visi @DevTwitter | &lt; Elsiom /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pkjtn33XfGEcXgdYNScenz6uIOwIz_6wXqMX2Aj1CfAEeINL9nObNUx9aAD5cJkgrlmCnN8IVRpwAvejCEKXUhYF2eKWSVpDSoLk4z0QGgcIqKCTcRUg-XsG9LkVHTm03JOWtZa_D6GrO5KlTA6_4S3MPyuqjusNAC_nDKlHVTEtpZIAdTLDULcOE78kXK_42kSFK7gtwVlRtK6ILEk0W2PGC6zIH7V12gdw8YUQrkXjIg4i836twJs98-cDvScp-3qaPxo5CRdWEAjz7YFQZvHwk4oJDo_xzHHIuTOezQzNWQY3tu6d2Wk4tsj3LM0RHESG_1ae2OWpRoh8vaMuBg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یه ابزار به‌شدت به‌دردنخور واسه شما و به شدت بدرد بخور واسه خودم ساختم! اسمش Thu…</title>
-      <link>https://t.me/devtwitter/14378</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14378</guid>
-      <pubDate>Wed, 16 Dec 2026 17:34:41 GMT</pubDate>
-      <description>یه ابزار به‌شدت به‌دردنخور واسه شما و به شدت بدرد بخور واسه خودم ساختم! اسمش Thumbnail Studio ـه؛ ابزاری برای ساخت Thumbnail. راستش بیشتر برای استفاده‌ی شخصی خودم ساختمش و مشکلم رو حل می‌کنه، ولی چون اوپن‌سورسه، گفتم شما هم ببینید چه خبره. با کمک DeepSeek V4.1 Flash نوشته شده. https://github.com/DevTwitter/thumbnail-studio اوپن‌سورس و احتمالا به‌دردنخور! واسه این که چشای قشنگتون توضیحات ریپو‌ها رو زیباتر ببینه @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qFtGTDVctQ-899MQ4MsHI_MGxXztW9O0WlYS2_8IIHdTEqo0mtsfcDhDO7Gh1XA2FXQI04X9-9Mn3RzLBHiYfJCo2rZEJXKaniisuTJD3K4CEU4wTAbU8Cfj8bTZsBxJhTkTGgL6zVW7X-uSOHGp_973AEoSEEexbqf2fwJQ_rkMx-s57fE6MYITu0jTHI9yihgZZy7CIqFYh88uY2EVtjTkucDBc7IFH2EukngtDACmvafdQVn50zYrTD4tLEjXOtcaoIK1vJ3arve9W3gM5e3euq8zw_QdNYIRU5K3idrErwJmDqlhH1GEgOF87Xwo8rP_8HiCxBo32S78-LOGsg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🎬 آفر ویژه Google Veo 3 | با 45,000 Credits 🔥 وقتشه ایده‌هات رو به فیلم تبدیل …</title>
-      <link>https://t.me/devtwitter/14377</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14377</guid>
-      <pubDate>Wed, 16 Dec 2026 16:35:07 GMT</pubDate>
-      <description>🎬 آفر ویژه Google Veo 3 | با 45,000 Credits 🔥 وقتشه ایده‌هات رو به فیلم تبدیل کنی! 💎 45,000 Credits 🔐 اکانت ۱۰۰٪ اختصاصی و غیراشتراکی 📅 اشتراک یک‌ماهه 🛡 گارانتی کامل تا آخرین روز اشتراک 💰 قیمت ویژه فقط ۳٬۸۰۰٬۰۰۰ تومان 🔗 همین حالا اکانت اختصاصی خودت رو سفارش بده!</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BGm9CKmVPPYLaczwFXPGiWQYLxPKIbZtQRYaiSduElmPLltFKBkkv7xBZSVFvs-IfX29DxhYilHkzjloKyxL6wN0dXj3Foh76OTV2k8D3pBlD33W9BJENFQGYHxw0dNDlwYbK65dMhUVibC3As0FqEsRUVJ6wVhh2BH-k6P7d7T9GwdYyfPLH5-aYyaDfGA48oHKHXKflF-1CGLfFiCYPeGnXFgAYbp2NfHKp31xzkkYBwQ60i3NDRWXAwonkHfPGZxQiCm4_fkIkigc01uHoEIqLb0GgJgPXYWxN0LbRmaxDEJhE9tXsCgvlf4s0u4Fd30ay106cCAerXvimpfGnw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
