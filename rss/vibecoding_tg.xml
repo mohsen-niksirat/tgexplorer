@@ -7,6 +7,43 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Google выпустила Gemini Helium — новую модель, которая сочетает высокую производ…</title>
+      <link>https://t.me/vibecoding_tg/4706</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4706</guid>
+      <pubDate>Fri, 18 Dec 2026 16:55:49 GMT</pubDate>
+      <description>Google выпустила Gemini Helium — новую модель, которая сочетает высокую производительность, скорость и низкую стоимость. Она доступна даже на бесплатном тарифе. В рейтинге Artificial Analysis Intelligence Index v5.1 модель набрала 55 баллов в режиме XHIGH, опередив Claude Sonnet 5.5 с результатом 52 балла. Также Helium показала более высокие результаты в ряде других бенчмарков, включая SWE-sweep, Agents&apos; Last Exam и AutomationBench. По сравнению с Gemini Hydrogen новая модель обеспечивает более высокую производительность при меньших задержках и затратах. В режиме рассуждения по умолчанию она достигает максимального результата Hydrogen, используя при этом более чем на 40% меньше выходных токенов. Задачи программирования выполняются до двух раз быстрее. Основные возможности: - Контекстное окно — 1 млн токенов. - Пять уровней рассуждения: MINIMAL, LOW, MEDIUM, HIGH и XHIGH. - Автоматическая обработка видео, включая длинные ролики в агентном режиме. - Улучшенная обработка PDF. - Поддержка Microsoft Office и OpenDocument. - Оптимизирована для программирования, управления компьютером, параллельной работы субагентов и обработки больших объёмов задач. - До 1 млн выходных токенов при длительной генерации. - Скидка 95% на чтение из кеша начиная с 4096 токенов. Google рекомендует использовать Neon или Carbon в качестве планировщика, а Helium — для параллельного выполнения задач рабочими агентами. Стоимость за 1 млн токенов составляет $1,50 за входные и $7,5 за выходные токены. Чтение из кеша обойдётся всего в $0,075. Модель доступна через Gemini API, Google AI Studio и другие сервисы Google.</description>
+      <enclosure url="https://cdn4.telesco.pe/file/bWk_dHaZOzcgwwiRZmdjvJW1uJCHezuDpvmdberLexTwBwd2UBO6fmhbaFzmRXXg007a-WDMBFFEI1UkAAPPuX75fa-3cW1QGA32E4qOaOeC9xVH0XH00_pNSG0Pi72k9cYk1o6X5z93gYF3O6b-9TtYhY0aJwyA1LRIIv3xikyAa3dI9SoA2VTaVrC0rov3rDsjrxUrhkfOpLYhf8wwunQRpfZZjkKA1RHJY3jXkyN9OO7oT-QOhGlXViy2PLD9kty5tn-Do1qbeznqhJlzoVYrdsu1qQOJxZLF1JXOFtRDnddgHNu2Si4BMorRG4k_R8Sts8y9Ueld0hAOzdf0Yw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>По мере развития моделей и увеличения продолжительности рабочих сессий меняется …</title>
+      <link>https://t.me/vibecoding_tg/4705</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4705</guid>
+      <pubDate>Fri, 18 Dec 2026 14:27:51 GMT</pubDate>
+      <description>По мере развития моделей и увеличения продолжительности рабочих сессий меняется и подход к работе с ними в Claude Code. 🤔 Разработчики Anthropic подробно рассказали о том, как меняется этот процесс на практике и как правильно подготовить репозиторий, чтобы можно было доверять результатам работы AI-агента. https://claude.dev/blog/rethinking-claude-code-best-practices/</description>
+    </item>
+    <item>
+      <title>Все еще жжете дорогие токены в Claude Opus, чтобы проверить ссылки в документаци…</title>
+      <link>https://t.me/vibecoding_tg/4704</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4704</guid>
+      <pubDate>Fri, 18 Dec 2026 13:47:02 GMT</pubDate>
+      <description>Все еще жжете дорогие токены в Claude Opus, чтобы проверить ссылки в документации? Есть идея получше У Anthropic есть несколько основных семейства моделей — от легких и быстрых до тяжеловесов для сложной аналитики и архитектуры кода. Правильный выбор под…</description>
+      <enclosure url="https://cdn4.telesco.pe/file/qp_N0DK4dbaXFzlGmvTEOaV4aiQNEaXqp8fLq2i3wyqWKep3yRe2FDtcFxUZeg5B3lcw863Sf-XJZ-ej9spyDLPdj5FNPKpwMd8e5wghPmT3ULteelXccCnuAknBtZ0ZRl2g6Nj3UkeLVdJtyX351EWv2tiC4uoPUYtLOVwdQXtZv13ijij9l2nHjnceRsLulirUTQr_paUvkR_9eh8vrxazCxySIdTtoq5wQZD3fTehqbZVuoD6Yo82ZdCX6G6oLWAxM9H_yHCsIh31s2y8sOLx57V1fyeilyqJ7Fg2ntePm-Ar2IE-rgWIfDFXxb8eMiuJwY8I7qyFO2LCZobsZg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Все еще жжете дорогие токены в Claude Opus, чтобы проверить ссылки в документаци…</title>
+      <link>https://t.me/vibecoding_tg/4698</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4698</guid>
+      <pubDate>Fri, 18 Dec 2026 13:28:08 GMT</pubDate>
+      <description>Все еще жжете дорогие токены в Claude Opus, чтобы проверить ссылки в документации? Есть идея получше У Anthropic есть несколько основных семейства моделей — от легких и быстрых до тяжеловесов для сложной аналитики и архитектуры кода. Правильный выбор под конкретную задачу поможет не сливать бюджет там, где справится базовый вариант. Собрали краткую шпаргалку по выбору моделей. Сохраняйте, чтобы не потерять 👉 С выбором определились, осталось только понять, как ими пользоваться из России…</description>
+    </item>
+    <item>
+      <title>Вайб-кодинг #4697</title>
+      <link>https://t.me/vibecoding_tg/4697</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4697</guid>
+      <pubDate>Fri, 18 Dec 2026 10:59:49 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
       <title>🍿 🍿 🍿</title>
       <link>https://t.me/vibecoding_tg/4696</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4696</guid>
@@ -50,7 +87,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4688</guid>
       <pubDate>Thu, 17 Dec 2026 15:38:52 GMT</pubDate>
       <description>Новая модель DeepSeek V4.1 Flash 1214 показала результаты выше многих ведущих передовых моделей в независимом внутреннем тестировании программирования. Она обошла Gemini 4 Neon и все протестированные модели OpenAI, включая GPT-6.3 Astra и GPT-6.2 Sol. Тестирование включало 129 реальных задач из Go-бэкенда команды. Результаты оценивались с помощью скрытых тестов, которые модели не видели. Стоимость одной успешно решённой задачи составляет всего $0,13! Три модели, опередившие её по результатам тестирования: - Claude Opus 5.5 — 92,2% при стоимости $1,01 за задачу. - Claude Fable 5.1 — 89,1% при стоимости $3,90 за задачу. - Gemini 4 Argon — 88,4% при стоимости $2,43 за задачу. Таким образом, решение одной задачи обходится в 7,7–30 раз дороже при использовании этих моделей. Модель показывает хорошие результаты и на сложных задачах. В отдельном тестировании из 30 задач категории XHard она решила 25 (83,3%). Выше результат только у Claude Opus 5.5 — 86,7%. Claude Fable 5.1 и Gemini 4 Argon набрали по 80%, а Sonnet 5.5 — 70%. GPT-6.3 Astra также протестировали в тот же день, на тех же задачах и с использованием той же инфраструктуры тестирования. - GPT-6.3 Astra — 84,5% при стоимости $0,91 за решённую задачу. - DeepSeek V4.1 Flash 1214 — 87,6% при стоимости $0,13 за решённую задачу. Впечатляющий релиз команды DeepSeek и существенное улучшение по сравнению с предыдущей версией модели. 🐋</description>
-      <enclosure url="https://cdn4.telesco.pe/file/JeRcU8gMVMlugTcQhsIfZluzyC2312B2jRTBM_3BmhP2z-9TquHTlHcqiqxo_YCmIGnC6UY0IQGiVstREEm7SII-b4j6DR901Q3Ih-CdaV9N6O3uw6EqwGQwjI2050lnoLnbZH0PTx-woUm8k7qvAIidMzWdJBBPU8O9CGjxLirZzhVDjCq2IzxV0qkYlSPRTlXup_AEohAUps1Z06_6VCUoybfya0QEiAWhlVpc47YDnWUdDLV1KEU7V-i7Ww0CwJw-2j_TA_DbglonB-bua0pO4DEyyWafudF8pwt3MAO_OGpygeUe6oBqVRzFjLOoDimE3PMTd9wjq8qVxLF-tA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/OdB7HKkeKPFxaQ4IaNA_FMLi8dXPNLt91qbI7XAY6l20Wc51Ipq2mYq19QHhEyPhr6Ie6qGHzKPixVpYk4HEE10Camt7W_PwPmGS6iA2gyr6obdUnGgai28MN3G2ZuVxYKiv31W4XAaF6UAFVR8aD5s63bhbvb2OFrfqreS0hKaAn7lLDp8XN-6HH0KZAFj66YGo7-arbx39VVyKRSTgk985APWbjQhqG4l9jGjNKcxM82gRK-oHByCo2Mv_-YriZDts3NJqxfHYpee8Cl_Cjqu3FZS9hpvsOeX877iXmY5-u_tLfcSjdm5ifWE86Y6x0dwdzOzMXb31CPVLupAsJg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайбкодинг становится командным В мировой индустрии разработки набирает популярн…</title>
@@ -58,7 +95,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4687</guid>
       <pubDate>Thu, 17 Dec 2026 14:39:50 GMT</pubDate>
       <description>Вайбкодинг становится командным В мировой индустрии разработки набирает популярность концепция фабрик ПО с ИИ (AI Software Factories), в которых над одним программным продуктом могут работать несколько автономных ИИ-агентов. Такой подход теперь доступен и в Vibecraft — сервисе Яндекса для создания сайтов и веб-приложений без навыков программирования. Например, при создании интернет-магазина одному агенту можно поручить разработку интерфейса, другому — каталога товаров. Пока агенты работают, пользователи могут уточнять требования и менять план разработки в чате. Что ещё появилось: — Распределение ролей между участниками проекта, совместная доработка и публикация приложений. — Интеграции с Яндекс Трекером, внутренними базами данных и Яндекс Поиском. — Авторизация через Яндекс ID на созданных сайтах. Для профессиональных команд разработки у Яндекса тоже обновление: платформу SourceCraft вместе с автономными ИИ-агентами и моделями теперь можно развернуть на собственных серверах.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WU7Q2iQSZmp_jag1xI74Oot1h2C4QtW9r7k-xs5ZzsGn0bkZ5d64nXXAZpEPbsOVWI7DCtJNth_5TWA1z1wFFgYpHyx2fAaLG2_FJA_QPsIuEqz1d1wq2aQ8SCufdQiy_FhdUE5zZIRNuDJkhiW5LFuzct3rlhCuAZFdSa1zm_E9jLNyJyeC8n93-6FVzrci7CW4cz-jnvugNURz02fKSZyHA7wLunOIPrF23EqIzkcKVzgfe4DF--oWB2z5eT1JmSm-VIW4iUC0J4xZaMMR-sSPx7tcpUe7ILqhsGhfH3aHetfi1519g2bKatT7owQpRfqbQXn2OTRZk2GwaRMuyg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/kcI2w2y4mcwFRzmJG7nL0BywrDeFzAhkd3Pn18cGphKiXzj0eEiJCOm-Cc8OT7aQeK-tVW6j6ylDugdoeA-xPQQcNM5TnTvlNqFt_AQjRjXWsQd5zlBp2UNHJpHHH7jlmWdKUfaYJ1iYxaWrQOzEdh_2yjSzVtZ9T-ja6mOFgXd5-wZDhY_tVBsMH1b0ItSz_n2aWvfUFiaDSxK4vy38JpNQqX5moxh7sA9oDeZJOwAQCWszJAMFFK7PdBWPnrWIGvJPfT1XdlAy7ueIhSeyo1VKrIa56bpj3Z6qsRhhRyVsVfUyQbnkZwZBMeDa_xCHEkSsiFjNEw-vb53lEmG8ew.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Ваш ИИ-агент провалил тест. Но где именно он допустил ошибку? NVIDIA представила…</title>
@@ -66,7 +103,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4686</guid>
       <pubDate>Thu, 17 Dec 2026 13:59:49 GMT</pubDate>
       <description>Ваш ИИ-агент провалил тест. Но где именно он допустил ошибку? NVIDIA представила AutoFA — открытый исследовательский инструмент для анализа работы ИИ-агентов. Он анализирует трассировки выполнения задач, выявляет повторяющиеся причины сбоев и превращает их в проверки, которые можно повторно запускать после исправления ошибок. Это позволяет не просто находить проблемы в работе агентов, но и проверять, действительно ли разработчикам удалось их устранить. https://github.com/NVIDIA/AutoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/L2h4nml-8ZZ-z-NazUsBnNL9mvrLN8vvjWMpbwA1bsO7kAs7N1O_ZyeBMlEFsZr1F--qp6LI5KhHUFojD5Pj0Z_fLgyeUgK_XXIcVN86eaxMQwcRVNONsvbxqRuaqwcYPlUqI_gym9NBj4kF8FFS-ui6lQh6s4rNU4OUbYyZTF2GjtmrZP0tzYtNobQ9FbQJ2TyhO0tZDx-I1TQa0yV_ZEP0lru17KkwLfhHza2w1o_ta8-_2af1F59KIHXn31yT7BDYa-zhnAA6Y4kp4sv8A8HkPR6DtgMqdwYCHoBMGopXZAJ-Tw1lznXxYRacqPZ66i8z3tfFjnM21UdlYD9i7w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ovpBodN0V63faHSZmiKjnWzn1GupzE6OIddeSG_7Ph3pGRl7McQWW62LnJHOv_1e6HWbFyq5C8YuGhBrTWyEPEvypPC3OZQFa0ih9ketOGb7phRCNPEdLHoZR7ONdyFXgZf464_ca04u7sH9sppiNcuAX0HSUwIsvmJww4FadgtVw2Rnr2njrm_DObekru5_o5stIrd70RJF0q28TZ5h9Q6k5jpz4wHHeNfr4roe0ozTBLjGznQYE5OXxYvcxm9O_gzRqxcKKpYnsVeRLRdY6wPGf2eoGa1ATFylpbmtrtmRwlPnF4KOHUdATaii43t5eFx0yD1OEeUU2m8TsFaEDA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайб-кодинг #4685</title>
@@ -81,7 +118,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4684</guid>
       <pubDate>Thu, 17 Dec 2026 09:59:49 GMT</pubDate>
       <description>Google представила Gemini Titanium — новую передовую модель для кибербезопасности, рассчитанную на решение наиболее сложных задач в области информационной безопасности. Модель демонстрирует высокие результаты в семи ключевых направлениях: - Поиск уязвимостей. - Эксплуатация уязвимостей. - Тестирование на проникновение. - Исправление уязвимостей. - Обратная разработка вредоносного ПО. - Операционная безопасность. - Red Team-тестирование систем ИИ. В ExploitBench PLUS модель набрала 63,5%. Этот тест оценивает способность ИИ-агентов эксплуатировать известные уязвимости в JavaScript-движке Chrome. В CWE-bench v2 Titanium показала результат 77,1% pass@1 при исправлении уязвимостей. Как и в случае с Claude Mythos, свободного доступа к модели не будет. Получить к ней доступ смогут только одобренные участники через специальную программу Fairwind Beacon, предусматривающую предварительную проверку и строгие меры безопасности. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lA6WaufDRY26rOSCd2wuINeCao5RM7zQlwGQ986X6BYeZoOUTCm-JKchqyuEVYZIeb3hFS0Ss-ChBeFLW1uH_VZyoc1R2euDE8OzbU4fDhhrErr5fuh1p_Q7O4gfmH0vUTloFmG3cDmGM7PgN3_rjg2M8aMCI3bYmco8igIsCh6cN9kGjU3Du5xqPw0QvPhGhvKYDb-YogJ1GSFSuLbCkFXtnD8sIRFVMHL73AlXHXMz6bLxkGIS9JS90JF31pxUCYi0uMp7vzXCHwmFjgta-oLPeGvVmNPfIaQWp8KjA__qhd40TmuOPvI5CrUJpRC0ZwOQPq5qkcFl26Y4cJA4fg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/oLwhSAtp9c9HP9c3523T8A3_mqhDz7tNkq1ePxTqBVt58QT_M6WNjvXagTiPob5TrY0qIiACiKjsl6OKCTiOTR6r-YZD5PEjTgn6yjz7INw1Npv-cnMo5fxj2Wpu8Hbtf_xfNambnXDEa9OT8pSsMQHpR3-vh98LM19_SqKzAciXPXN0vGyI9POvKEcHGuW_TeT8gR-uHXQzT1oJH5SF7C8UsuxDRhPg06Z5MUYR0-FBNNATCc6SaFWMCLTSQK-eqGtwg1ENjBoovtCupHQ_T_wohTqyXPiosuV608Nf-NWvZDdAligUHEA0tYtZtDTNJdh0KX186vP2YlRBSAEq3w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>В настольном приложении Claude появился бета-режим Broadcast. 🦀 Он скрывает кон…</title>
@@ -121,47 +158,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4676</guid>
       <pubDate>Wed, 16 Dec 2026 18:01:53 GMT</pubDate>
       <description>😊 😊 😊</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eRij-WYgoRCxvZ1W2ONlhISAoYZYxmfgaJDmH2S7hQMVyDShH4CRimMP98fyBFmSXAfw8EqTr6U876d-f7fm2h-txE-kokBo5Fr7oZOKo-6lOFtk-7dqkjiJ4tdn7_qRr2T_vvzCGWHoEoos0eDSQkXQXLOjxX8DVYOH9rqCIVatS5a6g9BN4R27mdiea2xrRJJjTfOYVpf-1rwOTDmbsUmW1yHilzM1HqsN7KaO2RRSVrVLOwOfgVn3f-PWxydSPSbw8XwoO6eQ2TMdidLZTIPYv_rlvG9qPKRghth8Qsq_Hw1vIA9p8czThsQMxGPY3bXUHkUXx_na1lNLkUyKGg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Умельцы создали полноценную бесплатную альтернативу Microsoft Office с поддержко…</title>
-      <link>https://t.me/vibecoding_tg/4675</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4675</guid>
-      <pubDate>Wed, 16 Dec 2026 14:25:15 GMT</pubDate>
-      <description>Умельцы создали полноценную бесплатную альтернативу Microsoft Office с поддержкой ИИ-агентов. Проект называется GenOffice. Это единое приложение, объединяющее редакторы документов, таблиц, презентаций, PDF, Markdown и HTML. Возможности GenOffice: - Создание и редактирование документов Word. - Работа с электронными таблицами и диаграммами. - Создание презентаций PowerPoint. - Редактирование и конвертация PDF. - Создание и редактирование HTML-страниц. - Работа с файлами Markdown. - Редактирование документов непосредственно с помощью ИИ. Но самое интересное — поддержка CLI, навыков для агентов и MCP. Это позволяет ИИ-агентам создавать и редактировать настоящие файлы Office прямо на компьютере пользователя. 🍿 🍿 🍿 github.com/genspark-ai/genoffice</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XVrEbCiM55NW8StB2QtpcB5TC4MZSNjEHrpR36RE4N9gaPPk4urgB0qmGJNPs1dvGgP6uohPTbYr8h_KRikxdf-aPcQ4mX92S6OvNQ7qeUBk0-7_qTaOTKi3H8kJBy_DlTiZGeaXD2uiVGzhij7spoxneDuuoSPklWVv96FJDd7PGrNs544FRIfIggazeHQxxQ_pJVVuQIvsnttBLGUNRTFmbmGAJrpERe0NZKRC1Cn9Dj0bCS8My1ul486J1yiPeAUUPLx2uSdQG9mbXeRXluZkN3inL1lzj_OpIbLUUha_bL1RLn9yWP6hPe6O0YN23ym7MGWHm3w0qRdo4UquGA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Новый год с пользой: 400+ нейросетей с одним балансом В Polza.ai в одном аккаунт…</title>
-      <link>https://t.me/vibecoding_tg/4674</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4674</guid>
-      <pubDate>Wed, 16 Dec 2026 13:25:07 GMT</pubDate>
-      <description>Новый год с пользой: 400+ нейросетей с одним балансом В Polza.ai в одном аккаунте собраны GPT, Claude, Gemini, Qwen, DeepSeek и сотни других моделей. Можно написать текст, сделать картинку, сгенерировать видео или музыку. Всё прямо в браузере через Нейростудию. Выбираете модель, пишете, что нужно получить, и запускаете генерацию. Программировать для этого не нужно. Отдельного внимания заслуживает система оплаты. Пополняете общий баланс в рублях, деньги списываются за конкретные запросы. Отдельная подписка на каждую нейросеть не нужна, а расходы можно посмотреть в личном кабинете. Если собираете своё приложение или автоматизацию, есть единый API для подключения разных моделей к проекту. Для тех, кто пользуется нейросетями время от времени, такой формат может быть удобен. Сегодня нужен текст, завтра картинка, потом неделю вообще ничего. Начните новый год с новыми возможностями, попробуйте Polza.ai</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZUB1getfpA4OAjviIYslbUnFnoJcNolYjVgfaeM6smXhDOaekFVY5TD3VA425Zjw5lN2LDI9W01GcOagSe7YmyTlFKcpHWMHBatrT95ZrSGqsAIXAD4PEdnPOdtMi0oUwLHER139jlCAIqaIVyTFMIPfl87joslG1hENsaJIi5QWKmiq-Fv2PL-YBa-GBuqAVGhOQg99Qs7f64zadAF_hxldKj_ZzCG7bLS4B-_W6YPkO8y9zEZeYOeX9I1JVox5lJVU5NBz3Br1E5aK76UBM-mYWxHPQPqNYz-6dvtrFg6m6PjwWZHI2405pXyXMn6LUgu4UnkFYVkhR7cSkUoBOw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>DeepSeek почти вдвое обошёл GPT-6 Sol в бенчмарке по кибербезопасности Новый Dee…</title>
-      <link>https://t.me/vibecoding_tg/4673</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4673</guid>
-      <pubDate>Wed, 16 Dec 2026 08:15:53 GMT</pubDate>
-      <description>DeepSeek почти вдвое обошёл GPT-6 Sol в бенчмарке по кибербезопасности Новый DeepSeek-V4.1-Flash-1214 занял первое место в WebExploitBench Public-5 – бенчмарке, оценивающем способность ИИ-агентов автономно обнаруживать и эксплуатировать веб-уязвимости в условиях &quot;чёрного ящика&quot;. Результаты моделей: – DeepSeek V4.1 Flash 1214 – 57,14%; – Kimi K3.1 Pro – 46,43%; – Amazon Ergo – 42,86%; – GLM-5.3 Flash – 35,71%; – GPT-6 Sol – 32,14%. При этом DeepSeek имеет всего 16 млрд активных параметров на этапе декодирования, а веса модели распространяются под лицензией MIT. Выборка пока небольшая – 28 задач, включающих 0-day, 1-day и синтетические уязвимости, однако результаты весьма показательны. Ещё один аргумент в пользу использования DeepSeek для дополнительного аудита безопасности кода, сгенерированного другими LLM 💻</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Ch3xME4jC6gcNpfg1cy8AgRzHyQjqcnGmbiaGb_cliBPDUu_v-hUs4dp1hXqcA16CBtBNB8uCZSM4CG1Mi4HAzKN_JkVNksIel3KEOwpHTi5iarWDn8IfKTIJp0yD3EaG8qo6wEyxET1Jma-drrdK3H2WRseolKxiiYKR-MouupnBFVoLMCjjmMt3zqzLp-Kuir0B_bK-uRFP8N7vCXvs6iyDYL8THxEIRTQjvalSs7hxlZ3k5fy6KRgvmfsA-1cOufVy3f8puWGGtcDh3SE7-N8U67BfS5D0oGZosHkvfxDLhIOb5aRHBHGY6MhQTvtSwd07jZqR54dQYqZuKLIeA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>У вашего Dot теперь есть собственный почтовый адрес. 😎 Dotmail позволяет поруча…</title>
-      <link>https://t.me/vibecoding_tg/4672</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4672</guid>
-      <pubDate>Wed, 16 Dec 2026 07:32:53 GMT</pubDate>
-      <description>У вашего Dot теперь есть собственный почтовый адрес. 😎 Dotmail позволяет поручать ИИ-агенту задачи прямо через электронную почту. Можно отправить ему письмо, переслать сообщение или добавить его в копию переписки. Агент выполнит задачу и ответит уже со своего…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/rvwK70ltJnZIlXmLq6mX3uFBFEnZGsaMBuOG6_TmXw4Sq1-sGqk_NWqcxdOv2dC5vLIrbALXm79vfnNB5DRTn5GMSXnq70s4S7cwFsWT9_2UKkxds_rInlVPBhMe-E5FCZPMiSe-DhkovkLDO5VATJpRSD0fhiS_tS8vU97Tj8Ny-0bH95KrBfXI5dS4-rzzeM-6s1cKnbH8cRc35VyCwZLMwzMuVVeVtTO2NN6ruVAn1gzjBJxgAIWCKFLmfUVwRUeI3amgqLrE7dFvdoL0XBeE4yW7l4pdGAOfuilj3A-_ALO7E_DYGiKxMPg2z17j354J6MZOIz98VyqhhHRvcQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>OpenAI урезали возможности ChatGPT Pro 🔪 После объединения ChatGPT и Work на эт…</title>
-      <link>https://t.me/vibecoding_tg/4669</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4669</guid>
-      <pubDate>Wed, 16 Dec 2026 06:32:53 GMT</pubDate>
-      <description>OpenAI урезали возможности ChatGPT Pro 🔪 После объединения ChatGPT и Work на этой неделе компания пересмотрела лимиты на тарифах Pro: – Убрали безлимитную генерацию изображений; – Убрали безлимитный голосовой режим (GPT-Live-1.1); – Убрали отдельные лимиты на GPT-6 Pro и GPT-5.6 Sol Pro. Теперь использование этих моделей, голосового режима, генерации изображений и Codex расходует единый недельный лимит тарифа.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Sp9gVT8pxkwtWgOMkgWAHYkR1bHb_0k85MNpEbkAYxTsKs5RS3mIhIgF3whZAPWEaNAEIWRaxrFUZLbiA2Es8J15gBNcvxhYEIOouyGVkR9gJvxSeuCK26kp1hK-2T4EkCy7o3MhKiV9Yw0PNfJQt14IJ5DK2mMYq2IcfDKlwJmijUJdt1ydzxvjuoxUgsMuXi_48TE1PaNlAu1sdYi4XhPq59MsczcNAK2he_Ik2WY7WWD--dOPXztW404byEzKUi3SBs-k3z_KRfHs_jgs4IIzCEL0BE4AYTPjcWj0lrRCtZ-8te4h3DwUekVC6NiSwZSe2VAZ3KNYMdetzLCo_A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/XtE8gMRpfrH-Br4NctkNi2LOpPD9c4NDo6YgTgLJIGFB25f5NYK0LpXkxsjd1PzTGnWsLAcIb5b2WQ74BGdLKT-xYQ02yvnzPb8YNHgX7qALy0XLvdj-QpVx7E5yR0NNZHHiFG1KXY0q0I_D2fFf8TFHLWTxPmT6pudvQYF73njChiyDXedKWqir9sHkprtefCj4LybEmzC90p2rPRyBe-HFcLcPBdMx2Xxl35Dcd6yAa3VOfAT2A9gHOwDdig7kYYpl4pT996vC8JlYfZcOjrXo_XsA7s5ynnt-fbZZywsmOBrYC7JYIV2gEE3P3IANlsudYaQUb87lqdwZ-Da0yQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

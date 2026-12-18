@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🛡 1Password Autofill Menu Leaked Names, Emails and Card Digits Terra&apos;s security…</title>
+      <link>https://t.me/Freelancer/1157</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1157</guid>
+      <pubDate>Fri, 18 Dec 2026 14:45:22 GMT</pubDate>
+      <description>🛡 1Password Autofill Menu Leaked Names, Emails and Card Digits Terra&apos;s security researchers found that 1Password&apos;s browser autofill menu leaked saved data to any web page opened while the vault was open. A page cannot read the menu, but it can measure its height. It types a guess into its own field, checks whether the menu shrinks, and adds one character at a time. About 15 seconds was enough to get the first and last four digits of 3 saved cards. ✔ Card digits fixed in 8.12.48.25 ✔ Names fixed in 8.12.50.20 ✔ Email addresses still leak on default settings ✔ Update the extension ✔ Turn off Show emails and usernames in autofill suggestions under Settings, Autofill &amp; save, Suggestions ▶ Visit the website 💻 @internet</description>
+    </item>
+    <item>
       <title>🎮 Horizon Rewrites Minecraft 26.3 in Rust Horizon is a from-scratch Rust rewrit…</title>
       <link>https://t.me/Freelancer/1156</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1156</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1155</guid>
       <pubDate>Wed, 16 Dec 2026 14:40:28 GMT</pubDate>
       <description>🛡 Investigation: Kryptos Logic Code Powered Predator Spyware An investigation with Amnesty International&apos;s Security Lab says US firm Kryptos Logic provided the code that powered Intellexa&apos;s Predator spyware. Kryptos Logic is the firm that helped stop WannaCry in 2017 by finding a kill switch in the ransomware. Its CEO, Salim Neino, testified before Congress a month later about the danger of zero-day flaws. ✔ Based on court documents, internal corporate records and source code analysis ✔ Also draws on interviews with industry insiders ✔ Zero-days are flaws the developer does not know exist ✔ Kryptos Logic is based outside Los Angeles ✔ A new Kryptos Logic statement was added in a December 15 update ▶ Visit the website For anyone who follows the spyware and exploit market. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🛠 macOS Kernel Runs as a Linux Kernel Module xnulinux loads XNU, the open-sourc…</title>
-      <link>https://t.me/Freelancer/1154</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1154</guid>
-      <pubDate>Tue, 15 Dec 2026 15:20:22 GMT</pubDate>
-      <description>🛠 macOS Kernel Runs as a Linux Kernel Module xnulinux loads XNU, the open-source kernel of macOS, into an unmodified arm64 Linux kernel as a module called xnu.ko . macOS processes run natively beside Linux processes on the same CPUs, with no hypervisor between them. Linux lends XNU memory, timers, files, network and GPU through a small module, fki.ko . ✔ insmod xnu.ko boots a macOS 27 disk to the desktop ✔ Tested on Apple Silicon Linux VMs and NVIDIA DGX Spark ✔ Needs arm64 Linux, 4K pages and 16 GB of RAM ✔ You supply your own macOS install, no Apple binaries included ✔ AMFI is patched and SIP is relaxed ▶ Open on GitHub For kernel tinkerers with a spare arm64 machine. 💻 @internet</description>
     </item>
   </channel>
 </rss>

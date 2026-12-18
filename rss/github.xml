@@ -7,6 +7,54 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>CFS MCP — MCP-сервер для кодинг-агентов заменяющий стандартный /compact с переск…</title>
+      <link>https://t.me/github/12047</link>
+      <guid isPermaLink="true">https://t.me/github/12047</guid>
+      <pubDate>Fri, 18 Dec 2026 17:25:28 GMT</pubDate>
+      <description>CFS MCP — MCP-сервер для кодинг-агентов заменяющий стандартный /compact с пересказом сессии на архивацию контекстного окна и разбивку внутри на разделы и подразделы. агент может самостоятельно доставать определённый кусок диалога из архива благодаря индексной базе (знает где-то что лежит, и не знает содержимого изначально), например результаты инструментов посмотреть, а потом выкинуть это из контекста. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/PgGh2oBYDgN8uasIyePeOSo3133qWP6LT3JW_W6k4XJIMDy0Dg-Rm_1Vgxkp2g8YFL0uW_lieIjOLGK4zE8eb_8mbfYkjIsN8dUve-gAOpPFPAEHBnxh7I4pWVF1ZlBYR47HaaHb_Zo1AmyDK-H7YGIDpL-VBY6m0CKY4RcihleUFhlkVH2aFnRRtrr5_4GavV6pku6kTTy5-vgSuXmgMIKOz6m5KP3oSYGjjazelkkGxasgHxCT0dRxlQli4dGtmpmBktj2MxRQ0jHQ0SpUW-DLO8_boBREgTFpdUpxytmlbvlQmzQRgAz6kurehOa54Ut17uYMgO0mCTTPzJOf_A.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Сбер подвёл промежуточные итоги Sber500 × DISRUPT. Это первая в России программа…</title>
+      <link>https://t.me/github/12044</link>
+      <guid isPermaLink="true">https://t.me/github/12044</guid>
+      <pubDate>Fri, 18 Dec 2026 16:32:00 GMT</pubDate>
+      <description>Сбер подвёл промежуточные итоги Sber500 × DISRUPT. Это первая в России программа, которая ищет массовые сценарии применения ИИ-помощников в реальной жизни. Участники разработали 88 MVP, из них 40 решений получили деньги на маркетинговое тестирование. Пять недель команды проверяли решения на реальных пользователях. 17 декабря 13 команд показали свои продукты на питч-сессии и получили обратную связь от экспертов. Среди представленных решений — ИИ-помощники для творчества, домашних дел и общения. Основатель из Уфы, например, создал ИИ-видеоредактор, который находит нужные сцены, собирает ролик и вносит правки по сообщению в чате. Следующий этап — технический аудит, а итоги подведут в феврале–марте. Победители разделят 30 млн рублей, если подтвердят результаты по метрикам после технического аудита. Анонсы новых программ в СберСтартапе смотрим — тут .</description>
+      <enclosure url="https://cdn4.telesco.pe/file/v8Q_rmgKydKPIsGg_0oGRW62XjxU_MWuPxdYXaW7e0g4HedNQZm_PlPuWfeg0L9SQJFEyE5mZHr9_cacbu0T0_Nq5jRpZ-dWoOF97BKyLwd5OJPwEXum-6vEc3BXUZ0cMZR3SLdUvr275Tub5E62lye9Fy5nPjq4vgkZywtMJL_97vRpD7blq1281rDic2tFi0zaUvLp3ApsSuXKRS9SiATuDzknTRkkIdmv8Dwlyjs0la-lPPagNvPFky6BhE6x8HQTjM-w-3LrgVsafOUS8ar35A-d5S_BlOkXzOjaGlAxKirUCZqNwMtP1CjDc7Ecba91wbNuIZYONNeZCQp-Xw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>SadTalker — изучение реалистичных коэффициентов 3D-движения для стилизованной ан…</title>
+      <link>https://t.me/github/12043</link>
+      <guid isPermaLink="true">https://t.me/github/12043</guid>
+      <pubDate>Fri, 18 Dec 2026 14:32:24 GMT</pubDate>
+      <description>SadTalker — изучение реалистичных коэффициентов 3D-движения для стилизованной анимации говорящего лица с одним изображением, управляемой звуком 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Rzey4Jb-Kqt6fPNM0R7rbFpnRIdW8ceMgTjQ-I-o3qC22QNNfRme3tl0wm4ymqAiB1qLmTsdUF_gMrDQK8rhu0rlwgXeHic5LnbtxzTqpZKb5D0jkilM8Woiq05hXmat81DuDeu3C6A4CCDghyH9TnsG9hvFcNMlMO_v22t2J5Qaa7RJcOG4Cum9lUUOg68c9S1_N8-iNv0Ro9GlO47M9rxHvKUBKgWclIgD2ZCReXZIr2IHqElKHkobvvr930JU2Xd6GjSnCdLG-_0ZAF69cZHasAt5Q7T8yhTZzH_RtijYEW87clciKpCFjuZjG469sMPXSZG1kvQ8xF5B-zR7Lg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pgadmin-bridge — используйте psql, DataGrip, DBeaver или любой другой клиент Pos…</title>
+      <link>https://t.me/github/12042</link>
+      <guid isPermaLink="true">https://t.me/github/12042</guid>
+      <pubDate>Fri, 18 Dec 2026 12:53:01 GMT</pubDate>
+      <description>Pgadmin-bridge — используйте psql, DataGrip, DBeaver или любой другой клиент PostgreSQL, если ваша компания предоставляет вам только pgAdmin. Прокси-сервер проводного протокола PostgreSQL, который запускает ваш SQL через API Query Tool в pgAdmin 4. Не требуется прямой доступ к порту базы данных, VPN или SSH-бастион: если вы можете открыть pgAdmin в браузере, ваша IDE сможет подключиться. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/eogRJ73H5h5nStN4NvCoo5Zkp1Fnh_jZlDN_R5bwnMS5wHbESIOyLqlGNxvW7fhE4R9di79o6_78Y3XDVAKXzzo9VCUj_tzWwZ2gw_7tenzj4syt7LQpyuMIxfizBgUa4JIcoklXtSRz20aQDHYkDN0oFHGiAJthjA_KukGITQJUtXkDGZqUpBvJNa-eKjU-QaerSGlliUX0sG-lI2eMtmsh489OVZN80iMhfI0QCuQs4ECQvE-Z0n-4lgHEX2L53_eYTH1wIvF158NL7H_XCcrWj-xUXaaVtr6pOo3tiI0DudTzvcWhse2QvFaq64PsyUi44-PxGLk90cSPbljlkw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Unitool ищет AI-креаторов и партнёров по трафику! Любишь нейросети, умеешь созда…</title>
+      <link>https://t.me/github/12041</link>
+      <guid isPermaLink="true">https://t.me/github/12041</guid>
+      <pubDate>Fri, 18 Dec 2026 11:53:48 GMT</pubDate>
+      <description>Unitool ищет AI-креаторов и партнёров по трафику! Любишь нейросети, умеешь создавать вирусный контент или знаешь, как привлекать аудиторию? Тогда предлагаем тебе монетизировать свои навыки и аудиторию вместе с нами. Сотрудничество на индивидуальных условиях. Пиши 👉 @UnitoolPartners</description>
+      <enclosure url="https://cdn4.telesco.pe/file/m4xueiiiSY3j5INiOyZFyNfE6zg8dtP9FML6Oln1L60W04imqp0XYdxFHSnP5VNM9Oet19HhsKxZlCICA8EghvgV7WxoNTCtczRlpvI55LzctjF9Naf6kGsR_pq0JwrP61D6dstAE3BwakNAHT4WPq_w_WJufemW_Eq5YERVM0NmenWgiba5zMEae1wDO5Yu8uFbwSZQjdHxlVAXaf-F_sQbif7oe5d5VPIhu6LukCvNu72AyIKQZoV3hXcZ7I1eZLEajdpwnV7oWnJB8_p_FC2_lsVY8jbEH22p56z5Tsgo5fw1K-jZOUsn3VNRM-g-XcdcN6rhXktHk4tWACIZ5Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pingvilka — открывайте нужные сайты и программы напрямую, пока VPN включён. Доба…</title>
+      <link>https://t.me/github/12040</link>
+      <guid isPermaLink="true">https://t.me/github/12040</guid>
+      <pubDate>Fri, 18 Dec 2026 11:33:46 GMT</pubDate>
+      <description>Pingvilka — открывайте нужные сайты и программы напрямую, пока VPN включён. Добавьте рабочий сайт, программу удалённого доступа или целую локальную сеть. Пингвилка запомнит ваш выбор и восстановит маршруты после перезагрузки. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/q1i1w1E9mKHnkkT6k1PuZH42pMe7mCfStVVzPSmZ4kpTuUSFQQwhM-wOg9d6bTzh5JGLXMZTN2_DYzsypTJJLKhP_8sejKUGCSKFKKd-gboB6aOq8bQprSL9ogazUkJ3vVE67TgdLO2k4Yit6B5ynRXp46h8GxxPe0nEzgDAgeh6sH-w_Yh0XWDBIXxcZNNlUIRXk1FU4HymA1sk22BbXI4VcwaRgO5HQizL7ZT1a6oI8IJKyg2cAK5F-9w2f_ujXBrgb_4UPgzHiXr406x_NagnSv64iQKS1txKNfyCb7Yf-UTRJ5BtzlIW-pdi71ho4uowidyQ6KcwibxZhLNUpQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Local-deep-research — исследовательский помощник на основе искусственного интелл…</title>
       <link>https://t.me/github/12039</link>
       <guid isPermaLink="true">https://t.me/github/12039</guid>
@@ -44,7 +92,7 @@
       <guid isPermaLink="true">https://t.me/github/12035</guid>
       <pubDate>Thu, 17 Dec 2026 17:33:36 GMT</pubDate>
       <description>Studio Admin — включает в себя несколько панелей управления, макеты аутентификации, настраиваемые пресеты тем и многое другое. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/uGA03FAl-SEvJyBeLfshy67i5Nmtx6S6F59zZaywrWBMKI86GRGyQRZ3EtSzqfwrASaxNgQVkfyqJ26iMMRLkwdNlqLPcVUmsKIVU6XIGELIAYewNzorpjEu8pkGBwnTVs2GgimfKi63nzAP9nbObV4J6IY9sSmsIBpzhJFZLWuHjm3uBt4e3VSADJeyUhxTS2zFl1d0WZBfCKsRqGquqcAfefGxf_PUoS0mFGIHbfs8XDWING8QB0-Eo-4N6ho07jlM9s96CjP90vsNGS8Cu08v2y65g5xTnwozAZW7CbfHRywnM7Sbc_3L9LIwi1Z1NqxV7ZHPy2ECTb58e61jKA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Da66ugCAmsm0sQDbYNiBg6IfTCiYEt2jQoP2NP-S_8t-XjZ1f-JMnslBpDTWAnqln4HAb9MvKLr585Nfzk8wjaddgVGKiT6lxRkgpXZwbdsfT58etwMt3IB1v_4onffIYXaJXf1WyqXFsMtiOzFmcE6vaU8o6CQv4hnjOp3IUq7pVyGWSF2MI2xxHLoIwtckUd2NClMWLEP_tfpISL8iysh0tkPQflj4u7TwqPOlPe5WlZQWGf8S3SuRbP7vRZ758amSIshUOTDuX3GIo1YfFJj4ZEhY-8fd5rOoi2xt0OxDjSnVcXKUSSxRW0NGXV1E6S8ohVxJvOzSJqxYRStsrQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Serve-sim — запускает небольшой Swift-хелпер, который захватывает фреймбуфер сим…</title>
@@ -52,7 +100,7 @@
       <guid isPermaLink="true">https://t.me/github/12034</guid>
       <pubDate>Thu, 17 Dec 2026 14:34:37 GMT</pubDate>
       <description>Serve-sim — запускает небольшой Swift-хелпер, который захватывает фреймбуфер симулятора через simctl io , предоставляет его в виде потока MJPEG + канала управления WebSocket и отображает поверх него пользовательский интерфейс предварительного просмотра на React. Он работает с любым запущенным iOS-симулятором — без плагина Xcode и без инструментовки в вашем приложении. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AFlcuqptxQC6-oMVvAqvWXZntRLhNfuRPzxWnShZeHpA-I59UKY2J6eVvb7NzRhIvWsmJqPVlMERwtGQhnblckM78AY9RHM2Kag5W1at6aPM0_DfY0psakIsSTlOnjXdIbkaC0egln7rzqsKmsfsbIUmZ0922j1C99jpakINhXvSr7dmalX7KR8lVqrNmb2nqXSsNixNopfajFvoRvoL2L0Ce3JFE2pqSrlC2jhF_vLcXGiODIpalE9tsOEBEZezIUlnslbSZo8BudBeay_Gk-f7xqBYi8qv-sc-hZXjLdYUkd_59x364hz38JroRbWFPHEIVwwZ3XeFgGEae-SBxQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/bhympZzrtgnuBCyZzdoPqyroVWq7XYwhegIJbnH8BSsMcyKx8yLma35k1anXA_fH9MhJ0auOlDoR5VyFtHdBuWBz3r3EanmnMEysdyr1UNxet9PJpMBBG6f-T-5EGcMIDzuc0BLfXdIRuIYAdPM2JC2XeesWpRdiVYPqbt12evjMzi4JQT371PQf0XexwvvuKcvQf7grP0kDzOKZGBh0yZkTxqR5869RPLoICdVRq-nEkBvz0ahp_etbec2x0bKLYYb3K9vzPvTBTy65-UfTXfHuy8R0TatGozJaKQko8mhTDfxL65SMOZc4sle5ciy9ehkEEJpqY4PiXclRbGPukA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Gh-dashboard — локальная панель управления с открытым исходным кодом для просмот…</title>
@@ -60,7 +108,7 @@
       <guid isPermaLink="true">https://t.me/github/12033</guid>
       <pubDate>Thu, 17 Dec 2026 11:33:30 GMT</pubDate>
       <description>Gh-dashboard — локальная панель управления с открытым исходным кодом для просмотра репозиториев, проблем, пул-реквестов, трафика и активности CI в нескольких аккаунтах на GitHub, GitLab и Forgejo-совместимых платформах (Codeberg, с самостоятельным хостингом) — в едином интерфейсе. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QskqiGKhFAu7O4EHYdr9ruizRH_g3dhbXs5za9H51UCpUBLXSxeYgkg4UjYXEmf5IGyh7CeMAL4ssvqVVnjo1J61s6Z5GMxy4vGXKSRuAUAm0__cA_C6qdeF32BRDcnRKiHuEaZEw7E0Vfrv25hsiu062Uj4rgoPsoxhCnmEGe0k5Ub5J7zdQ0tIuWh0VEkoPp3xvAI0Bwzk1DpMUUDwof26hfvR8eiepH-7gDrBPqU-l5SSNuUC7--J4Ls3qE0xFJxX0irSA4J39OHefRTKa5B8lTHoEmwy-Udn5v8cDd-Qi05Jw3ozi_yKK0GQtCD_5n4y-QzACphnmVfqqUgGFQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/lPFZQlhd6gx_WYSLx923j3bdX-zRdChBEnvLlBDukLQpFsKX80Y1Idl-zI5MFmtuBngMtJpcJDGlG5lFFJvcIvAyBmLkz0s7jX1liDdxPs-Jf06nBPgpVpwNTRYlKOLCDUhNx0L9ytwPKHIcPPzs0OeqFBygBle9rmeBJ0EhFazQAOwEF-e5riKcBsw3Rizx16Id18ozAVSOj_-c1CkEALR4x4rbuSk55Fy4Y5DkF471R1e85wGO5C_dN9A0h34TJceT5uAKeery5diW_tDtEmMRSZsgw0gBAeEOC4qYYvZP5RBNFx__icPNke22FfbhAgiC58Modj91ywz_oVdqAQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Fluxer — бесплатное приложение для обмена мгновенными сообщениями и VoIP-чата с …</title>
@@ -100,7 +148,7 @@
       <guid isPermaLink="true">https://t.me/github/12028</guid>
       <pubDate>Wed, 16 Dec 2026 17:33:17 GMT</pubDate>
       <description>Design-extract — извлеките полную систему дизайна любого веб-сайта с помощью одной команды. Токены DTCG, семантические, примитивные и составные, сервер MCP для Claude Code/Cursor/Windsurf, мультиплатформенные эмиттеры (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, переменные Figma, shadcn/ui, аудит работоспособности CSS, устранение несоответствий WCAG, расширение для Chrome. MIT, Playwright, Node 20+. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/uVQmUIddAEr3JikjRUZqGcgNISdOoHOt0PAlWRkBT7eOXTOcv5M1AWtOTqecUtGjSK5dT4q6rKyQO42AXPy_mI0o9Zo6NJ0YM6bNww3xel6hKvnxBbBoczrirq_qt7OwU2XdIkKfvlk6c_-Y41uUVHNzYOeXWb_CQByMvqjhzMwIWA14ZR5F2WnZ8ghwRw0H6fWI1I3DXrDkoFZRlbP3hGpJy_J60Q9xMim8rPFLCN3FT02x4oKKiNdQr8o_4AoQ67APmwrbwpd1H1f4EmxMkFNRvBpkFwsRw8dlSG0l-PHCnAupNI-9EpIVWQQ5HjaITvJzb8SeKrjpegQMw0gsvw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GxlJcYxnZP_Faglo32wX3str1jLvN_VlLTH1HTfeZhXyq7fyF6P5c-PMZ5AUp9PgW-biDNEnQoyfkCMFN0kHGw940F2B1-nNE8LZsQese6IfpvCItIXwONGZpDwn7rVn3EDBNgg8TS3c-Se1w9Ap-BQ2hkwwYnhrhdA39pwcHV5Wt3RcsuNXnAOUqzqVCxgGMzjaaOZAGtmqZDhbc6zUSk6bLRnkje6TscZHy5zd94dfam8loMyFhrOYUNf4r1t5klaDOvBIy8mSLSo06ADBKyJmaeZc9kTPv6Hl2HHw_J3ARsqVVjkSo93bcRqEp4WjI0KseW3gOziyH2K4UWDIqg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Baguette — безголовое управление для симуляторов iOS, реальных iPhone и эмулятор…</title>
@@ -108,7 +156,7 @@
       <guid isPermaLink="true">https://t.me/github/12027</guid>
       <pubDate>Wed, 16 Dec 2026 15:44:01 GMT</pubDate>
       <description>Baguette — безголовое управление для симуляторов iOS, реальных iPhone и эмуляторов Android - 3D—модели, нажатия, свайпы, жесты несколькими пальцами, потоковая передача со скоростью 60 кадров в секунду и ферма с несколькими устройствами 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CHk8A0h9Ezq5lkVBkyGyUAU-OQqBpJ_8UKP2j3f2vVJ5j2jeq234usAYoQYvVHz7i8UQl6WK9YBdmlO-UF_Quo-8LWUNKFU0sDEq8qyF8JxmCxFoBj35iT5ZIxUjTQMXMW_99qGm40sLY75E3wPsXjbBq5_qTQbGJ-ln7vDL_JsxZqNeEshx8sbCCAyToXs0ayiqsY9vr9Pye0ZheLjtO7M8L_Ora77HEXsTxRPafaHCuEtumY98R-mZscIqpeR_B6i2oSMXFx9c1wSTQ_cT26RhPp6Smu1oVCxArT4i1iZ9yvNAf9E7tY-6mrpNSIXgGoPBmgUvWB4ivIgp4scgKA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/AGKxEd_-Pt4qb-I0NV3VRpNai28hPbt0GIo1xAbLiwsqWNK6nwbQFWylSSyLfiANoumDUiHZzL63B0qUfW1HXWVFiCYVVwSkt1ps7VhSKgUPmr7EGs-pCPUVn1bT08zS18Hy1_oy9LUffX0nBIFx1OxgWjYdh55LqSMoWscO2eF4Xq0EA2CIWt_l9rLifDIdenWXUWKPz2W728fMvWA-vzjZe6tCDJ9GTB3nwe9wBiroKIrC4IWwswhCnFH_JdZMt6NJS6PsAYu8rHqx-N3vWFHIJSNN5Xkpj54pnW8yqF3mRv55pYOt8zlyD72YNDMIMqBKIdqkPiW1-Dt6Gy6oJA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Работаете с международными заказчиками? Пусть расстояние не ограничивает ваши пр…</title>
@@ -116,55 +164,7 @@
       <guid isPermaLink="true">https://t.me/github/12026</guid>
       <pubDate>Wed, 16 Dec 2026 14:44:00 GMT</pubDate>
       <description>Работаете с международными заказчиками? Пусть расстояние не ограничивает ваши проекты Создавать дизайн для стартапа из Нью-Йорка, разрабатывать приложение для компании из Лондона или консультировать бизнес в Дубае — выбирайте проекты по любви, а не по простоте получения оплаты. С сервисом Let’s Pay от Точка Банка ИП могут получать оплату за онлайн-услуги из разных стран. Инвойсы оформляются в интернет-банке, валюта конвертируется по курсу ЦБ, а специалисты банка помогают с документами и сопровождают сделку на всех этапах. Развивайтесь в том, что любите, а международные расчёты доверьте Точка Банку. Бизнесу быть!</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ovbpRmGS0kQNV8JeMCPNM9SNjxpvIglLJKP8FJ7EbqpsN_b9dZZvEPvipmS22VXW6Y10dEcwujofS9t5fXdw8mh6H1HVcH_fZw_2mW_ASomn7sn59UkqCWtPf-cH3L2NxxAXih--isnyBTY4OhU2gJlccswSbPenJ5iuKyMgKyReue_FCoKcplOG_xu5AWx2WwQ4DEAKfL04bWIOlodXvE6r6TgiwmOuXJPZV5RY8GLlGJeD2Ns5i1BEmlXROJ8s2-s6l8tvZegMx1hUms772_BpwTpEZFB76sd1iloDGmfu241e--pa_qGUAtT25G7slhMk2exL_Pv2DmlbQQytXg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Gnhf — это оркестратор в стиле ralph, авторесерч, который поддерживает работу ва…</title>
-      <link>https://t.me/github/12025</link>
-      <guid isPermaLink="true">https://t.me/github/12025</guid>
-      <pubDate>Wed, 16 Dec 2026 14:34:27 GMT</pubDate>
-      <description>Gnhf — это оркестратор в стиле ralph, авторесерч, который поддерживает работу ваших агентов, пока вы спите. Каждая итерация вносит одно небольшое, зафиксированное и задокументированное изменение, направленное на достижение цели. Вы просыпаетесь и видите, что ветка полностью готова к работе, а в логе записано все, что произошло. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/rOsqmWTTdEpyBPUzEvqsUZYF7ezKI-8012wef5ZZXq7ROGMUBdzTwbyHRMwOm8BwB8DggmAqpuIXWynTvbHjhZEpjlNtX13ARgUY4OaehhfSI7mfJL7Ehe_D4lxTEbOWIQKlL6975uM7kZMWH2vUUrTt9D62ptg3GzjKjTPdbmGZ7sEiVkSScNgGzXPpVEKe4uNKnRHzUoQzXLS1i33B9oCRorUcLdeS0N95hwz_CpaKHNNHuSp-DJt8vAMXWibtkpy5pl7cB6IyrsNkZUDyKTaTMbkS99Gv6uGBPAg8msmjjoNDVnUrbqBr_3VZGpRWoHAmSFh0hbA1dxWqU8l8Xw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Fireworks-tech-graph — создавайте технические схемы в формате SVG и PNG промышле…</title>
-      <link>https://t.me/github/12024</link>
-      <guid isPermaLink="true">https://t.me/github/12024</guid>
-      <pubDate>Wed, 16 Dec 2026 11:32:15 GMT</pubDate>
-      <description>Fireworks-tech-graph — создавайте технические схемы в формате SVG и PNG промышленного качества на основе естественного языка. 7 стилей, поддержка UML и шаблоны рабочих процессов с использованием искусственного интеллекта и агентов. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QHo_xMsHAUgUrxs5MJ1EMAbYD3A0ThcWDkxFgsUid3SAeBpxyU5GjMrfjnAhqoAuERVHsv5DTJVwLvowGtn-juzXLNt1E7nZqZ4wZBeCQofWo5y9fmxKr316z3K7pX-uYQ8iPNUVcZC5l_1TC4BZC1RKf2NkrYs_VqphefW3TeJNCME3dfzQu-ZxZmdyK1rGb8vPiWLZy26jGJu8nzeBnQCmo0nKDxX5HrE-clc5bbviWgorg4p8LB2KvkJj8xsYpS3kjWkMaZAZyXT_0g8nZUan32CNvmdYkufbt6vPi-b8LCIehzWbRIMn74-XpkJvd32DEYMArxNLnZEmK5yLWg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Whatcanirun — найдите лучшие модели и узнайте, как запустить их локально 🐱 GitH…</title>
-      <link>https://t.me/github/12023</link>
-      <guid isPermaLink="true">https://t.me/github/12023</guid>
-      <pubDate>Wed, 16 Dec 2026 08:33:35 GMT</pubDate>
-      <description>Whatcanirun — найдите лучшие модели и узнайте, как запустить их локально 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Dp6HEI2By7TOYjHpeGIsp5-Maq2MsW6GnMNaAZVf1h6mH3wdLKj7clpkP2H0oIX9b6GBACtcaJsnMFMk07HIvAFQ2o0Ex3Mcx8cTGND2KsndZbixmtBzO7bwfY7TdOy8mxuMPM7ipyJG2JknGkOQRfPjcZRyzpwN3qxmq9XhqtvufSiWHCx6Z2gs0z9UMv8G9YlMhPQstfz_t-dQO9wtBSpCY7-1JlyAnGigqCH6vh8BFJr5gI4PyLzzxUaUejTIL3lF3BIS4fcfWScLNGwwsmh0gDis-YH_V11zrL9s7HfqnkiTa1H1a0zFqiqXx07GMZJocARwsUQJV3nWmiXdHA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Browser-harness-js — самовосстанавливающийся браузер, который позволяет языковым…</title>
-      <link>https://t.me/github/12022</link>
-      <guid isPermaLink="true">https://t.me/github/12022</guid>
-      <pubDate>Wed, 16 Dec 2026 05:34:13 GMT</pubDate>
-      <description>Browser-harness-js — самовосстанавливающийся браузер, который позволяет языковым моделям выполнять любые задачи 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lfA-JDuWyygnBMHQBxJHXZjEiIN2keezEDGFFSE0pHmm1SPc3UUr9EsE8hBWfJWLkA28Y08ZYcVT1CdYKEUSjFifg0TgBudnl4-hTPTbww_PAiwI6o_NB1m39h5Vrp7TZUfkV8dnFpkEo0M7b41-rRxwZK79m7FCLfi3msiYtv57ratXp82qzF0cjvZ4D8KTKeeWm-VRgmUGAJezxuQ4Jl7wCpJlCG7aaJjwsptxSPtyFRxGfI4U4ElUWvPzPVL23RClW_cxPK3MIUQewwrXsXMMZCGdTRYAlW5y6vINVmxfs3f6TIATXPbDt-0418YMq48_52D_e8_uHueJG8nzFw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Numa — портативный DNS-преобразователь в одном бинарном файле. Блокируйте реклам…</title>
-      <link>https://t.me/github/12021</link>
-      <guid isPermaLink="true">https://t.me/github/12021</guid>
-      <pubDate>Tue, 15 Dec 2026 21:45:14 GMT</pubDate>
-      <description>Numa — портативный DNS-преобразователь в одном бинарном файле. Блокируйте рекламу в любой сети, указывайте свои локальные сервисы ( frontend.numa ), переопределяйте любое имя хоста с автоматическим возвратом к исходному имени и, при желании, шифруйте каждый исходящий запрос с помощью ODoH (RFC 9230) , чтобы ни одна сторона не знала, кто вы и что вы запрашиваете. Все это работает на вашем ноутбуке, без облачной учетной записи или Raspberry Pi. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/IyEjxdicA8YxPVPWA5bRwnsbWtP6Bq9VNpB9kClFYA4tu-RJ6DvBwlKLpMFaMGLsTDfSxoV5pPAlYWYcWcweJlMhhWVbl-WFjFmI2QdouixZVH2UrqqrtwYvbsXDS34G7iCTngn85m9ucbHVLT3viJJy2GpqtLr_HL3-sxprzxHLD6lcKKfPwQ8hryEj8p75fPeLMM7E36nFTxYUxpEEo4t1xJnAaX333Kms7gnGzjoJNcVzbsTjywcu2sv8Rw_kekWqGZv6NbR0eXtn543I2snN7sPWGPSB5v9LpBm-oLYhtdfjcwbSGpICsY5jD9RA1M6wWl4NaJonNlMEYFzktQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Auto_XDP — брандмауэр с поддержкой сервисов для Linux Разрешите доступ к сервиса…</title>
-      <link>https://t.me/github/12020</link>
-      <guid isPermaLink="true">https://t.me/github/12020</guid>
-      <pubDate>Tue, 15 Dec 2026 19:33:43 GMT</pubDate>
-      <description>Auto_XDP — брандмауэр с поддержкой сервисов для Linux Разрешите доступ к сервисам, которые вы хотите открыть. Auto XDP синхронизирует входящий доступ при запуске и остановке сервисов. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/j2fs9EpT4om8C3JE38A7aBSLa0YfjB2WtM0MwiMnXPqIH3Hx-9f2X16l9WbYkgrcsahPZmvjUNxIO90TcjgtsXygbZ4d2d4tB2KpFqFNFpZ4VUrYWg-9LKIkR99PussnZQYu6kbYgcR8SWaTo_ZfQGhXbwE4YfiaRAu0xlO8Zxh5jQOyj04XjZlwUsphYcyQCiPO8umikc2NS9xIx7Y1giVlF1mMkRN9-wWd-1qgZkdPn4lMh8LKS9XGTLLBWQb_gM-cqsYRFJELz0kF1yYkPazfZ1NrReBoN1v10lnSJE_6HtHemR5OsGH4SFjVBOTNN6SbOXBHZNJuNDH1Wltvww.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/P_0Of8rGk50uPhfU3Nk8OPK1hKT7NImIOfotXQDhcTqjbdWokrj-HETLA8IJ3HM9flUmjZDMCoF6Hdp_OOvZg6cGlFgB_LV8lZ1BwCLSXX0Zsc0myeWALjXvNJ2Yxt9jvC-XaCr9fEWjwvUIAb0qr_C-SLr8_a8N-P5y_kLFPGgXZ_Ok05fftWBCB1UAmWt93OYvljja9WLXFwaLHSO4s3il17GgemqfWVrWkdpD-O3ZCUh0NiFvy7KSSggG1gaED9ff4TNRjoSkg7UDtWg4mELNhItVCnOtsyMUR4a59Uv0oZ2jVkz9OOXuGN_EIe_NanvNtySRxXthJU-mPHSEFw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

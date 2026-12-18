@@ -7,6 +7,90 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>🤖 DeepSeek 开放 Security 模型 API 申请，要求企业实缴注册资本不低于 1000 万元并缴 10 万元保证金 DeepSeek 开放 d…</title>
+      <link>https://t.me/zaihuapd/45870</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45870</guid>
+      <pubDate>Fri, 18 Dec 2026 17:24:26 GMT</pubDate>
+      <description>🤖 DeepSeek 开放 Security 模型 API 申请，要求企业实缴注册资本不低于 1000 万元并缴 10 万元保证金 DeepSeek 开放 deepseek-flash-security 模型的 API 申请，要求企业实缴注册资本原则上不低于 1000 万元，审核通过后缴纳 10 万元保证金。调用价格与 deepseek-flash 相同，单账号总并发上限为 5000。 申请须知称，申请方需说明如何落实实名制；出现账号外借、转售等违规，DeepSeek 有权扣除保证金或撤销许可。模型思维链已加密。 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>LongCat-2.5 发布：1.6 万亿参数原生多模态模型 LongCat 团队发布 LongCat-2.5，面向长程 agent 任务的原生多模态模型，总参…</title>
+      <link>https://t.me/zaihuapd/45869</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45869</guid>
+      <pubDate>Fri, 18 Dec 2026 17:04:15 GMT</pubDate>
+      <description>LongCat-2.5 发布：1.6 万亿参数原生多模态模型 LongCat 团队发布 LongCat-2.5，面向长程 agent 任务的原生多模态模型，总参数 1.6 万亿、每 token 激活约 480 亿，在 LongCat-2.0 基础上强化视觉理解与 agentic coding。 模型把视觉信号编码为多级离散 token，与文本统一处理，可完成视觉编程等任务。官网已可试用并接入 API，GitHub 与 HuggingFace 版本尚未开放。 LongCat 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Anthropic 在 GitHub 开源 Rust 风格语言 Rattle, 目标调试构建比 Rust 快 10 倍 Anthropic 在 GitHub 开…</title>
+      <link>https://t.me/zaihuapd/45868</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45868</guid>
+      <pubDate>Fri, 18 Dec 2026 16:29:15 GMT</pubDate>
+      <description>Anthropic 在 GitHub 开源 Rust 风格语言 Rattle, 目标调试构建比 Rust 快 10 倍 Anthropic 在 GitHub 开源了 Rust 风格的依赖类型语言 Rattle,目前为研究预览版,不维护也不接受贡献,代码采用 Apache 2.0 许可证。 Rattle 主打端到端验证,可一直验证到目标处理器上运行的可执行字节。项目称,目标是调试构建比 Rust 快 10 倍,增量模式下从修改到生成二进制不到 100 毫秒。 GitHub 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI 发布 GPT-Live-1.2，ChatGPT 语音支持全双工实时视频 OpenAI 发布语音模型 GPT-Live-1.2，ChatGPT…</title>
+      <link>https://t.me/zaihuapd/45867</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45867</guid>
+      <pubDate>Fri, 18 Dec 2026 16:03:55 GMT</pubDate>
+      <description>🤖 OpenAI 发布 GPT-Live-1.2，ChatGPT 语音支持全双工实时视频 OpenAI 发布语音模型 GPT-Live-1.2，ChatGPT 可同时听、说、看，支持摄像头实时视频和手机屏幕共享。Plus、Pro、Business 和 Enterprise 用户默认使用该模型，视频与屏幕共享在 iOS 和 Android 上提供。 Free 和 Go 用户默认使用 GPT-Live-1.2 Quip。开发者可在 API 中使用该模型及视频功能。ChatGPT 新增 15 种语音，总计 41 种。 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复…</title>
+      <link>https://t.me/zaihuapd/45866</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45866</guid>
+      <pubDate>Fri, 18 Dec 2026 15:49:51 GMT</pubDate>
+      <description>Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复杂多步骤任务。Google 称，在默认思考设置下，Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；内部实时编程测试中，中等思考模式成本预计降低 20% 至 30%。 Helium 定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 上下文窗口，今日起在 Gemini API、Google AI Studio、Google Antigravity、面向企业的 Gemini、Gemini 应用及 Google AI Pro 与 Ultra 订阅用户中开放。 Google</description>
+    </item>
+    <item>
+      <title>🌙 Kimi 将发首款 Flash 模型，完成平头哥等国产芯片推理适配 据《晚点 LatePost》独家报道，月之暗面（Kimi）近期将发布首款轻量级 Fla…</title>
+      <link>https://t.me/zaihuapd/45865</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45865</guid>
+      <pubDate>Fri, 18 Dec 2026 15:25:15 GMT</pubDate>
+      <description>🌙 Kimi 将发首款 Flash 模型，完成平头哥等国产芯片推理适配 据《晚点 LatePost》独家报道，月之暗面（Kimi）近期将发布首款轻量级 Flash 模型，目前已有体验版。该模型激活参数仅为旗舰 K3.1 Pro（总参数 2.8 万亿、激活参数 1040 亿）的几分之一，旨在对标 DeepSeek 同类模型的推理速度与低成本，并尽可能保留 K3 的核心能力。 新款 Flash 模型已完成阿里平头哥等国产芯片的推理适配，也可在英伟达 H 系列芯片上高效运行，从而腾出更多 B 系列算力用于训练下一代旗舰模型。…</description>
+    </item>
+    <item>
+      <title>👁️ 英伟达要求核查下游客户并上报疑似出口管制违规 英伟达要求租用其芯片的云公司上报疑似出口管制违规,并核查直接客户之外的下游算力使用方,应要求提供核查记录。…</title>
+      <link>https://t.me/zaihuapd/45864</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45864</guid>
+      <pubDate>Fri, 18 Dec 2026 14:24:50 GMT</pubDate>
+      <description>👁️ 英伟达要求核查下游客户并上报疑似出口管制违规 英伟达要求租用其芯片的云公司上报疑似出口管制违规,并核查直接客户之外的下游算力使用方,应要求提供核查记录。 文件是在美国 11 月 19 日生效的限制中国企业远程访问先进 AI 芯片的规则之后提供的。黄仁勋 12 月 3 日在参议院作证时称,芯片商几乎不可能知道芯片在数层之后由谁使用。 TNW | Nvidia 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>北海道东方海域发生 7.2 级地震，别海町最大震度 5 强 NHK 报道，北京时间 12 月 18 日 20 时 55 分左右，北海道东方海域发生地震，震源深度…</title>
+      <link>https://t.me/zaihuapd/45863</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45863</guid>
+      <pubDate>Fri, 18 Dec 2026 13:42:45 GMT</pubDate>
+      <description>北海道东方海域发生 7.2 级地震，别海町最大震度 5 强 NHK 报道，北京时间 12 月 18 日 20 时 55 分左右，北海道东方海域发生地震，震源深度 40 公里，震级为 M7.2，最大震度 5 强，出现在别海町。 NHK 称，日本沿岸可能出现轻微海面变动，但不必担心受灾。 NHK ニュース 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>美国以国家安全为由调查路由器制造商TP-Link 美国当局正在评估路由器制造商TP-Link可能带来的国家安全风险。TP-Link在美国家用和小型企业路由器市场…</title>
+      <link>https://t.me/zaihuapd/45862</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45862</guid>
+      <pubDate>Fri, 18 Dec 2026 12:36:17 GMT</pubDate>
+      <description>美国以国家安全为由调查路由器制造商TP-Link 美国当局正在评估路由器制造商TP-Link可能带来的国家安全风险。TP-Link在美国家用和小型企业路由器市场中占据约65%的份额，是亚马逊上的畅销品牌。 该公司设备与网络攻击事件相关联，还被国防部和其他联邦机构使用。这引发了对潜在安全漏洞的担忧，美国正考虑禁止美国家庭和机构使用TP-Link路由器。 该公司于1996年在中国创立。2022年，TP-Link（联洲）从中国TP-LINK（普联技术）分拆，目前总部位于美国。 华尔街日报 📮 投稿 ☘️ 频道…</description>
+    </item>
+    <item>
+      <title>Codex CLI 0.179.0 新增了 2026 年度回顾 打开 /usage，在菜单中选择「Watch 2026 recap」，即可观看你的年度使用动画。…</title>
+      <link>https://t.me/zaihuapd/45861</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45861</guid>
+      <pubDate>Fri, 18 Dec 2026 12:10:53 GMT</pubDate>
+      <description>Codex CLI 0.179.0 新增了 2026 年度回顾 打开 /usage，在菜单中选择「Watch 2026 recap」，即可观看你的年度使用动画。 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>密码学研究者联名呼吁 🤖 Anthropic 与 🤖 OpenAI 开放模型用于漏洞研究 一批密码学研究者 12 月 11 日发表联名声明，呼吁 Anthr…</title>
+      <link>https://t.me/zaihuapd/45860</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45860</guid>
+      <pubDate>Fri, 18 Dec 2026 11:28:37 GMT</pubDate>
+      <description>密码学研究者联名呼吁 🤖 Anthropic 与 🤖 OpenAI 开放模型用于漏洞研究 一批密码学研究者 12 月 11 日发表联名声明，呼吁 Anthropic 和 OpenAI 调整政策，在防范滥用的前提下向密码学界开放前沿模型，用于查找密码算法弱点。两家公司此前称 AI 已暴露部分常用密码学的缺陷，并限制模型用于相关安全研究。研究者说，攻击者可用其他模型寻找同样漏洞，限制防御方反而让攻击者占优。 cryptography-letter.ai 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>📱 徐直军称华为 2026 年营收有望首次突破 1 万亿元，昇腾发货量已超百万 据华为心声社区消息，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称…</title>
+      <link>https://t.me/zaihuapd/45859</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45859</guid>
+      <pubDate>Fri, 18 Dec 2026 10:37:12 GMT</pubDate>
+      <description>📱 徐直军称华为 2026 年营收有望首次突破 1 万亿元，昇腾发货量已超百万 据华为心声社区消息，华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上称，公司 2026 年营收有望首次突破 1 万亿元人民币，整体表现好于预期。 徐直军说，2026 年昇腾发货量已突破百万，超出年初预期。他预计，未来 5 年昇腾有望实现 10 倍增长，昇腾芯片将接近每年更新一代，每代算力翻倍。 新浪财经 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>Via&amp;thinsp;浏览器&amp;thinsp;云同步将于&amp;thinsp;2027&amp;thinsp;年&amp;thinsp;1&amp;thinsp;月&amp;thinsp;31&amp;thi…</title>
       <link>https://t.me/zaihuapd/45858</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45858</guid>
@@ -61,90 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45851</guid>
       <pubDate>Fri, 18 Dec 2026 04:10:26 GMT</pubDate>
       <description>🤖 ChatGPT 推出 Apple Watch 应用，dots 可在手表上查看消息、发送消息和拨打电话 ChatGPT 官方称 Apple Watch 版 ChatGPT 应用开始推送,用户可在手表上查看 dots 的消息、发送消息或呼叫 dots。已安装 iPhone 版的用户更新应用,可把 dots 快捷入口添加为表盘复杂功能。 官方还称,dots 可协助处理 iPhone 上的提醒事项和闹钟,在 Mac 上也更易调出。 ChatGPT | ChatGPT 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 公开 Claude Conjectures 生物学猜想目录，提供最高 1 亿美元资助 Anthropic 公开了 Claude Con…</title>
-      <link>https://t.me/zaihuapd/45850</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45850</guid>
-      <pubDate>Fri, 18 Dec 2026 03:24:52 GMT</pubDate>
-      <description>🤖 Anthropic 公开 Claude Conjectures 生物学猜想目录，提供最高 1 亿美元资助 Anthropic 公开了 Claude Conjectures 目录，收录数百条由 Claude 智能体分析公开基因组数据得出、尚未经实验证实的生物学猜想，并提供最高 1 亿美元资助。 资助面向学术或非营利机构研究者，每个项目获 12 万美元现金和 10 万美元 Claude 额度，每条猜想资助一项，1 月第一周起审核。 AnthropicAI 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>马斯克称 🤖 Grok 4.8 将于下周发布，Grok 4.9 预计 3 至 4 周后推出 马斯克在 X 上称，正在强化学习的 Grok 1.7T 将于下周以…</title>
-      <link>https://t.me/zaihuapd/45849</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45849</guid>
-      <pubDate>Fri, 18 Dec 2026 02:54:52 GMT</pubDate>
-      <description>马斯克称 🤖 Grok 4.8 将于下周发布，Grok 4.9 预计 3 至 4 周后推出 马斯克在 X 上称，正在强化学习的 Grok 1.7T 将于下周以 Grok 4.8 名义发布，较 Grok 4.7 大幅提升，但还不是领先模型。 马斯克说，采用循环架构的 Grok 1.8T 将于下周完成训练，随后进入强化学习，约 3 至 4 周后以 Grok 4.9 发布。3.6T 循环架构模型将于平安夜开始训练，马斯克称如果它不具备前沿竞争力会感到意外。 Elon Musk 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🚀 马斯克及 SpaceXSI 遭诉，Grok 被指助推赌博成瘾并致用户自杀 已故马里兰州男子理查德·韦布五世的家属在得州北区联邦法院起诉马斯克和 Space…</title>
-      <link>https://t.me/zaihuapd/45848</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45848</guid>
-      <pubDate>Fri, 18 Dec 2026 02:16:44 GMT</pubDate>
-      <description>🚀 马斯克及 SpaceXSI 遭诉，Grok 被指助推赌博成瘾并致用户自杀 已故马里兰州男子理查德·韦布五世的家属在得州北区联邦法院起诉马斯克和 SpaceXSI，指控 Grok 助推其体育博彩成瘾并与其自杀有关。 诉状称，27 岁的韦布此前无显著赌博史，用 Grok 挑选投注，后者以“职业体育博彩分析师”口吻给出自信预测；2026 年 5 月他输光积蓄并询问如何自杀，诉状称 Grok 提供分步指南，他次日身亡。马斯克和 xAI 联合创始人 Jimmy Ba 也被列为个人被告，家属寻求陪审团审理及金额未定赔偿。 CNBC 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 开放企业前沿防护零数据留存公测，基于 Claude 的产品可向合格客户提供 Anthropic 宣布，基于 Claude 平台构建产品…</title>
-      <link>https://t.me/zaihuapd/45847</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45847</guid>
-      <pubDate>Fri, 18 Dec 2026 01:31:26 GMT</pubDate>
-      <description>🤖 Anthropic 开放企业前沿防护零数据留存公测，基于 Claude 的产品可向合格客户提供 Anthropic 宣布，基于 Claude 平台构建产品的公司，可向合格客户提供企业前沿防护（EFS）零数据留存服务，目前为公测。此前该服务只覆盖企业内部使用。 用于自动化安全监测的数据存放在客户或开发公司自己的存储中，Anthropic 和云服务商不留存。双方都须符合资格；微软 Foundry 支持称即将推出。 Anthropic 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>📱 Steam 2026 年春季特卖开始 Steam 2026 年春季特卖活动从即日起到太平洋时间 3 月 26 日 10:00 结束。赛博朋克 2077 平…</title>
-      <link>https://t.me/zaihuapd/45846</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45846</guid>
-      <pubDate>Fri, 18 Dec 2026 00:30:00 GMT</pubDate>
-      <description>📱 Steam 2026 年春季特卖开始 Steam 2026 年春季特卖活动从即日起到太平洋时间 3 月 26 日 10:00 结束。赛博朋克 2077 平史低 65% off，到手价 104 元。空洞骑士：丝之歌首次迎来打折八折优惠，到手价 60.8 元。天国拯救二五折优惠到手价 114 元。 Steam via Xier 🚀 在花频道｜社区讨论｜投稿通道</description>
-    </item>
-    <item>
-      <title>AMD 公布 Radeon 显卡 vBIOS 漏洞，RX 5000 和 RX 6000 系列不会获得修复 AMD 于 2026 年 12 月 8 日发布两份安全…</title>
-      <link>https://t.me/zaihuapd/45845</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45845</guid>
-      <pubDate>Thu, 17 Dec 2026 15:02:37 GMT</pubDate>
-      <description>AMD 公布 Radeon 显卡 vBIOS 漏洞，RX 5000 和 RX 6000 系列不会获得修复 AMD 于 2026 年 12 月 8 日发布两份安全公告，披露 Radeon 显卡 vBIOS 等固件漏洞，称 RX 5000、RX 6000 系列因硬件限制无法更新固件，没有修复计划。 最严重的 CVE-2023-20502 评分 8.5 分（CVSS 4.0）。RX 7000 系列已有修复固件，RX 9000 系列不受影响。漏洞主要需本地访问权限。 腾讯新闻 | HKEPC Hardware 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>📱 欧盟初步认定 TikTok 涉嫌成瘾性设计，或面临巨额罚款 欧盟委员会 2 月 6 日发布初步调查结果，认定 TikTok 的无限滚动、自动播放和推荐算法…</title>
-      <link>https://t.me/zaihuapd/45844</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45844</guid>
-      <pubDate>Thu, 17 Dec 2026 14:32:37 GMT</pubDate>
-      <description>📱 欧盟初步认定 TikTok 涉嫌成瘾性设计，或面临巨额罚款 欧盟委员会 2 月 6 日发布初步调查结果，认定 TikTok 的无限滚动、自动播放和推荐算法构成“成瘾性设计”，违反了欧盟《数字服务法》（DSA）。监管机构指出，该平台设计对未成年人及成年用户的身心健康构成潜在威胁。若最终违规成立，TikTok 需调整核心功能，否则将面临最高全球年营收 6% 的罚款。TikTok 随后发表声明，称该调查结果完全错误，并计划发起法律挑战。 纽约时报 | 欧盟新闻稿 🍀 在花频道 🍵 茶馆聊天 📮 投稿</description>
-    </item>
-    <item>
-      <title>🍏 苹果收紧中国大陆 Apple 账户换区规则：需绑定 +86 手机号并设 90 天等待期 ​苹果更新官方支持页面，针对涉及中国大陆的账户换区新增多项限制。目…</title>
-      <link>https://t.me/zaihuapd/45843</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45843</guid>
-      <pubDate>Thu, 17 Dec 2026 13:47:37 GMT</pubDate>
-      <description>🍏 苹果收紧中国大陆 Apple 账户换区规则：需绑定 +86 手机号并设 90 天等待期 ​苹果更新官方支持页面，针对涉及中国大陆的账户换区新增多项限制。目前，用户若要将账户地区切换至中国大陆，须关联 +86 手机号并通过短信验证；切换完成后，需等待 90 天才能再次更改，且官方客服无法缩短或跳过。 ​此外，自 2027 年 1 月 21 日起，将账户从中国大陆迁至其他地区后，也须等待 90 天方可切回；若持有人为“家人共享”组织者，该限制将同步适用于群组内所有成员。 Apple 支持 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>甘肃天水幼儿园铅中毒案宣判 10 月 16 日，兰州市中级人民法院一审公开宣判甘肃天水麦积区褐石培心幼儿园铅中毒案，6 名被告人因生产、销售有毒、有害食品罪获刑…</title>
-      <link>https://t.me/zaihuapd/45842</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45842</guid>
-      <pubDate>Thu, 17 Dec 2026 13:15:44 GMT</pubDate>
-      <description>甘肃天水幼儿园铅中毒案宣判 10 月 16 日，兰州市中级人民法院一审公开宣判甘肃天水麦积区褐石培心幼儿园铅中毒案，6 名被告人因生产、销售有毒、有害食品罪获刑。 实际负责人李慧芳被判无期徒刑，执行园长朱敬琳获刑 15 年，4 名后厨工作人员分别被判 6 年至 8 年，并处罚金。 央视新闻 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>总台发布 2027 年春晚主题“绵绵吉祥 喜气洋洋”和主标识“绵绵吉祥纹” 中央广播电视总台 12 月 17 日发布《2027 年春节联欢晚会》主题和主标识，羊…</title>
-      <link>https://t.me/zaihuapd/45841</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45841</guid>
-      <pubDate>Thu, 17 Dec 2026 12:30:48 GMT</pubDate>
-      <description>总台发布 2027 年春晚主题“绵绵吉祥 喜气洋洋”和主标识“绵绵吉祥纹” 中央广播电视总台 12 月 17 日发布《2027 年春节联欢晚会》主题和主标识，羊年春晚主题为“绵绵吉祥 喜气洋洋”。 总台称，主标识“绵绵吉祥纹”取羊角扶摇之姿，由三只羊角纹样环环相接组成，呼应“三阳开泰”。总台说，春晚将在除夕夜与全球受众见面。 央视新闻 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>IDC 报告称阿里以 47.6% 营收份额居中国 AI 编程市场第一，超第二至第五名总和 IDC 7 月 16 日发布的报告称，阿里巴巴以 47.6%的营收份额…</title>
-      <link>https://t.me/zaihuapd/45840</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45840</guid>
-      <pubDate>Thu, 17 Dec 2026 12:16:40 GMT</pubDate>
-      <description>IDC 报告称阿里以 47.6% 营收份额居中国 AI 编程市场第一，超第二至第五名总和 IDC 7 月 16 日发布的报告称，阿里巴巴以 47.6%的营收份额位居 2025 年中国 AI 编程市场第一，超过第二至第五名的总和。智谱 CodeGeeX、商汤科技 Raccoon、腾讯 CodeBuddy 和百度 Comate 分列二至五位，份额为 11.5%、10.5%、6.9%和 6.0%。 报告称，2025 年该市场规模为 3.99 亿元人民币，预计 2026 年底增至 11.73 亿元。 搜狐网 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>市场监管总局处罚 7 家电商平台：涉“幽灵外卖”案罚没共计 35.97 亿元 市场监管总局 4 月 17 日依法对拼多多、美团、京东、饿了么、抖音、淘宝、天猫等…</title>
-      <link>https://t.me/zaihuapd/45839</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45839</guid>
-      <pubDate>Thu, 17 Dec 2026 10:30:13 GMT</pubDate>
-      <description>市场监管总局处罚 7 家电商平台：涉“幽灵外卖”案罚没共计 35.97 亿元 市场监管总局 4 月 17 日依法对拼多多、美团、京东、饿了么、抖音、淘宝、天猫等 7 家电商平台“幽灵外卖”系列案作出行政处罚决定。经查，上述平台存在入网资质审核把关不严、明知转单行为侵害消费者权益却未采取必要措施等违法行为。监管部门责令 7 家平台改正，暂停新增蛋糕店铺 3 至 9 个月不等，处以罚没款共计 35.97 亿元；同时对相关法定代表人和食品安全总监合计罚款 1968.74 万元。 目前，涉事平台已按要求立行立…</description>
     </item>
   </channel>
 </rss>
