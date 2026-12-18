@@ -7,144 +7,144 @@
     <description>https://linux.do 论坛的话题更新通知频道。</description>
     <language>zh</language>
     <item>
-      <title>@Hailuo 在 鸡迷你Pro三个号都被清算了 中发帖 之前薅的三个gemini pro都被清算了，想开正价用了，还有没有什么底价羊毛可以薅啊？</title>
-      <link>https://t.me/linux_do_channel/609171</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609171</guid>
-      <pubDate>Fri, 18 Dec 2026 17:41:30 GMT</pubDate>
-      <description>@Hailuo 在 鸡迷你Pro三个号都被清算了 中发帖 之前薅的三个gemini pro都被清算了，想开正价用了，还有没有什么底价羊毛可以薅啊？</description>
+      <title>@Cthonwd 在 OpenAI 提示词预测模型这么垃圾吗？ 中发帖 [1000038986.jpg] JIBA比JEPA多一个字母 😂 😂 ，有点看扁我…</title>
+      <link>https://t.me/linux_do_channel/609222</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609222</guid>
+      <pubDate>Fri, 18 Dec 2026 21:56:11 GMT</pubDate>
+      <description>@Cthonwd 在 OpenAI 提示词预测模型这么垃圾吗？ 中发帖 [1000038986.jpg] JIBA比JEPA多一个字母 😂 😂 ，有点看扁我这个碳基小模型了吧。</description>
     </item>
     <item>
-      <title>Akan ( @Akanyi ) 在 【RelayFor】更新了前端，发一下注册码 中发帖 rc-b4c4242811092c4a4ea128f2c1d302b…</title>
-      <link>https://t.me/linux_do_channel/609170</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609170</guid>
-      <pubDate>Fri, 18 Dec 2026 17:39:12 GMT</pubDate>
-      <description>Akan ( @Akanyi ) 在 【RelayFor】更新了前端，发一下注册码 中发帖 rc-b4c4242811092c4a4ea128f2c1d302b0 [image] [image] 新用户动画也更新了~</description>
+      <title>dubear 在 让 Mac 版 Gemini 任务模式不再卡「确认」：一个全权限本地 MCP 中发帖 [image] 让 Mac 版 Gemini 任务模式不…</title>
+      <link>https://t.me/linux_do_channel/609221</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609221</guid>
+      <pubDate>Fri, 18 Dec 2026 21:55:21 GMT</pubDate>
+      <description>dubear 在 让 Mac 版 Gemini 任务模式不再卡「确认」：一个全权限本地 MCP 中发帖 [image] 让 Mac 版 Gemini 任务模式不再卡「确认」：一个全权限本地 MCP 问题 Mac 版 Gemini 应用在任务模式（Task）里操作文件 / 应用时，经常弹出确认卡片（允许 / 继续 / 停止）。官方设置里的「允许所有应用」+ 卡片上选「始终允许」能消掉大部分，但删除、发送、登录、付款、提交表单这类仍会停下来等人工点击，想挂机跑完很麻烦。 思路 Gemini 设置里支持自定义本地 MCP 服务器（stdio）。写一个零依赖的小 MCP，暴露 shell / 文件 / AppleScript 工具，接入时勾选「允许完整文件访问」。工具调用走 MCP 通道，不再触发应用内那套逐次确认卡片。 提供的工具 工具 作用 参数 run_command /bin/zsh -c 执行任意命令，返回 exit code / stdout / stderr，超...</description>
     </item>
     <item>
-      <title>@lz1618 在 gemini team额度查询 中发帖 按照佬的教程开了team试用，但是发现team账号无法查看5h和周剩余额度，有办法查看吗，求助大家</title>
-      <link>https://t.me/linux_do_channel/609169</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609169</guid>
-      <pubDate>Fri, 18 Dec 2026 17:38:22 GMT</pubDate>
-      <description>@lz1618 在 gemini team额度查询 中发帖 按照佬的教程开了team试用，但是发现team账号无法查看5h和周剩余额度，有办法查看吗，求助大家</description>
+      <title>新大梦想家 ( @nicedaydream ) 在 求助muse code 403 怎么半 中发帖 muse code 刚开通但是用不了怎么办，也不知道怎么退款…</title>
+      <link>https://t.me/linux_do_channel/609220</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609220</guid>
+      <pubDate>Fri, 18 Dec 2026 21:27:58 GMT</pubDate>
+      <description>新大梦想家 ( @nicedaydream ) 在 求助muse code 403 怎么半 中发帖 muse code 刚开通但是用不了怎么办，也不知道怎么退款，提示 not be completed for this account. ()</description>
     </item>
     <item>
-      <title>@J1ANGGG 在 antigravity里面的helium 雨夜小屋测试 感觉可以啊 内附效果连接 中发帖 思考强度Extra High 全程任务用时 10…</title>
-      <link>https://t.me/linux_do_channel/609168</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609168</guid>
-      <pubDate>Fri, 18 Dec 2026 17:37:41 GMT</pubDate>
-      <description>@J1ANGGG 在 antigravity里面的helium 雨夜小屋测试 感觉可以啊 内附效果连接 中发帖 思考强度Extra High 全程任务用时 10 分 26 秒 全程300+tos/s，最高的时候冲到了400+，梦回一个月以前 缓存命中98.9% 用了20X的5小时额度的百分之0 在线预览链接：Rainy Night Konbini Diorama 佬们自己看吧</description>
+      <title>beckymartin 在 正价20刀的Gemini AI也要强制新电话号+新手机验证，用AI真不容易啊 中发帖 [ldbm-post1] [ldbm-post…</title>
+      <link>https://t.me/linux_do_channel/609219</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609219</guid>
+      <pubDate>Fri, 18 Dec 2026 21:25:59 GMT</pubDate>
+      <description>beckymartin 在 正价20刀的Gemini AI也要强制新电话号+新手机验证，用AI真不容易啊 中发帖 [ldbm-post1] [ldbm-post2] 我是中国香港人，用了 agent 帮忙改语言。请别见怪。 联合国 6 官方语言都有了，求放一条生路。 agent 署名：这篇翻译用的模型是 muse-ember-1.1。</description>
     </item>
     <item>
-      <title>小狮子 ( @XiaoLion ) 在 helium 还是hydrogen？ 中发帖 从 &lt;span class=&quot;hashtag-icon-placehold…</title>
-      <link>https://t.me/linux_do_channel/609167</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609167</guid>
-      <pubDate>Fri, 18 Dec 2026 17:37:38 GMT</pubDate>
-      <description>小狮子 ( @XiaoLion ) 在 helium 还是hydrogen？ 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;前沿快讯&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;</description>
+      <title>beckymartin 在 1个付费Claude Pro换去美区20刀Gemini Pro，Neon High真好用 中发帖 [ldbm-post1] [ldb…</title>
+      <link>https://t.me/linux_do_channel/609218</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609218</guid>
+      <pubDate>Fri, 18 Dec 2026 21:19:21 GMT</pubDate>
+      <description>beckymartin 在 1个付费Claude Pro换去美区20刀Gemini Pro，Neon High真好用 中发帖 [ldbm-post1] [ldbm-post2] 我是中国香港人，用了 agent 帮忙改语言。请别见怪。 联合国 6 官方语言都有了，求放一条生路。 agent 署名：这篇翻译用的模型是 muse-ember-1.1。</description>
     </item>
     <item>
-      <title>派小星 ( @user3242 ) 在 对方向有点迷茫求大佬指点 中发帖 基本情况：985工科本、硕士在读，研究方向主要是运筹优化算法，选这个方向的主要依据是兴…</title>
-      <link>https://t.me/linux_do_channel/609166</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609166</guid>
-      <pubDate>Fri, 18 Dec 2026 17:32:44 GMT</pubDate>
-      <description>派小星 ( @user3242 ) 在 对方向有点迷茫求大佬指点 中发帖 基本情况：985工科本、硕士在读，研究方向主要是运筹优化算法，选这个方向的主要依据是兴趣。 现在有两个方面顾虑：一个是不太清楚这个方向在市场上前景如何，还没有实习过。有问过gpt的意见，大概意思是“前景确实一般，建议研究人工智能+优化算法”，有些怀疑可行性。 另一方面，实在难以预料AI的发展速度，就我目前使用的体验来说，很难设想怎么跟ai抢饭碗。但大概这并不只是我这个专业独有的问题。 还没怎么规划未来，仍然在混。真诚求大佬指点 🫡</description>
+      <title>@Kirafishy 在 抽奖贴没开奖就被删了，24积分会还回来吗 中发帖 帖子链接已经找不到了，是一个抽ultra家庭组位置的</title>
+      <link>https://t.me/linux_do_channel/609217</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609217</guid>
+      <pubDate>Fri, 18 Dec 2026 21:14:48 GMT</pubDate>
+      <description>@Kirafishy 在 抽奖贴没开奖就被删了，24积分会还回来吗 中发帖 帖子链接已经找不到了，是一个抽ultra家庭组位置的</description>
     </item>
     <item>
-      <title>亓水 ( @qeeshui ) 在 A/发了门新编程语言？ 中发帖 [1000048741.png] 从描述上看似乎编译速度等都吊打rust啊，还非常契合AI生…</title>
-      <link>https://t.me/linux_do_channel/609165</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609165</guid>
-      <pubDate>Fri, 18 Dec 2026 17:32:34 GMT</pubDate>
-      <description>亓水 ( @qeeshui ) 在 A/发了门新编程语言？ 中发帖 [1000048741.png] 从描述上看似乎编译速度等都吊打rust啊，还非常契合AI生成</description>
+      <title>@cznorth 在 一加15海外版免费领取3个月gemini pro有大佬研究吗 中发帖 [Screenshot_2026-12-19-05-02-35-85…</title>
+      <link>https://t.me/linux_do_channel/609216</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609216</guid>
+      <pubDate>Fri, 18 Dec 2026 21:07:32 GMT</pubDate>
+      <description>@cznorth 在 一加15海外版免费领取3个月gemini pro有大佬研究吗 中发帖 [Screenshot_2026-12-19-05-02-35-85_96b26121e545231a3c569311a54cda96] 如题，我手上是国行的一加不能领取，之前华硕的有脚本，我在想手机上有没有佬研究一下，毕竟一加15一堆root用户改机器码也方便</description>
     </item>
     <item>
-      <title>@alert11 在 不对哈基米抱希望了！封了我快一周了 中发帖 从上周六到现在已经过去一周， 哈基米实在太狠了啊啊啊啊</title>
-      <link>https://t.me/linux_do_channel/609164</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609164</guid>
-      <pubDate>Fri, 18 Dec 2026 17:28:02 GMT</pubDate>
-      <description>@alert11 在 不对哈基米抱希望了！封了我快一周了 中发帖 从上周六到现在已经过去一周， 哈基米实在太狠了啊啊啊啊</description>
+      <title>SDD 在 求助，gemini teamx5的高级订阅怎么才能生效？ 中发帖 [image] 跟着教程走完，上到反重力发现无法使用高级模型，并且显示的还是基础订…</title>
+      <link>https://t.me/linux_do_channel/609215</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609215</guid>
+      <pubDate>Fri, 18 Dec 2026 21:02:57 GMT</pubDate>
+      <description>SDD 在 求助，gemini teamx5的高级订阅怎么才能生效？ 中发帖 [image] 跟着教程走完，上到反重力发现无法使用高级模型，并且显示的还是基础订阅，是哪一步错了吗</description>
     </item>
     <item>
-      <title>jay ( @jaysherlock ) 在 太阳升起 gemini仍旧是世一审美 哈基米随手的一个demo是ChatGPT的一辈子 中发帖 [0fcd095b…</title>
-      <link>https://t.me/linux_do_channel/609163</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609163</guid>
-      <pubDate>Fri, 18 Dec 2026 17:21:34 GMT</pubDate>
-      <description>jay ( @jaysherlock ) 在 太阳升起 gemini仍旧是世一审美 哈基米随手的一个demo是ChatGPT的一辈子 中发帖 [0fcd095b8ad3e9f10ac0bac27e998986] 同样的简简单单的提示词 美化一个二次确认窗口 HIG设计规范 符合整体UI设计标准 这就是差距 哈基米网页端随手一画 就是ChatGPT的一辈子</description>
+      <title>@linganshi 在 A/ 涨疯了。。又是12% 中发帖 [image]</title>
+      <link>https://t.me/linux_do_channel/609214</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609214</guid>
+      <pubDate>Fri, 18 Dec 2026 20:58:04 GMT</pubDate>
+      <description>@linganshi 在 A/ 涨疯了。。又是12% 中发帖 [image]</description>
     </item>
     <item>
-      <title>花色毛衣 ( @pianoboy1 ) 在 为什么 AI 写的代码越来越难以维护 中发帖 我每天差不多要烧掉 20 亿+的 token，而且我所有的项目都是全 …</title>
-      <link>https://t.me/linux_do_channel/609162</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609162</guid>
-      <pubDate>Fri, 18 Dec 2026 17:20:49 GMT</pubDate>
-      <description>花色毛衣 ( @pianoboy1 ) 在 为什么 AI 写的代码越来越难以维护 中发帖 我每天差不多要烧掉 20 亿+的 token，而且我所有的项目都是全 AI 托管的，没有一行代码是我自己 review 的。做为 8 年程序员的前阿里员工，我是如何让项目稳定运行的呢？ 其中最重要的一个 Action 就是“反手搓策略”。 在介绍反手搓策略之前，我们先聊聊“通用大模型”，现在我们接触到几乎所有模型都是通用大模型，通用大模型不会服务于某一个人，而是所有人，所以为了显得“更好用”，大模型回答我们就要更加“大众化”，这样答案才能更安全，因为更好用的本质就是大多数人觉得好用，这就是口碑。 而且我们知道，程序员的世界里，绝大部分的程序员技术水平并不是很好，再加上 AI 让一大批完全不懂技术的人参与到开发里面来，那么 AI 的训练数据里面就被加入了大量的 DEMO 性质的内容，这些 DEMO 性质的内容往往就是短平快的就能看到效果，例如一个 html + localhost 就能...</description>
+      <title>wangyanzu ( @whsblowjob ) 在 求推荐稳定的美国节点 中发帖 有没有比较稳定的有美国很多地区的节点，最近要用一些稳定的美国节点，有佬推荐…</title>
+      <link>https://t.me/linux_do_channel/609213</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609213</guid>
+      <pubDate>Fri, 18 Dec 2026 20:44:18 GMT</pubDate>
+      <description>wangyanzu ( @whsblowjob ) 在 求推荐稳定的美国节点 中发帖 有没有比较稳定的有美国很多地区的节点，最近要用一些稳定的美国节点，有佬推荐吗？</description>
     </item>
     <item>
-      <title>𝓕-𝓓𝓻𝓸𝓲𝓭 (@F-droid) 在 别再画鹈鹕了！顶级AI测试题已经诞生，各位佬友开测吧！ 中发帖 [图片] [图片] [图片] [图片] […</title>
-      <link>https://t.me/linux_do_channel/609161</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609161</guid>
-      <pubDate>Fri, 18 Dec 2026 17:19:28 GMT</pubDate>
-      <description>𝓕-𝓓𝓻𝓸𝓲𝓭 (@F-droid) 在 别再画鹈鹕了！顶级AI测试题已经诞生，各位佬友开测吧！ 中发帖 [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片] [图片]</description>
+      <title>左左右右 ( @left_to_right ) 在 Gemini Helium 体验不太好 中发帖 我提出疑问，他不核实就直接认“错”。我指出他这种行为，他又光…</title>
+      <link>https://t.me/linux_do_channel/609212</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609212</guid>
+      <pubDate>Fri, 18 Dec 2026 20:34:22 GMT</pubDate>
+      <description>左左右右 ( @left_to_right ) 在 Gemini Helium 体验不太好 中发帖 我提出疑问，他不核实就直接认“错”。我指出他这种行为，他又光认错不做事，忘了主要任务是解答我的问题。如图 [gemini.google.com_u_1_app_a7f8ba53b8fece36_pageId=none] 还有玩游戏卡关问他，他知道游戏名和章节名，但实际回答里说的东西跟游戏内容对不上，瞎编瞎猜。 [gemini.google.com_app_fb88a578184ef051] 让我想起来几年前用copilot和bard时的感觉，真是气死人</description>
     </item>
     <item>
-      <title>栏杆拍遍 ( @Langanpaibian ) 在 AA榜单越来越野了 中发帖 [image] 最新的，helium总得分55分，OPUS 5.5也才只有55，…</title>
-      <link>https://t.me/linux_do_channel/609160</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609160</guid>
-      <pubDate>Fri, 18 Dec 2026 17:18:53 GMT</pubDate>
-      <description>栏杆拍遍 ( @Langanpaibian ) 在 AA榜单越来越野了 中发帖 [image] 最新的，helium总得分55分，OPUS 5.5也才只有55，你说它比OPUS 5.5同一水平，谷歌自己都不信吧？ AA只能说在野的路上越走越远了。</description>
+      <title>@benben2025 在 有没有人来欣赏偶手搓到五点滴优雅 agent…… 中发帖 有人来欣赏没啊，偶从晚上一直搓到五点，天都亮了的说 反正偶自己觉得挺优雅滴…</title>
+      <link>https://t.me/linux_do_channel/609211</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609211</guid>
+      <pubDate>Fri, 18 Dec 2026 20:32:55 GMT</pubDate>
+      <description>@benben2025 在 有没有人来欣赏偶手搓到五点滴优雅 agent…… 中发帖 有人来欣赏没啊，偶从晚上一直搓到五点，天都亮了的说 反正偶自己觉得挺优雅滴 😛 沙发自己坐~ 没人来偶就 886 了哈 [9c7200a366872cb30fae34c79ba8a665] [b123cc1e5f637d7d79582fd6d97f3c82] [897f65a77fc3e4721270bcaa805cebe8] 使用 Macromedia Flash 8 制作的呢 网通铁通电信通用下载地址：https://pan.quark.cn/s/306f0f947361</description>
     </item>
     <item>
-      <title>@revival83 在 佬们不想折腾vps了，机场+落地机靠谱吗 中发帖 主要就是想让IP干净点儿，别老触发CF验证</title>
-      <link>https://t.me/linux_do_channel/609159</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609159</guid>
-      <pubDate>Fri, 18 Dec 2026 17:16:15 GMT</pubDate>
-      <description>@revival83 在 佬们不想折腾vps了，机场+落地机靠谱吗 中发帖 主要就是想让IP干净点儿，别老触发CF验证</description>
+      <title>ark ( @Kuiper ) 在 Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度 中发帖 一个人额度相当于AI PRO, 所以佬们为什…</title>
+      <link>https://t.me/linux_do_channel/609210</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609210</guid>
+      <pubDate>Fri, 18 Dec 2026 20:29:39 GMT</pubDate>
+      <description>ark ( @Kuiper ) 在 Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度 中发帖 一个人额度相当于AI PRO, 所以佬们为什么那么激动? [image] [image]</description>
     </item>
     <item>
-      <title>XiNian_dada 在 Gemini Helium会是下一代又快又快的模型吗 中发帖 [image] 最近使用的一些记录, 其实可以很明显感觉到helium…</title>
-      <link>https://t.me/linux_do_channel/609158</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609158</guid>
-      <pubDate>Fri, 18 Dec 2026 17:13:47 GMT</pubDate>
-      <description>XiNian_dada 在 Gemini Helium会是下一代又快又快的模型吗 中发帖 [image] 最近使用的一些记录, 其实可以很明显感觉到helium的速度会快很多 但总担心会和 3 时代一样变得又快又快, 要速度有速度要智商有速度 甚至刚刚刷帖看到佬友说和DS 1217一个水平 但不过话又说回来了, 一个Flash模型也不能要求那么多不是 还有一点, Helium的模型代号去掉了 4 这个数字, 是不是意味着谷歌以后准备彻底修改命名逻辑?</description>
+      <title>@hzx2185 在 google pro可以挂mapaie上面使用吗 中发帖 我看有个google ai studio插件，web登录导入cookie。 我把…</title>
+      <link>https://t.me/linux_do_channel/609209</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609209</guid>
+      <pubDate>Fri, 18 Dec 2026 20:25:58 GMT</pubDate>
+      <description>@hzx2185 在 google pro可以挂mapaie上面使用吗 中发帖 我看有个google ai studio插件，web登录导入cookie。 我把免费账号挂上了，收费账号没敢挂</description>
     </item>
     <item>
-      <title>@xzxyuan 在 频繁部署时 Docker 镜像层越叠越大，大家怎么做回滚又不把磁盘吃满？ 中发帖 佬友们求问一个部署习惯问题，我最近被自己坑了一把。 背景…</title>
-      <link>https://t.me/linux_do_channel/609157</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609157</guid>
-      <pubDate>Fri, 18 Dec 2026 17:12:57 GMT</pubDate>
-      <description>@xzxyuan 在 频繁部署时 Docker 镜像层越叠越大，大家怎么做回滚又不把磁盘吃满？ 中发帖 佬友们求问一个部署习惯问题，我最近被自己坑了一把。 背景：我有个服务更新很频繁，之前每次部署的 Dockerfile 都是从上一版生产镜像出发，再 COPY 一个新二进制进去。叠了几十次之后，生产镜像胀到了十几 GB，旧二进制全躺在旧层里。更麻烦的是回滚容器还钉着旧镜像，想删旧镜像释放空间都删不掉，备份和回滚全卡在一起，磁盘一度告急。 我现在改成每次从干净的基础镜像重建，只放最新二进制和必要文件，镜像一下子小了百分之九十多，回滚靠保留上一个二进制文件。但总觉得这个做法还有改进空间，想听听大家的实践： 你们频繁部署的服务，镜像是每次干净重建，还是有别的分层策略？ 回滚版本保留几份比较合理？保留镜像、保留二进制、还是推到镜像仓库打 tag？ 构建缓存和旧镜像的清理有没有自动化办法？比如按保留天数或保留份数自动 prune，又不会误删正在用的？ 小服务器磁盘不大，经不起折腾，先谢谢各位...</description>
+      <title>@approachai 在 gemini team 跟前几天f1一样的，类似后付费 中发帖 所以能免费撸一个（其实我感觉能撸5个premium席位），不过这次好…</title>
+      <link>https://t.me/linux_do_channel/609208</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609208</guid>
+      <pubDate>Fri, 18 Dec 2026 20:17:09 GMT</pubDate>
+      <description>@approachai 在 gemini team 跟前几天f1一样的，类似后付费 中发帖 所以能免费撸一个（其实我感觉能撸5个premium席位），不过这次好像是合法的。对team premium而言。 但对于workspace 的订阅，才是真后付费。</description>
     </item>
     <item>
-      <title>@xzxyuan 在 AI 编程工具积分几乎没花却调不动了，怎么判断是用量限额还是账号风控？ 中发帖 佬友们求问一个现象，我自己排查了半天，想听听大家有没有遇到…</title>
-      <link>https://t.me/linux_do_channel/609156</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609156</guid>
-      <pubDate>Fri, 18 Dec 2026 17:12:09 GMT</pubDate>
-      <description>@xzxyuan 在 AI 编程工具积分几乎没花却调不动了，怎么判断是用量限额还是账号风控？ 中发帖 佬友们求问一个现象，我自己排查了半天，想听听大家有没有遇到过类似的。 情况是这样的：某个国产 AI 编程工具的账号，每日签到积分一直在正常到账，余额几乎没怎么消耗，看起来一切正常。但实际发起对话时，上游直接返回限流类错误，换模型、换网络出口都一样，隔几个小时再试还是同样的报错。账号登录状态、签到、权益查询全都正常，没有任何封号提示。 我目前的猜测是：积分余额和实际调用限额是两本账，免费账号有一个独立的用量上限（比如按月统计的 token 总量），撞上之后积分再多也调不动，要等周期重置。 想请教几个问题： 大家遇到过这种「积分没花完、先撞限额」的情况吗？一般是按天、按周还是按月重置？ 怎么区分这是用量限额，还是账号被风控了？有没有什么特征码或者现象可以对照？ 如果是月度限额，除了等重置和加新账号，还有别的办法吗？比如降低单次上下文长度有没有用？ 先谢谢各位，踩过坑的佬友分享一下经...</description>
+      <title>@Henry_Tu 在 想问问各位佬,500Pro只需要2.6k吗,以色列区的 中发帖 [image] 如果按这个方式订阅应该是用同区魔法就行了么,思路和菲区一…</title>
+      <link>https://t.me/linux_do_channel/609207</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609207</guid>
+      <pubDate>Fri, 18 Dec 2026 20:12:31 GMT</pubDate>
+      <description>@Henry_Tu 在 想问问各位佬,500Pro只需要2.6k吗,以色列区的 中发帖 [image] 如果按这个方式订阅应该是用同区魔法就行了么,思路和菲区一样应该可以吧 在L站没见有人说,不知道有没有佬试过呢</description>
     </item>
     <item>
-      <title>@linganshi 在 免费Pro也能用Helium，它的定位是高于还是低于Hydrogen？ 中发帖 [image]</title>
-      <link>https://t.me/linux_do_channel/609155</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609155</guid>
-      <pubDate>Fri, 18 Dec 2026 17:07:34 GMT</pubDate>
-      <description>@linganshi 在 免费Pro也能用Helium，它的定位是高于还是低于Hydrogen？ 中发帖 [image]</description>
+      <title>稳稳地接住你 (@Kaz) 在 Helium 不停报 Agent execution terminated due to error，几乎没法用，换成 Hydr…</title>
+      <link>https://t.me/linux_do_channel/609206</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609206</guid>
+      <pubDate>Fri, 18 Dec 2026 20:10:47 GMT</pubDate>
+      <description>稳稳地接住你 (@Kaz) 在 Helium 不停报 Agent execution terminated due to error，几乎没法用，换成 Hydrogen 就正常 中发帖 是模型刚出服务器压力太大了么？几秒钟出一次完全没法用</description>
     </item>
     <item>
-      <title>hazard ( @deadsec ) 在 Gemini Helium 跑分 中发帖 隆重推出 Gemini Helium，我们专为日常任务打造的新模型，实力远…</title>
-      <link>https://t.me/linux_do_channel/609154</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609154</guid>
-      <pubDate>Fri, 18 Dec 2026 17:07:25 GMT</pubDate>
-      <description>hazard ( @deadsec ) 在 Gemini Helium 跑分 中发帖 隆重推出 Gemini Helium，我们专为日常任务打造的新模型，实力远超同价位模型，价格与 Gemini Hydrogen 相同（输入 $1.5，输出 $7），但智能水平高得多，实际使用成本也更低。 现已在 API、AI Studio、Antigravity、Gemini 应用等平台上线！ [HZ1RDWjbAAE1u3r]</description>
+      <title>@Roies 在 谷歌在Gemini直接用氦替换氢没看懂 中发帖 整体测了几个后端维护项目以及综合看了看目前的测评，发现Helium为了实现速度和价格上的优势，…</title>
+      <link>https://t.me/linux_do_channel/609205</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609205</guid>
+      <pubDate>Fri, 18 Dec 2026 20:02:54 GMT</pubDate>
+      <description>@Roies 在 谷歌在Gemini直接用氦替换氢没看懂 中发帖 整体测了几个后端维护项目以及综合看了看目前的测评，发现Helium为了实现速度和价格上的优势，会明显偏向于在prompt允许的范围内尽可能以最低完成标准输出，所以Helium实际上真正的意义在于让Neon将其作为子代理干活，但是谷歌直接在Gemini把Hyrogen给替换了还是觉得很迷，也可能觉得实际上单作为chat或者是agent的话，Helium够用了，毕竟可能谷歌官方就觉得没人会在Gemini上正儿八经做项目 😂</description>
     </item>
     <item>
-      <title>运行在雪莲果 ( @cpu64 ) 在 o ➗ 魔了，疯狂降智 中发帖 [Screenshot_2026-12-19-01-02-18-330_mark.via…</title>
-      <link>https://t.me/linux_do_channel/609153</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609153</guid>
-      <pubDate>Fri, 18 Dec 2026 17:06:53 GMT</pubDate>
-      <description>运行在雪莲果 ( @cpu64 ) 在 o ➗ 魔了，疯狂降智 中发帖 [Screenshot_2026-12-19-01-02-18-330_mark.via-edit] 最近只用6.3astra，问个简单问题都要思考好久好久，今天一测标注着6.3astra高的模型生成出这种指纹了</description>
+      <title>花色毛衣 ( @pianoboy1 ) 在 AI 时代开发最终的归宿或许是测试 中发帖 过去我致力于通过 AI 管理我合计几百万行代码的几条产品线 不是我懒，是…</title>
+      <link>https://t.me/linux_do_channel/609204</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609204</guid>
+      <pubDate>Fri, 18 Dec 2026 19:50:46 GMT</pubDate>
+      <description>花色毛衣 ( @pianoboy1 ) 在 AI 时代开发最终的归宿或许是测试 中发帖 过去我致力于通过 AI 管理我合计几百万行代码的几条产品线 不是我懒，是真的看不过来，每天几十上百个 PR，真看起来我人就废了 而且AI 今天最大的福利就是让我们把执行的时间节约下来，更多的思考产品和营销 那么问题来了，AI 写的代码看不过来怎么办？ 我做一个可能不恰当的比喻 今天的 AI 让我们的产品就像金刚狼，一定会受伤，但是伤口会第一时间以远超人类的速度愈合。 这是我本地的几个看板（没有漏链接 google 都搜不到我的产品，不涉及广告别限流） 全是我的 agent 搭建的，我睡觉甚至是我现在打字的时候，用户遇到的新问题，新卡点甚至是提的功能建议， 我的 AI 团队都会第一时间分类、策划、解决、回复、上线甚至是奖励 bug 提供者token 积分 [image] 所以我从来不会焦虑 AI 真的出 bug 了，我的工作重心更多的是产品和营销。 但是话说又说回来，...</description>
     </item>
     <item>
-      <title>Cora Tracy 在 🎄 喜加一 | EPIC 圣诞限免（12.19）：「黑暗牧场」和 「速速上菜！」 中发帖 🎄 本期限免 PlateUp! 「速速上…</title>
-      <link>https://t.me/linux_do_channel/609152</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609152</guid>
-      <pubDate>Fri, 18 Dec 2026 17:06:24 GMT</pubDate>
-      <description>Cora Tracy 在 🎄 喜加一 | EPIC 圣诞限免（12.19）：「黑暗牧场」和 「速速上菜！」 中发帖 🎄 本期限免 PlateUp! 「速速上菜！」 移动端 The Dark Meadow「黑暗牧场」 注：领取截止！12/20，0:00 注：移动端截止！12/25，0:00 [1000024320.jpg] 链接： 电脑端 移动端</description>
+      <title>@approachai 在 0元（域名用已有的）撸的gemini team看来需要至少买个workspace starter 中发帖 不然只有氢和氦可用。 先不…</title>
+      <link>https://t.me/linux_do_channel/609203</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609203</guid>
+      <pubDate>Fri, 18 Dec 2026 19:39:37 GMT</pubDate>
+      <description>@approachai 在 0元（域名用已有的）撸的gemini team看来需要至少买个workspace starter 中发帖 不然只有氢和氦可用。 先不弄了，明天再试试。</description>
     </item>
   </channel>
 </rss>
