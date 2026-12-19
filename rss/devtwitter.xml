@@ -7,6 +7,37 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>احتمالاً برات پیش اومده: وی پی ان وصله، مرورگر کار می‌کنه، ولی Claude Code میگه …</title>
+      <link>https://t.me/devtwitter/14433</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14433</guid>
+      <pubDate>Sat, 19 Dec 2026 16:50:16 GMT</pubDate>
+      <description>احتمالاً برات پیش اومده: وی پی ان وصله، مرورگر کار می‌کنه، ولی Claude Code میگه HTTP 403 جمینای میگه «کشورت پشتیبانی نمیشه» npm install و docker pull و Gradle بلاک میشن این‌ها چند تا مشکل جدان: ابزارهای ترمینال پروکسی سیستم رو نمی‌خونن، IP سرورت دیتاسنتریه (Hetzner و…) و گوگل ردش می‌کنه، ادیتور قبل از VPN باز شده، IPv6 نشت می‌کنه… ابزار متن باز no403 همه‌ی این‌ها رو با یه دستور درست می‌کنه کلاینت VPNت رو خودش پیدا می‌کنه (Hiddify، v2rayN، NekoRay، Clash…) ترافیک گوگل رو از Cloudflare WARP داخل همون VPN رد می‌کنه، پس جمینای حتی روی سرور Hetzner هم کار می‌کنه پروکسی سیستم، ترمینال، git و Gradle رو تنظیم می‌کنه با Ctrl+C همه‌چیز دقیقاً به حالت قبل برمی‌گرده اگه چیزی کار نکرد، no403 doctor دقیق میگه مشکل کجاست و چی کار کنی. با Go نوشته شده و یه فایل اجرایی تکه، بدون نیاز به npm یا پایتون. روی لینوکس از ایران تست شده. ویندوز و مک هم پشتیبانی میشن و بازخوردتون خیلی کمک می‌کنه اگه به کارت اومد، ستاره بده و ایرادهاش رو توی issueها بگو: https://github.com/AysanZ/no403 @DevTwitter | &lt;Aysan/&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/rXIjN-V81f5onsWb2O48G87CTSb-pOCwTnPV7m50f2QWVVMvTNllvBEZr0tpqDwcDOZ4MWBF9T1NqOy3IeJ50AvAl7keoblw0dXEPwd0XLgufkpSjJUrOFGbMASXj5pV5Nu3kxcfxVRnwPgbomkAiHCUDlW6dCQ23cfHq_gvMeZgwV8W2gO1VrM6QJgA0uPI2PsfutDDbOff_ZPkoXn6VTjJLWpqYNGDui2nDlY2AD_fVIs7Wgc_DXBMC7e9KoyFaU3ESk90MW0llOr5MZkPZVywyCeJJW7zgU3wb1U5gQ9jzz2bwvhR8w6zv7ymfDJyp4SMgsmgWWBHXIALuSyDsg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>یه مدل هوش مصنوعی جدید منتشر شده که هنوز وارد قرن ۲۱ نشده! شرکت General Reasonin…</title>
+      <link>https://t.me/devtwitter/14432</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14432</guid>
+      <pubDate>Sat, 19 Dec 2026 15:48:58 GMT</pubDate>
+      <description>یه مدل هوش مصنوعی جدید منتشر شده که هنوز وارد قرن ۲۱ نشده! شرکت General Reasoning مدل ChatY2K رو با ۲۰ میلیارد پارامتر و داده‌های آموزشی محدود به ۳۱ دسامبر ۱۹۹۹ ساخته. هدف اینه که توانایی هوش مصنوعی در کشفیات علمی و پیش‌بینی بلندمدت آینده رو آزمایش کنن. مثلاً می‌شه از مدل خواست اتفاقات ۱۰ سال آینده رو از دید سال ۱۹۹۹ پیش‌بینی کنه و بعد جواب‌هاش رو با اتفاقاتی که واقعاً افتادن مقایسه کرد. این مدل از خانواده Relic هست و وزن‌هاش در Hugging Face منتشر شده. از طریق API و وب هم قابل استفاده‌ست. @DevTwitter | &lt; رژ /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/MxTQiTSYGIZTi4814msqevh29q4fOLj-QScfxvXfsJvCdKJm2f1maEo6-MxgtKQz0k1TzNGiVsMQe-1EF0PTtD3FyfBgbQq-pJuiM-ZGh_QAMEA61Sy8pvXRT55I6OleCvBGerpZD9tO2w0Q4U9Cenjc2Pp5O7k-sHb0-scCBZybkpWlc1YwTVsLYkS9ET9iEqu6w61B4UDaBHxzALZQrQXyErLozH6N7jcdg0shkuuHaJodPGt64rKOzLjBVGK8i1gd9-AKeXQL8LGzBZ2Gj4dQ5UUzpygs0tanjwH3KepvwOPdoz1Xfxn0t6HBq5gKVJO8k7BquOe8JEbKj7f04w" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>دوره Adapting Teamwork for AI-Assisted Software Development که با همکاری Microso…</title>
+      <link>https://t.me/devtwitter/14431</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14431</guid>
+      <pubDate>Sat, 19 Dec 2026 13:46:58 GMT</pubDate>
+      <description>دوره Adapting Teamwork for AI-Assisted Software Development که با همکاری Microsoft تهیه شده، درباره اینه که تیم‌های توسعه نرم‌افزار چطور باید روش کارشون رو با ورود هوش مصنوعی تغییر بدن. امروزه با کمک AI، برنامه‌نویس‌ها می‌تونن خیلی سریع‌تر کد بزنن؛ اما سرعت بیشتر کدنویسی لزوماً به معنی افزایش سرعت کل تیم نیست. چون مشکلاتی مثل هماهنگی بین اعضای تیم، تست کدها، Merge کردن تغییرات و تصمیم‌گیری به‌موقع بیشتر خودشون رو نشون می‌دن. هدف این دوره اینه که یاد بده چطور ساختار تیم، تقسیم وظایف و Workflow رو با حضور AI تطبیق بدیم؛ اینکه چه کارهایی رو به AI بسپاریم، چه تصمیم‌هایی رو انسان بگیره و چطور گلوگاه‌های جدید رو برطرف کنیم. در واقع، هدف اصلی این دوره اینه که فقط از AI برای سریع‌تر کدنویسی کردن استفاده نکنیم، بلکه کل فرآیند همکاری تیم رو به شکلی تغییر بدیم که بهره‌وری واقعی تیم افزایش پیدا کنه. ( https://www.deeplearning.ai/courses/adapting-teamwork-for-ai-assisted-software-development ) @DevTwitter | &lt; Reza Jafari /&gt;</description>
+    </item>
+    <item>
+      <title>یکی روی زبان rattle پول ریکوئست زده و کل ۱۳ میلیون خط کد مربوطه رو پاک کرده و نو…</title>
+      <link>https://t.me/devtwitter/14430</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14430</guid>
+      <pubDate>Sat, 19 Dec 2026 12:45:58 GMT</pubDate>
+      <description>یکی روی زبان rattle پول ریکوئست زده و کل ۱۳ میلیون خط کد مربوطه رو پاک کرده و نوشته No Thanks :)))) https://github.com/anthropics/rattle/pull/27 @DevTwitter</description>
+      <enclosure url="https://cdn4.telesco.pe/file/lEVN5l-b459TYAGKN6DSlxTS1gbk_d09cKl_pYw2tJVE4xc3F8MX_zC7S7HCejD6LXlWAt2anQOA78A8j6_OxolGO0rnXIvPaS4DlwF8SPSgTCS6ETCvQXnRmIjyUV6PPDsHBTBE4bOrwQTzEDeSNbQpuTGXh8Zyj7OwvpNLhOQTjsdKt4iAoCpny_PQgeTElCOHcAX2P8G3Ir8eq-Im99RoM4MmYzBeuQRtCIbyEjH-Ti4eLscy2cvqFxh_TGoUh1OoxDLC-KL64xNecIoxIxzHBN0sye9SYjqxsjbtI9H5Q5fd0nxONbQPn_SI_PDRY7KeDZaa758Zqu8WCLwrvg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>اگر هنوز برای طراحی UI، دیاگرام و ساختن خروجی‌های تمیز با کلی ابزار مختلف ور می‌…</title>
       <link>https://t.me/devtwitter/14429</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14429</guid>
@@ -132,37 +163,6 @@
       <pubDate>Fri, 18 Dec 2026 17:32:21 GMT</pubDate>
       <description>🎧 آفر ویژه Suno AI Pro | ۲٬۵۰۰ کریدیت 🔥 آهنگ خودت رو با هوش مصنوعی بساز! 🎶 2,500 Credits برای ساخت موسیقی 💎 اشتراک نسخه Pro 📅 مدت اشتراک ۲۰ روز 🛡 فول گارانتی تا آخرین روز اشتراک 💰 قیمت ویژه فقط ۱٬۴۵۰٬۰۰۰ تومان 🛒 مشاهده قیمت و خرید از بات</description>
       <enclosure url="https://cdn4.telesco.pe/file/KUmptXSiK9rSBVS8f2cTzX31kQRR1QE00kML9qth51N-_6ZVm0ms3pShlDDSlODm_yidECTM_isyR57pbjtscuxVvipI0m0bRsfWMgfvlsI5r2GGmCVeJJjrQNcLqyHbULkHdy0ApQ8HUwwd2UTu3hYhV5pTtlITzVRbLJoer20ku9jttg5t4ctEpUu1yuaZI5JULeAIbI5Lk9hjAL5aTJJ-MViIj7uZ5qA91uU6AVGyBQ1-iyZMBbvTwGyekiW1oDQUW478jcRuirBDw7YH4M-5US0QqC3RN4cKF8rUbavYj8A63ZKCnPH5wIhUpdWdM0BYdPRc_Oii1dANGvgzJQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>از انیمیشن دارک‌مود این وبسایت برینید https://vishalkaithoju.com/ @DevTwitter</title>
-      <link>https://t.me/devtwitter/14412</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14412</guid>
-      <pubDate>Fri, 18 Dec 2026 17:02:43 GMT</pubDate>
-      <description>از انیمیشن دارک‌مود این وبسایت برینید https://vishalkaithoju.com/ @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tnVlgk35Zyzum4p_g9dAgljDUxF3rL8M0uUzc90gZU-Yjp8so-OuU8gggvem7gS4K_oiJGaccFVFem28GR_dUWaqPOm4QS3bAh2-QDxRyZbhBSKN2Mbr_hFcUEqhC4YgLIVm0JF8l9Wljrh0tcLL8K8g0GH0OfYd_eKXDgaZXv7tGCjC5B3UesBqN94tARWI5LX1E5xXAHqPNy0h0wqXmy0Rt4AhG8ASlVMNppPrnDQi1cwIlAigdx6a8nhFUpBxczeE6KkljQ-MqKGTFoqrf1BXTX6RYAD33Z3LVSW35jnHuOmbBV1k8j9E6uF3uX5VTFCpArVjRq0m2Tsb4y77BQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اگر به امنیت و cybersecurity علاقه دارید کتاب Web Application Security از Andrew…</title>
-      <link>https://t.me/devtwitter/14411</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14411</guid>
-      <pubDate>Fri, 18 Dec 2026 16:30:30 GMT</pubDate>
-      <description>اگر به امنیت و cybersecurity علاقه دارید کتاب Web Application Security از Andrew Hoffman رو هم دیجیتال و interactive کردم و میتونید بخونیدش و هایلایت کنید و نوت بردارید و ... کلی کارای دیگه. https://web-application-security-reader.vercel.app/ همه چیز روی مرورگر خودتون ذخیره میشه و میتونید بکاپ هم بگیرید. @DevTwitter | &lt; Mahdi MirMohamadi /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/RcqWHlWor4H47LqMSN8yIPLU272DGq-LtMRzGH6Ppq__5G0WIROdgbjXjuTv-6CQUXS9tev7o_c0NL6wuXcKvjuMC1z_JFXrxkBRGK9sTT_nDv82kwkTc1ZplSEzmm1aMWwjO0s9GfXURzvLkRdrns7ayr5YVQEafirkjrWwVt5o8GKj63xcDTkJ1R_D73sh5Sh3UmRsAEtkdOK0FFYfJ0YHrH62r0eiiqaCA-Tu-luie49yzGRC0qHiiX-_aYC7_hBwvrlDhfeDzwliBLmIE1Ovy5IpXP97K2IcMcFzk5Ik0EsORPqu2X2J1p3BWO2UgQbARouelSf16RZs7vdysw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>عکست را از رزومه بردار. در آمریکا و کانادا با همان عکس کنار گذاشته می‌شوی. آن‌جا…</title>
-      <link>https://t.me/devtwitter/14410</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14410</guid>
-      <pubDate>Fri, 18 Dec 2026 15:31:54 GMT</pubDate>
-      <description>عکست را از رزومه بردار. در آمریکا و کانادا با همان عکس کنار گذاشته می‌شوی. آن‌جا خیلی از شرکت‌ها رزومهٔ عکس‌دار را اصلاً بررسی نمی‌کنند، چون نمی‌خواهند به تبعیض در استخدام متهم شوند. سن و وضعیت تأهل هم همین حکم را دارد؛ چیزهایی که در رزومهٔ ایرانی کاملاً عادی است. ولی قاعده همه‌جا یکی نیست: 🇺🇸 🇨🇦 آمریکا و کانادا: بدون عکس، بدون سن و تأهل 🇩🇪 🇦🇹 آلمان و اتریش: معمولاً با عکس و تاریخ تولد 🇦🇺 استرالیا: بدون عکس و سن، با بخش معرف‌ها 🇹🇷 ترکیه: با عکس پرسنلی و تاریخ تولد 🇦🇪 امارات: با عکس و وضعیت ویزا یعنی رزومه‌ای که برای برلین درست است، در تورنتو رد می‌شود. ترجمهٔ رزومهٔ فارسی هم کافی نیست. برای شروع، در career.ir رزومهٔ انگلیسی‌ات را رایگان بساز: قالب تک‌ستونه که ATS می‌خواند، امتیاز ۰ تا ۱۰۰ با ایرادها، و دانلود PDF. اگر مقصدت مشخص است، نسخهٔ مخصوص ۱۸ کشور هم دارد که قاعده‌های همان کشور را رعایت می‌کند. 🔗 career.ir</description>
-      <enclosure url="https://cdn4.telesco.pe/file/i7o5JMdu5TQe5gIlU9DmStNWWwyZKOyiCxZVzhg5OvxY8j0OtwBLr6fO-XiRWNxuF1T-_Gl7JUxvUFcKOfW8HgyO3qO9YF7-j8LzDsVPFFT-TpqJjThtfhMNw59bzyiq1TWQBPT_tmTWYyauqb4YzXhZ940ELfxiTywATnOjYd_qwgalZ1f2acHEUe8c2ZHzIatjP8iDehRim8jcpCjPNfuT6OuNtQMiNkOoAWC5SrJqsGbFB3cBvPud8GJ0CgLn6sX0LifkMiUKxyd-pMyIasCFn6XWyF5-b9f-AWKy-wKJdqE_9Z298zTb1hdR_sAeFNkIuiHyzIDhndEFke8o4Q.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اومدم تا شش تا دانلود منیجر رایگان و متن‌باز معرفی کنم که می‌تونن جایگزین‌های خو…</title>
-      <link>https://t.me/devtwitter/14409</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14409</guid>
-      <pubDate>Fri, 18 Dec 2026 14:31:25 GMT</pubDate>
-      <description>اومدم تا شش تا دانلود منیجر رایگان و متن‌باز معرفی کنم که می‌تونن جایگزین‌های خوبی برای IDM در ویندوز باشن. 1. Prism Download Manager Windows | Linux | macOS https://github.com/FortoGraphy/prism-download-manager 2. AB Download Manager Windows | Linux | macOS | Android https://github.com/amir1376/ab-download-manager 3. Firelink Windows | Linux | macOS https://github.com/nimbold/Firelink 4. Mister Download Manager Windows | Linux | Android | macOS https://github.com/anefzaoui/misterdownloadmanager 5. FluxDown Windows | Linux | macOS | Android | iOS https://github.com/zerx-lab/FluxDown 6. Multron Download Manager Windows | Linux | macOS https://github.com/Multron-Community/Multron-Download-Manager @DevTwitter | &lt; Erfan /&gt;</description>
     </item>
   </channel>
 </rss>

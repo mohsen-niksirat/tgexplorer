@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧠 Ai2&apos;s next Olmo is a 72.6B MoE with only 4.1B active, trained on Google TPUs …</title>
+      <link>https://t.me/Prompt/1359</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1359</guid>
+      <pubDate>Sat, 19 Dec 2026 15:43:15 GMT</pubDate>
+      <description>🧠 Ai2&apos;s next Olmo is a 72.6B MoE with only 4.1B active, trained on Google TPUs Google Cloud and Ai2 co-trained it on 14T tokens. They claim about 70% less pretraining compute than dense Olmo 3 32B, and 69.1 vs 61.4 on OlmoBaseEval. Weights, data and recipes are all open. Research preview applications are open now, and the full release lands in early 2027.</description>
+    </item>
+    <item>
+      <title>🧱 Anthropic will have Claude refuse pretraining research, starting with its nex…</title>
+      <link>https://t.me/Prompt/1358</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1358</guid>
+      <pubDate>Sat, 19 Dec 2026 12:42:15 GMT</pubDate>
+      <description>🧱 Anthropic will have Claude refuse pretraining research, starting with its next Opus Reuters reports the target is &quot;compute multipliers&quot;, algorithmic tricks that cut the compute needed to train a model. • Claude will decline pretraining-related requests • Public models will be trained to improve more slowly at this kind of work • Chips come from a few factories and are easy to control, but ideas spread through papers and job changes So the lab is fencing off its own model from the one kind of research it can&apos;t police by export rules.</description>
+    </item>
+    <item>
       <title>🧠 Prime Intellect&apos;s INTELLECT-4 is a 284B open MoE with just 13B active, and it…</title>
       <link>https://t.me/Prompt/1357</link>
       <guid isPermaLink="true">https://t.me/Prompt/1357</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1339</guid>
       <pubDate>Thu, 17 Dec 2026 16:22:34 GMT</pubDate>
       <description>🔥 Mistral just dropped two new models as magnet links, no blog post attached Mistral posted torrents for NemoChonk.2026 in two sizes. Nano is 95B total with 7B active, and Flash is 422B total with 24B active. Both are MXFP4 quants. There&apos;s no license, benchmarks…</description>
-    </item>
-    <item>
-      <title>🔥 Mistral just dropped two new models as magnet links, no blog post attached Mi…</title>
-      <link>https://t.me/Prompt/1338</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1338</guid>
-      <pubDate>Thu, 17 Dec 2026 15:47:33 GMT</pubDate>
-      <description>🔥 Mistral just dropped two new models as magnet links, no blog post attached Mistral posted torrents for NemoChonk.2026 in two sizes. Nano is 95B total with 7B active, and Flash is 422B total with 24B active. Both are MXFP4 quants. There&apos;s no license, benchmarks or pricing yet, so all we have is the file names. It&apos;s a very French way to ship a 422B model.</description>
-    </item>
-    <item>
-      <title>💸 Open models won 2026 on cost, not ideology Ars Technica&apos;s explainer says Uber…</title>
-      <link>https://t.me/Prompt/1337</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1337</guid>
-      <pubDate>Thu, 17 Dec 2026 14:48:15 GMT</pubDate>
-      <description>💸 Open models won 2026 on cost, not ideology Ars Technica&apos;s explainer says Uber burned its whole year&apos;s Anthropic budget by April, and open-weights models only slightly behind the leaders started looking very good.</description>
     </item>
   </channel>
 </rss>

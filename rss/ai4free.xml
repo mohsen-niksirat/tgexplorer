@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/ai4free.xml" rel="self" type="application/rss+xml"/>
     <description>بررسی نکات کاربردی در زمینه ی هوش مصنوعی. لینک گروه:https://t.me/ai_club0</description>
     <language>fa</language>
-    <item>
-      <title>دوره‌های رایگان کلاد رو از دست ندید آکادمی کلاد برای افرادی که مایل هستند هوش مص…</title>
-      <link>https://t.me/ai4free/452</link>
-      <guid isPermaLink="true">https://t.me/ai4free/452</guid>
-      <pubDate>Wed, 16 Dec 2026 14:20:07 GMT</pubDate>
-      <description>دوره‌های رایگان کلاد رو از دست ندید آکادمی کلاد برای افرادی که مایل هستند هوش مصنوعی رو یاد بگیرن داره دوره های رایگان برگزار میکنه لیست دوره ها OFFICIAL ANTHROPIC COURSES → Claude 101: https://academy.claude.com/courses/claude-101 → Introduction to Claude Cowork: https://academy.claude.com/courses/introduction-to-claude-cowork → AI Fluency: Framework and Foundations: https://academy.claude.com/courses/ai-fluency-framework-foundations 🔹 FREE THIRD-PARTY RESOURCES → CCAO-F Study Guide and Practice Questions: https://github.com/preporato/claude-certification-guide → Free CCAO-F Practice Exams: https://certprep.kevinburns.de/ https://academy.claude.com/courses/claude-101 @ai4free</description>
-    </item>
+
   </channel>
 </rss>

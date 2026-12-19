@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🔍 Google Suspended a Startup&apos;s Whole Cloud Project A two-person startup in Riga…</title>
+      <link>https://t.me/Freelancer/1158</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1158</guid>
+      <pubDate>Sat, 19 Dec 2026 14:55:29 GMT</pubDate>
+      <description>🔍 Google Suspended a Startup&apos;s Whole Cloud Project A two-person startup in Riga says Google suspended its entire GCP project on 14 December over a suspected Gemini terms violation. The email did not say what the team did. Every API failed, from Cloud Run to Firebase Auth, and its phone agents for garages and parking lots did not answer calls for over six hours. ✔ Email cited section 17, which bars building competing models ✔ Backend moved to Azure from one container image ✔ Firestore emulator served as the production database ✔ Gate lists rebuilt from Excel and AI assistant logs ✔ Google replied after a Hacker News post, project is back ▶ Read the announcement Worth a look if all your backups sit in one cloud account. 💻 @internet</description>
+    </item>
+    <item>
       <title>🛡 1Password Autofill Menu Leaked Names, Emails and Card Digits Terra&apos;s security…</title>
       <link>https://t.me/Freelancer/1157</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1157</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1156</guid>
       <pubDate>Thu, 17 Dec 2026 14:01:33 GMT</pubDate>
       <description>🎮 Horizon Rewrites Minecraft 26.3 in Rust Horizon is a from-scratch Rust rewrite of Minecraft 26.3 that plays on existing worlds and servers. It is not an official Minecraft product. The project&apos;s own benchmarks claim a 3.5x faster start than modded Java and 38% more FPS than Java with Sodium. They ran on a Ryzen 7 9800X3D with an RTX 5080. ✔ Opens your existing saves as they are ✔ Plays on vanilla servers, Horizon servers and LAN ✔ Own mod system, plus shader packs ✔ Needs your own copy of Minecraft: Java Edition ✔ Windows, macOS and Linux ✔ LGPL 3 or later for the original code ▶ Open on GitHub Download only from playhorizon.dev or the repo&apos;s Releases. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🛡 Investigation: Kryptos Logic Code Powered Predator Spyware An investigation w…</title>
-      <link>https://t.me/Freelancer/1155</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1155</guid>
-      <pubDate>Wed, 16 Dec 2026 14:40:28 GMT</pubDate>
-      <description>🛡 Investigation: Kryptos Logic Code Powered Predator Spyware An investigation with Amnesty International&apos;s Security Lab says US firm Kryptos Logic provided the code that powered Intellexa&apos;s Predator spyware. Kryptos Logic is the firm that helped stop WannaCry in 2017 by finding a kill switch in the ransomware. Its CEO, Salim Neino, testified before Congress a month later about the danger of zero-day flaws. ✔ Based on court documents, internal corporate records and source code analysis ✔ Also draws on interviews with industry insiders ✔ Zero-days are flaws the developer does not know exist ✔ Kryptos Logic is based outside Los Angeles ✔ A new Kryptos Logic statement was added in a December 15 update ▶ Visit the website For anyone who follows the spyware and exploit market. 💻 @internet</description>
     </item>
   </channel>
 </rss>
