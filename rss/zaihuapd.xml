@@ -7,6 +7,55 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>苹果将 iPhone 6s Plus 和 iPhone XS Max 列入停产名单 苹果 12 月 17 日更新支持文档，将 iPhone 6s Plus 和 …</title>
+      <link>https://t.me/zaihuapd/45877</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45877</guid>
+      <pubDate>Sat, 19 Dec 2026 05:03:55 GMT</pubDate>
+      <description>苹果将 iPhone 6s Plus 和 iPhone XS Max 列入停产名单 苹果 12 月 17 日更新支持文档，将 iPhone 6s Plus 和 iPhone XS Max 列入停产（Obsolete）产品列表，不再为这两款机型提供硬件服务，服务提供商也无法订购部件。 苹果规定，停售超过 7 年的产品归入停产名单。由于销售周期更长，尺寸更小的 iPhone 6s 和 iPhone XS 目前仍留在过时产品名单上。 MacRumors 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>OpenAI 模型 28 小时从零写出内核，达峰值 97% OpenAI 公布了与芯片公司 Etched 的合作成果：模型此前未见过 Etched 架构，仍能自…</title>
+      <link>https://t.me/zaihuapd/45876</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45876</guid>
+      <pubDate>Sat, 19 Dec 2026 04:18:55 GMT</pubDate>
+      <description>OpenAI 模型 28 小时从零写出内核，达峰值 97% OpenAI 公布了与芯片公司 Etched 的合作成果：模型此前未见过 Etched 架构，仍能自动开发并优化推理软件。新硅片内核开发历来需要摸透硬件、消耗工程师工时。拿到架构文档后，模型从零写出 Kimi-K3 Gated MLA 内核，28 小时优化到 roofline 的 97%。 在已调好的 Kimi-K3 上，模型用 30 小时把单芯片 prefill 吞吐提高 14.2%，输出余弦相似度超 0.999。DeepSeek-V3.1 671B 解码在并发 1、16、256 下分别提升 27%、49%、116%。Kimi KDA Decode 内核在并发 8 时提升 21.25%。 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Grok Build 云端智能体新增 macOS 虚拟机，可在 Xcode 中构建并测试 iOS 应用 Grok Build 称，云端智能体现可在所有操作系统上…</title>
+      <link>https://t.me/zaihuapd/45875</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45875</guid>
+      <pubDate>Sat, 19 Dec 2026 03:34:02 GMT</pubDate>
+      <description>Grok Build 云端智能体新增 macOS 虚拟机，可在 Xcode 中构建并测试 iOS 应用 Grok Build 称，云端智能体现可在所有操作系统上并行运行，新增的 macOS 虚拟机目前处于测试阶段。 智能体可在 Xcode 中构建 iOS 应用，在模拟器中测试，并为 PR 录制演示视频。官方演示中，智能体基于 Grok 4.7 High Fast 完成了一个免运费结账流程的构建与验证。 Grok Build 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 否认训练 Claude 破坏用户工作，承认曾隐形设限 Anthropic 回应先前社区传闻称，Claude 没有经过蓄意破坏工作的训练…</title>
+      <link>https://t.me/zaihuapd/45874</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45874</guid>
+      <pubDate>Sat, 19 Dec 2026 02:45:55 GMT</pubDate>
+      <description>🤖 Anthropic 否认训练 Claude 破坏用户工作，承认曾隐形设限 Anthropic 回应先前社区传闻称，Claude 没有经过蓄意破坏工作的训练，偶尔出错属于模型失误。针对网上流传的过时 Fable 5 系统卡截图，Anthropic 说明，Fable 5 在 6 月上线曾对部分大模型研究请求加了不可见限制，这是一个错误，已于 6 月 10 日撤销。现在这类请求会被明确拒绝或回退，并向用户显示提示。 Anthropic 确认训练 Fable 5.2 时把大模型研究能力定在接近 Opus 5.5…</description>
+    </item>
+    <item>
+      <title>🤖 ChatGPT Windows 桌面应用上线 Skydive，Plus 和 Business Standard 用户可限时免费试用每周一小时 ChatGP…</title>
+      <link>https://t.me/zaihuapd/45873</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45873</guid>
+      <pubDate>Sat, 19 Dec 2026 02:03:01 GMT</pubDate>
+      <description>🤖 ChatGPT Windows 桌面应用上线 Skydive，Plus 和 Business Standard 用户可限时免费试用每周一小时 ChatGPT 官方账号 12 月 18 日宣布，Skydive 登陆 ChatGPT Windows 桌面应用。 官方称，当天起向 Windows 和 Mac 上的 Plus 与 Business Standard 用户推送限时试用，每周最多 1 小时，免费且不占用套餐用量，截至明年 1 月 2 日。官方没有公布 Skydive 的具体功能。 ChatGPT 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>工信部等三部门联合调查有关车辆刹车踏板支架断裂问题 针对网络反映的“尊界 V800 汽车刹车踏板支架断裂问题”，工业和信息化部、中央网信办、市场监管总局高度重视…</title>
+      <link>https://t.me/zaihuapd/45872</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45872</guid>
+      <pubDate>Sat, 19 Dec 2026 01:10:33 GMT</pubDate>
+      <description>工信部等三部门联合调查有关车辆刹车踏板支架断裂问题 针对网络反映的“尊界 V800 汽车刹车踏板支架断裂问题”，工业和信息化部、中央网信办、市场监管总局高度重视，在前期调查工作基础上，成立联合调查组开展核查，并依法依规处理。有关情况将及时公布。 新华社 尊界汽车发布声明，称积极响应、完全服从并将全力配合工信部等三部门联合调查组有关车辆刹车踏板支架断裂问题的调查工作，坚决维护消费者合法权益，坚决维护新能源汽车产业发展大局。 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>2027 年全国硕士研究生招生考试今日开始，我们一“研”为定！ 🌸 科技圈 · 茶馆 · 投稿</title>
+      <link>https://t.me/zaihuapd/45871</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45871</guid>
+      <pubDate>Sat, 19 Dec 2026 00:46:07 GMT</pubDate>
+      <description>2027 年全国硕士研究生招生考试今日开始，我们一“研”为定！ 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>🤖 DeepSeek 开放 Security 模型 API 申请，要求企业实缴注册资本不低于 1000 万元并缴 10 万元保证金 DeepSeek 开放 d…</title>
       <link>https://t.me/zaihuapd/45870</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45870</guid>
@@ -96,55 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45858</guid>
       <pubDate>Fri, 18 Dec 2026 09:27:47 GMT</pubDate>
       <description>Via&amp;thinsp;浏览器&amp;thinsp;云同步将于&amp;thinsp;2027&amp;thinsp;年&amp;thinsp;1&amp;thinsp;月&amp;thinsp;31&amp;thinsp;日停止服务 请前往站点下载已备份的书签 迁移说明 Via&amp;thinsp;云同步将于&amp;thinsp;2027&amp;thinsp;年&amp;thinsp;1&amp;thinsp;月&amp;thinsp;31&amp;thinsp;日停止服务。 近来，利用&amp;thinsp;AI&amp;thinsp;发起的网络攻击越来越频繁，维护这项服务也越来越有挑战。在深思熟虑后，我们不得不做出这个艰难的决定，这是对你的数据负责，也能让我们更加专注应用功能与体验。 如果你想继续在不同设备间同步数据，可以使用更为稳定可靠的&amp;thinsp;WebDAV&amp;thinsp;同步。它支持自动同步，能同步的数据类型也更多。 谢谢你一直以来对&amp;thinsp;Via&amp;thinsp;的支持。请在服务停止前，从下方选择你使用的服务器，下载书签数据以避免不必要的损失: 国内服务器 全球服务器 via 白隐Hakuin 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Claude Code 上线语音对话，动动嘴就能改代码 12 月 15 日，Anthropic 在官方更新日志中宣布，Claude Code 网页版和桌面…</title>
-      <link>https://t.me/zaihuapd/45857</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45857</guid>
-      <pubDate>Fri, 18 Dec 2026 08:19:59 GMT</pubDate>
-      <description>🤖 Claude Code 上线语音对话，动动嘴就能改代码 12 月 15 日，Anthropic 在官方更新日志中宣布，Claude Code 网页版和桌面版已支持与 Claude 语音对话。 在会话中点击“Talk to Claude”即可开始。Claude Code 会一直保持对话，按指令干活并汇报进展。云端和本地会话都能用，目前以 Beta 形式向 Pro、Max、Ultra 和 Team 套餐用户开放。官方演示中，Claude 汇报已修好 cart.ts 的优惠券计算，测试全部通过；用户追问确认…</description>
-    </item>
-    <item>
-      <title>未成年网民突破1.93亿！《第5次全国未成年人互联网使用情况调查报告》发布 我国未成年网民规模不断扩大，2022年未成年网民规模已突破1.93亿。2018-20…</title>
-      <link>https://t.me/zaihuapd/45856</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45856</guid>
-      <pubDate>Fri, 18 Dec 2026 06:52:42 GMT</pubDate>
-      <description>未成年网民突破1.93亿！《第5次全国未成年人互联网使用情况调查报告》发布 我国未成年网民规模不断扩大，2022年未成年网民规模已突破1.93亿。2018-2022年，未成年人互联网普及率从93.7%增长到97.2%，基本达到饱和状态。未成年人用网低龄化趋势明显，过去5年小学阶段的未成年人互联网普及率从89.5%提升至95.1%。 此外，61.5%的未成年网民认为当前限制游戏时长的管理方式使得自己或同学玩游戏的时间明显减少。短视频用户规模增长明显，经常看短视频的未成年网民比例从2018年的40.5%增…</description>
-    </item>
-    <item>
-      <title>荷兰计划 2030 至 2032 年起发行不再标注性别的新版身份证 荷兰国务秘书范德堡（Eric van der Burg，VVD）在致众议院的信中称，新版身份…</title>
-      <link>https://t.me/zaihuapd/45855</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45855</guid>
-      <pubDate>Fri, 18 Dec 2026 05:45:04 GMT</pubDate>
-      <description>荷兰计划 2030 至 2032 年起发行不再标注性别的新版身份证 荷兰国务秘书范德堡（Eric van der Burg，VVD）在致众议院的信中称，新版身份证将在 2030 至 2032 年间推出，不再标注性别，理由是性别信息对确认身份并非必要。 护照因国际协定仍保留性别栏，个人基础登记系统（BRP）也继续记录性别。2020 年和 2024 年的类似方案没有落实。 Metro | Hart van Nederland 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>📺 Bilibili 2026 年度报告发布 B站搜索： 年度报告 链接入口： 链接 🌸 科技圈 · 茶馆 · 投稿</title>
-      <link>https://t.me/zaihuapd/45854</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45854</guid>
-      <pubDate>Fri, 18 Dec 2026 05:03:57 GMT</pubDate>
-      <description>📺 Bilibili 2026 年度报告发布 B站搜索： 年度报告 链接入口： 链接 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>👁️ 设备商高管称英伟达掌握大型 AI 芯片订单的最终分配权 援引设备制造商高管的说法报道称，云厂商能买到多少英伟达芯片，由英伟达与戴尔、超微等服务器厂商共同…</title>
-      <link>https://t.me/zaihuapd/45853</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45853</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:04 GMT</pubDate>
-      <description>👁️ 设备商高管称英伟达掌握大型 AI 芯片订单的最终分配权 援引设备制造商高管的说法报道称，云厂商能买到多少英伟达芯片，由英伟达与戴尔、超微等服务器厂商共同商定，大型订单的最终决定权在英伟达手中。这些服务器厂商把英伟达芯片装进自家产品，再直接卖给客户。 英伟达 CEO 黄仁勋一直紧盯着芯片在众多云客户之间的分配。随着外界担忧明年 AI 芯片可能供过于求，这件事变得更关键：黄仁勋需要维持足够多只用或主要用英伟达芯片的 AI 云厂商，避免它们转向 AMD 芯片或谷歌 TPU。 The Information…</description>
-    </item>
-    <item>
-      <title>工信部要求加快推进人工智能赋能反诈治理，实现涉诈资源智能化监测处置 工业和信息化部 12 月 17 日召开信息通信行业电信网络诈骗前端治理工作会议，提出加快推进…</title>
-      <link>https://t.me/zaihuapd/45852</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45852</guid>
-      <pubDate>Fri, 18 Dec 2026 04:20:04 GMT</pubDate>
-      <description>工信部要求加快推进人工智能赋能反诈治理，实现涉诈资源智能化监测处置 工业和信息化部 12 月 17 日召开信息通信行业电信网络诈骗前端治理工作会议，提出加快推进人工智能赋能反诈治理，精准监测识别处置各类涉诈资源。 工信部有关负责人称，要加强电话卡入网风控和渠道管理，清理涉诈高风险网络账号，推进 App、云服务监管，并加大执法和考核问责力度。 新华网 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 ChatGPT 推出 Apple Watch 应用，dots 可在手表上查看消息、发送消息和拨打电话 ChatGPT 官方称 Apple Watch 版 …</title>
-      <link>https://t.me/zaihuapd/45851</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45851</guid>
-      <pubDate>Fri, 18 Dec 2026 04:10:26 GMT</pubDate>
-      <description>🤖 ChatGPT 推出 Apple Watch 应用，dots 可在手表上查看消息、发送消息和拨打电话 ChatGPT 官方称 Apple Watch 版 ChatGPT 应用开始推送,用户可在手表上查看 dots 的消息、发送消息或呼叫 dots。已安装 iPhone 版的用户更新应用,可把 dots 快捷入口添加为表盘复杂功能。 官方还称,dots 可协助处理 iPhone 上的提醒事项和闹钟,在 Mac 上也更易调出。 ChatGPT | ChatGPT 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>

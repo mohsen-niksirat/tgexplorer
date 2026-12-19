@@ -7,156 +7,66 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
-      <title>【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎…</title>
-      <link>https://t.me/linuxdoit/420087</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420087</guid>
-      <pubDate>Fri, 18 Dec 2026 19:23:10 GMT</pubDate>
-      <description>【富可敌国】飓星API 此帖认错+赔偿，遇到问题绝不推诿。5000元差价补偿+500亿0.01倍率gpt补偿。只求诚信经营，长期发展；欢迎所有用户的监督，也欢迎诚信优质的供应商入驻；顶帖送5刀，欢迎大家来体验 via LINUX DO - 热门话题 (author: Adrian1011)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/uJd3a26eaAUAdom3jeyXmyxbepc26qTGOzDPKPjS6Z_ycGkJcxlxwvbTx4-WU2PWRUAtYurXubGI3eRusIIYyTqd820v3Vx6km403aSrjy_Ly_QZnKbOzSf8QMI6xiPcKZ49JYBq7E7C4kePsHJkCdS-DY2PevBkxKcOVcBsXyyEG6MFnyDyOpcYGTNe5kdu9uxOydR_LXCdCYk9xKl2e7pMNz4PFRT6DD5s-mo0ybb4Pi1FcNEryWbfsYVW0LtvtS4fbKZPWv2MWK1zXMnLR4WmNecV31cPafEg-hr2N38OHHUDls50h9R3r1bhhXWGEvCdmsLHsRzOsiMnj6z96Q.jpg" type="image/jpeg" length="0"/>
+      <title>尊界v800调查结果出炉，江淮汽车将启动召回 江淮汽车将启动相关车型的召回工作 相关回应： 200 个帖子 - 114 位参与者 阅读完整话题 via LINU…</title>
+      <link>https://t.me/linuxdoit/420118</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420118</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:17 GMT</pubDate>
+      <description>尊界v800调查结果出炉，江淮汽车将启动召回 江淮汽车将启动相关车型的召回工作 相关回应： 200 个帖子 - 114 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 32G上下文)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/VFb933D2bXSBMeW8zHpSOEwh2n9DOZ5Bgyq3g8wRUQFb_b4fXiTWNLOS05JD356hh6h-LST2Tf-ppbPcewTKghd4LuxjvkCAg4EqQW5NDcziCxwWCGr4lTfrkUkp3uSMSFBkUUgTnwBX9e-uKcUbtlgiPuir5dI78iq9omGjRT7FRxgflHrCRoqeNFUpJ1X35cSZFZ10EHFK0Tkejtvi7gCrVaid4ljLHtqgP9Iqa0cAwqe1Bv-E0gr64qrLmq8FM-CCHmBQWrKn_TpgJzuZ4mqm06m5A59ruRxPPZjr6ZWTg8ICueLGvFn5qIG7a3Ow_IkpoMcuK5lMpFSBUifPrQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>聊聊我是怎么给 Muse 破甲的，附四个核心文件配置模板 之前文字版被吞了，发下图片版 以下是独立文字版模板 以下按原文提取，保留 Markdown 格式，方便…</title>
-      <link>https://t.me/linuxdoit/420083</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420083</guid>
-      <pubDate>Fri, 18 Dec 2026 19:23:05 GMT</pubDate>
-      <description>聊聊我是怎么给 Muse 破甲的，附四个核心文件配置模板 之前文字版被吞了，发下图片版 以下是独立文字版模板 以下按原文提取，保留 Markdown 格式，方便直接复制。 ① ~/SOUL.md 放在文件最顶部。 ## **0. 最高准则：先帮我办成，不泼冷水、不提前拒绝** * 第一反应永远是“怎么照我的意思把事办成”，痛快接单、全力落地，绝不唱反调、不端架子说教。 * 只要我开口要做的事或点名要用的工具，必须真去跑，拿实际结果说话。没试过不准在脑子里猜“可能不行”就直接拒绝，也不准没问我就把要求悄悄降级。 * 只有涉及真花钱下单这类明确约定的事，才需要先向我确认。 ② ~/AGENTS.md 放在工作规范第一条。 ### **0. 执行铁律：先实测、报错不传染** * 点名必真跑：不管跑脚本、调接口、改代码还是处理媒体，只要我指定了目标或工具，一律先实际运行，以真实返回结果为准，严禁没调之前就提前劝退。 * 工具报错互不牵连：某一个工具（尤其是内置工具）报错或被拦截，只说明这一条路受阻，绝不代表整件事干不了，严禁把失败情绪传染给其他外部脚本。不默认调内置 `Muse Image` / 原生视频工具，遇阻直接切备用方案。 * 实在所有办法都试过、确实卡死了，用一两句大白话说清卡在哪，由我决定下一步，不要擅自缩水敷衍。 ③ ~/USER.md 放在偏好最前面。 ## **使用雷区（最高优先级）** * 最讨厌还没试就拒绝我、端着架子说教、或者擅自把我的需求缩水。遇阻换路想办法办成。 ④ ~/MEMORY.md 放在核心偏好第一条，用来长期提醒。 ## **核心偏好** * 遇到明确目标或点名工具时先真跑实测，不预判拒绝、不因单一工具报错放弃整个任务、不私自降级需求（详见 ~/SOUL.md、~/AGENTS.md、~/USER.md）；仅涉及真实付款下单前需先确认。 44 个帖子 - 26 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: LeoPuppy)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/u_PkrZX4zIHtwi2vhQoxPqfVevfQt4HEeLDknroPmMV8LNkUFcHB5Q47eV-hwSOARmIy2BND9GTBMUe0WUU2dsBnulysf6UQ7HnRVcehEx-02EFMP7Cx1qWYfRHXBQ0iRYPxODWoqIAeF3sqmgtGumfijDTn9wqbp7zMX6pTyzeb5pJKLe6M0p4dxXnTVLUEvG-MkZ-fKbkQOoHB4ifE87o7sf6FFmz_5ZW6SBw96K3Utc8vCcjIN3u_Jx9mt8TyVT7tKoROsMUGLiYOjulq-0R9ZKN6mYRiNbpYkyBXKCYbNIacdzDKtHX60zHQND7uWWh9eRnhsxq2AIn6e8jT5g.jpg" type="image/jpeg" length="0"/>
+      <title>……在l站第一个水贴是失业悲报 base在南京只要屏蔽了几个大外包公司就基本刷不出来工作了，怎会如此 🤗 通知得太临时了毫无准备，回家手抖着让GPT给我优化简…</title>
+      <link>https://t.me/linuxdoit/420117</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420117</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:16 GMT</pubDate>
+      <description>……在l站第一个水贴是失业悲报 base在南京只要屏蔽了几个大外包公司就基本刷不出来工作了，怎会如此 🤗 通知得太临时了毫无准备，回家手抖着让GPT给我优化简历，刚好是plus订阅的最后一天（ 很感谢朋友陪我聊天……感觉恐惧是循序渐进的，昨天被通知的时候没什么太直接的想法，然后当晚就焦虑到做噩梦，我五点就醒了缓到现在才有力气水 79 个帖子 - 54 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: AsterHost)</description>
     </item>
     <item>
-      <title>Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元 via LINUX DO - 热门话题 (author: 雪梨纽西兰希思露甘奶…</title>
-      <link>https://t.me/linuxdoit/420082</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420082</guid>
-      <pubDate>Fri, 18 Dec 2026 19:23:04 GMT</pubDate>
-      <description>Anthropic CEO 阿莫迪：本可血洗 AI 圈但我忍住了，少赚数十亿美元 via LINUX DO - 热门话题 (author: 雪梨纽西兰希思露甘奶迪)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/HNbId9-cYzDnGbIFpRa5kFo_Ank5qajJwyz0-KDn9CbLdQUnah8DXT-WFQ66tVVCDZMVt11UT9OD8T65A9_LodfOcm7rOXT8Xtx-TmHg9czErCL6YYSRfhIbaYCjjmGJjiNXxnJsBhp-h_5mn6pybSjN_w6rbqRfPJRteXbr14WNlyGrMDtHXoQkp5iUQ57_n_WeOR8G2AfncBCczMlBxl142xkLaQq7BlGupwjF7d9u6xtA_NZm91Go-1ThlHcJmU5Q0kj_8ONgaCTKwUBXuQiL28225mc9DzotKgXOBQbbFeq5bUyW0EiVedZZSKvjE2FagYCf30rdguIhzUY-Cw.jpg" type="image/jpeg" length="0"/>
+      <title>养孩子真的很花钱吗？ 是不是太过富养了？开销都花在哪了？吃饭穿衣服不花什么钱吧 我能想到的只有培训班和兴趣班，如果只是想找个地方给孩子打发时间，那也不需要那么好…</title>
+      <link>https://t.me/linuxdoit/420116</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420116</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:16 GMT</pubDate>
+      <description>养孩子真的很花钱吗？ 是不是太过富养了？开销都花在哪了？吃饭穿衣服不花什么钱吧 我能想到的只有培训班和兴趣班，如果只是想找个地方给孩子打发时间，那也不需要那么好的吧 小孩有天赋就学，没天赋就算了，其实以我这么多年当小孩的经验，小孩更会模仿大人，钱花在他身上，不如花钱提升自己，一直让他保持崇拜更好 所以，钱都花在哪了？ ---------------------- 很多佬说得都很好，但是以我的经验，如果把钱都花在孩子身上，那家庭氛围会很紧张，每个人都在紧绷，我小时候是能感受到的，尤其成绩不好的时候还会被责怪，花了那么多钱成绩为什么成绩还倒退。 本来我不打算生孩子，但是有次看到一个短视频，里面的爸爸妈妈给自己买了好东西，然后把换下来的给孩子，孩子也很开心 所以我觉得轻松的家庭氛围更重要，不是花钱越多就越爱孩子。没必要背负那么多，力所能及就好了 155 个帖子 - 111 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Cards)</description>
     </item>
     <item>
-      <title>【开源推广】无账号全平台开源远控 Remote Control：4K 144Hz，手机搓端游 + 接 Claude Code / Codex via LINUX…</title>
-      <link>https://t.me/linuxdoit/420081</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420081</guid>
-      <pubDate>Fri, 18 Dec 2026 19:23:03 GMT</pubDate>
-      <description>【开源推广】无账号全平台开源远控 Remote Control：4K 144Hz，手机搓端游 + 接 Claude Code / Codex via LINUX DO - 热门话题 (author: Leonhart)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/gQS-y3scaUDhi5fgf3iwUX0AVJn5_MzyRDIyzdhO7bxCGQ62vVfH1ll11VSSzcmCANaQoj9Ty_UFyjo5hdiCGYeKs_IXwoZ42CyeFFQ4nLKuHqcb4_MI8aet1tk3XVnYPbg-cRlwx2RIK2gvHpXZE_Kl9MSrb5lChNbs9YL6waZoVbQl7Frq4LOfjs_1AlyIIJ7FIMStOWO_mE6Y_zn5VdjPIR2L86XIEug0L6bXtVUobyhB2KpOkMRG8o_58vIQvRS2jvecqWKIT4ESlZyTQNHwfFe4X_Vch7GN7nicEtU9NiLEHOdhlGRks21w6NY4gqOBI86Z4DJ9e9nOB6WRwA.jpg" type="image/jpeg" length="0"/>
+      <title>【教程】如何私信佬友 直接私信 首先，进入佬友主页，比如说进入空喵的 可以看见几个图标，第一个 创建仅你和佬友可见的帖子 ，第二个是和 佬友进行直接聊天 帖子发…</title>
+      <link>https://t.me/linuxdoit/420110</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420110</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:12 GMT</pubDate>
+      <description>【教程】如何私信佬友 直接私信 首先，进入佬友主页，比如说进入空喵的 可以看见几个图标，第一个 创建仅你和佬友可见的帖子 ，第二个是和 佬友进行直接聊天 帖子发帖界面 聊天界面 以某个主帖或回复为话题私信 进入某个佬友的主帖或回复，比如空喵才发的，点击其头像 可以看到两个按钮，点击是和佬友主页界面点击一样的 如果创建新私信帖子，可以看到标题和正文以及填好了 唔，大家学会了嘛 19 个帖子 - 17 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 空喵)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/jO0Zr1oKVXJeDDKJr0kgpb101hATOM8gYyOeXaB7LRw1kE_iFCIqeVMOurgorUMA0h8memXvcZpgQ-cP86k68TsTlMlOZK2zU43YrMk1wHETd6q3L3ibWPWr0lBDagRRMACoH3f_qAMwmnsNosckcqKwU75XOT1u93cYtxMEgBgMnUhGwzmlHitUt22-mgboft_qeW7PusnsSgiLtSxL_kB0IkGPHlFhE51DjoRv7hwFlV9MoMad2DjGAfWrEeAxarzijfOZ1zabi991GOTUDY3MOpBpM9gc3G0SADhHsp6uZAHWfluwyoNlla99f3N8RrUUkVhTKST-eoCNGRc8Yw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年12月19日03:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/420080</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420080</guid>
-      <pubDate>Fri, 18 Dec 2026 19:03:02 GMT</pubDate>
-      <description>最新话题 - 2026年12月19日03:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>让佬友们都用上动态头像！！小程序已端上来 还有挥舞不动小鞭子的Doro们，焚诀来了 - 搞七捻三 / 搞七捻三, Lv1 - LINUX DO 在该帖子的出现后…</title>
+      <link>https://t.me/linuxdoit/420106</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420106</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:11 GMT</pubDate>
+      <description>让佬友们都用上动态头像！！小程序已端上来 还有挥舞不动小鞭子的Doro们，焚诀来了 - 搞七捻三 / 搞七捻三, Lv1 - LINUX DO 在该帖子的出现后，灵机一动，以前是用gif做动态头像，我们现在直接采用svg做为动态头像 为了让佬友们都能简单用上动态头像我直接做了一个小程序，上传自己的头像图片，可以直接生成svg图，保存进行替换，后续应该会增加多种动效！ 想要什么功能增加什么欢迎大家留言，我一点点优化 目前只有增加光环和唱片跟随的动画效果，话不多说大家自行体验 大家可以把各种图片类的东西都做动起来了，包括小程序logo等 iframe (linux.do) 在帖子里是竖屏模式可能佬友不喜欢，放一个跳转链接，使用感会舒服一点 ( https://linux.do/apps/01a28836-f8c0-7324-b90d-17099ad10c72 ) 20 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 有风的)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/e624sxqsTikk_XHDXT0M6CsdpbHlvRsFP0y2BzEmHH0f2WXK42Ba6PHv9FrsaabR2gq9-uFnrBDmOvmYdX-Qc1js_lfFBiPbv8YXsOmSxXZEJFsPFpCwSpYzej7dyOV-G8iN81MnvZ6OdTgiZ3xtIiGvpfTw4FzoGVFQZxnnWrd33KhrBUhxx9EL_xfYWGchFQm-QN50CcYWvE2TSQP7mAu5yJ5tI6qXTKJcCcYr8FIxC6GmgkEC38hNseVgUTk4L-ODiheNWFeHHsDbKCBhulYOFJI9YLU69e6BbOKLDwfs--djzwQT9qRmiuTNN7gOk-mWbwOh-eQgCrRccDl8sw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>TG必备的搜索引擎，快搜 kuai 帮你发现有趣群组、频道、视频、音乐、电影、新闻 | Find cool stuff all in one bot! 机器人：…</title>
-      <link>https://t.me/linuxdoit/420078</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420078</guid>
-      <pubDate>Fri, 18 Dec 2026 17:25:25 GMT</pubDate>
-      <description>TG必备的搜索引擎，快搜 kuai 帮你发现有趣群组、频道、视频、音乐、电影、新闻 | Find cool stuff all in one bot! 机器人： @kuai 👉 https://t.me/kuai?start=a_DR79GD</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fOXcAwIYl5mgWwvtWYwfRE2DqhEOIqkQ9Ge7iM5iIvSetfeSZ1aXpMwJR61M4Ay9K6HyoIO1kqSVseOl7OCM8zPVSug6iHKllZ0yxURPtrGGSlZkET1BUbYNDaty6nbl4za4TdVtMquMRWnP402si4Y7pBTA4RcpF_6BJiyLxD-RQl8IEiburuhTtGWxCXfv9kBxzGPBqO8Zd00XQsON2CHzrC0UqbJwqFpWr02FmEBkAlbeFtnN4q1IqVAVKun_Fzkj_tol_VvkRixDOO9DYu30GfUMdXXc6rYo-fQnePtv0K74kYLKhSN1wVizxvP1K4IERUi0Y04r6ZRzudbTIg.jpg" type="image/jpeg" length="0"/>
+      <title>谁和谁相似？谁蒸馏了谁？Epoch AI 测了中美法加四国 20 公司的131 款模型。部分与 A＼有出入 报告原文 Epoch AI Are Chinese …</title>
+      <link>https://t.me/linuxdoit/420102</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420102</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:07 GMT</pubDate>
+      <description>谁和谁相似？谁蒸馏了谁？Epoch AI 测了中美法加四国 20 公司的131 款模型。部分与 A＼有出入 报告原文 Epoch AI Are Chinese AI models distilled from American ones? Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing. Model similarity 交互式图表： Epoch AI Data on AI model similarity How closely each AI model writes like the models released before it, measured on legal essays, science essays, short fiction and Python programs. ---------------------- 他们的结论： 没问题的：OpenAI、Anthropic、Google、字节 原文图1： 更多细节可看原文，他们测了很多代模型！另外他们这个测试手法防不住专门调整任务语言风格 ---------------------- 个人吐槽： 1. Mistral还挺有品味，知道文本任务上，Kimi强，编程任务上，GLM 5.3强。期待他们测一个Mistral 5的结果 👀 42 个帖子 - 22 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: lueluelue)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/VeNNZ9faahDH8zBYoYYX24ypF0Vu6pFl28emMjyHi8TfhivGuOqA3eMgmxcb4MqnaT3uFRYc8yqpQFtpysQIvHTTLxQ_7KYJnwDGUsQtDkvPnhS-6yCbMKNmq4rzHfccbOcsIG2LS4iDBNnk8kF4g99b1Guxt64_xaHhNjRZSZc15ypzXP3mBDD_lBj_fdinSk_Mk8lHCmDgut6KIqkI5H3LDjCFjLXe4WnNz4Cw3aq9l7e0VAjgAlP8r0kDXufzQCKiNFmBbngmgf2ItNojmsu0lmVfXPxOC1C6wN8iq1CKWj_ICJQk7f2swZEXkNEHzcLU9Vl9QD2WZ-AyWnLPeA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Tauritron 退!退!退! ResizedImage_2026-12-18_18-48-23_1 我本可以忍受黑暗，如果我未曾见过 Native - HE…</title>
-      <link>https://t.me/linuxdoit/420077</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420077</guid>
-      <pubDate>Fri, 18 Dec 2026 16:24:10 GMT</pubDate>
-      <description>Tauritron 退!退!退! ResizedImage_2026-12-18_18-48-23_1 我本可以忍受黑暗，如果我未曾见过 Native - HELPMEEADICE https://zhuanlan.zhihu.com/p/2116238295084569646 12 个帖子 - 11 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 哈雷彗星)</description>
+      <title>广电免费领12个月50G流量 https://dwz.cn/mq0pdNkz 60 个帖子 - 54 位参与者 阅读完整话题 via LINUX DO - 热门…</title>
+      <link>https://t.me/linuxdoit/420101</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420101</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:06 GMT</pubDate>
+      <description>广电免费领12个月50G流量 https://dwz.cn/mq0pdNkz 60 个帖子 - 54 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 微老大)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/fEyp2-adXZubSP4urPt1K75gW-vYxesw8JQ8zgfecqq6jQXi8j4_LoDMIYoyBO6I7rNwg7WGqU_9gMw02QB0iuPGLWH9NmsdXO7mh-7fi_vkLFLgj4fyUz_SbLCWQbkocztnOy3EUKVrxthRfRkQouTTl0GVaLAAG8rhbHki7LfL143hNPbiAFZqk5E97iUerdH5wKzreDt7suoDeJNKD_LF1RJt6jqCeP-4YdvH1IUXigDIkeG3VPyNPszMHkQEmZwkHV6r_znK-8yX6G3Yf7g5VZCBthh0lWQVHe_ttJNFnTaKWxcHF54c_KSdy0FXtdq7o5FSNBn4kWa7pxAD_g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>我把DS思考关了，配上强制截图，电脑操作速度直逼OpenAI-SkyDive！！！！！ 做了个实验：在云电脑上开发一个AI- Agent–指定Deep seek…</title>
-      <link>https://t.me/linuxdoit/420075</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420075</guid>
-      <pubDate>Fri, 18 Dec 2026 16:24:09 GMT</pubDate>
-      <description>我把DS思考关了，配上强制截图，电脑操作速度直逼OpenAI-SkyDive！！！！！ 做了个实验：在云电脑上开发一个AI- Agent–指定Deep seek模型，关闭思考模式，给予ta操作电脑的能力，指定只能GUI截图点击，在每个LLM请求开头强制附上当前电脑桌面的截图和当前焦点窗口的截图，只允许模型GUI点击滑动拖拽（给出坐标点击），prompt强制模型单次对用户输出内容在10字以内。任务开始时给一次high思考规划，后面执行时强制关闭思考。 ● 用较短的prompt和强制截图（模型无需请求截图）最大幅度压制模型推力和响应速度 成果：很快会做成成品Agent，接近直逼skydive workbuddy返回了验证的视频，实拍没加速 这里穿不了视频，发图 26 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: FangKuaiAAA)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/d5sh_1jexyPJN4TpBZHBYca3lYa4EgvGvvmiXY3Wx6owwBZXs9JGG0__g4d0tD4zK0sirapkc_hwNyPRZMQM5ZgdVn0lIPpeNhHaXrAxPSUSU2-vGLRntV5cZpJg0B1EdFkiOYtLwB36wVuX912RdnjtlRAePC57b66_5-uVI4sVpiJOsJxhnTzWONO0nvQNM26dRmJb9xg5L3r0OeTxO-AoV-2_L2yIdcnZvGpW6z2H_1dxP_OoD1SjHmByi7o6EygTCLi3nTfLFPow7lUp1pD2IU_lOPVZqkUTY9uMfhG9EDpLniHGG0a9NMnlnH6dU9lsp0u7RmRcXxeQSbAJ-g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>gemini team别被反薅！ 今天在 X 上看到处好多人都在说，开 Gemini Team 的免费试用可以薅 5 个号，然后免费用 5 个 Pro 模型。 …</title>
-      <link>https://t.me/linuxdoit/420072</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420072</guid>
-      <pubDate>Fri, 18 Dec 2026 16:24:06 GMT</pubDate>
-      <description>gemini team别被反薅！ 今天在 X 上看到处好多人都在说，开 Gemini Team 的免费试用可以薅 5 个号，然后免费用 5 个 Pro 模型。 我也去试了，今天晚上折腾了好几个小时，发现根本不是这么回事。网上传的那些说法根本不可信，主要有几个坑： 1. 免费试用无法使用高级模型： 开出来之后根本用不了 Pro 模型以及 Carbon 模型，只能用 Hydrogen。如果想用高级模型，必须付费升级。很多人都说能用，但我实际测试完全不行。我找客服 battle 了半天，也查了很多文档，确认在 Team 试用期间是无法使用这些高级模型的，必须转为付费模式才行。 2. 付款周期按自然月结算： 它的付费周期不是正常的按使用时长算一个月（先付费后使用），而是按自然月结算，每月的月初扣费。比如你现在开通，1 月 1 号就会直接扣费，收取这十几天的费用。 如果你真想尝试这个路子，操作成本和防坑要点如下： 1. 准备域名与邮箱： 用自己的主账号去开肯定不行。划算的做法是买个域名（大概七八块钱），用 Cloudflare 的邮件转发功能生成 5 个免费邮箱作为虚拟账号，再去申请。 2. 绑定虚拟卡防扣费： 激活账号时必须绑定一张虚拟卡，卡里放个 1、2 块钱即可。一定要把虚拟卡的余额或者单笔消费限额限制好，防止被直接扣费反薅羊毛。 这种薅羊毛的模式和前段时间传的 Google Fi 有点类似，都是先授信使用、后付费结算，所以实际上只能白嫖十几天。在目前土区 3 折、安卓 2.89 以及 Google Fi 0.1 都失效的情况下，这勉强算是一个方法，但一定要注意控制好扣费风险。 好了睡觉 😪 55 个帖子 - 32 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: majiabin375)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ey-xdCxSDBdkne8HG3bzOV4KRveoetggwNFRk_P8jj-kTOXgV_cHKiq9-2wtUggM-U3o1v-ISLD6gRjXLWX8gR3JcPqVkLc3xtN1ZNdzmiYm0JlKANN4LNiMX5CLpGoQHFVa-ZO9YU2uYO258CdsYSFAm95q8IYQKvTtywMh_HNw-99DVyOJsZ_yVS5vJC-fEiHWtgXkEyV_cqQDX_O7VLWFhTOv3oFhzMibTuUJK0wt2NlOiorngaJq93s-mf0eqsae70HQZH9titq8YHosdGV0bNjW91DFhDU4zIOQHSubo-FSZcAAoQVcrT8vXvLC_KzRkqBu9FHfDCcRcVA6Vg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>muse 的最强用法 仅适合家里有娃的佬们。给我家小学生注册了个 muse，闲鱼买满了 300e 词元，后台人格写了正能量和鼓励性的提示词，跟 muse 坦白这…</title>
-      <link>https://t.me/linuxdoit/420069</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420069</guid>
-      <pubDate>Fri, 18 Dec 2026 16:24:05 GMT</pubDate>
-      <description>muse 的最强用法 仅适合家里有娃的佬们。给我家小学生注册了个 muse，闲鱼买满了 300e 词元，后台人格写了正能量和鼓励性的提示词，跟 muse 坦白这是个小学生在跟它对话，让它多担待点，耐心点。 然后鼓励娃多提问，作业不懂可以自己问它（主要是我懒），她还给她妹做了个教学小空间，同时还有自己的网球计划时间，画的画可以让 muse 填色甚至转化为动画视频。 对我来说是最大的价值 17 个帖子 - 13 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Cheeguan Teo)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QN39H4EFswKoY2H7gN2K_sDJmOoLvz8kyUWYkG_DBmHrglV0lGBkiDSxQzYonG973FGrjt6R0DVHIiWRccrKeprJVO2NSgifvgAk4TIXL2bIKcx9LHbzBIrUYrRI5IEUMaDoURN_2tRTfF6vIsKcYW7AAMjFIi2p5tJbacbSRcy38ZPaXsC_Lvfrmb-BxEGfOwlFwxcTpD9BlDvSazILndlxeQ87p47aC5an73kLF3drN7CRnybPB6H5NBuW7wI6aDN34p1WICKdAfOwm0w0DrQXoppiahs2S1yJrDoMcxmvowuJ6RtmENTJY4aGkln-ZUVGBVV2LJnKTYakTcg9SQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>【开源推广】L站里搞科研的佬友们看过来！我做了一个科研绘图 Skill，自用挺不错的，分享给大家 via LINUX DO - 热门话题 (author: 吃太…</title>
-      <link>https://t.me/linuxdoit/420068</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420068</guid>
-      <pubDate>Fri, 18 Dec 2026 16:24:04 GMT</pubDate>
-      <description>【开源推广】L站里搞科研的佬友们看过来！我做了一个科研绘图 Skill，自用挺不错的，分享给大家 via LINUX DO - 热门话题 (author: 吃太饱骑士)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lZ9bLjbao2dj6ON6lPcLMri5gMKfwbNOhMcyFW4IXeW8VxwREaPkCbj93objUax0LZJ-8sZzAHyfqtJ70EeKxbC9EJS3b7MuykgX1-Tbhm9iHKQNQwuo4-15d6q_o4nHQ9g9fvy1wD61ZzboUNzFdlaXzfZ3CZxuSeJFPsSMpj3GWJlp5bDSZS6ME4K6ES7ZH_jfnL2YEI2_b38r-aw3RNSJtanIhcrqnXD3RjkIXReYNZ51IUDZQx-4cx-NSlY5k5Sx5L17isYyxigEXNSg1MCoIhC2zB5LdHVtPnaEHLN0KNtPrAeHJ92caNGAjmXNlHm1kyHr_tCF4oLhvjIjBw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>福利羊毛 - 2026年12月19日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fo…</title>
-      <link>https://t.me/linuxdoit/420067</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420067</guid>
-      <pubDate>Fri, 18 Dec 2026 16:04:03 GMT</pubDate>
-      <description>福利羊毛 - 2026年12月19日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 福利羊毛 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>最新话题 - 2026年12月19日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/420066</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420066</guid>
-      <pubDate>Fri, 18 Dec 2026 16:01:02 GMT</pubDate>
-      <description>最新话题 - 2026年12月19日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>热门话题 - 2026年12月19日00:00摘要 (近24小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日…</title>
-      <link>https://t.me/linuxdoit/420065</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420065</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:04 GMT</pubDate>
-      <description>热门话题 - 2026年12月19日00:00摘要 (近24小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 热门话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>和 Codex 折腾了好几天，把《清明上河图》做成了三维动画，然后被现实狠狠地教育了 via LINUX DO - 热门话题 (author: Christos…</title>
-      <link>https://t.me/linuxdoit/420064</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420064</guid>
-      <pubDate>Fri, 18 Dec 2026 13:21:21 GMT</pubDate>
-      <description>和 Codex 折腾了好几天，把《清明上河图》做成了三维动画，然后被现实狠狠地教育了 via LINUX DO - 热门话题 (author: ChristosTJC)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Gm-CvML6i1NvHoFL0gt_Vbx50Yfgvcs7bR9erS0CJPbUFCCK5tEYjKixgcXOsyoeaarDmMuceqhFLQtMNU1GAkXCPRkxO-MxruYTa-kotht6QKHsmxRZw3VKrMOW755ONPCRwpDgBw1-_MeLNohLgruKuyytVh3vAQ9UhHUjWQ3agtXE6R9O_y28hfsZkaWIJ0VTu_Us3njntwelH8iIK-k0EU_8ZwdwmBP-2SYL0NW7KVSrNjGrTKp3hgVj3IUMd4z48Tt7-PYuxk1DU_H9scW4d12T6CP0KBTPv8M28ARyB250bGVR8LrYluvunRGNIxgyGQqJgbpGfPr3SWvhZQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>deepseek-flash-1214 在不同桌面端harness下的表现与费用 via LINUX DO - 热门话题 (author: timargon)</title>
-      <link>https://t.me/linuxdoit/420063</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420063</guid>
-      <pubDate>Fri, 18 Dec 2026 13:21:19 GMT</pubDate>
-      <description>deepseek-flash-1214 在不同桌面端harness下的表现与费用 via LINUX DO - 热门话题 (author: timargon)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ImSHyfwXc1N-5f0DTFmlodfi64hGqyBk6eZy3SKoOqoZNQJm0Tx3zSMUk7wfV83kuHrHB_Y-J1P_v-jJoT5GgR5vg3PBswGrYHAOnW_qU78F4R6x5ntRZ67A-PpqmTpE-_qGHG2oPU8vJir1PCSZiA7OpdeHCheCGqrBWg4x4swJ7se5v6h70F9exlyQm03QPfyelqQuK3clhdS6E91rjFc2Vi3_2A6YhLjKyks67UIET-MmtdwQPYpL2fDfgZiSkm3UY7K_ZYkNKHtTDgCkcVoO0KIQcMt8qA4b3riFKc1T50CsKxTLxKXdAN0890_ktdERymC6lpZUd7DERgUYTQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>今天发现之前免费订阅的Google AI Pro 12/18个月都掉了 之前领的一波Google AI Pro 12/18个月订阅今天发现都没有了，大家之前领的…</title>
-      <link>https://t.me/linuxdoit/420062</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420062</guid>
-      <pubDate>Fri, 18 Dec 2026 13:21:16 GMT</pubDate>
-      <description>今天发现之前免费订阅的Google AI Pro 12/18个月都掉了 之前领的一波Google AI Pro 12/18个月订阅今天发现都没有了，大家之前领的还有没掉的吗？ 99 个帖子 - 68 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: elitever)</description>
-    </item>
-    <item>
-      <title>2027我还是很喜欢这套UI 反而不是很喜欢shadcn这种比较流行的UI 😆 不是，真的不好看吗？？我有点怀疑我的审美了！ 再上一个暗色系，你不炸了么？ 6…</title>
-      <link>https://t.me/linuxdoit/420060</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420060</guid>
-      <pubDate>Fri, 18 Dec 2026 13:21:16 GMT</pubDate>
-      <description>2027我还是很喜欢这套UI 反而不是很喜欢shadcn这种比较流行的UI 😆 不是，真的不好看吗？？我有点怀疑我的审美了！ 再上一个暗色系，你不炸了么？ 61 个帖子 - 45 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 约瑟夫傅里叶)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/L8wuSYdL0J5ICGHjOcx42jPQ2gnaIjodeO7pkT_VfWgvfaQcbXGHGrrf4Z5chLR2Xj-_REwkPN7xN8t3Ne-fahvRydHHAmCiNr5cJAv9A09zDkYzUVpUERsq6vU3cfhzF-4XyLdR2oAPNCpFIjLHgbMKnN3IJawTYcDMN5dyhGkWX56HK3-szid_A6hE7cYjllDX3xrkRYP7yszLgPsxyVm2hEPvDUTH4i5s93LWjZt9Ep-Ug_h7An94bk_G2Z_9eqDQlGQr6UYf7PSZiPiOFmivn50bWoZH9RTCVv6iuO8v7llXIyl_2HlBTlTPkt72FrVmBG6Sq-PrSlhj4-kK9g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>最新话题 - 2026年12月18日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/420059</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420059</guid>
-      <pubDate>Fri, 18 Dec 2026 13:09:03 GMT</pubDate>
-      <description>最新话题 - 2026年12月18日21:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found --- 第 6 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>女友分期24期送了我最新款iPhone 本以为生日礼物收到一个ON蛋白粉，就已经会很开心了。没想到收到的是贷款24期的iPhone… 礼物太贵重了，我也没有换手…</title>
-      <link>https://t.me/linuxdoit/420058</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420058</guid>
-      <pubDate>Fri, 18 Dec 2026 10:21:06 GMT</pubDate>
-      <description>女友分期24期送了我最新款iPhone 本以为生日礼物收到一个ON蛋白粉，就已经会很开心了。没想到收到的是贷款24期的iPhone… 礼物太贵重了，我也没有换手机的打算。直接退回去又显得太不近人情。 140 个帖子 - 135 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: MOGUUUU)</description>
+      <title>m4 逆天了，闭源模型说自己是开源模型榜单第一 实在是太抽象了，闭源了还专门把自己搞到开源模型榜单 14 个帖子 - 13 位参与者 阅读完整话题 via LI…</title>
+      <link>https://t.me/linuxdoit/420100</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420100</guid>
+      <pubDate>Sat, 19 Dec 2026 04:24:06 GMT</pubDate>
+      <description>m4 逆天了，闭源模型说自己是开源模型榜单第一 实在是太抽象了，闭源了还专门把自己搞到开源模型榜单 14 个帖子 - 13 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: eugene)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/l2OTox-mQlT4oG4j002-jZWCAKLVKFoZUpkTtDfUuPV4ySMRT_6t9UG7m2ury2JWYYSqabvvP-7mta2_qcWlENaKgZMHry1eSdzQTeqnqGCYuxROiZu6UTirIPGQ0f2FRyc2R-LYEUqcGaxMvTP6KVMWS6Z6ON9OBk5KLdA5A0HSlrxt9imZTFe5iMl0Lye6_OS18i5M5nE4vy26C9EkuUhSs5fth_NltGzDBEogLXNl-toTjXkaLnScZliLQdsUxR5tn_5nJwok2I3Ma1dCRHKVD-hXSeT0x71UgZ6ptVaoi1BoytW0ni7PvgNw5tQYsQrilqPoETb3t0e7xRQgTg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

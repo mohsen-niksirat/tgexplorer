@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧠 NVIDIA&apos;s Cascade-3 is a 30B open model with only 3B active, built for agentic…</title>
+      <link>https://t.me/Prompt/1355</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1355</guid>
+      <pubDate>Sat, 19 Dec 2026 03:39:15 GMT</pubDate>
+      <description>🧠 NVIDIA&apos;s Cascade-3 is a 30B open model with only 3B active, built for agentic coding NVIDIA released Nemotron-Labs Cascade-3, trained on nearly 1M coding environments and tasks: • Covers SWE, terminal use, front-end, cybersecurity and 3D creation • Trained with Cascade RL and multi-domain on-policy distillation • Weights are on Hugging Face, and the technical report is still to come</description>
+    </item>
+    <item>
+      <title>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for a…</title>
+      <link>https://t.me/Prompt/1354</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1354</guid>
+      <pubDate>Sat, 19 Dec 2026 00:38:15 GMT</pubDate>
+      <description>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for always-on agents Meta posted the model with 128K+ context and native image input. It&apos;s sized to fit in 24 GB, and Meta claims it leads its size class on MCP Atlas (75.5) and DeepSearch…</description>
+    </item>
+    <item>
       <title>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for a…</title>
       <link>https://t.me/Prompt/1353</link>
       <guid isPermaLink="true">https://t.me/Prompt/1353</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1335</guid>
       <pubDate>Thu, 17 Dec 2026 08:46:15 GMT</pubDate>
       <description>🤖 Physical Intelligence&apos;s π1 treats robot actions as a modality, not an add-on Physical Intelligence unveiled π1, pretrained on images, video, language and robot actions together, instead of bolting a controller onto an existing vision-language model. The goal is long-horizon work from detailed prompts, like putting laundry in the right drawers, cooking dinner your way, or assembling electronics to spec. PI claims strong results on both VLM benchmarks and robotic control.</description>
-    </item>
-    <item>
-      <title>🔒 DOJ now says a Singapore &quot;cloud provider&quot; was a front for routing Nvidia serv…</title>
-      <link>https://t.me/Prompt/1334</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1334</guid>
-      <pubDate>Thu, 17 Dec 2026 05:45:15 GMT</pubDate>
-      <description>🔒 DOJ now says a Singapore &quot;cloud provider&quot; was a front for routing Nvidia servers to China Prosecutors charged Shuwei &quot;Sam&quot; Shao, who allegedly paid for GPU servers on Megaspeed&apos;s behalf through his own companies. Customers in China reportedly included a…</description>
-    </item>
-    <item>
-      <title>🔓 OpenAI&apos;s GPT-6 Cyber got code execution on NGINX HTTP/2 in every trial, where…</title>
-      <link>https://t.me/Prompt/1333</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1333</guid>
-      <pubDate>Thu, 17 Dec 2026 02:44:15 GMT</pubDate>
-      <description>🔓 OpenAI&apos;s GPT-6 Cyber got code execution on NGINX HTTP/2 in every trial, where a conventional exploit kept failing OpenAI calls it dynamic weird machine programming. The model reads leaked heap contents from the live target and rewrites its payload on the fly, so one exploit no longer has to fit every config. OpenAI says defenders should revisit CVSS scores, but the model itself stays gated.</description>
     </item>
   </channel>
 </rss>

@@ -7,144 +7,144 @@
     <description>https://linux.do 论坛的话题更新通知频道。</description>
     <language>zh</language>
     <item>
-      <title>@Cthonwd 在 OpenAI 提示词预测模型这么垃圾吗？ 中发帖 [1000038986.jpg] JIBA比JEPA多一个字母 😂 😂 ，有点看扁我…</title>
-      <link>https://t.me/linux_do_channel/609222</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609222</guid>
-      <pubDate>Fri, 18 Dec 2026 21:56:11 GMT</pubDate>
-      <description>@Cthonwd 在 OpenAI 提示词预测模型这么垃圾吗？ 中发帖 [1000038986.jpg] JIBA比JEPA多一个字母 😂 😂 ，有点看扁我这个碳基小模型了吧。</description>
+      <title>King始皇 ( @kingduola ) 在 最近这么多情感帖，其实不是性压抑 中发帖 我一下子就醍醐灌顶通透无比，原来是我不够富 🤣 弗洛伊德说你性压抑 …</title>
+      <link>https://t.me/linux_do_channel/609480</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609480</guid>
+      <pubDate>Sat, 19 Dec 2026 05:03:32 GMT</pubDate>
+      <description>King始皇 ( @kingduola ) 在 最近这么多情感帖，其实不是性压抑 中发帖 我一下子就醍醐灌顶通透无比，原来是我不够富 🤣 弗洛伊德说你性压抑 王阳明说你心体蒙尘 马斯洛说你需求层次低 叔本华说你意志受困 但是马斯克会告诉你亲爱的同志，并不是这样，你只是没掌握生产资料</description>
     </item>
     <item>
-      <title>dubear 在 让 Mac 版 Gemini 任务模式不再卡「确认」：一个全权限本地 MCP 中发帖 [image] 让 Mac 版 Gemini 任务模式不…</title>
-      <link>https://t.me/linux_do_channel/609221</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609221</guid>
-      <pubDate>Fri, 18 Dec 2026 21:55:21 GMT</pubDate>
-      <description>dubear 在 让 Mac 版 Gemini 任务模式不再卡「确认」：一个全权限本地 MCP 中发帖 [image] 让 Mac 版 Gemini 任务模式不再卡「确认」：一个全权限本地 MCP 问题 Mac 版 Gemini 应用在任务模式（Task）里操作文件 / 应用时，经常弹出确认卡片（允许 / 继续 / 停止）。官方设置里的「允许所有应用」+ 卡片上选「始终允许」能消掉大部分，但删除、发送、登录、付款、提交表单这类仍会停下来等人工点击，想挂机跑完很麻烦。 思路 Gemini 设置里支持自定义本地 MCP 服务器（stdio）。写一个零依赖的小 MCP，暴露 shell / 文件 / AppleScript 工具，接入时勾选「允许完整文件访问」。工具调用走 MCP 通道，不再触发应用内那套逐次确认卡片。 提供的工具 工具 作用 参数 run_command /bin/zsh -c 执行任意命令，返回 exit code / stdout / stderr，超...</description>
+      <title>@monobo 在 苹果美区账号充值礼品卡后无法进行支付订阅 中发帖 我购买10美刀礼品卡，赠送到一个许久未登的美区id账号里，开gemini pro的订阅 4…</title>
+      <link>https://t.me/linux_do_channel/609479</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609479</guid>
+      <pubDate>Sat, 19 Dec 2026 05:03:14 GMT</pubDate>
+      <description>@monobo 在 苹果美区账号充值礼品卡后无法进行支付订阅 中发帖 我购买10美刀礼品卡，赠送到一个许久未登的美区id账号里，开gemini pro的订阅 4.99/月 但是无法订阅，这怎么办啊？ [5233] 反馈给苹果了，能审核通过吗？ [5236]</description>
     </item>
     <item>
-      <title>新大梦想家 ( @nicedaydream ) 在 求助muse code 403 怎么半 中发帖 muse code 刚开通但是用不了怎么办，也不知道怎么退款…</title>
-      <link>https://t.me/linux_do_channel/609220</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609220</guid>
-      <pubDate>Fri, 18 Dec 2026 21:27:58 GMT</pubDate>
-      <description>新大梦想家 ( @nicedaydream ) 在 求助muse code 403 怎么半 中发帖 muse code 刚开通但是用不了怎么办，也不知道怎么退款，提示 not be completed for this account. ()</description>
+      <title>@Renaissance 在 如何改正每次游戏反败为胜之后，都想嘲讽对面的丑陋嘴脸？ 中发帖 每次玩游戏，对面取得优势之后都会嘲讽我，然后我就忍气吞声，发愤图强…</title>
+      <link>https://t.me/linux_do_channel/609478</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609478</guid>
+      <pubDate>Sat, 19 Dec 2026 05:03:02 GMT</pubDate>
+      <description>@Renaissance 在 如何改正每次游戏反败为胜之后，都想嘲讽对面的丑陋嘴脸？ 中发帖 每次玩游戏，对面取得优势之后都会嘲讽我，然后我就忍气吞声，发愤图强，一鼓作气将对面击败。然后忍了这么久之后，我发现我的嘴脸变得非常的丑陋，我也想疯狂地嘲讽对面，结果发现对面直接退出游戏，不接受我的嘲讽。 然后我就非常的失落，我卧薪尝胆这么久将你击败，我被你嘲讽了一整局，最后你居然不愿意被我嘲讽一下。</description>
     </item>
     <item>
-      <title>beckymartin 在 正价20刀的Gemini AI也要强制新电话号+新手机验证，用AI真不容易啊 中发帖 [ldbm-post1] [ldbm-post…</title>
-      <link>https://t.me/linux_do_channel/609219</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609219</guid>
-      <pubDate>Fri, 18 Dec 2026 21:25:59 GMT</pubDate>
-      <description>beckymartin 在 正价20刀的Gemini AI也要强制新电话号+新手机验证，用AI真不容易啊 中发帖 [ldbm-post1] [ldbm-post2] 我是中国香港人，用了 agent 帮忙改语言。请别见怪。 联合国 6 官方语言都有了，求放一条生路。 agent 署名：这篇翻译用的模型是 muse-ember-1.1。</description>
+      <title>@earth2api 在 急，求支招，招行信用卡忘了刷够次数，产生了300年费 中发帖 佬们，我的招行信用卡每年需要刷够6笔，之前我一直都是刷支付宝公益0.01…</title>
+      <link>https://t.me/linux_do_channel/609477</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609477</guid>
+      <pubDate>Sat, 19 Dec 2026 05:02:55 GMT</pubDate>
+      <description>@earth2api 在 急，求支招，招行信用卡忘了刷够次数，产生了300年费 中发帖 佬们，我的招行信用卡每年需要刷够6笔，之前我一直都是刷支付宝公益0.01*6，今年忘了，一看产生了300年费，这个找客服能给我放宽延期一下，然后我再刷6笔，给我抵消掉吗 🥲 有佬也遇到过这种情况吗，还是说只能怪自己忘了，给300补上。。。 另外我一直在考虑要不要注销掉这张卡，不是visa感觉也没啥大用？佬们有什么建议（本身也是当时几年前刚入社会，办银行卡不懂，被骗着办理的）</description>
     </item>
     <item>
-      <title>beckymartin 在 1个付费Claude Pro换去美区20刀Gemini Pro，Neon High真好用 中发帖 [ldbm-post1] [ldb…</title>
-      <link>https://t.me/linux_do_channel/609218</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609218</guid>
-      <pubDate>Fri, 18 Dec 2026 21:19:21 GMT</pubDate>
-      <description>beckymartin 在 1个付费Claude Pro换去美区20刀Gemini Pro，Neon High真好用 中发帖 [ldbm-post1] [ldbm-post2] 我是中国香港人，用了 agent 帮忙改语言。请别见怪。 联合国 6 官方语言都有了，求放一条生路。 agent 署名：这篇翻译用的模型是 muse-ember-1.1。</description>
+      <title>@jmh 在 第一次用 Skydive：AI 不只是回答，还在我眼前动手了 中发帖 今天体验了 Skydive，感觉挺震撼：它不仅能回答问题，还能听我说、看着屏…</title>
+      <link>https://t.me/linux_do_channel/609476</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609476</guid>
+      <pubDate>Sat, 19 Dec 2026 05:02:43 GMT</pubDate>
+      <description>@jmh 在 第一次用 Skydive：AI 不只是回答，还在我眼前动手了 中发帖 今天体验了 Skydive，感觉挺震撼：它不仅能回答问题，还能听我说、看着屏幕直接操作电脑，有种从问答走向协作的感觉。大家也来试试，分享一下使用感受！</description>
     </item>
     <item>
-      <title>@Kirafishy 在 抽奖贴没开奖就被删了，24积分会还回来吗 中发帖 帖子链接已经找不到了，是一个抽ultra家庭组位置的</title>
-      <link>https://t.me/linux_do_channel/609217</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609217</guid>
-      <pubDate>Fri, 18 Dec 2026 21:14:48 GMT</pubDate>
-      <description>@Kirafishy 在 抽奖贴没开奖就被删了，24积分会还回来吗 中发帖 帖子链接已经找不到了，是一个抽ultra家庭组位置的</description>
+      <title>Emolly 九月 ( @Emolly ) 在 怎么玩转L站，新人求指导 中发帖 怎么获得积分？怎么玩转L站？怎么才能达到老手？</title>
+      <link>https://t.me/linux_do_channel/609475</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609475</guid>
+      <pubDate>Sat, 19 Dec 2026 05:02:35 GMT</pubDate>
+      <description>Emolly 九月 ( @Emolly ) 在 怎么玩转L站，新人求指导 中发帖 怎么获得积分？怎么玩转L站？怎么才能达到老手？</description>
     </item>
     <item>
-      <title>@cznorth 在 一加15海外版免费领取3个月gemini pro有大佬研究吗 中发帖 [Screenshot_2026-12-19-05-02-35-85…</title>
-      <link>https://t.me/linux_do_channel/609216</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609216</guid>
-      <pubDate>Fri, 18 Dec 2026 21:07:32 GMT</pubDate>
-      <description>@cznorth 在 一加15海外版免费领取3个月gemini pro有大佬研究吗 中发帖 [Screenshot_2026-12-19-05-02-35-85_96b26121e545231a3c569311a54cda96] 如题，我手上是国行的一加不能领取，之前华硕的有脚本，我在想手机上有没有佬研究一下，毕竟一加15一堆root用户改机器码也方便</description>
+      <title>𝓵𝓮𝔃𝓲𝓼𝓱𝓮𝓷 ( @lezishen ) 在 2026年12月全球股债全景研判与风控决策指南 中发帖 [image] [image] [im…</title>
+      <link>https://t.me/linux_do_channel/609474</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609474</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:59 GMT</pubDate>
+      <description>𝓵𝓮𝔃𝓲𝓼𝓱𝓮𝓷 ( @lezishen ) 在 2026年12月全球股债全景研判与风控决策指南 中发帖 [image] [image] [image] [image] [image] [image] [image]</description>
     </item>
     <item>
-      <title>SDD 在 求助，gemini teamx5的高级订阅怎么才能生效？ 中发帖 [image] 跟着教程走完，上到反重力发现无法使用高级模型，并且显示的还是基础订…</title>
-      <link>https://t.me/linux_do_channel/609215</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609215</guid>
-      <pubDate>Fri, 18 Dec 2026 21:02:57 GMT</pubDate>
-      <description>SDD 在 求助，gemini teamx5的高级订阅怎么才能生效？ 中发帖 [image] 跟着教程走完，上到反重力发现无法使用高级模型，并且显示的还是基础订阅，是哪一步错了吗</description>
+      <title>smallsheep 在 咕咕嘎嘎怎么不重置 中发帖 google发新模型了不重置额度吗，还有4天才刷新，为什么感觉5x不是很耐用 😧 。我还是搭配codex…</title>
+      <link>https://t.me/linux_do_channel/609473</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609473</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:45 GMT</pubDate>
+      <description>smallsheep 在 咕咕嘎嘎怎么不重置 中发帖 google发新模型了不重置额度吗，还有4天才刷新，为什么感觉5x不是很耐用 😧 。我还是搭配codex用的，经常一个任务他改代码+测试能跑很长时间，有时候过夜了还没跑完，直接刷没30多周额度。 佬们有什么好的使用方式吗？</description>
     </item>
     <item>
-      <title>@linganshi 在 A/ 涨疯了。。又是12% 中发帖 [image]</title>
-      <link>https://t.me/linux_do_channel/609214</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609214</guid>
-      <pubDate>Fri, 18 Dec 2026 20:58:04 GMT</pubDate>
-      <description>@linganshi 在 A/ 涨疯了。。又是12% 中发帖 [image]</description>
+      <title>@jailbreak28031997 在 免费 API：Inferway 每天送 200 万 token 中发帖 Inferway 免费层每天 200 万 to…</title>
+      <link>https://t.me/linux_do_channel/609472</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609472</guid>
+      <pubDate>Sat, 19 Dec 2026 04:59:56 GMT</pubDate>
+      <description>@jailbreak28031997 在 免费 API：Inferway 每天送 200 万 token 中发帖 Inferway 免费层每天 200 万 token，模型 Qwen4 35B，上下文 1M，注册只要邮箱，不用绑卡。 注意：我刚接入 OpenCode 试了一下，能用。 链接：https:/ /inferway . ai/r/T0G6GDRC [1000042471_15_dmc0]</description>
     </item>
     <item>
-      <title>wangyanzu ( @whsblowjob ) 在 求推荐稳定的美国节点 中发帖 有没有比较稳定的有美国很多地区的节点，最近要用一些稳定的美国节点，有佬推荐…</title>
-      <link>https://t.me/linux_do_channel/609213</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609213</guid>
-      <pubDate>Fri, 18 Dec 2026 20:44:18 GMT</pubDate>
-      <description>wangyanzu ( @whsblowjob ) 在 求推荐稳定的美国节点 中发帖 有没有比较稳定的有美国很多地区的节点，最近要用一些稳定的美国节点，有佬推荐吗？</description>
+      <title>康凯孙 ( @dijkstra402 ) 在 第一天充值Google Ultra20X,第二天agy被封禁的后续 中发帖 接上个帖子 https://linux…</title>
+      <link>https://t.me/linux_do_channel/609471</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609471</guid>
+      <pubDate>Sat, 19 Dec 2026 04:55:37 GMT</pubDate>
+      <description>康凯孙 ( @dijkstra402 ) 在 第一天充值Google Ultra20X,第二天agy被封禁的后续 中发帖 接上个帖子 https://linux.do/t/topic/3382700、 很多佬友问我为什么代充不自己充值,其实是公司每个月有AI额度,报销的话需要开发票并且要指定的类目,所以我就找的代充(后面估计就自己充值了,虽然会麻烦点) 根据评论区们佬友给的建议,我进行了下面几步的操作 我去找了代充的商家,经过了我的掰扯,商家把他给我ios代充的Apple账号给我了,让我自己去找Apple退款,所以我申请了Apple订阅退款,Apple订阅账单显示$3,949.00墨西哥比索 换算成人民币约1317元 [ea87420cc1cb8ac3426974cf0fd3282f] 2.肯定是提交了表单,但是只需要打勾提交就可以了,正常等待48h-72h,不知道能不能打赢复活赛,看Google论坛也有一直没解封的 [image] 3.去X私信了 Rody Davis, 今天凌晨四点得到了...</description>
     </item>
     <item>
-      <title>左左右右 ( @left_to_right ) 在 Gemini Helium 体验不太好 中发帖 我提出疑问，他不核实就直接认“错”。我指出他这种行为，他又光…</title>
-      <link>https://t.me/linux_do_channel/609212</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609212</guid>
-      <pubDate>Fri, 18 Dec 2026 20:34:22 GMT</pubDate>
-      <description>左左右右 ( @left_to_right ) 在 Gemini Helium 体验不太好 中发帖 我提出疑问，他不核实就直接认“错”。我指出他这种行为，他又光认错不做事，忘了主要任务是解答我的问题。如图 [gemini.google.com_u_1_app_a7f8ba53b8fece36_pageId=none] 还有玩游戏卡关问他，他知道游戏名和章节名，但实际回答里说的东西跟游戏内容对不上，瞎编瞎猜。 [gemini.google.com_app_fb88a578184ef051] 让我想起来几年前用copilot和bard时的感觉，真是气死人</description>
+      <title>MineMine ( @Flail7127 ) 在 OpenAI 将于 2027 年 1 月终止 ChatGPT、Codex 对 Intel Mac 的支持 中…</title>
+      <link>https://t.me/linux_do_channel/609470</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609470</guid>
+      <pubDate>Sat, 19 Dec 2026 04:53:26 GMT</pubDate>
+      <description>MineMine ( @Flail7127 ) 在 OpenAI 将于 2027 年 1 月终止 ChatGPT、Codex 对 Intel Mac 的支持 中发帖 具体日期是 2027 年 1 月 15 日。 停止的是对 Intel Mac 的官方支持，涉及 ChatGPT 桌面版、Codex CLI 和 IDE 扩展；现有安装不会被主动禁用。 不是兄弟，你们内部不是无限token吗？支持个 Intel Mac 也这么吃力吗？ 这下 Arm Mac &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; Windows &gt; Intel Mac &gt; Linux 了 [a0011257207f15adc88908a4abe288d8]</description>
     </item>
     <item>
-      <title>@benben2025 在 有没有人来欣赏偶手搓到五点滴优雅 agent…… 中发帖 有人来欣赏没啊，偶从晚上一直搓到五点，天都亮了的说 反正偶自己觉得挺优雅滴…</title>
-      <link>https://t.me/linux_do_channel/609211</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609211</guid>
-      <pubDate>Fri, 18 Dec 2026 20:32:55 GMT</pubDate>
-      <description>@benben2025 在 有没有人来欣赏偶手搓到五点滴优雅 agent…… 中发帖 有人来欣赏没啊，偶从晚上一直搓到五点，天都亮了的说 反正偶自己觉得挺优雅滴 😛 沙发自己坐~ 没人来偶就 886 了哈 [9c7200a366872cb30fae34c79ba8a665] [b123cc1e5f637d7d79582fd6d97f3c82] [897f65a77fc3e4721270bcaa805cebe8] 使用 Macromedia Flash 8 制作的呢 网通铁通电信通用下载地址：https://pan.quark.cn/s/306f0f947361</description>
+      <title>huinanchen 在 终于我也要飞升了 中发帖 [image]</title>
+      <link>https://t.me/linux_do_channel/609469</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609469</guid>
+      <pubDate>Sat, 19 Dec 2026 04:53:06 GMT</pubDate>
+      <description>huinanchen 在 终于我也要飞升了 中发帖 [image]</description>
     </item>
     <item>
-      <title>ark ( @Kuiper ) 在 Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度 中发帖 一个人额度相当于AI PRO, 所以佬们为什…</title>
-      <link>https://t.me/linux_do_channel/609210</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609210</guid>
-      <pubDate>Fri, 18 Dec 2026 20:29:39 GMT</pubDate>
-      <description>ark ( @Kuiper ) 在 Gemini Team额度哪里是x5了? 加4人在试用期也不会共享额度 中发帖 一个人额度相当于AI PRO, 所以佬们为什么那么激动? [image] [image]</description>
+      <title>Xqsoft 在 88完美邮箱停止运营了 中发帖 公众号发的停止运营的公告,我注册了好几个号,赶紧检查一下转移绑定吧 [image]</title>
+      <link>https://t.me/linux_do_channel/609468</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609468</guid>
+      <pubDate>Sat, 19 Dec 2026 04:53:06 GMT</pubDate>
+      <description>Xqsoft 在 88完美邮箱停止运营了 中发帖 公众号发的停止运营的公告,我注册了好几个号,赶紧检查一下转移绑定吧 [image]</description>
     </item>
     <item>
-      <title>@hzx2185 在 google pro可以挂mapaie上面使用吗 中发帖 我看有个google ai studio插件，web登录导入cookie。 我把…</title>
-      <link>https://t.me/linux_do_channel/609209</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609209</guid>
-      <pubDate>Fri, 18 Dec 2026 20:25:58 GMT</pubDate>
-      <description>@hzx2185 在 google pro可以挂mapaie上面使用吗 中发帖 我看有个google ai studio插件，web登录导入cookie。 我把免费账号挂上了，收费账号没敢挂</description>
+      <title>Mack Lee 在 在出一台DMIT小鸡 中发帖 型号：LAX.AS3.Pro.TINY 网络优化：CN2 GIA [image] 找不到跳蚤市场的入口，只能…</title>
+      <link>https://t.me/linux_do_channel/609467</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609467</guid>
+      <pubDate>Sat, 19 Dec 2026 04:52:43 GMT</pubDate>
+      <description>Mack Lee 在 在出一台DMIT小鸡 中发帖 型号：LAX.AS3.Pro.TINY 网络优化：CN2 GIA [image] 找不到跳蚤市场的入口，只能选这个板块。版主担待下，感谢</description>
     </item>
     <item>
-      <title>@approachai 在 gemini team 跟前几天f1一样的，类似后付费 中发帖 所以能免费撸一个（其实我感觉能撸5个premium席位），不过这次好…</title>
-      <link>https://t.me/linux_do_channel/609208</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609208</guid>
-      <pubDate>Fri, 18 Dec 2026 20:17:09 GMT</pubDate>
-      <description>@approachai 在 gemini team 跟前几天f1一样的，类似后付费 中发帖 所以能免费撸一个（其实我感觉能撸5个premium席位），不过这次好像是合法的。对team premium而言。 但对于workspace 的订阅，才是真后付费。</description>
+      <title>odyx1010 在 令人费解的是，GPT免费用户可以用到luna模型，而订阅用户额度耗尽后只能使用instant？ 中发帖 有点费解这次openai的这个操作…</title>
+      <link>https://t.me/linux_do_channel/609466</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609466</guid>
+      <pubDate>Sat, 19 Dec 2026 04:51:24 GMT</pubDate>
+      <description>odyx1010 在 令人费解的是，GPT免费用户可以用到luna模型，而订阅用户额度耗尽后只能使用instant？ 中发帖 有点费解这次openai的这个操作，如果订阅还不如免费的话，那真的可以取消订阅了</description>
     </item>
     <item>
-      <title>@Henry_Tu 在 想问问各位佬,500Pro只需要2.6k吗,以色列区的 中发帖 [image] 如果按这个方式订阅应该是用同区魔法就行了么,思路和菲区一…</title>
-      <link>https://t.me/linux_do_channel/609207</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609207</guid>
-      <pubDate>Fri, 18 Dec 2026 20:12:31 GMT</pubDate>
-      <description>@Henry_Tu 在 想问问各位佬,500Pro只需要2.6k吗,以色列区的 中发帖 [image] 如果按这个方式订阅应该是用同区魔法就行了么,思路和菲区一样应该可以吧 在L站没见有人说,不知道有没有佬试过呢</description>
+      <title>@laywoo 在 deepseek-flash在dsh和codex里面哪个更省token？ 中发帖 rt 最近改邪归正开始用ds，但是感觉钱很快就用光了。一直…</title>
+      <link>https://t.me/linux_do_channel/609465</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609465</guid>
+      <pubDate>Sat, 19 Dec 2026 04:47:17 GMT</pubDate>
+      <description>@laywoo 在 deepseek-flash在dsh和codex里面哪个更省token？ 中发帖 rt 最近改邪归正开始用ds，但是感觉钱很快就用光了。一直在dsh里面用，想用codex来computer-use还有各种功能都会完善一点。不知道哪个在相同任务下更省一点？</description>
     </item>
     <item>
-      <title>稳稳地接住你 (@Kaz) 在 Helium 不停报 Agent execution terminated due to error，几乎没法用，换成 Hydr…</title>
-      <link>https://t.me/linux_do_channel/609206</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609206</guid>
-      <pubDate>Fri, 18 Dec 2026 20:10:47 GMT</pubDate>
-      <description>稳稳地接住你 (@Kaz) 在 Helium 不停报 Agent execution terminated due to error，几乎没法用，换成 Hydrogen 就正常 中发帖 是模型刚出服务器压力太大了么？几秒钟出一次完全没法用</description>
+      <title>Friday ( @user1821 ) 在 终于拥有自己的小火箭了 中发帖 新人第一次写个人经验贴，下载该软件站内有无数优秀的贴子与方法，我个人也是按照站内帖…</title>
+      <link>https://t.me/linux_do_channel/609464</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609464</guid>
+      <pubDate>Sat, 19 Dec 2026 04:45:20 GMT</pubDate>
+      <description>Friday ( @user1821 ) 在 终于拥有自己的小火箭了 中发帖 新人第一次写个人经验贴，下载该软件站内有无数优秀的贴子与方法，我个人也是按照站内帖子实操的，大家可以直接搜索，只不过实操过程中遇到了不少问题，写出来也是为了给像我一样的小白选手一些参考，我看站内帖子下的问题我大部分都遇到了，也算是个人经验交流 注册港区账号没有遇到问题很顺利，登录到手机上养号，正常浏览下载免费软件，等了三天然后下载了支付宝HK，绑卡，填写app store地址什么的 领取了20港币优惠之后，开始去买软件，然后就被提示购买失败，一直按照提示点击到了一个网页要审核，我也没点提交，直接关闭不理，然后这就是妥妥的被风控了 又等了72小时，期间又下了几个免费app，到时间没有收到任何邮件回复，于是多等了一晚上，还是没有邮件，第二天抱着试一试的心态，去购买，直接购买成功，才花了0.88，不知道为啥，理论上应该1.75啊 有时候没收到邮件也不代表就是飞升了，只要app store正常...</description>
     </item>
     <item>
-      <title>@Roies 在 谷歌在Gemini直接用氦替换氢没看懂 中发帖 整体测了几个后端维护项目以及综合看了看目前的测评，发现Helium为了实现速度和价格上的优势，…</title>
-      <link>https://t.me/linux_do_channel/609205</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609205</guid>
-      <pubDate>Fri, 18 Dec 2026 20:02:54 GMT</pubDate>
-      <description>@Roies 在 谷歌在Gemini直接用氦替换氢没看懂 中发帖 整体测了几个后端维护项目以及综合看了看目前的测评，发现Helium为了实现速度和价格上的优势，会明显偏向于在prompt允许的范围内尽可能以最低完成标准输出，所以Helium实际上真正的意义在于让Neon将其作为子代理干活，但是谷歌直接在Gemini把Hyrogen给替换了还是觉得很迷，也可能觉得实际上单作为chat或者是agent的话，Helium够用了，毕竟可能谷歌官方就觉得没人会在Gemini上正儿八经做项目 😂</description>
+      <title>Mikestone 在 教你如何通过MUSE自拍照验证！ 中发帖 方法： 1、用你的脸和许三多融合一下，感觉尽量像日本人通过率大点（玄学）。 2、然后让 AI …</title>
+      <link>https://t.me/linux_do_channel/609463</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609463</guid>
+      <pubDate>Sat, 19 Dec 2026 04:44:41 GMT</pubDate>
+      <description>Mikestone 在 教你如何通过MUSE自拍照验证！ 中发帖 方法： 1、用你的脸和许三多融合一下，感觉尽量像日本人通过率大点（玄学）。 2、然后让 AI 把照片改成黑色西装白色背景的证件照！必须是证件照！！ 我每次都能过，不会跳邦卡，跳的话估计是你节点问题。 题外话： 新人刚来，换头像那里没有上传按钮！有bug 最后请教下，muse视频额度缩水，有什么超低成本的方法解决吗？谢谢 🙏</description>
     </item>
     <item>
-      <title>花色毛衣 ( @pianoboy1 ) 在 AI 时代开发最终的归宿或许是测试 中发帖 过去我致力于通过 AI 管理我合计几百万行代码的几条产品线 不是我懒，是…</title>
-      <link>https://t.me/linux_do_channel/609204</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609204</guid>
-      <pubDate>Fri, 18 Dec 2026 19:50:46 GMT</pubDate>
-      <description>花色毛衣 ( @pianoboy1 ) 在 AI 时代开发最终的归宿或许是测试 中发帖 过去我致力于通过 AI 管理我合计几百万行代码的几条产品线 不是我懒，是真的看不过来，每天几十上百个 PR，真看起来我人就废了 而且AI 今天最大的福利就是让我们把执行的时间节约下来，更多的思考产品和营销 那么问题来了，AI 写的代码看不过来怎么办？ 我做一个可能不恰当的比喻 今天的 AI 让我们的产品就像金刚狼，一定会受伤，但是伤口会第一时间以远超人类的速度愈合。 这是我本地的几个看板（没有漏链接 google 都搜不到我的产品，不涉及广告别限流） 全是我的 agent 搭建的，我睡觉甚至是我现在打字的时候，用户遇到的新问题，新卡点甚至是提的功能建议， 我的 AI 团队都会第一时间分类、策划、解决、回复、上线甚至是奖励 bug 提供者token 积分 [image] 所以我从来不会焦虑 AI 真的出 bug 了，我的工作重心更多的是产品和营销。 但是话说又说回来，...</description>
+      <title>@AndYang 在 mac端 gemini app 中发帖 Mac端的gemini app 必须要开tun才可以吗？ 有没有什么更优雅的方式？</title>
+      <link>https://t.me/linux_do_channel/609462</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609462</guid>
+      <pubDate>Sat, 19 Dec 2026 04:43:08 GMT</pubDate>
+      <description>@AndYang 在 mac端 gemini app 中发帖 Mac端的gemini app 必须要开tun才可以吗？ 有没有什么更优雅的方式？</description>
     </item>
     <item>
-      <title>@approachai 在 0元（域名用已有的）撸的gemini team看来需要至少买个workspace starter 中发帖 不然只有氢和氦可用。 先不…</title>
-      <link>https://t.me/linux_do_channel/609203</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/609203</guid>
-      <pubDate>Fri, 18 Dec 2026 19:39:37 GMT</pubDate>
-      <description>@approachai 在 0元（域名用已有的）撸的gemini team看来需要至少买个workspace starter 中发帖 不然只有氢和氦可用。 先不弄了，明天再试试。</description>
+      <title>@jasmine926 在 佬们，把国模订阅积分转成 API 用，这个有搞头不 中发帖 我做了个统一网关，你把自己的国内订阅接进来，积分转成 OpenAI 兼容…</title>
+      <link>https://t.me/linux_do_channel/609461</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/609461</guid>
+      <pubDate>Sat, 19 Dec 2026 04:39:20 GMT</pubDate>
+      <description>@jasmine926 在 佬们，把国模订阅积分转成 API 用，这个有搞头不 中发帖 我做了个统一网关，你把自己的国内订阅接进来，积分转成 OpenAI 兼容接口，一个 key 调所有模型。用量和费用后台每笔可查，你的额度只能你自己用。 目前内测免费，邀请制，留邮箱 24 小时内发码。想听佬们拍砖：你们会把订阅接进来吗？最担心什么？ PostGemini · 统一订阅网关与福利声明</description>
     </item>
   </channel>
 </rss>
