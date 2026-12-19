@@ -7,6 +7,13 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>⚠️ Fake &quot;fixes&quot; in Codex and Claude Code GitHub issues are pushing malware Attac…</title>
+      <link>https://t.me/Prompt/1360</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1360</guid>
+      <pubDate>Sat, 19 Dec 2026 18:44:15 GMT</pubDate>
+      <description>⚠️ Fake &quot;fixes&quot; in Codex and Claude Code GitHub issues are pushing malware Attackers reply to bug reports with tailored PowerShell one-liners that quote the original error strings, and at least one reporter ran it.</description>
+    </item>
+    <item>
       <title>🧠 Ai2&apos;s next Olmo is a 72.6B MoE with only 4.1B active, trained on Google TPUs …</title>
       <link>https://t.me/Prompt/1359</link>
       <guid isPermaLink="true">https://t.me/Prompt/1359</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1341</guid>
       <pubDate>Thu, 17 Dec 2026 17:12:34 GMT</pubDate>
       <description>🧩 41 AI-written proofs pass Lean&apos;s kernel, but every name in them is random gibberish MIT&apos;s Andrew Sutherland ran independent checks on 15 anonymous Lean projects, 14.6M lines in all. All 41 of Alpöge&apos;s published statements, abc included, check out on Lean&apos;s…</description>
-    </item>
-    <item>
-      <title>🔥 Mistral just dropped two new models as magnet links, no blog post attached Mi…</title>
-      <link>https://t.me/Prompt/1339</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1339</guid>
-      <pubDate>Thu, 17 Dec 2026 16:22:34 GMT</pubDate>
-      <description>🔥 Mistral just dropped two new models as magnet links, no blog post attached Mistral posted torrents for NemoChonk.2026 in two sizes. Nano is 95B total with 7B active, and Flash is 422B total with 24B active. Both are MXFP4 quants. There&apos;s no license, benchmarks…</description>
     </item>
   </channel>
 </rss>

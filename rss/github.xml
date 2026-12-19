@@ -7,6 +7,22 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Deubaso Composifity — загрузчик видео для взрослых на Python 3.13. Работает чере…</title>
+      <link>https://t.me/github/12056</link>
+      <guid isPermaLink="true">https://t.me/github/12056</guid>
+      <pubDate>Sat, 19 Dec 2026 19:33:53 GMT</pubDate>
+      <description>Deubaso Composifity — загрузчик видео для взрослых на Python 3.13. Работает через PySide6, yt-dlp, FFmpeg, BeautifulSoup, curl_cffi, Mutagen и Pillow. Имеет простой и понятный интерфейс: достаточно вставить ссылку, и приложение сделает остальное. Так же проект имеет портативную версию, так что установка не нужна. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/W59gAIID33wIDe8iGV2oiKkzoSY-XiGONnE-dw_wl12_On9yRtlMeGemL1EL-mYcoizqtz4v8ZiNqF-OEIHRMWIounnq-Qutr5E730ufamxuklDSHugAn0VPfTAX00Q-9lKdYh7_4vYHdBLPe5L0ZcfM07BbL7hwkOAMsYsMuC5f-iELQ7J_7IZ008O3GdHE1ScyOjfGzh45WBDn2ZkyGBUUiKToidXiiIRp8d8PDao-yrcCtqqvvSuXNjWq1M9-S32u3cd3pMzjXdDr0ip3peJVx6cqdxcI-VHCj-bebGh2_xvtqoC5Ms9glatYqNEldSK2d1cZD78bu_dFVtcvWA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Kail Admin — менеджер Telegram-ботов на Python 3.12.0 без ручной настройки серве…</title>
+      <link>https://t.me/github/12055</link>
+      <guid isPermaLink="true">https://t.me/github/12055</guid>
+      <pubDate>Sat, 19 Dec 2026 17:33:09 GMT</pubDate>
+      <description>Kail Admin — менеджер Telegram-ботов на Python 3.12.0 без ручной настройки серверов. Держит в фоне Python-скрипты, бинарники и Java-ботов на Windows и Linux: сам создаёт venv, ставит зависимости, следит за аптаймом и перезапускает упавшие процессы. CLI с логами в реальном времени и массовым управлением. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Jdvxw3TiJGExco-YGAGe2yVPfxYrHLYbaTw4PWb4f8f-wfBVtaJgxfg28rLtsqy3BIHEsPcOleYL9moNY1oSpgKtX6XLBr6JW7R6RurhBu075tN2-jIIigyJWOvYDEw1dqwA_mLwFApPhSl_dSfxz3c6MgAEtM61tm9oG3MLBn1Ap5Dw5Icc7EjQct_NNRoX1YVhQal44-rYB9zDebNW5BJ4cdojzfp5HuMfqKIYXaUPxSpbChsgLe3yIAwi0HM-KN_Tv9yzUNkIuF5qaIZibKmaQMNyUWLtHpNDQ6EREXrNtisIxg4UxEFGZdSMPB_q8DBWek0XdJNjy1EYgauUug.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Rgx — быстрая встроенная система поиска файлов и запуска программ для Windows, L…</title>
       <link>https://t.me/github/12054</link>
       <guid isPermaLink="true">https://t.me/github/12054</guid>
@@ -60,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12048</guid>
       <pubDate>Fri, 18 Dec 2026 19:32:04 GMT</pubDate>
       <description>CareerAssist — это настольное приложение для управления поиском работы. Он сопоставляет требования к вакансии с примерами из вашего опыта работы , чтобы вы могли выбрать, что указать в резюме и о чем рассказать на собеседовании. В каждом приложении хранятся объявление о вакансии, отправленное вами резюме и информация о дальнейших действиях. Ваша коллекция хранится на вашем компьютере. Вы можете сравнивать вакансии, составлять резюме и отслеживать ответы без учетной записи или использования искусственного интеллекта. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/rrN1EfwwTRbcifGm3rfVVnG-vR_bWEvfmnnynoOaNLatbkrn_I2uN0oHyLG6yGjMcK9oc4l3-n4mMQtV9kcEAcxuM35-SsfxPXJ8CEv8s1c9k7DT58bBarOwVwvMgnV0vxFX5_ARsVhoGy-NmQu-CHP4WumnRcy1JH3fSs5tPR390bYQ_gtRAiIQG-j1GBkh9-a2g4D-OU5R6T9tudXfLrTvj8GXtBvEzyY9ypgJUteMBpGMzth0z_aF150sV_BCvymIC6lUEIIEuTN0TznjIJtRQ2zikLsePbBMh8qIwSQ3aqi5nP9cVRJaZwljPaahByEQ6UTS-OKf57q4ix_aXg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Yv9jKOllRUturCpl0-_wQUMgPp6l4Hp_0rpbk2v9ajIb2QpaglteCWmddtZ1zKRKEHZo5GbpclTckMiCvQnBGipjT7ECgzODpwDM3dB1GUH5JC44dwzcx6le6b_rmqwzJF644263hSaueih10OFyOf0Rx-gxeHMQRzpvsmoVIxwmqKD4Emi0OdokWxZ7_TIjFZtnSwLx_odnUtNWfr_yO_1UcZjL9l6yAFP_xt3lYTM8YNDYKX155bgsgPfRUbl_nf0YxHe-5sWIHtRXIClZdMG1G2bldHAi3PAO-z1Q-tfwqJ-WFrELE44GdMb3Lz7sWuRo0RRaYGAzsvSXcczL4g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>CFS MCP — MCP-сервер для кодинг-агентов заменяющий стандартный /compact с переск…</title>
@@ -68,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/12047</guid>
       <pubDate>Fri, 18 Dec 2026 17:25:28 GMT</pubDate>
       <description>CFS MCP — MCP-сервер для кодинг-агентов заменяющий стандартный /compact с пересказом сессии на архивацию контекстного окна и разбивку внутри на разделы и подразделы. агент может самостоятельно доставать определённый кусок диалога из архива благодаря индексной базе (знает где-то что лежит, и не знает содержимого изначально), например результаты инструментов посмотреть, а потом выкинуть это из контекста. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PgGh2oBYDgN8uasIyePeOSo3133qWP6LT3JW_W6k4XJIMDy0Dg-Rm_1Vgxkp2g8YFL0uW_lieIjOLGK4zE8eb_8mbfYkjIsN8dUve-gAOpPFPAEHBnxh7I4pWVF1ZlBYR47HaaHb_Zo1AmyDK-H7YGIDpL-VBY6m0CKY4RcihleUFhlkVH2aFnRRtrr5_4GavV6pku6kTTy5-vgSuXmgMIKOz6m5KP3oSYGjjazelkkGxasgHxCT0dRxlQli4dGtmpmBktj2MxRQ0jHQ0SpUW-DLO8_boBREgTFpdUpxytmlbvlQmzQRgAz6kurehOa54Ut17uYMgO0mCTTPzJOf_A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qnJwRZZLHJ4hK1S7g3O2zm7pNTHN48GyUaGk7S9xPxzArnWpr9yVnmB2bowfYVYwJZxQX3JLQuSCxYVJ686AZ0lllJL0Q9ueWK5ARyiNOArtYQeK0iZP0IBdhu50DqbEIhI9uAf65-hrpf9P8zFZ4IDeB_kLAluuqNScp98-MQRsQ1W2vX5WOhUKbgDL0MRgA4bPZmKg3FeNX8eG3HEBVv352iXjda8ujTFL7C01kupY0jR3MLLKfBHn2NBX0WD29dFjPMuCUjZTC7rzbuOlQon-GHGhzht4l5AGVLMZFd3jFEKt8wFSQmLuPMcQ1p82XE_wfKIhddzjIU5iVaBAvw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Сбер подвёл промежуточные итоги Sber500 × DISRUPT. Это первая в России программа…</title>
@@ -140,7 +156,7 @@
       <guid isPermaLink="true">https://t.me/github/12036</guid>
       <pubDate>Thu, 17 Dec 2026 19:31:25 GMT</pubDate>
       <description>SysWatch — диагностика системы в вашем терминале. Изучите использование ресурсов и просмотрите недавние действия в macOS и Linux. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FZRLjzLEzw-FlIJJbbfuKcBPlGmBHR4n-uP0_MkcP085UDju3_HiVmS-LEvllfNVfiomAJVXdP5Bpr6LEv_Tk809njV2FNN6dRFmUG2TKVAJZd_sP51PkL8N6U91EGw5MR51aHjHcz2dLYNJrbRsKuT4010aq965IM2op78Jw9QQTXqGzWq8M0ZbU4RDE26_f3FrjcDNnasuu-Lc1AJhV7ZZEzWJ16mW9pSN43gteJF7blQUmGJ3KQc6wIun2DqJuqzi37uxj5GWXVUV9YXqguPWWYsBUxF7wyEWXUKhVp46qDrdqSxAiOXCUTXYpkKzpXooH7mGy-x_LRG-13ILeQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/R2XXFKXalxvZNF-ZpHyTtt7aL0R844RgTSH0S0KZhdbwEcZcwLG3p5z2UP8thFcIQZ0cGmniXnG2bGglEnXC4Nquq7A70NvJo32MhNh9ubqOZfCDbmQ5ib4SoHWtebXofEkcSTaUavwbB49IYjGSc0HbeY8ZmB-nMjUXxvqf_OX3SUbIsxMiT7mFNysFz9ZPwCjgPCGSSbNx87AzyvcJ8Dmm9nbeoDZ7dNkTG5kW_1s9UKANwF9kg3gs601iSSxwt1Dbjue3CIa5AH78nP1Gko2cOf5mmNqm4-bsh_TL6VHaxMyNDXn4EqYHqOQA2qe8zY4HMhr70Ek17m-qL2VrHw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Studio Admin — включает в себя несколько панелей управления, макеты аутентификац…</title>
@@ -148,23 +164,7 @@
       <guid isPermaLink="true">https://t.me/github/12035</guid>
       <pubDate>Thu, 17 Dec 2026 17:33:36 GMT</pubDate>
       <description>Studio Admin — включает в себя несколько панелей управления, макеты аутентификации, настраиваемые пресеты тем и многое другое. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Da66ugCAmsm0sQDbYNiBg6IfTCiYEt2jQoP2NP-S_8t-XjZ1f-JMnslBpDTWAnqln4HAb9MvKLr585Nfzk8wjaddgVGKiT6lxRkgpXZwbdsfT58etwMt3IB1v_4onffIYXaJXf1WyqXFsMtiOzFmcE6vaU8o6CQv4hnjOp3IUq7pVyGWSF2MI2xxHLoIwtckUd2NClMWLEP_tfpISL8iysh0tkPQflj4u7TwqPOlPe5WlZQWGf8S3SuRbP7vRZ758amSIshUOTDuX3GIo1YfFJj4ZEhY-8fd5rOoi2xt0OxDjSnVcXKUSSxRW0NGXV1E6S8ohVxJvOzSJqxYRStsrQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Serve-sim — запускает небольшой Swift-хелпер, который захватывает фреймбуфер сим…</title>
-      <link>https://t.me/github/12034</link>
-      <guid isPermaLink="true">https://t.me/github/12034</guid>
-      <pubDate>Thu, 17 Dec 2026 14:34:37 GMT</pubDate>
-      <description>Serve-sim — запускает небольшой Swift-хелпер, который захватывает фреймбуфер симулятора через simctl io , предоставляет его в виде потока MJPEG + канала управления WebSocket и отображает поверх него пользовательский интерфейс предварительного просмотра на React. Он работает с любым запущенным iOS-симулятором — без плагина Xcode и без инструментовки в вашем приложении. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/NS-4GQwTh9AwrRTBGGjh5Kfe2Z9OBAc7QO-TxvY-JJbPdjrU_jXoUL2MWLd7aQv6P3eZPHxRvJ5g6zUureYiIZtfqNlH-Wjap7YgOMCRct28EBzLBvQy611P26TDyneMAy-wNBV_ImuuC_DWAXmCeNNnRd_nVfQ_hDjub_pnpeZmv04ns_q9U689IsQqCeUKXWjMsJu0r1MoEdCnTXUCDA0-kyCwwZTwgGFxOi23H7NsipL-YFKuxOyVyv_rVcsrmUSLSzcyP_4WLruSY2EbYxvWHJ1nKZEaRynwvTCPHjCQeK1sPi-PCekOfSI85hdC-m1bzUnQBgNeLpOp9x6evw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Gh-dashboard — локальная панель управления с открытым исходным кодом для просмот…</title>
-      <link>https://t.me/github/12033</link>
-      <guid isPermaLink="true">https://t.me/github/12033</guid>
-      <pubDate>Thu, 17 Dec 2026 11:33:30 GMT</pubDate>
-      <description>Gh-dashboard — локальная панель управления с открытым исходным кодом для просмотра репозиториев, проблем, пул-реквестов, трафика и активности CI в нескольких аккаунтах на GitHub, GitLab и Forgejo-совместимых платформах (Codeberg, с самостоятельным хостингом) — в едином интерфейсе. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/uRFZxujpWsM3kPCINk0hk3imX9SbknHwSFpdrpA9xmSQFvPx_k3ef8SGV8uEu8UwfklD3fDh4g6HyIos_r3mcWmkyzaFx40ivpkMgDRPyvlP2Q98C6231F2S9DnXfBUsHT6zGyaNI8_wxU4ixyik5m8fFsfDgt4tHZxZy1ptVBU-dNo24Kl-ouItpjTeEUUpTiOUp-ScRfpbMQA2p4q_jPLfVgNwzt3CSen_Q89t1u6tixryZVeDiymvoTYR1WdwiuMll_i6W6mjuoELkywVvlILaE1ivSL65OE4Xpfg0qbbDQszPJ0IxnNlgAZoJheOuv6XY7MDiWxbb3OMJRCplg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/kxG529WUZW8cXstKMY5dsHLISJHD9xfhvzYoqIjljO2NCcIz3P4QsE_oJIncTXH3u-iy8dUK5zvbgrQuMoxeM1PaADWS4aML6b7zU-nzpnVWrnxljiq5dP_c1mKrLexees-jGvFh_KHFS4Uf3VMgqqW6OOhimuNI2CYIU4oE1MnV3qTATdDcQKJiB3FBDpzbWhGsplu32ykoDcrxTa1iFxIZHmEbEtYYy9xEC_yWBO31wUb3LcTNMQaeF89cWm6izEXv8736nyzB7gtiM3tcYQPxMvisB2NjciGeryHS44TvweVnUhvJA6c1sWrSORznrwggG5xihb0fz7gHNfniDQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

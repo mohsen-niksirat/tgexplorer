@@ -7,6 +7,14 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Исследователи нашли способ наделять языковые модели новыми навыками рассуждения …</title>
+      <link>https://t.me/vibecoding_tg/4717</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4717</guid>
+      <pubDate>Sat, 19 Dec 2026 19:33:01 GMT</pubDate>
+      <description>Исследователи нашли способ наделять языковые модели новыми навыками рассуждения с помощью файла размером всего 172 КБ. Они обучили небольшой модуль рассуждений внутри Qwen2.5-7B, зафиксировали его веса, а затем подключили к двум совершенно другим моделям. Результаты: - SmolLM2 — 100% точности. - OLMo-2 — 100% точности. - 96 из 96 правильных ответов на ранее не встречавшихся цепочках рассуждений. - Исходные веса моделей при этом не изменялись. Для переноса навыка обеим моделям потребовался лишь небольшой обученный адаптер. В рамках того же проекта также представили инструмент AI X-Ray, который позволяет исследовать модели объёмом до 2,8 трлн параметров без необходимости скачивать их целиком. Всё это работает даже на обычном ноутбуке, без GPU. Представьте, что новые навыки для локального ИИ можно будет устанавливать так же просто, как расширения для Chrome. Проект полностью открыт и распространяется под лицензией MIT. https://jacksonjp0311-gif.github.io/cortex-artificial-cognition/modular-geometric-brain.html</description>
+      <enclosure url="https://cdn4.telesco.pe/file/FiwyjTHgtpR4Pd3nh40aB4i4hLVkC-j4z0V8PDARFo2CD8kz0uRRPEndXqOl-9csd-cdoBeHLNZAmzXHT461UZEjYNqT80N4642RvBB9VwkCQQ9rTDS1VZ3UQNIyyeYPfAIopQKHuw_WqHv0P1a57GXr762AGDPrG6WHhhTNzM_v3qGRpW-9CvEP2rIzB_lLE-2ybBKlXSWPf2IOtT04_-iL4ciSHrklqacGCIJjMj9k9BGQOa8M6qbZp4UXK34WptbHiCaDsliBGBfk8-OScn1beWOxUsSk1wJ1QTYRiakCgHU4yr_iPfTQjvp5-1_W3mQSnXYYS0t-tbadjQ2ljA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Вайб-кодинг #4716</title>
       <link>https://t.me/vibecoding_tg/4716</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4716</guid>
@@ -82,7 +90,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4707</guid>
       <pubDate>Fri, 18 Dec 2026 18:18:51 GMT</pubDate>
       <description>Anthropic представила собственный язык программирования для LLM под названием Rattle. Он позволяет собирать отладочные версии программ в 10 раз быстрее, чем Rust. Более того, сам компилятор Rattle написан на Rattle. Разработчикам удалось сократить время между изменением строки кода и получением нового исполняемого файла до менее чем 100 миллисекунд. Anthropic разрабатывает языки программирования для мира, в котором большую часть программного обеспечения будет писать ИИ. Цель заключается в том, чтобы Claude мог создавать целые программы и математически доказывать их корректность ещё до запуска. Для проверки кода разработчики создали математическую модель целого процессора x86. На ней им удалось запустить Linux внутри Linux, а затем даже запустить DOOM. https://github.com/anthropics/rattle</description>
-      <enclosure url="https://cdn4.telesco.pe/file/kP659jvcDyOY4yS3X1GGD_D4SD9k7pdinltN30jVAlYIzAUG7W8r8mEKGS6FnOI9RSIeBfhoo17hNyLlx8NUg83QnUxDVuGN1mgvZbxNg7ByDMNL2ivOSmioLDyHEsWgwdEd3GuwP6JDpj2g68OpTaexR805RSXJ8fKVLhhoi89afevFFiXIb0pR9ohhrjCcjA613W61pWi9MXvcBJF9PdJvig-xJEjuOT1LHkXHhfMelTio0EYsyLhgJxRD6PHAzLqO0mRQ1yyn3PZ_rU3e29lXpa0IElqwfbIk4oLs3uUZF9xliutYsIY1ThODI-bdHRYNpch_mmgwRRBIa4ffZQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/G9_1JAhIzlcJqcyfOKvisXBFROFZPciurSDcpjndVHvNO9NWVkS97-LNL0kpA5-uQTutrC1XYlJdpNoMxnOnXMk5o6mDa584SuCwLz7cw_FcszigmIP-RI-6gXhgKjxdxwXm9OXV1zrfNKflMuGRlZ8CeJVCbKxNcbNqbTd_Z8a9R2_OeRviMm4BJZ9EcoxTG9IBBrvqLj8IY-aGqDYqgcdz2IQPyP2LkG1Hi2yG9RVFGj9PJs03-NWy9lGLv765Hi8V4uklaQ0N3KX3NSqCjwevnGeU-aytv81vlkGWv_2ekfrh9Kg-qmTtlLBLWiOMsMDCylNlzmhk5NlaX2tlyw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Google выпустила Gemini Helium — новую модель, которая сочетает высокую производ…</title>
@@ -151,13 +159,6 @@
       <pubDate>Fri, 18 Dec 2026 05:34:49 GMT</pubDate>
       <description>Появился REA-Web — инструмент для воссоздания любого сайта с помощью ИИ-агентов. Вставляете ссылку на сайт, после чего инструмент захватит его содержимое через Context.dev и создаст адаптивную веб-версию с анимациями, интерактивными элементами и другими деталями. Работает с любыми ИИ-агентами. Установка: npx skills add Atharvsinh-codez/REA-Web</description>
       <enclosure url="https://cdn4.telesco.pe/file/Ckt1FZZgIea1Qp0GXnQrl9ypL1h7_AGTYYxp58cPRHNkQv5Z0v0ojfUsxm_3ALYnA02N4uYuKxN4DN5C__gkAnxm5l2-M7ValdSKDl_4i_1RamCGEb2ATe244WNM9Knj027r9F7OthdTWHle14NYGrc4XLYzR8CBRPCsQCvN_5HBEvgs9p38s7ZQo_lvN4nqsBjB4TFGj0h3ONI8aHaAsw3gxCVR0uQt6mhagvJ-vg5GiCZ7ysOdw0a1Sv6tSX9k8C8cP0GqL8D3vsbY2fGhgWADL4qFgNkvJD1ba4O1LaIVLgZ-9ID3e_7Gmpfjp2F7oWnGY4F3DaUPb168x3L0iw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Вайб-кодинг #4691</title>
-      <link>https://t.me/vibecoding_tg/4691</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4691</guid>
-      <pubDate>Thu, 17 Dec 2026 17:59:49 GMT</pubDate>
-      <description></description>
     </item>
   </channel>
 </rss>
