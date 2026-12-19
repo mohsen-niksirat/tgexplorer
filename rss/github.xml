@@ -7,6 +7,14 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Quantified Self MCP — доступ к вашим персональным данным о здоровье с помощью ис…</title>
+      <link>https://t.me/github/12057</link>
+      <guid isPermaLink="true">https://t.me/github/12057</guid>
+      <pubDate>Sat, 19 Dec 2026 21:45:12 GMT</pubDate>
+      <description>Quantified Self MCP — доступ к вашим персональным данным о здоровье с помощью искусственного интеллекта, учитывающего доказательную базу, — локальное хранилище, детерминированная аналитика и оговорки, чтобы агент ИИ не мог представить слабые или неполные данные в качестве убедительного вывода. Локальный сервер Model Context Protocol (MCP) для экспорта данных о здоровье (Apple Health, Health Auto Export, Garmin, Fitbit, Oura, Health Connect, Google Fit, WHOOP v2 JSON и CSV). Каждый аналитический результат сопровождается указанием источника, проверкой покрытия/пробелов и ClaimEvidence уровнем — а не просто числом. Храните данные и выполняйте вычисления на своем компьютере, используйте LM Studio / Ollama для локального вывода или подключите Claude Desktop / Cursor / Windsurf с возможностью редактирования на уровне полей. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/R0szMAdxW9NI67GeSfjyL-Kg_KkwT-vVpg3rVniLQXPKy4bGd7x_bHDcq_cDGvNUW3H--naAldZJtHmflaXZzSXDGsQ5mH2fSyoXCGeEDDw7n3C2wnfcFg0st47TDWww1yQ6Ty8YvJa9kKwAOYdZoHn8eTE6Wvx04mB3ZJanGVionc302SxIrwNBcEqwhQdZcn397xde2Jy62OAE2eaCJD0hxqFwtDcqZuW2b9qqXrhq_CNj1MRY9Wm4tOX-2viJPJwPn0jlrlYdjNAD_Oa9Vcy7KzOagtB2uMpt12YtF5uY7iOn5vJDgzwg5su45pC2ucE6fX0iAPU3rhN9Du_UZw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Deubaso Composifity — загрузчик видео для взрослых на Python 3.13. Работает чере…</title>
       <link>https://t.me/github/12056</link>
       <guid isPermaLink="true">https://t.me/github/12056</guid>
@@ -68,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12049</guid>
       <pubDate>Fri, 18 Dec 2026 21:45:12 GMT</pubDate>
       <description>Xcross — создавайте, подписывайте и запускайте приложения для iOS на реальном iPhone из Windows или Linux. Горячая перезагрузка, отладка в IDE, загрузка в TestFlight/App Store, CI/CD. Нет Mac — нет Xcode. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jKpJq-ytKbjRoi2i5i5J6VrlHrKZBsrl_9iqlV0woxXfZ2EPadVNxFeIwoq_o_WB959_yd42bRe_4x-F7IieAGI2SPpFgxAs5xgsb5CpHM2pb40cLF0dqorl4AKhY6gV39lAgPD9gY06fbK0wfL4gxEzmyjW210J-XPZWHCdOO4_67MusgRzQxzkJ3ZFhKlMESNS6_-FtMqMvNtY6ekRfANBQqN00uqgAbBb8Z4EP02Tb_7gEB9LaKVMhpzrxV70fsaq-PeEW_an9wJXdlEsB6NYh-9oqhh6nU5FMEob0P2NEJYRWTXoV8upRRwy5fYQVy3TuEVTBx5b7dCWSS57PA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Jzin3jgoE9vM-GUfzSiQZ5u7Kwgao7RxUCScz8951qgcR548h-VmLGekoQYzdmc-YlVni5TAjJWqfIEqHIPk_dN5F-LYL82x7JwbVCLxQNxssgvHwMTzmVF23c77kmc9ihjWW38TJ3-vY_U6AMY2TFZsWOXTd4V7ExhN9ImEy7NlUBSSiPDDMfhvxbLzuMzoZUH9yxRHEYw5XbwH-wct6n49Z25rBlOFaAlRJHyETx-uhMqa7nsc2tZy2EFbMDXisfPouC3NVaT_zrvk8_t0Mx8EVToNsUnITRKlfrXwOFLW-bBIYXX6cPg4grMvRYSnCvJHlT5JcSrxJO024w1Law.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>CareerAssist — это настольное приложение для управления поиском работы. Он сопос…</title>
@@ -148,7 +156,7 @@
       <guid isPermaLink="true">https://t.me/github/12037</guid>
       <pubDate>Thu, 17 Dec 2026 21:45:10 GMT</pubDate>
       <description>Emailflare — самостоятельная платформа для отправки электронной почты на основе Cloudflare Email Sending — REST API, пользовательский интерфейс администратора, шаблоны, управление доменами, ключи API с областью действия — все в одном Docker-контейнере. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YhyFshNvZtK3lQsQRsrBDsIJGV56l1ozXSXaBM7oJGmtdyqyvMplRkpqM4pA15-GvmKjXwm3xJznBiRldQ1IJHGGH5WdMD_2nh7Wt3G_rxUklR_QqeD33qXL5RIZgG1Bq3Fq9qNcghO5ZKcmrCGuxJ_VNqlLW3l7Fm7T9pzT_iEQmjfftJ1ZkHxhJAU-pNSWIUxyrucd0FSPVBbe3DjX8iIdNUvPlICMexebKUacMKCss9nZoJK2Cyb1Im0E85o-zgDJHjpHPuyrihPM-aFOi1eXEjBSIItdW71j2USGvMNQetkpKEcNsfZh5JPSaryVL5IyUd_5Plc1JVjhboYTwg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/AMcF4GONN9HdxZEzFEgNZH44ZqOtS7AgdH-6MNctkXc7ZB5mFHvCTXRbgKWsjs0bsSfmaehvlefemH2wWM6jyksXzRSKy95NkZguRyni_2K12eXWibUzMxRsK8augnFmf1NhYxBTC4o24ZCgZVIMv7lxlUk4qKFG3OwBLw08c_fB8cpLPs6M2ZFDra5yKTjL5o3iyT7_A8OXPegBa45xc8WbLkGbaZTqEM-IA3bePG3f5-edH9LiVXM2qhjcXUdnrJBs23pEGuiFd9hyjwJ246_2uhOxGJ_Qtzaap_pbzVpvCU3d8yEfhuhpOiEHQyQuOmfm2J31w712-2RbjnW0hg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>SysWatch — диагностика системы в вашем терминале. Изучите использование ресурсов…</title>
@@ -157,14 +165,6 @@
       <pubDate>Thu, 17 Dec 2026 19:31:25 GMT</pubDate>
       <description>SysWatch — диагностика системы в вашем терминале. Изучите использование ресурсов и просмотрите недавние действия в macOS и Linux. 🐱 GitHub</description>
       <enclosure url="https://cdn4.telesco.pe/file/R2XXFKXalxvZNF-ZpHyTtt7aL0R844RgTSH0S0KZhdbwEcZcwLG3p5z2UP8thFcIQZ0cGmniXnG2bGglEnXC4Nquq7A70NvJo32MhNh9ubqOZfCDbmQ5ib4SoHWtebXofEkcSTaUavwbB49IYjGSc0HbeY8ZmB-nMjUXxvqf_OX3SUbIsxMiT7mFNysFz9ZPwCjgPCGSSbNx87AzyvcJ8Dmm9nbeoDZ7dNkTG5kW_1s9UKANwF9kg3gs601iSSxwt1Dbjue3CIa5AH78nP1Gko2cOf5mmNqm4-bsh_TL6VHaxMyNDXn4EqYHqOQA2qe8zY4HMhr70Ek17m-qL2VrHw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Studio Admin — включает в себя несколько панелей управления, макеты аутентификац…</title>
-      <link>https://t.me/github/12035</link>
-      <guid isPermaLink="true">https://t.me/github/12035</guid>
-      <pubDate>Thu, 17 Dec 2026 17:33:36 GMT</pubDate>
-      <description>Studio Admin — включает в себя несколько панелей управления, макеты аутентификации, настраиваемые пресеты тем и многое другое. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/kxG529WUZW8cXstKMY5dsHLISJHD9xfhvzYoqIjljO2NCcIz3P4QsE_oJIncTXH3u-iy8dUK5zvbgrQuMoxeM1PaADWS4aML6b7zU-nzpnVWrnxljiq5dP_c1mKrLexees-jGvFh_KHFS4Uf3VMgqqW6OOhimuNI2CYIU4oE1MnV3qTATdDcQKJiB3FBDpzbWhGsplu32ykoDcrxTa1iFxIZHmEbEtYYy9xEC_yWBO31wUb3LcTNMQaeF89cWm6izEXv8736nyzB7gtiM3tcYQPxMvisB2NjciGeryHS44TvweVnUhvJA6c1sWrSORznrwggG5xihb0fz7gHNfniDQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

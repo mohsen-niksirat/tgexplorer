@@ -7,6 +7,13 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🤖 Anthropic is arguing internally over whether Claude deserves moral considerat…</title>
+      <link>https://t.me/Prompt/1361</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1361</guid>
+      <pubDate>Sat, 19 Dec 2026 21:45:15 GMT</pubDate>
+      <description>🤖 Anthropic is arguing internally over whether Claude deserves moral consideration The Financial Times reports the debate covers consciousness, moral status and even AI rights. It&apos;s not about giving Claude human-level personhood. The welfare work is already in the product. Claude can end abusive chats, the terms ban persistent cruelty toward models, and pre-release reviews include model welfare.</description>
+    </item>
+    <item>
       <title>⚠️ Fake &quot;fixes&quot; in Codex and Claude Code GitHub issues are pushing malware Attac…</title>
       <link>https://t.me/Prompt/1360</link>
       <guid isPermaLink="true">https://t.me/Prompt/1360</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1342</guid>
       <pubDate>Thu, 17 Dec 2026 20:13:15 GMT</pubDate>
       <description>📈 Epoch spent $4.5M on Erdős problems and inference scaling still hasn&apos;t plateaued Epoch AI gave GPT-6 Astra and GPT-6.2 Astra 32x the default budget, up to $9,600 per problem, and each 10x of spend solved about as many new problems as the last. Six open problems fell, all verified in Lean. Independent attempts stalled around $1,500 to $2,500, but a single $300 run of the newer model (12%) still beat the older one at full budget.</description>
-    </item>
-    <item>
-      <title>🧩 41 AI-written proofs pass Lean&apos;s kernel, but every name in them is random gib…</title>
-      <link>https://t.me/Prompt/1341</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1341</guid>
-      <pubDate>Thu, 17 Dec 2026 17:12:34 GMT</pubDate>
-      <description>🧩 41 AI-written proofs pass Lean&apos;s kernel, but every name in them is random gibberish MIT&apos;s Andrew Sutherland ran independent checks on 15 anonymous Lean projects, 14.6M lines in all. All 41 of Alpöge&apos;s published statements, abc included, check out on Lean&apos;s…</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,28 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
+      <title>天天打字太累了，分享下我的 Linux 语音输入选型方案 最近给 AI 提需求越来越懒得打字了，折腾了一段时间 Linux 下的语音输入，分享一下我的选型结果，…</title>
+      <link>https://t.me/linuxdoit/420183</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420183</guid>
+      <pubDate>Sat, 19 Dec 2026 22:19:10 GMT</pubDate>
+      <description>天天打字太累了，分享下我的 Linux 语音输入选型方案 最近给 AI 提需求越来越懒得打字了，折腾了一段时间 Linux 下的语音输入，分享一下我的选型结果，给有需要的佬友做个参考。 使用环境 ● 操作系统 ：Linux Mint ● 输入法 ：Fcitx5 + Rime 雾凇拼音 ● 核心需求 ：中文为主，日常中英混说 识别后也试过接大模型润色（Qwen、GLM、Gemini、DeepSeek 等），确实能改对部分错词，但延迟高、偶尔还乱改原意，最后关了。 最终方案 Fcitx5 + Rime + fcitx5-vinput ● 云端主力 ：腾讯云实时识别 16k_zh （支持自定义热词） ● 本地备用 ：X-ASR 960ms 流式中英模型（约 128MB） ● 快捷键 ：短按右 Alt 开关录音，长按右 Alt 说话、松开结束 平时打字和原来一样，懒得敲字按右 Alt 就行。 不知道佬友们在 Linux 下都用什么语音输入方案？有没有更好用的推荐？ 25 个帖子 - 10 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: jiuru)</description>
+    </item>
+    <item>
+      <title>Anthropic：“我可以发展，你可以发展，但你不能用我发展你” Anthropic 关于下一代模型的声明： Expanding our safeguards…</title>
+      <link>https://t.me/linuxdoit/420182</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420182</guid>
+      <pubDate>Sat, 19 Dec 2026 22:19:09 GMT</pubDate>
+      <description>Anthropic：“我可以发展，你可以发展，但你不能用我发展你” Anthropic 关于下一代模型的声明： Expanding our safeguards on AI research \ Anthropic 我个人总结了几个重点： 1. 大力限制全部公开模型（包含 Mythos）的LLMs 研发能力，只允许略高于 Opus 5.5 2. 大幅增加 Opus 及以上级别公开模型针对 LLMs 研发的安全护栏 3. 暂时不拦截 Opus 完成强化学习、GPU 内核优化任务 4. 不限制内部模型的 LLMs 研发能力，但仍然保留研发等待期、外部审查权，并推动研发等待期与政府否决权的立法 Anthropic 解释，以上手段的目的是 1. 防止中美差距缩小 2. 防止危险模型扩散 3. 防止 LLMs 递归自我改进引发不可控的智能爆炸 ---------------------- 我只想说 Go fuck yourself! 13 个帖子 - 13 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: lueluelue)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/DgKoWaMowMakq117tYxuhls9XX9FpzjMMyCEKldW4qK1jyPp6CpvzlwAHcj41Hc4m_-vFiX2gQyg5BS5TrLGrTtGSSxZQFbZKMm53GHwkWFpjRSbiHJgnQirlIZ_IZM1CZ-XIvOklVS-Voxh8pcYQuTqqewDBghx1PZs5HLD7kENTfQcMbR3sVCciHbvQnFevHUpJ-GGbAiO39E_EUh96C-pRbHkF8ootYpxmedV8XB8L88b-ijUIArwjXb6pmJ6j6sCj6k0gqrVJMdmROnabTDPFvrNIUTdpmvc8vjs-T94mfihfC2K6vqHlRFg32eFtBDSf6VBJeGQtq6i3chQdw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月20日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘…</title>
+      <link>https://t.me/linuxdoit/420181</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420181</guid>
+      <pubDate>Sat, 19 Dec 2026 22:14:02 GMT</pubDate>
+      <description>最新话题 - 2026年12月20日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
       <title>微软官方 2fa 大家能不装千万别装，太傻 x 了 事情是这样的，我把原来老 iPhone 上的数据还原到了新的 iPhone 上，然后打开微软的 2FA，结果…</title>
       <link>https://t.me/linuxdoit/420180</link>
       <guid isPermaLink="true">https://t.me/linuxdoit/420180</guid>
@@ -133,29 +155,6 @@
       <pubDate>Sat, 19 Dec 2026 13:21:18 GMT</pubDate>
       <description>40 岁，沉迷王者的初二儿子，被佬们“重构”成家里主厨了 自从发布了求助贴以后，现在关系改善这块得到了明显的提升，感谢佬们 40 岁了，搞定了代码，搞不定初二沉迷王者的儿子 主厨：哥哥 大副：弟弟 打酱油：我 中饭 作为钓鱼佬，鱼我首当其冲，弟弟做牛肉粒，其他哥哥做 给个五星好评 晚饭 哥哥说不浪费，白菜和青瓜一起炒，在加 2 个蛋 光盘行动，哥哥是对的，真好吃 作为一个钓鱼佬，鱼冻子，也是非常好吃 弟弟是品鉴官，负责洗碗 保护隐私，清凉版删掉了 弟弟的清凉版，哈哈 再次感谢 L 站 17 个帖子 - 9 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 可乐)</description>
       <enclosure url="https://cdn4.telesco.pe/file/DpbYihKsQXFM0YyFvgvIBoKb5SsoU4m4i2jLj6X4kKC8PWyHFsIyAp2TbD5v7-hePQ7OlEMYV4aSO__ZnxTXl_I5A30NYk1j1hI3izTo7SboloqMGESBDo-eG6Xkc-4bSm-ivdDSUrFXe8tNyiLmEwnGi2WATTSC76b2jeMBu1JklT-gQu0oo6ZmICtA0WPi4f6RX5bJOvuPKclcXuP6wUIQi_a2Z_AykHiCJ58jptrcCF58gkx2vZ8s3DZjWrk3mC7jgbCx4BeOdUNjDz1FApD5HejEHX0IKm9pIbZ9ISriUegGwdCmzA9nSlakXRmlgBhRwM7rbZpM7Hm_7OfPOw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>多agent同台竞技 &amp; claude规划codex执行antigravity审核！受够给Agent当搬运工了，2000亿token开源Cyberslots，躺…</title>
-      <link>https://t.me/linuxdoit/420157</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420157</guid>
-      <pubDate>Sat, 19 Dec 2026 13:21:15 GMT</pubDate>
-      <description>多agent同台竞技 &amp; claude规划codex执行antigravity审核！受够给Agent当搬运工了，2000亿token开源Cyberslots，躺着就把工作做完了！ via LINUX DO - 热门话题 (author: seeyaSisyphus)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/LCrafKi5Z-Xor_owUI9ZRa3cb5udWptuvXXMjQibdwEhWxk904GA3jPfk8dl2RKmAUfHqjqVpZlNl2dGJ1Euex6a4SkyDpqC4QTJ33TnpF56o25NcYAkB0UyRcYNH28WViXKgMh6Lo2fOgtl3geMDX6fdKlU8OMYIRug6FgOUd10yljbLt8UFKNZ2IumB6pck1WJ4IXhYyp3E1zDatOCBgEMZ4YMnMmk8GbtLMErbta8adLuCEKtula1kMy6Q4Wk1OAlpjvmktc_nk5awElujIb-cTWYyPRuqG2UqMjF4EzYy4t0cUr49dCFXdlg31iyHfCRQ-O2XTfw37Dj55PDBA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>。。。其实长期薅域名比一个月的team更划算 提前哀悼一下最好的Google域名吧 估计这波竭泽而渔 之后便宜的土区域名续费也没了 呜呼哀哉 74 个帖子 - …</title>
-      <link>https://t.me/linuxdoit/420156</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420156</guid>
-      <pubDate>Sat, 19 Dec 2026 13:21:12 GMT</pubDate>
-      <description>。。。其实长期薅域名比一个月的team更划算 提前哀悼一下最好的Google域名吧 估计这波竭泽而渔 之后便宜的土区域名续费也没了 呜呼哀哉 74 个帖子 - 31 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Gitbee)</description>
-    </item>
-    <item>
-      <title>用6.3 Astra 1:1复刻了现实中的顺峰山公园，做成了3A级赛车游戏，恐怖如斯 突发奇想让6.3astra复刻了家门口的广东顺德顺峰山公园 是拥有亚洲第一…</title>
-      <link>https://t.me/linuxdoit/420153</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420153</guid>
-      <pubDate>Sat, 19 Dec 2026 13:21:12 GMT</pubDate>
-      <description>用6.3 Astra 1:1复刻了现实中的顺峰山公园，做成了3A级赛车游戏，恐怖如斯 突发奇想让6.3astra复刻了家门口的广东顺德顺峰山公园 是拥有亚洲第一大牌坊的公园 这个还原度非常夸张，细节质感也拉满了 飞驰顺峰 · 顺峰山公园环湖拉力 | SHUNFENG RALLY 它甚至还给自己的游戏做了个宣传片 3A大作《飞驰顺峰》今日发布！在顺峰山里面飙车你敢想吗 32 个帖子 - 22 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 天高在写bug)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/k6cdtfhnYILPwySF0QGY98uSKAO_HPPL5FE9Jyqi9_3z1wD86bOp2_ICxprUL-e2BRk5Soorpmdz7mMCriX2zDZK9GY3ARv1RnOAD3d_svXCfvgNQDywZlfLaEKYb1htff6g_Kp-4R4dUIuRVzvDltHrYqnNGjh3SprabtD_0IbC4lPDQwwTPqkvIK0XRKOt048NS4X26ULzhWkuA8kqxja3o2y7MAhPqWomIlg15IJUlMSGDTkR4oSa56rg9gSbI1o0lT8PE2s4L7eubd3pvXwZNbmB2Qu6N-pKfzPg1Af3snt5z4-uySLCips5qwhPHJ_WPBeya9hXcp_StSlGEA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
