@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧠 Prime Intellect&apos;s INTELLECT-4 is a 284B open MoE with just 13B active, and it…</title>
+      <link>https://t.me/Prompt/1357</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1357</guid>
+      <pubDate>Sat, 19 Dec 2026 09:41:15 GMT</pubDate>
+      <description>🧠 Prime Intellect&apos;s INTELLECT-4 is a 284B open MoE with just 13B active, and it claims 81.0 on Terminal-Bench 2.1 Prime Intellect post-trained it from DeepSeek-V4-Flash with a 1M context, and the weights and training stack are open. It beats its peers on APEX-Agents (64.3) and HLE-Diamond (68.3), but trails GLM-5.3 Flash and DeepSeek&apos;s own Flash on Terminal-Bench. For each benchmark, the lab reports the higher of its own score or the published one.</description>
+    </item>
+    <item>
+      <title>🧠 Neel Nanda leaves Google DeepMind and says the industry is heading for an &quot;AI…</title>
+      <link>https://t.me/Prompt/1356</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1356</guid>
+      <pubDate>Sat, 19 Dec 2026 06:40:15 GMT</pubDate>
+      <description>🧠 Neel Nanda leaves Google DeepMind and says the industry is heading for an &quot;AI Chernobyl&quot; Nanda ran interpretability work, figuring out how models actually function. He told The Guardian the field is moving so fast it could lose the ability to monitor its own systems, and that a major disaster would trigger a regulatory backlash. He&apos;s joining METR, the nonprofit that does independent evals of frontier models.</description>
+    </item>
+    <item>
       <title>🧠 NVIDIA&apos;s Cascade-3 is a 30B open model with only 3B active, built for agentic…</title>
       <link>https://t.me/Prompt/1355</link>
       <guid isPermaLink="true">https://t.me/Prompt/1355</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1337</guid>
       <pubDate>Thu, 17 Dec 2026 14:48:15 GMT</pubDate>
       <description>💸 Open models won 2026 on cost, not ideology Ars Technica&apos;s explainer says Uber burned its whole year&apos;s Anthropic budget by April, and open-weights models only slightly behind the leaders started looking very good.</description>
-    </item>
-    <item>
-      <title>🏫 LA Unified blocks Google&apos;s AI Mode on student devices and says it can swap th…</title>
-      <link>https://t.me/Prompt/1336</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1336</guid>
-      <pubDate>Thu, 17 Dec 2026 11:47:16 GMT</pubDate>
-      <description>🏫 LA Unified blocks Google&apos;s AI Mode on student devices and says it can swap the default search engine overnight The district&apos;s CIO told a school board committee that it&apos;s weighing a full exit from Google products. Staff still have access.</description>
-    </item>
-    <item>
-      <title>🤖 Physical Intelligence&apos;s π1 treats robot actions as a modality, not an add-on …</title>
-      <link>https://t.me/Prompt/1335</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1335</guid>
-      <pubDate>Thu, 17 Dec 2026 08:46:15 GMT</pubDate>
-      <description>🤖 Physical Intelligence&apos;s π1 treats robot actions as a modality, not an add-on Physical Intelligence unveiled π1, pretrained on images, video, language and robot actions together, instead of bolting a controller onto an existing vision-language model. The goal is long-horizon work from detailed prompts, like putting laundry in the right drawers, cooking dinner your way, or assembling electronics to spec. PI claims strong results on both VLM benchmarks and robotic control.</description>
     </item>
   </channel>
 </rss>
