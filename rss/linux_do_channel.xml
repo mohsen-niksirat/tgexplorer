@@ -7,144 +7,144 @@
     <description>https://linux.do 论坛的话题更新通知频道。</description>
     <language>zh</language>
     <item>
-      <title>Teddy ( @WuZihan ) 在 马斯克对 Grok Bot 的最新表态：盈亏平衡和数据训练必须二选一 中发帖 最近推上一堆人吐槽 Grok Bot 额…</title>
-      <link>https://t.me/linux_do_channel/610233</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610233</guid>
-      <pubDate>Sat, 19 Dec 2026 23:53:16 GMT</pubDate>
-      <description>Teddy ( @WuZihan ) 在 马斯克对 Grok Bot 的最新表态：盈亏平衡和数据训练必须二选一 中发帖 最近推上一堆人吐槽 Grok Bot 额度消耗异常，虽然之后提供了修复（是否重置了额度不确定），但是马斯克刚刚发了新贴子，表示 Grok Bot 采取的标准是：要么收入至少实现盈亏平衡，要么用户要允许将使用数据用于模型训练。 [image] 这么来看，Muse 和 Dots 现在都是在烧钱抢市场。</description>
+      <title>小小呆 ( @gb603580734 ) 在 中转站还有这种计费陷阱呢 中发帖 我最近账号额度不够了 就找了两家中转 一家fun123 一家abai 。。。我就…</title>
+      <link>https://t.me/linux_do_channel/610395</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610395</guid>
+      <pubDate>Sun, 20 Dec 2026 04:55:08 GMT</pubDate>
+      <description>小小呆 ( @gb603580734 ) 在 中转站还有这种计费陷阱呢 中发帖 我最近账号额度不够了 就找了两家中转 一家fun123 一家abai 。。。我就发现 同样的价钱 明明fun的缓存达到了90% abai那边只有70% 但是abai那边的token输出量比fun多了一倍 我就把会话记录都下载之后分析了下 发现两家的收费标准不一样 fun是按美元计费的 按人民币结算 也就是 0.07的倍率 收费是 官方模型价格x0.07x人民币汇率=扣费 abai是按人民币计费的 也就是1rmb=1刀 也就是 0.078的倍率 收费是 官方模型价格x0.07=扣费 虽然缓存差得多。。。但是计费标准差了6倍 这里面坑事真多啊 便宜的 慢/缓存低 快/缓存高的价格贵6倍</description>
     </item>
     <item>
-      <title>Cora Tracy 在 喜加一｜EPIC 限免（12.20）：「1000x回击」 中发帖 [1000024361.jpg] 🎄 本期限免 1000xRESI…</title>
-      <link>https://t.me/linux_do_channel/610232</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610232</guid>
-      <pubDate>Sat, 19 Dec 2026 23:49:09 GMT</pubDate>
-      <description>Cora Tracy 在 喜加一｜EPIC 限免（12.20）：「1000x回击」 中发帖 [1000024361.jpg] 🎄 本期限免 1000xRESIST「1000x回击」 注：领取截止！12/21，00:00 链接： 电脑端</description>
+      <title>zhangsanfeng 在 分享个甲骨文的用法 中发帖 [!AI]ai润色 是这样的，我前一阵子申请了一台甲骨文的云服务器。当时也不懂这个东西，就随便选了一个…</title>
+      <link>https://t.me/linux_do_channel/610394</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610394</guid>
+      <pubDate>Sun, 20 Dec 2026 04:55:08 GMT</pubDate>
+      <description>zhangsanfeng 在 分享个甲骨文的用法 中发帖 [!AI]ai润色 是这样的，我前一阵子申请了一台甲骨文的云服务器。当时也不懂这个东西，就随便选了一个法国的区域。 法国这个区域有什么问题呢？受欧盟政策以及一些服务的地区限制影响，很多功能都没有开放。比如你想用 Gemini 的 Agent，或者最近新出的 OpenAI 的 SkyDive，我这边都得切换到美国节点才能用。 昨天研究了一天，发现了一种新的方式，就是做中继转发，以甲骨文作为入口，落地节点设在美国。 我找了很多方案，也看到了一些免费的，比如 Route64，但因为提供的是 IPv6，很多不支持 IPv6 的服务还是用不了。 这时候，我就想起了之前买的一台阿里云的美国服务器。 那台服务器有什么问题呢？它的线路不太行，从国内直连的话，虽然延迟还行，但是丢包严重，上传下载都很慢。 于是我突发奇想，能不能让法国的节点和它直连，把法国节点作为中继节点，实现美国落地？ 结...</description>
     </item>
     <item>
-      <title>Forza_Milan 在 【求药】求一枚馒头药邀请 · 自建 NAS 7×24 · PTzone 分享率 5.30 · 40 个种子 1.22 TB 在种 中…</title>
-      <link>https://t.me/linux_do_channel/610231</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610231</guid>
-      <pubDate>Sat, 19 Dec 2026 23:44:13 GMT</pubDate>
-      <description>Forza_Milan 在 【求药】求一枚馒头药邀请 · 自建 NAS 7×24 · PTzone 分享率 5.30 · 40 个种子 1.22 TB 在种 中发帖 从 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;福利羊毛&lt;/span&gt; 到 &lt;span class=&quot;hashtag-icon-placeholder&quot;&gt;&lt;/span&gt;搞七捻三&lt;/span&gt;</description>
+      <title>zgzgz ( @lldx ) 在 Gemini新模型上反重力了，pro用户可用 中发帖 [image]</title>
+      <link>https://t.me/linux_do_channel/610393</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610393</guid>
+      <pubDate>Sun, 20 Dec 2026 04:54:26 GMT</pubDate>
+      <description>zgzgz ( @lldx ) 在 Gemini新模型上反重力了，pro用户可用 中发帖 [image]</description>
     </item>
     <item>
-      <title>@first 在 看到论坛上很多人期待不背单词开源版 中发帖 给大家泼一壶冷水，与其搞这种不背单词 开源桌面版，真不如直接用anki。anki是这类软件的鼻祖级…</title>
-      <link>https://t.me/linux_do_channel/610230</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610230</guid>
-      <pubDate>Sat, 19 Dec 2026 23:40:09 GMT</pubDate>
-      <description>@first 在 看到论坛上很多人期待不背单词开源版 中发帖 给大家泼一壶冷水，与其搞这种不背单词 开源桌面版，真不如直接用anki。anki是这类软件的鼻祖级软件，本身就是开源的，也有桌面版，搞2次开放也容易（我就用ai移植到一个嵌入式系统上，很好用）。 我是不背单词多年的vip用户了，但好几年不用了，这个软件有个很大的问题，就是一个单词如果复习80天之后还记得，就归入永久记得了，不再出现在复习队列。而anki的记忆间隔可以设成几年甚至无限。 用这种软件时间长了就知道了，80天远远不够，再过些日子很容易就忘了。 不背单词最大的优势是真人例句库，但如果是在公司摸鱼使用，这个优势根本用不上。</description>
+      <title>xchao ( @qhzxc0015 ) 在 codex咋破甲呀 中发帖 各位佬，codex道德感太高，让它自动化做我天天打卡签到的任务它拒绝执行，咋整，只能手…</title>
+      <link>https://t.me/linux_do_channel/610392</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610392</guid>
+      <pubDate>Sun, 20 Dec 2026 04:52:33 GMT</pubDate>
+      <description>xchao ( @qhzxc0015 ) 在 codex咋破甲呀 中发帖 各位佬，codex道德感太高，让它自动化做我天天打卡签到的任务它拒绝执行，咋整，只能手动么</description>
     </item>
     <item>
-      <title>@Ryan17 在 codex重置了！！ 中发帖 怎么突然重置了，我还有两天重置刚刚一看又满了！ [image]</title>
-      <link>https://t.me/linux_do_channel/610229</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610229</guid>
-      <pubDate>Sat, 19 Dec 2026 23:11:23 GMT</pubDate>
-      <description>@Ryan17 在 codex重置了！！ 中发帖 怎么突然重置了，我还有两天重置刚刚一看又满了！ [image]</description>
+      <title>一液千精 ( @link455like ) 在 创新的软件许可：禁止Claude 中发帖 [Screenshot_2026-12-20-13-47-08-48_…</title>
+      <link>https://t.me/linux_do_channel/610391</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610391</guid>
+      <pubDate>Sun, 20 Dec 2026 04:52:12 GMT</pubDate>
+      <description>一液千精 ( @link455like ) 在 创新的软件许可：禁止Claude 中发帖 [Screenshot_2026-12-20-13-47-08-48_a252b927494330cdc2c8ba3b3f952e5e] 哈哈，A/与狗不得入内，还有一个博主说用信用卡被封的情况下，可以直接向信用卡公司提出投诉，说它没提供服务，这投诉量一下子上来，呵呵呵呵</description>
     </item>
     <item>
-      <title>@dibiaozuiqiangZ 在 muse终于刷完了不容易啊 中发帖 [1000188459.jpg] 刷了半小时才刷完一个号</title>
-      <link>https://t.me/linux_do_channel/610228</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610228</guid>
-      <pubDate>Sat, 19 Dec 2026 23:04:44 GMT</pubDate>
-      <description>@dibiaozuiqiangZ 在 muse终于刷完了不容易啊 中发帖 [1000188459.jpg] 刷了半小时才刷完一个号</description>
+      <title>@wind886688 在 奇怪了，Deepseek 1214还跑不赢本地Qwen？ 中发帖 闲的无聊，用本地NVFP4量化的Qwen4 35B A3B和wor…</title>
+      <link>https://t.me/linux_do_channel/610390</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610390</guid>
+      <pubDate>Sun, 20 Dec 2026 04:51:04 GMT</pubDate>
+      <description>@wind886688 在 奇怪了，Deepseek 1214还跑不赢本地Qwen？ 中发帖 闲的无聊，用本地NVFP4量化的Qwen4 35B A3B和workbuddy国际版的DS v4.1 flash 1214跑同一套测试题，跑出来居然是这个结果： [image] 当然这个闲来无事的测试并不严谨，magpie路由564道题中有2道是gpt-6.1-sol回答的，题集也不够全面，但是只看这个结果，已经有点难以理解了。 本地部署环境是5060ti 16G+32G内存+ nokeepai/Qwen4-35B-A3B-Unbound-Basalt · Hugging Face workbuddy国际版部署的DS是不是残血版？</description>
     </item>
     <item>
-      <title>wfce ( @user495 ) 在 收一组 Gemini team 号 中发帖 有佬开了不用的吗，几十块能收到吗，带价私吧</title>
-      <link>https://t.me/linux_do_channel/610227</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610227</guid>
-      <pubDate>Sat, 19 Dec 2026 22:50:56 GMT</pubDate>
-      <description>wfce ( @user495 ) 在 收一组 Gemini team 号 中发帖 有佬开了不用的吗，几十块能收到吗，带价私吧</description>
+      <title>致影 ( @shadowss ) 在 刚更新的codex，为什么打不开skydive 中发帖 [image] 有佬碰到过吗</title>
+      <link>https://t.me/linux_do_channel/610389</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610389</guid>
+      <pubDate>Sun, 20 Dec 2026 04:50:30 GMT</pubDate>
+      <description>致影 ( @shadowss ) 在 刚更新的codex，为什么打不开skydive 中发帖 [image] 有佬碰到过吗</description>
     </item>
     <item>
-      <title>qiao_1 ( @Qiao_Qiao ) 在 Geeksforgeek的GPT Plus被拒绝，求解答 中发帖 我尝试参与GeeksForGeek最近的GPT…</title>
-      <link>https://t.me/linux_do_channel/610226</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610226</guid>
-      <pubDate>Sat, 19 Dec 2026 22:42:28 GMT</pubDate>
-      <description>qiao_1 ( @Qiao_Qiao ) 在 Geeksforgeek的GPT Plus被拒绝，求解答 中发帖 我尝试参与GeeksForGeek最近的GPT Plus活动，弄到了一个链接，但是我尝试直接付款时提示Payment not approved，站内佬的转长链方法会提示有风险。然后我问了DeepSeek把进入支付时的checkout包的check out session id和publishable key用curl post了https://api.stripe.com/v1/payment_pages/打码/init成功获得了长链，但这个时候尝试付款就一直处理中转圈，有没有佬有解决办法？看情况似乎是客户端不停发poll请求，服务端迟迟不回，把域名换成pay.openai.com也不行，使用加拿大卡+加拿大地址+印度ip（我没印度卡），尝试过在stripe hosted付款页面打开后换成加拿大ip也尝试过用google pay，都不行，佬们是怎么过的？希望有佬能解惑，好人一生平安！ [...</description>
+      <title>@kk233 在 求助一下用于ai付费的visa/万事达卡 新开 办什么比较好 中发帖 需求: 因为pockytshop的礼品卡无限断货, 本来是公司财务买了直…</title>
+      <link>https://t.me/linux_do_channel/610388</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610388</guid>
+      <pubDate>Sun, 20 Dec 2026 04:50:29 GMT</pubDate>
+      <description>@kk233 在 求助一下用于ai付费的visa/万事达卡 新开 办什么比较好 中发帖 需求: 因为pockytshop的礼品卡无限断货, 本来是公司财务买了直接发我兑换码的, 现在只能想办一张visa或者万事达卡来用于境外支付购买, 这个月的200刀续费还是借朋友的卡付的.. 情景: 美区礼品卡续费gpt, oyunfor购买土区礼品卡(之前拿U付的, 看政策后面买U好像也困难了)等ai费用支付, 可能偶尔有其他的境外支付需求. 正常的社保/公积金流水都可以授权, 但是之前完全没办法过信用卡(一张都没有). 看坛里最近最火的是2233的visa借记卡, 相关的帖子看了不少但是还是有点疑惑. 想咨询下 是办个借记卡好一点? 还是直接办张招行(看起来招行的渠道好一点?)的万事达/visa的信用卡? 还是什么其他银行的也挺好.. 感谢大佬们.</description>
     </item>
     <item>
-      <title>El0wen 在 GPT额度重置了 中发帖 比预期的8点早了两个小时，额度刚刚重置，大家起来蹬吧！</title>
-      <link>https://t.me/linux_do_channel/610225</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610225</guid>
-      <pubDate>Sat, 19 Dec 2026 22:10:29 GMT</pubDate>
-      <description>El0wen 在 GPT额度重置了 中发帖 比预期的8点早了两个小时，额度刚刚重置，大家起来蹬吧！</description>
+      <title>YHTDYO 在 求助各位佬！Google 家庭组无法退出，提示无法验证身份 中发帖 今年一月份拼了一个Gemini家庭组，后来家庭组失效了，但我还在家庭组内，…</title>
+      <link>https://t.me/linux_do_channel/610387</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610387</guid>
+      <pubDate>Sun, 20 Dec 2026 04:49:40 GMT</pubDate>
+      <description>YHTDYO 在 求助各位佬！Google 家庭组无法退出，提示无法验证身份 中发帖 今年一月份拼了一个Gemini家庭组，后来家庭组失效了，但我还在家庭组内，现在想退出家庭组， 一直提示无法验证身份，具体的提示如下图所示 已经反复尝试了很多次，每次都卡在这里，也发了 反馈的邮件但是没有回复 各位路过的大佬有没有什么好的解决办法，感谢各位佬！ [Snipaste_2026-12-20_12-44-05]</description>
     </item>
     <item>
-      <title>布那no ( @xeliauk ) 在 codex 重置了 中发帖 [image]</title>
-      <link>https://t.me/linux_do_channel/610224</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610224</guid>
-      <pubDate>Sat, 19 Dec 2026 22:08:51 GMT</pubDate>
-      <description>布那no ( @xeliauk ) 在 codex 重置了 中发帖 [image]</description>
+      <title>几何漫游者 ( @jihemanyouzheboy ) 在 &quot;我&quot;制作的空战游戏 中发帖 https://skyfront.lingtong.icu/佬友们快来…</title>
+      <link>https://t.me/linux_do_channel/610386</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610386</guid>
+      <pubDate>Sun, 20 Dec 2026 04:48:00 GMT</pubDate>
+      <description>几何漫游者 ( @jihemanyouzheboy ) 在 &quot;我&quot;制作的空战游戏 中发帖 https://skyfront.lingtong.icu/佬友们快来玩 AI许愿更新了两三周 下面放网站图片 [Screenshot_2026-12-20-12-30-50-43_df198e732186825c8df26e3c5a10d7cd] [Screenshot_2026-12-20-12-30-38-03_df198e732186825c8df26e3c5a10d7cd] [Screenshot_2026-12-20-12-30-22-69_df198e732186825c8df26e3c5a10d7cd]</description>
     </item>
     <item>
-      <title>百智爵士 ( @GideonOfnir ) 在 GPT重置已生效 中发帖 team实测已生效了,刚蹬到见底马上续上了 😋</title>
-      <link>https://t.me/linux_do_channel/610223</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610223</guid>
-      <pubDate>Sat, 19 Dec 2026 22:02:43 GMT</pubDate>
-      <description>百智爵士 ( @GideonOfnir ) 在 GPT重置已生效 中发帖 team实测已生效了,刚蹬到见底马上续上了 😋</description>
+      <title>@Hooray 在 这到底算不算降智啊，弄不明白 中发帖 [image] [image] 鹈鹕似乎是正常的6.3astra，但模型指纹测试显示的却是6.2sol…</title>
+      <link>https://t.me/linux_do_channel/610385</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610385</guid>
+      <pubDate>Sun, 20 Dec 2026 04:46:10 GMT</pubDate>
+      <description>@Hooray 在 这到底算不算降智啊，弄不明白 中发帖 [image] [image] 鹈鹕似乎是正常的6.3astra，但模型指纹测试显示的却是6.2sol，搞不明白到底降智了没有。</description>
     </item>
     <item>
-      <title>Vrans 在 GPT额度重置了？ 中发帖 刚刚重置的吗？周额度刚好剩1%了，用着用着发现突然又满了。</title>
-      <link>https://t.me/linux_do_channel/610222</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610222</guid>
-      <pubDate>Sat, 19 Dec 2026 22:01:05 GMT</pubDate>
-      <description>Vrans 在 GPT额度重置了？ 中发帖 刚刚重置的吗？周额度刚好剩1%了，用着用着发现突然又满了。</description>
+      <title>@wufen 在 6.3Astra出来了，用中转总是超预算啊，有没有更好的方案？ 中发帖 兄弟们啊，现在的话就是6.3出来了，用那个模型整天就是超预算超预算。我…</title>
+      <link>https://t.me/linux_do_channel/610384</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610384</guid>
+      <pubDate>Sun, 20 Dec 2026 04:45:38 GMT</pubDate>
+      <description>@wufen 在 6.3Astra出来了，用中转总是超预算啊，有没有更好的方案？ 中发帖 兄弟们啊，现在的话就是6.3出来了，用那个模型整天就是超预算超预算。我预算500~600一个月，有没有什么好一点点的方案可以猛登的？是直接买那个日抛号去直接反带，还是直接去开pro。我感觉用中转的话，好像这个预算已经超了，就我每天用的量的话。 [image]</description>
     </item>
     <item>
-      <title>@VMISS 在 悲，还没用完就重置了 中发帖 RT，还剩百分之40的时候重置了，哎，睡觉了</title>
-      <link>https://t.me/linux_do_channel/610221</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610221</guid>
-      <pubDate>Sat, 19 Dec 2026 22:00:52 GMT</pubDate>
-      <description>@VMISS 在 悲，还没用完就重置了 中发帖 RT，还剩百分之40的时候重置了，哎，睡觉了</description>
+      <title>@feiynn 在 hp1020plus改无线打印有什么好的方案 中发帖 目前已知openwrt的打印插件，cups，virtualhere，以及品牌打印盒子，…</title>
+      <link>https://t.me/linux_do_channel/610383</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610383</guid>
+      <pubDate>Sun, 20 Dec 2026 04:44:28 GMT</pubDate>
+      <description>@feiynn 在 hp1020plus改无线打印有什么好的方案 中发帖 目前已知openwrt的打印插件，cups，virtualhere，以及品牌打印盒子，esp32开发板 但有一个重点是我要保留原有的手动双面功能，在usb直连电脑点双面打印时会弹出以下窗口 [IMG_4188] 手动翻面点继续后会开始打另一面 各位大佬有什么好的方案</description>
     </item>
     <item>
-      <title>JackMing 在 为什么用了AI反而更容易觉得焦虑和疲惫？ 中发帖 为什么越用AI越累：4个心理机制 1. 产出成本归零，但“审核过载”爆表 过去自己写东西…</title>
-      <link>https://t.me/linux_do_channel/610220</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610220</guid>
-      <pubDate>Sat, 19 Dec 2026 21:46:35 GMT</pubDate>
-      <description>JackMing 在 为什么用了AI反而更容易觉得焦虑和疲惫？ 中发帖 为什么越用AI越累：4个心理机制 1. 产出成本归零，但“审核过载”爆表 过去自己写东西、理思路，是一条线往深里走；用AI时，大脑被切成了高频的“发指令→等几秒→扫描→挑毛病→改指令”。从心理学看，判断和纠错比从头创造更消耗执行功能。更累的是每次等待生成的那几秒：大脑既没法彻底关机休息，又不能立刻推进下一步，只能悬浮在半空里。一小时里经历几十次这种微切换，疲惫感比专注写两小时还要重。 2. 个人版的“效率通胀” 经济学里有个现象叫杰文斯悖论：一项技术越能提高效率，人们消耗的资源反而越多。放在个人身上也一样——以前一天完成3件事就能心安理得收工，现在下意识会觉得“都有AI了，我一天应该搞定10件事”。省下来的时间并没有变成喘息，而是被新的需求和更高的预期瞬间填满。结果活儿越干越快，人却越来越赶。 3. 奖赏回路断层，缺乏“掌控感”和“完结感” 大脑分泌那种踏实、解压的多巴胺，靠的是“遇到...</description>
+      <title>@Kashana 在 目前所有Muse账号是不是无法改密，或者通过密码登录？ 中发帖 https://accountscenter.meta.com/ 个人档案…</title>
+      <link>https://t.me/linux_do_channel/610382</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610382</guid>
+      <pubDate>Sun, 20 Dec 2026 04:43:33 GMT</pubDate>
+      <description>@Kashana 在 目前所有Muse账号是不是无法改密，或者通过密码登录？ 中发帖 https://accountscenter.meta.com/ 个人档案页有改密项，但是我们所有注册都是邮箱验证码 改密页面必须输入当前密码，这个密码是啥密码，创建的时候就没有输入过 通过找回，系统会判定是否有过meta注册记录，即FB，INS那些，因为是生邮箱，所以直接驳回 那就死循环了，muse属于meta，能进入meta的账号管理，但是muse的邮箱又不被系统承认无法找密改密 想问下有大佬知道怎么改么？？</description>
     </item>
     <item>
-      <title>董 ( @user2267 ) 在 寻找sd2.5、2.0模型下游 中发帖 各位同行 谁有好的渠道分析一下 好难找呀</title>
-      <link>https://t.me/linux_do_channel/610219</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610219</guid>
-      <pubDate>Sat, 19 Dec 2026 21:36:06 GMT</pubDate>
-      <description>董 ( @user2267 ) 在 寻找sd2.5、2.0模型下游 中发帖 各位同行 谁有好的渠道分析一下 好难找呀</description>
+      <title>@user3195 在 无业 无社保能办万事达或者visa吗？ 中发帖 无业 无社保可以办万事达或者visa卡吗？ 最近玩ai想买apple礼品卡 在app里试…</title>
+      <link>https://t.me/linux_do_channel/610381</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610381</guid>
+      <pubDate>Sun, 20 Dec 2026 04:42:09 GMT</pubDate>
+      <description>@user3195 在 无业 无社保能办万事达或者visa吗？ 中发帖 无业 无社保可以办万事达或者visa卡吗？ 最近玩ai想买apple礼品卡 在app里试过办万事达或者visa都是要填工作单位的座机，也不敢去线下问怕被无情的打发走</description>
     </item>
     <item>
-      <title>董 ( @user2267 ) 在 sd2.5、2.0自有号池寻找下游承接 中发帖 价格美丽 需要的询价 欢迎各位同行对接</title>
-      <link>https://t.me/linux_do_channel/610218</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610218</guid>
-      <pubDate>Sat, 19 Dec 2026 21:16:10 GMT</pubDate>
-      <description>董 ( @user2267 ) 在 sd2.5、2.0自有号池寻找下游承接 中发帖 价格美丽 需要的询价 欢迎各位同行对接</description>
+      <title>YHTDYO 在 求助各位佬Gemini的家庭组如何退出 中发帖 （话题已被作者删除）</title>
+      <link>https://t.me/linux_do_channel/610380</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610380</guid>
+      <pubDate>Sun, 20 Dec 2026 04:41:58 GMT</pubDate>
+      <description>YHTDYO 在 求助各位佬Gemini的家庭组如何退出 中发帖 （话题已被作者删除）</description>
     </item>
     <item>
-      <title>c.skeleton ( @cskeleton ) 在 Claude 似乎破坏了 Strata 的开发工作 中发帖 [8a68ea5da9d6d5b7df13f…</title>
-      <link>https://t.me/linux_do_channel/610217</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610217</guid>
-      <pubDate>Sat, 19 Dec 2026 21:15:51 GMT</pubDate>
-      <description>c.skeleton ( @cskeleton ) 在 Claude 似乎破坏了 Strata 的开发工作 中发帖 [8a68ea5da9d6d5b7df13f2c5bc73d3efb8876fa8] 作者在寻求 kimi 的帮助，评论区认为 Qwen 应该赞助他 后面的回复中作者给出了更多细节： [1cbaed759614b1e1143f56a5a1272e6fe6992307] 他只是使用 Claude 来进行项目管理，他已经做好了那一堆功能准备打包发布，但是Claude认为他这些功能没有做好，所以发布的时候给剔除了。然后他发现这些东西都被删掉了。 真是震惊瘫坐。</description>
+      <title>Zu Andy 在 【中文图文】【截图】谷歌 DeepMind 可解释性负责人辞职：警告「AI 切尔诺贝利」，呼吁放慢开发 中发帖 谷歌 DeepMind 可解…</title>
+      <link>https://t.me/linux_do_channel/610379</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610379</guid>
+      <pubDate>Sun, 20 Dec 2026 04:36:11 GMT</pubDate>
+      <description>Zu Andy 在 【中文图文】【截图】谷歌 DeepMind 可解释性负责人辞职：警告「AI 切尔诺贝利」，呼吁放慢开发 中发帖 谷歌 DeepMind 可解释性负责人辞职：警告「AI 切尔诺贝利」，呼吁放慢开发 Nick Robins-Early · 卫报 · 2026-12-18 原文链接：https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown 中文译文由 AI 翻译，仅供个人阅读与交流。按社区准则，正文以分页截图形式发布（共 4 页），配图与图注来自原刊，版权归原作者所有。 [谷歌 DeepMind 可解释性负责人辞职：警告「AI 切尔诺贝利」，呼吁放慢开发（1/4）] [谷歌 DeepMind 可解释性负责人辞职：警告「AI 切尔诺贝利」，呼吁放慢开发（2/4）] [谷歌 DeepMind 可解释性负责人辞职：警告「AI 切尔诺贝利」，呼吁放慢开发（3/4）] [...</description>
     </item>
     <item>
-      <title>董 ( @user2267 ) 在 自有号池寻找下游承接 中发帖 sd2.5/条3.5 sd2.0/0.6 量大优先</title>
-      <link>https://t.me/linux_do_channel/610216</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610216</guid>
-      <pubDate>Sat, 19 Dec 2026 20:49:57 GMT</pubDate>
-      <description>董 ( @user2267 ) 在 自有号池寻找下游承接 中发帖 sd2.5/条3.5 sd2.0/0.6 量大优先</description>
+      <title>我是小鸭头 ( @WSXYT ) 在 咱评分站好像爆炸了（502） 中发帖 [image] 好像有点斯了 🤔</title>
+      <link>https://t.me/linux_do_channel/610378</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610378</guid>
+      <pubDate>Sun, 20 Dec 2026 04:34:20 GMT</pubDate>
+      <description>我是小鸭头 ( @WSXYT ) 在 咱评分站好像爆炸了（502） 中发帖 [image] 好像有点斯了 🤔</description>
     </item>
     <item>
-      <title>重生之传奇red ( @zuiairedp ) 在 佬们，有无稳定供给日抛/成品号/担保号的渠道？ 中发帖 主要是美模那块，最近和几个朋友想搞一些游戏复活和本地…</title>
-      <link>https://t.me/linux_do_channel/610215</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610215</guid>
-      <pubDate>Sat, 19 Dec 2026 20:44:45 GMT</pubDate>
-      <description>重生之传奇red ( @zuiairedp ) 在 佬们，有无稳定供给日抛/成品号/担保号的渠道？ 中发帖 主要是美模那块，最近和几个朋友想搞一些游戏复活和本地化 国模在这一块还是太糟心了 平时也没美模的需求，大概就没特别关注过类似的帖子， 现在想用了才发现一窍不通，希望佬们支支招</description>
+      <title>@MyNameBel 在 看到一个全新风格的猫猫图，酷 中发帖 https://x.com/TsuSincxlb/status/2134136428372332…</title>
+      <link>https://t.me/linux_do_channel/610377</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610377</guid>
+      <pubDate>Sun, 20 Dec 2026 04:34:05 GMT</pubDate>
+      <description>@MyNameBel 在 看到一个全新风格的猫猫图，酷 中发帖 https://x.com/TsuSincxlb/status/2134136428372332582/photo/1 [image]</description>
     </item>
     <item>
-      <title>一懒众衫小 ( @help ) 在 Gemini Helium这速度还挺快的 中发帖 [image]</title>
-      <link>https://t.me/linux_do_channel/610214</link>
-      <guid isPermaLink="true">https://t.me/linux_do_channel/610214</guid>
-      <pubDate>Sat, 19 Dec 2026 20:42:01 GMT</pubDate>
-      <description>一懒众衫小 ( @help ) 在 Gemini Helium这速度还挺快的 中发帖 [image]</description>
+      <title>Kirarin ( @SoraStr ) 在 Claude 订阅账号被标记风控后疑似会路由到未知权重 中发帖 如题。今天凌晨 1 点，我在迭代 ModelPri…</title>
+      <link>https://t.me/linux_do_channel/610376</link>
+      <guid isPermaLink="true">https://t.me/linux_do_channel/610376</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:08 GMT</pubDate>
+      <description>Kirarin ( @SoraStr ) 在 Claude 订阅账号被标记风控后疑似会路由到未知权重 中发帖 如题。今天凌晨 1 点，我在迭代 ModelPrism v2 的新算法，迭代完了之后随手找了几家上游渠道试了一下，结果发现那些站的 Claude 的色彩指纹呈现出四种聚类： [为保护隐私，已将站点名称打码] 1、2 倒是没啥看头，4 有点新颖（居然这么与时俱进上 M4 了？），但是 3 有点新奇： 首先，ModelPrism 的算法不是闭集 Softmax，它是能识别出独特色彩指纹并聚类的（具体可看 DOI 10.5281/zenodo.24340930，我是独立一作），归因不了并不会在指纹里随机选一个。集群 3 与已知所有模型的色彩指纹偏移了一大截，而且四个站 9 渠道全部归为一类，显然不是巧合。 有的人可能会想：万一它们是同一个造假上游怎么办呢？ 且不说 9 个渠道同一上游的概率有多小，它们的签名可是能过 Anthropic 的官方校验的！而且它们命中过在库中只有 Clau...</description>
     </item>
   </channel>
 </rss>
