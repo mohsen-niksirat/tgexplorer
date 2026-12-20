@@ -7,6 +7,20 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>Evening fog in Germany.</title>
+      <link>https://t.me/nature/20984</link>
+      <guid isPermaLink="true">https://t.me/nature/20984</guid>
+      <pubDate>Sun, 20 Dec 2026 19:21:09 GMT</pubDate>
+      <description>Evening fog in Germany.</description>
+    </item>
+    <item>
+      <title>Such different personalities.</title>
+      <link>https://t.me/nature/20983</link>
+      <guid isPermaLink="true">https://t.me/nature/20983</guid>
+      <pubDate>Sun, 20 Dec 2026 17:29:03 GMT</pubDate>
+      <description>Such different personalities.</description>
+    </item>
+    <item>
       <title>Inseparable friends.</title>
       <link>https://t.me/nature/20982</link>
       <guid isPermaLink="true">https://t.me/nature/20982</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/20965</guid>
       <pubDate>Fri, 18 Dec 2026 11:35:12 GMT</pubDate>
       <description>7D cinema in Shanghai, China.</description>
-    </item>
-    <item>
-      <title>What a weasel sounds like.</title>
-      <link>https://t.me/nature/20964</link>
-      <guid isPermaLink="true">https://t.me/nature/20964</guid>
-      <pubDate>Fri, 18 Dec 2026 09:38:08 GMT</pubDate>
-      <description>What a weasel sounds like.</description>
-    </item>
-    <item>
-      <title>University of Oxford, United Kingdom.</title>
-      <link>https://t.me/nature/20963</link>
-      <guid isPermaLink="true">https://t.me/nature/20963</guid>
-      <pubDate>Fri, 18 Dec 2026 07:36:03 GMT</pubDate>
-      <description>University of Oxford, United Kingdom.</description>
     </item>
   </channel>
 </rss>

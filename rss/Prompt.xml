@@ -7,6 +7,13 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧪 ETH Zurich found ICLR papers plotting random numbers as real results Research…</title>
+      <link>https://t.me/Prompt/1369</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1369</guid>
+      <pubDate>Sun, 20 Dec 2026 19:43:15 GMT</pubDate>
+      <description>🧪 ETH Zurich found ICLR papers plotting random numbers as real results Researchers ran automated checks on all 42,705 ICLR 2027 submissions and flagged 65 papers : • 35 plot numbers from a random generator (seed 42 or 2026), passed off as results • 12 of the 65 are already accepted • Up to 2025 the rate was 1 to 2 per 1,000 papers, since 2026 it&apos;s 7 to 9 • The authors blame coding agents making &quot;illustrative&quot; placeholder data</description>
+    </item>
+    <item>
       <title>💽 The Atlantic makes the case for selling Nvidia chips to China An Atlantic op-…</title>
       <link>https://t.me/Prompt/1368</link>
       <guid isPermaLink="true">https://t.me/Prompt/1368</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1350</guid>
       <pubDate>Fri, 18 Dec 2026 16:27:35 GMT</pubDate>
       <description>🎙️ OpenAI&apos;s GPT-Live-1.1 listens while it talks OpenAI released a full-duplex voice model in the API. Against GPT-Live-1, it transcribes more accurately and keeps the same accent and voice across languages. Billing is by session duration, with a lower standby…</description>
-    </item>
-    <item>
-      <title>💳 Some banks are balking at OpenAI&apos;s request for a bigger credit line Reuters r…</title>
-      <link>https://t.me/Prompt/1349</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1349</guid>
-      <pubDate>Fri, 18 Dec 2026 14:38:15 GMT</pubDate>
-      <description>💳 Some banks are balking at OpenAI&apos;s request for a bigger credit line Reuters reports that OpenAI has asked lenders in recent weeks to expand its multibillion-dollar revolving credit facility ahead of a planned IPO. Some banks are resisting. Their worry is profit uncertainty. The facility stood at roughly $5.2 billion as of July.</description>
     </item>
   </channel>
 </rss>
