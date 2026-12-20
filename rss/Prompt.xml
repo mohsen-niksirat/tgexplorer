@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔧 Open-weight models diagnose outages as well as frontier LLMs, if you hand the…</title>
+      <link>https://t.me/Prompt/1366</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1366</guid>
+      <pubDate>Sun, 20 Dec 2026 10:40:15 GMT</pubDate>
+      <description>🔧 Open-weight models diagnose outages as well as frontier LLMs, if you hand them the clues Netdata tested 10 models on 50 outage scenarios. Nine found the root cause, and GLM-5.3 Flash ran on two RTX Pro 6000s.</description>
+    </item>
+    <item>
+      <title>🚨 OpenAI posts an 800-page &quot;proof&quot; of the Birch and Swinnerton-Dyer rank conjec…</title>
+      <link>https://t.me/Prompt/1365</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1365</guid>
+      <pubDate>Sun, 20 Dec 2026 07:39:15 GMT</pubDate>
+      <description>🚨 OpenAI posts an 800-page &quot;proof&quot; of the Birch and Swinnerton-Dyer rank conjecture The preprint claims that for every elliptic curve over ℚ, the rank equals the order of vanishing of L(E,s) at s=1. BSD is a Millennium Prize problem. It&apos;s a GitHub upload…</description>
+    </item>
+    <item>
       <title>🧮 Anthropic and a human-only team both claim to have proven the Riemann hypothe…</title>
       <link>https://t.me/Prompt/1364</link>
       <guid isPermaLink="true">https://t.me/Prompt/1364</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1347</guid>
       <pubDate>Fri, 18 Dec 2026 11:18:15 GMT</pubDate>
       <description>👁️ GPT-6.3 Astra is going viral as a lip reader, PIN guesser and shredded-document puzzle solver The Verge tried to replicate the clips and got mixed results. Many videos have murky origins and no proof Astra made the output, but some feats held up, including lip reading from silent footage. Anyone with a mainstream chatbot can now run that on a stranger&apos;s video.</description>
-    </item>
-    <item>
-      <title>🖥️ Nvidia wants to own the servers and take the first $5 an hour Per Bloomberg …</title>
-      <link>https://t.me/Prompt/1346</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1346</guid>
-      <pubDate>Fri, 18 Dec 2026 08:17:15 GMT</pubDate>
-      <description>🖥️ Nvidia wants to own the servers and take the first $5 an hour Per Bloomberg , Nvidia is pitching overseas cloud providers a model where it keeps ownership of the Vera Rubin 200 servers. It would claim roughly the first $5 of the hourly GPU rate. The provider keeps what&apos;s above that, up to about $8. Nvidia is asking for multi-year commitments, and the terms could still change. Jensen Huang said last week the setup would also make it harder for chips to leak into China.</description>
-    </item>
-    <item>
-      <title>🛰️ Congress wants Nvidia chips to prove they&apos;re not in China, using a ping Ligh…</title>
-      <link>https://t.me/Prompt/1345</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1345</guid>
-      <pubDate>Fri, 18 Dec 2026 05:16:15 GMT</pubDate>
-      <description>🛰️ Congress wants Nvidia chips to prove they&apos;re not in China, using a ping Light covers about 93 miles in one millisecond, so a chip that answers a server that fast has to be nearby. A slow or missing reply flags it as possibly sitting somewhere else. Analysts…</description>
     </item>
   </channel>
 </rss>

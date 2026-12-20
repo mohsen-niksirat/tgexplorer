@@ -7,6 +7,21 @@
     <description>کانال یک برنامه نویس تنبل 🔥لینوکس 🔥برنامه نویسی فرانت‌اند 🔥برنامه نویسی بک‌اند 🔥اخبار تکنولوژی و... برای سفارش تبلیغات کانال و اینستاگرام, ارتباط با مدیریت : @CoderNap اسپانسر هاست سایت راییوم توسط پوینا https://rayium.ir @poinair</description>
     <language>fa</language>
     <item>
+      <title>🔶 کاربران عزیز، آنتروپیک کوچک‌ترین ارزشی برای شما قائل نیست. شما صرفاً منبع درآ…</title>
+      <link>https://t.me/theraymonddev/6938</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/6938</guid>
+      <pubDate>Sun, 20 Dec 2026 11:20:10 GMT</pubDate>
+      <description>🔶 کاربران عزیز، آنتروپیک کوچک‌ترین ارزشی برای شما قائل نیست. شما صرفاً منبع درآمدی برای این شرکت هستید تا جاه‌طلبی‌ هایش در مسیر دستیابی به هوش مصنوعی عمومی (AGI) را با شتاب بیشتری دنبال کند؛ هوشی که در نهایت، همچون یک خدای ماشینی، شما را زیر پای خود له خواهد کرد. #هوش_مصنوعی @TheRaymondDev</description>
+      <enclosure url="https://cdn4.telesco.pe/file/kfS26wpdAFDUZbHBfxNipYpsOfJFXQ9ePgaKiHfUhpJYsAnAAemu2oZdq_PPXL2cRpkFBwi3o2u-LLejCLqj7W6p9XJBddivIWzhwF3XE3PweehV_vGtJcTLGvz7weIfesgz8tO3aUdpcSvKZlorNT0IM0B0F2CfrPy7qsrcDMWGuwgkU8u2G3ERTkIrHC1wFYvQ3jjiaSfjhhBCb4K6Z80yKExV8wY3Rl4T7syuLx-6fSOC3GZO3HGlxmcdo8MWe0f1-GsTFh6LHFrMs4v1V5XkThlcD637I1y1GX6ws21Yvf0725EbvsmyRNPwIHA0GB5SuX9Jw2S8k6r3ro9-uw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>⚠️ ریسک پرووایدرهای رایگان و دسترسی آزاد AI agent ها توی استفاده از ابزارهای کدن…</title>
+      <link>https://t.me/theraymonddev/6937</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/6937</guid>
+      <pubDate>Sun, 20 Dec 2026 09:33:47 GMT</pubDate>
+      <description>⚠️ ریسک پرووایدرهای رایگان و دسترسی آزاد AI agent ها توی استفاده از ابزارهای کدنویسی و AI agent ها یه اشتباه خیلی رایج هستش که خیلیا بدون توجه بهش انجامش می‌دن؛ اونم اینه که برای کم کردن هزینه می‌رن سراغ پرووایدرهای رایگان یا سرویس‌های proxy واسطه و همزمان به ایجنت اجازه می‌دن کل فایل‌های پروژه رو آزادانه بخونه. واقعیتش اینه که پردازش مدل‌های هوش مصنوعی هزینه سنگینی داره و هیچ‌جا واقعا رایگان نیستش. وقتی از free tier پرووایدرهای رسمی استفاده می‌کنین، معمولا توی قوانینشون واضح نوشتن که پرامپت‌ها و کدهاتون می‌تونه برای آموزش مدل یا بررسی انسانی ذخیره بشه. اما وقتی سراغ پرووایدرهای واسطه و غیررسمی می‌رین اوضاع از اینم بدتر می‌شه، چون غیر از شرکت اصلیِ مدل، یه لایه میانی هم وسطه که کل درخواست‌ها و کدهاتون رو به‌صورت plaintext می‌بینه. هیچ تضمینی هم نیستش که این واسطه‌ها برای دیباگ، rate limiting یا حتی prompt caching لاگ نگه ندارن. بدترش اینه که حتی اگه خود اون پرووایدر امروز هیچ نیت بدی نداشته باشه، فردا اگه سرورهاش هک بشه و نشت اطلاعات اتفاق بیفته، هر چی فرستادین تو لاگ‌هاش مونده و خیلی راحت لو می‌ره. ولی نکته مهم‌تر اینجاست که حتی اگه از معتبرترین پرووایدرها و پلن‌های پولی رسمی با قوانین حریم خصوصی سفت‌وسخت استفاده کنین، بازم نباید دست ایجنت رو برای خوندن فایل‌هایی مثل .env یا کلیدهای خصوصی و بکاپ دیتابیس باز بذارین. ماجرا فقط این نیستش که به شرکت ارائه‌دهنده اعتماد دارین یا نه (که از نظر من بهتره نداشته باشین). حتی روی خیلی از API های معتبر پولی هم تا وقتی قرارداد سازمانی Zero Data Retention نداشته باشین، درخواست‌ها ممکنه تا یه مدت کوتاه برای کنترل سوءاستفاده توی لاگ‌ها بمونن. از اون طرف خود ابزار کدنویسی که روی سیستمتون نصبه، کل تاریخچه سشن رو لوکال روی دیسک ذخیره می‌کنه و تو هر پیام جدید دوباره همون کانتکست رو برای API می‌فرسته. تازه خود مدل‌ها هم خطاپذیرن و ممکنه سر یه اشتباه ساده یا یه prompt injection که لابه‌لای کد یه پکیج یا ریپو قایم شده، مقدار پسوردها رو تو خروجی ترمینال، گزارش یا یه کامیت چاپ کنن و اصلا حواستون نباشه. توی امنیت یه اصل ساده هستش به اسم least privilege که می‌گه به هر ابزار یا آدمی فقط همون‌قدر دسترسی بدین که واقعا برای انجام کارش لازمه، نه بیشتر. یه AI agent برای پیدا کردن باگ، نوشتن کد یا بررسی معماری اصلا نیازی نداره مقدار واقعی پسورد دیتابیس، توکن ربات یا SSH key سرور اصلیتون رو ببینه؛ همین که اسم متغیرها و ساختار فایل رو از روی یه .env.example بدونه کاملا کافیه. به محض اینکه یه پسورد یا کلید واقعی از سیستم خودتون خارج بشه و بره تو کانتکست یه مدل آنلاین، از نظر امنیتی دیگه باید لو رفته فرضش کنین و مجبور می‌شین همه کلیدها و پسوردها رو از نو عوض کنین که خودش کلی دردسر و استرس داره. پس بهتره فقط به گفتن توی پرامپت اکتفا نکنین و از همون اول امکان خوندن فایل‌های حساس رو از طریق تنظیمات دسترسی و فایل‌های ignore خود ابزار ببندین. در کل با یه ایجنت هوش مصنوعی باید مثل یه پیمانکار بیرونی برخورد کنین؛ کد رو در اختیارش بذارین کارش رو انجام بده، ولی هیچ‌وقت پسوردها و کلیدهای سرور رو تو دسترسش نذارین. #نوشته #هک_و_امنیت #هوش_مصنوعی #برنامه_نویسی ~&gt; @PinkOrca | آزاد بیندیشیم ☢️</description>
+    </item>
+    <item>
       <title>🚨 گوگل با Gemini Helium حسابی رقبا رو به چالش کشید! مدل جدید گوگل با تمرکز روی …</title>
       <link>https://t.me/theraymonddev/6936</link>
       <guid isPermaLink="true">https://t.me/theraymonddev/6936</guid>
@@ -143,22 +158,6 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6919</guid>
       <pubDate>Fri, 18 Dec 2026 17:15:58 GMT</pubDate>
       <description>🔶 از راکت بعید بود که چنین UI بزنه. قبلاً UI های خوبی طراحی می ‌کرد، اما این بار کل طراحی UI رو به هوش مصنوعی Claude سپرده و نتیجه هم شده این! https://roocket.ir/ 🚬 @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 هوش مصنوعی GPT ASTRA 6.3 با تحلیل تصاویر خام ناسا، جعلی بودن فرود انسان روی م…</title>
-      <link>https://t.me/theraymonddev/6918</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6918</guid>
-      <pubDate>Fri, 18 Dec 2026 16:36:16 GMT</pubDate>
-      <description>🔶 هوش مصنوعی GPT ASTRA 6.3 با تحلیل تصاویر خام ناسا، جعلی بودن فرود انسان روی ماه را اثبات کرد و این دروغ تاریخی آمريکايی ناسا را افشا کرد! پ.ن : از اولش فرود انسان به ماه قبول نداشتم که سر این خیلی فحش خوردم و هزار تا دلیل براش آوردند. خب هوش مصنوعی آسترا…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/LF67RDqsccZjpzVXVdcTI2_cET9CXxvAE4pLlSy9_cKjTdhKMAENdxs0rTXcsprqhgr_UfB5mkZzA8CXjDvgEgFM8VItKZtW3bMxFQ5HcLjhD66IKAOwIroIHIIm6PB9VPBy69vWX8fIkZR26jeY408fuYpA31TKaZoe583axAigDmfYgv7slDO7EP3_tRpkXLx9nKo-wj6bkySf0K0XzKyxxQpbjcAdaJ_Ruy4IPXpOG2o5aLFYEgwz8quVJYiw5Lup--iBy5X4fVcWgwsbyBbTbxSW-Hay3NH5cUcomJlLNWV6TyYQ-4773FxdeVsFbN0lKCHEXiXN-RI_5sneGg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔶 هوش مصنوعی GPT ASTRA 6.3 با تحلیل تصاویر خام ناسا، جعلی بودن فرود انسان روی م…</title>
-      <link>https://t.me/theraymonddev/6917</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6917</guid>
-      <pubDate>Fri, 18 Dec 2026 15:28:36 GMT</pubDate>
-      <description>🔶 هوش مصنوعی GPT ASTRA 6.3 با تحلیل تصاویر خام ناسا، جعلی بودن فرود انسان روی ماه را اثبات کرد و این دروغ تاریخی آمريکايی ناسا را افشا کرد! پ.ن : از اولش فرود انسان به ماه قبول نداشتم که سر این خیلی فحش خوردم و هزار تا دلیل براش آوردند. خب هوش مصنوعی آسترا ۶.۳ این کارو درآورد! خلاصه اینکه، دیر یا زود، به‌ واسطه هوش مصنوعی، زلزله‌ای تاریخی در افشای دروغ ‌هایی که به خورد مردم داده‌اند، در سراسر جهان رخ خواهد داد! #هوش_مصنوعی @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Hgf8xxOnzrWHI25PLV9XNeDq3cE5ocZWH8sQKaxgPdpWRl3Aa9xxM1AGx7Fpr1T5C65HnvW9Z_R_PF_9g3rLuVR8ROQqhxNJfc3SdJPjdl6qmkIevo7ABzb22V0L7_jb6XWlai-HUmIGCFpY_fs9WN1MUyoeIoOZhqqSGk-j--XZx_rDkMMxxouu_nRBFIXxfkkSkkhNFDKCNOyZLIQ2oPguoTX6k-AG87oEDHauIfUZ5DNuJ30mgSGE30TonR2EvA79hzMAqgiFhJ2RTN3j6OVwa-SjuHSH0Bt9Y6rfaWkmuyFxOtS9BlvfNHQkx7o-ChNU3j2ik9xq9unmmhfL1Q" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

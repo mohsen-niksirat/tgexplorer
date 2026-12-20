@@ -6,13 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/wabetainfo.xml" rel="self" type="application/rss+xml"/>
     <description>WABetaInfo is the main source where you can discover news and real-time updates about WhatsApp. Download WhatsApp beta: https://wabetainfo.com/download/ Join TestFlight: https://wabetainfo.com/testflight/</description>
     <language>en</language>
-    <item>
-      <title>WhatsApp introduces chat themes for the New Year on iOS WhatsApp is rolling out …</title>
-      <link>https://t.me/wabetainfo/6382</link>
-      <guid isPermaLink="true">https://t.me/wabetainfo/6382</guid>
-      <pubDate>Thu, 17 Dec 2026 11:15:03 GMT</pubDate>
-      <description>WhatsApp introduces chat themes for the New Year on iOS WhatsApp is rolling out new festive chat themes to celebrate 2027.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lLbfvRVihVBjG1U3Dhnbnm15MOpezbS2NLtNMtBXleYS6f6eQS5RdP_JAibNcust60LFXvXlMWSHRlwvjXpZkMvOiJV16CoREjxmregC-ObNRn7jT2XlEz9NVZ-feH-Afl-ctJAoh2yLDJCD-0sPkM-xbo92zq82X2cKFROuVzxzsC5uvEiAHufkehQ1QzEQpfGjtBP8jzEV8fXu0o6ZdWtNDc6Fu1-qEWGtGN3s9rYwFDjjj_btiBshu41uHgPPl1Rd9XG8rTe3E-pGuMkePbnE8Bk6UHd2Q79tJyR4baah2H4f-3u7APrIpvEzSAw_fic6H2CWyFx877PMnqvWMQ.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>

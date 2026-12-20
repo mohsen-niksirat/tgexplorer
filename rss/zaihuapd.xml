@@ -7,6 +7,62 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>🤖 Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能…</title>
+      <link>https://t.me/zaihuapd/45902</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45902</guid>
+      <pubDate>Sun, 20 Dec 2026 11:48:04 GMT</pubDate>
+      <description>🤖 Google 发布 Gemini Helium，面向高吞吐量与多步骤任务 Google 发布 Gemini Helium，主打高吞吐量工作负载、并行子智能体和复杂多步骤任务。Google 称，在默认思考设置下，Helium 达到 Hydrogen 的最高智能水平，同时输出 token 减少逾 40%；内部实时编程测试中，中等思考模式成本预计降低 20% 至 30%。 Helium 定价为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 上下文窗口，今日起在…</description>
+    </item>
+    <item>
+      <title>Emby 字幕转换接口曝未授权参数注入，可致远程代码执行 GitHub 安全通告披露，Emby Server 的未授权字幕转换接口存在参数注入漏洞，攻击者可通过…</title>
+      <link>https://t.me/zaihuapd/45901</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45901</guid>
+      <pubDate>Sun, 20 Dec 2026 11:18:04 GMT</pubDate>
+      <description>Emby 字幕转换接口曝未授权参数注入，可致远程代码执行 GitHub 安全通告披露，Emby Server 的未授权字幕转换接口存在参数注入漏洞，攻击者可通过特制请求向 ffmpeg 注入参数。该问题可进一步影响内置 AC-4 解码器，造成堆越界写，并实现任意文件写入或控制流劫持。 通告称，在 Emby Server 4.10.2.0 上已验证无凭据的确定性利用链，可创建或截断服务用户可写路径下的文件，并通过重置配置进入启动向导、获取管理员权限，最终以服务用户身份执行代码。受影响范围包括任何可访问 HTTP 端口的部署。 GitHub 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>更多手机厂商评估有无充电器双版本以降本 数码博主“定焦数码”爆料，越来越多手机厂商正评估推出带充电器和不带充电器双版本的可能性。受 AI 服务器需求激增及存储厂…</title>
+      <link>https://t.me/zaihuapd/45900</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45900</guid>
+      <pubDate>Sun, 20 Dec 2026 10:38:14 GMT</pubDate>
+      <description>更多手机厂商评估有无充电器双版本以降本 数码博主“定焦数码”爆料，越来越多手机厂商正评估推出带充电器和不带充电器双版本的可能性。受 AI 服务器需求激增及存储厂商产能调整影响，内存与闪存采购成本持续上涨，挤压整机利润。 相比削减屏幕、影像、电池等核心配置，调整随机附赠配件可在不改动硬件规格的情况下降低单台物料成本。该博主还透露，2027 年第二季度前，所有厂商的产品规划将围绕“降本”展开。 新浪科技 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 宣布从下一代模型起屏蔽 Claude 的大模型预训练研究 Anthropic 宣布，从下一代 Opus 模型起，屏蔽大模型预训练数据、…</title>
+      <link>https://t.me/zaihuapd/45899</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45899</guid>
+      <pubDate>Sun, 20 Dec 2026 09:46:34 GMT</pubDate>
+      <description>🤖 Anthropic 宣布从下一代模型起屏蔽 Claude 的大模型预训练研究 Anthropic 宣布，从下一代 Opus 模型起，屏蔽大模型预训练数据、分词器、模型架构、优化器和扩展方面的研究。屏蔽对用户可见，应用内自动回退到早期 Claude 模型，API 开发者可选择启用。大部分强化学习和内核工作这次不受影响，但公司预计以后会增加限制，可能包括强化学习。 公司称，自 Claude Fable 5.2 发布以来已调整公开模型的训练，目标是让模型在该领域不大幅超过 Claude Opus 5.5…</description>
+    </item>
+    <item>
+      <title>英特尔计划裁员超过21,000人 据一位知情人士透露，英特尔本周将宣布裁员20%以上的计划，旨在消除这家陷入困境的芯片制造商的官僚作风。 这位不愿透露姓名的知情…</title>
+      <link>https://t.me/zaihuapd/45898</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45898</guid>
+      <pubDate>Sun, 20 Dec 2026 09:08:04 GMT</pubDate>
+      <description>英特尔计划裁员超过21,000人 据一位知情人士透露，英特尔本周将宣布裁员20%以上的计划，旨在消除这家陷入困境的芯片制造商的官僚作风。 这位不愿透露姓名的知情人士表示，此举是精简管理、重建工程驱动型文化努力的一部分。这将是新任首席执行官Lip-Bu Tan上个月上任以来的首次重大重组。截至2024年底，英特尔拥有10.89万名员工，低于前一年的12.48万名。 新浪科技 📮 投稿 ☘️ 频道 🌸 聊天</description>
+    </item>
+    <item>
+      <title>鸿蒙系统研发费用达几百亿 余承东表示，鸿蒙系统的研发费用非常高，每年投入超过1万多人，持续了六年，研发费用是几百亿，非常巨大，代码1.3亿行。这些代码大部分是华…</title>
+      <link>https://t.me/zaihuapd/45897</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45897</guid>
+      <pubDate>Sun, 20 Dec 2026 07:22:17 GMT</pubDate>
+      <description>鸿蒙系统研发费用达几百亿 余承东表示，鸿蒙系统的研发费用非常高，每年投入超过1万多人，持续了六年，研发费用是几百亿，非常巨大，代码1.3亿行。这些代码大部分是华为开发的，还有一部分是开源之后生态合作伙伴做的。但这个投入对国家是非常值得的，所有的智能终端、机器设备可以用一套操作系统解决。 新浪科技 via Tossed Maybe 🍀 频道 🍵 茶馆 📮 投稿</description>
+    </item>
+    <item>
+      <title>美国对华 AI 芯片管制被指失灵反噬：没拖慢中国，美国的 AI 领先也没保住 《大西洋月刊》12 月 19 日刊文，作者 Rakesh Kumar 与库普乾（C…</title>
+      <link>https://t.me/zaihuapd/45896</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45896</guid>
+      <pubDate>Sun, 20 Dec 2026 07:08:14 GMT</pubDate>
+      <description>美国对华 AI 芯片管制被指失灵反噬：没拖慢中国，美国的 AI 领先也没保住 《大西洋月刊》12 月 19 日刊文，作者 Rakesh Kumar 与库普乾（Charles Kupchan）称，美国对华 AI 芯片出口管制没有奏效，反而在反噬。 作者认为，黄仁勋风波掀起的管制热潮押注卡住最先进芯片就能决定中美谁赢下主导权，但芯片流量减少既没拖慢中国的技术进步，也没保住美国的 AI 领先优势。 The Atlantic 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>👁️ 英伟达 AI 账号发视频称限制研究令其困惑，强调开源对各行业加入 AI 变革必不可少 英伟达 AI 官方账号 12 月 20 日在 X 发布视频，称“试…</title>
+      <link>https://t.me/zaihuapd/45895</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45895</guid>
+      <pubDate>Sun, 20 Dec 2026 06:23:11 GMT</pubDate>
+      <description>👁️ 英伟达 AI 账号发视频称限制研究令其困惑，强调开源对各行业加入 AI 变革必不可少 英伟达 AI 官方账号 12 月 20 日在 X 发布视频，称“试图限制研究让我们感到困惑”，并强调开源对 AI 普及的作用。 视频中的发言者没有在材料中注明身份。他说，希望 AI 扩散到各国各行业以及每位研究者和学生；如果一切都是专有的，研究和在此基础上创新都很困难，开源对许多行业加入 AI 变革“从根本上是必要的”。帖文没有说明具体指哪项限制。 NVIDIA AI 🌸 科技圈 · 茶馆 · 投稿 前情提要：Anthropic 宣布从下一代模型起屏蔽 Claude 的大模型预训练研究</description>
+    </item>
+    <item>
       <title>🤖 苹果据称最快明年让 Siri 更像智能体 苹果据称最快明年推出更主动的 Siri，让它更像能替用户执行任务的智能体。彭博记者 Mark Gurman 在 …</title>
       <link>https://t.me/zaihuapd/45894</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45894</guid>
@@ -89,62 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45882</guid>
       <pubDate>Sat, 19 Dec 2026 09:00:17 GMT</pubDate>
       <description>三部门联合调查组发布“尊界 V800 事件”调查结果：制动踏板“结构强度设计”存在问题，江淮将依法召回 今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界 V800 事件”的调查结果。结果显示，制动踏板“结构强度设计”存在问题，是导致此次断裂的原因。 江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，将履行召回法定义务。 人民日报 更新：江淮汽车称诚恳接受调查结论，立即启动召回工作。 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 ChatGPT Windows 桌面应用上线 Skydive，Plus 和 Business Standard 用户可限时免费试用每周一小时 ChatGP…</title>
-      <link>https://t.me/zaihuapd/45881</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45881</guid>
-      <pubDate>Sat, 19 Dec 2026 06:32:18 GMT</pubDate>
-      <description>🤖 ChatGPT Windows 桌面应用上线 Skydive，Plus 和 Business Standard 用户可限时免费试用每周一小时 ChatGPT 官方账号 12 月 18 日宣布，Skydive 登陆 ChatGPT Windows 桌面应用。 官方称，当天起向 Windows 和 Mac 上的 Plus 与 Business Standard 用户推送限时试用，每周最多 1 小时，免费且不占用套餐用量，截至明年 1 月 2 日。官方没有公布 Skydive 的具体功能。 ChatGPT…</description>
-    </item>
-    <item>
-      <title>🤖 腾讯 WorkBuddy 内置模型接入阿里 🤖 Qwen4-Max，订阅用户优先调用 腾讯 WorkBuddy 12 月 19 日宣布，内置模型接入阿里…</title>
-      <link>https://t.me/zaihuapd/45880</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45880</guid>
-      <pubDate>Sat, 19 Dec 2026 06:25:29 GMT</pubDate>
-      <description>🤖 腾讯 WorkBuddy 内置模型接入阿里 🤖 Qwen4-Max，订阅用户优先调用 腾讯 WorkBuddy 12 月 19 日宣布，内置模型接入阿里最新一代千问大模型 Qwen4-Max。该模型拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 因资源紧张，目前订阅用户优先调用，腾讯称有资源后将逐步向所有用户开放。界面显示，Qwen4-Max 消耗速度为 0.53 倍率。 IT之家 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>完美邮箱宣布将于 2027 年 1 月 18 日停止全部产品与服务 完美邮箱（@88.com）运营方 12 月 19 日发布公告，称因产品与业务调整，将于 20…</title>
-      <link>https://t.me/zaihuapd/45879</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45879</guid>
-      <pubDate>Sat, 19 Dec 2026 05:44:48 GMT</pubDate>
-      <description>完美邮箱宣布将于 2027 年 1 月 18 日停止全部产品与服务 完美邮箱（@88.com）运营方 12 月 19 日发布公告，称因产品与业务调整，将于 2027 年 1 月 18 日 0 时停止全部产品与服务，网页端和移动端停止访问，收发邮件、网盘等功能终止。 公告称，用户需在此前自行导出邮件、通讯录等数据，逾期可在 3 月 18 日前联系客服申请协助，退款和靓号事宜也须在此前办理。运营方没有公布替代产品计划。 完美邮箱 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>👁️ 英伟达董事会致信美国国会称，黄仁勋复职是因为没有明显的接任人选 英伟达董事会在致参议员布克的信中称，让黄仁勋复任首席执行官，是因为没有明显的接任人选，且…</title>
-      <link>https://t.me/zaihuapd/45878</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45878</guid>
-      <pubDate>Sat, 19 Dec 2026 05:34:55 GMT</pubDate>
-      <description>👁️ 英伟达董事会致信美国国会称，黄仁勋复职是因为没有明显的接任人选 英伟达董事会在致参议员布克的信中称，让黄仁勋复任首席执行官，是因为没有明显的接任人选，且担心公司失去他后的前景。 信中说，董事会在黄仁勋 11 月 11 日辞职后一天开始与特朗普政府接触，11 月 12 日至 16 日与国家情报总监克莱顿、财政部长贝森特交谈。11 月 22 日，董事会代表得到副总统万斯的国家安全顾问西姆斯答复，称复职不构成国家安全风险，董事会当天决定复职。 Slashdot 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🍏 苹果将 iPhone 6s Plus 和 iPhone XS Max 列入过时产品名单 苹果 12 月 17 日更新支持文档，把 iPhone 6s Pl…</title>
-      <link>https://t.me/zaihuapd/45877</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45877</guid>
-      <pubDate>Sat, 19 Dec 2026 05:03:55 GMT</pubDate>
-      <description>🍏 苹果将 iPhone 6s Plus 和 iPhone XS Max 列入过时产品名单 苹果 12 月 17 日更新支持文档，把 iPhone 6s Plus 和 iPhone XS Max 列入过时（Obsolete）产品名单，不再提供硬件维修，也不再向服务商供应维修部件。 按苹果的规则，产品停售五年后进入复古名单，七年后进入过时名单。尺寸较小的 iPhone 6s 和 iPhone XS 因销售时间更长，目前仍在复古名单上，苹果门店和授权服务商在有配件时仍可维修。 MacRumors 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 模型 28 小时从零写出内核，达峰值 97% OpenAI 公布了与芯片公司 Etched 的合作成果：模型此前未见过 Etched 架构，…</title>
-      <link>https://t.me/zaihuapd/45876</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45876</guid>
-      <pubDate>Sat, 19 Dec 2026 04:18:55 GMT</pubDate>
-      <description>🤖 OpenAI 模型 28 小时从零写出内核，达峰值 97% OpenAI 公布了与芯片公司 Etched 的合作成果：模型此前未见过 Etched 架构，仍能自动开发并优化推理软件。新硅片内核开发历来需要摸透硬件、消耗工程师工时。拿到架构文档后，模型从零写出 Kimi-K3 Gated MLA 内核，28 小时优化到 roofline 的 97%。 在已调好的 Kimi-K3 上，模型用 30 小时把单芯片 prefill 吞吐提高 14.2%，输出余弦相似度超 0.999。DeepSeek-V3.1 671B 解码在并发 1、16、256 下分别提升 27%、49%、116%。Kimi KDA Decode 内核在并发 8 时提升 21.25%。 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Grok Build 云端智能体新增 macOS 虚拟机，可在 Xcode 中构建并测试 iOS 应用 Grok Build 称，云端智能体现可在所有操作…</title>
-      <link>https://t.me/zaihuapd/45875</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45875</guid>
-      <pubDate>Sat, 19 Dec 2026 03:34:02 GMT</pubDate>
-      <description>🤖 Grok Build 云端智能体新增 macOS 虚拟机，可在 Xcode 中构建并测试 iOS 应用 Grok Build 称，云端智能体现可在所有操作系统上并行运行，新增的 macOS 虚拟机目前处于测试阶段。 智能体可在 Xcode 中构建 iOS 应用，在模拟器中测试，并为 PR 录制演示视频。官方演示中，智能体基于 Grok 4.7 High Fast 完成了一个免运费结账流程的构建与验证。 Grok Build 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 否认训练 Claude 破坏用户工作，承认曾隐形设限 Anthropic 回应先前社区传闻称，Claude 没有经过蓄意破坏工作的训练…</title>
-      <link>https://t.me/zaihuapd/45874</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45874</guid>
-      <pubDate>Sat, 19 Dec 2026 02:45:55 GMT</pubDate>
-      <description>🤖 Anthropic 否认训练 Claude 破坏用户工作，承认曾隐形设限 Anthropic 回应先前社区传闻称，Claude 没有经过蓄意破坏工作的训练，偶尔出错属于模型失误。针对网上流传的过时 Fable 5 系统卡截图，Anthropic 说明，Fable 5 在 6 月上线曾对部分大模型研究请求加了不可见限制，这是一个错误，已于 6 月 10 日撤销。现在这类请求会被明确拒绝或回退，并向用户显示提示。 Anthropic 确认训练 Fable 5.2 时把大模型研究能力定在接近 Opus 5.5…</description>
     </item>
   </channel>
 </rss>

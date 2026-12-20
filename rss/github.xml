@@ -7,6 +7,30 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Drawlens — встраиваемый инспектор сцен для Three.js с живым редактированием мате…</title>
+      <link>https://t.me/github/12060</link>
+      <guid isPermaLink="true">https://t.me/github/12060</guid>
+      <pubDate>Sun, 20 Dec 2026 11:30:52 GMT</pubDate>
+      <description>Drawlens — встраиваемый инспектор сцен для Three.js с живым редактированием материалов, шейдеров и мониторингом рендерера прямо на рабочей странице. ​Поддерживает импорт .glb, .gltf и .obj моделей, экспорт JSON-пресетов, подсветку тяжёлых мешей по количеству треугольников и подключение к любому проекту одним скриптом без конфликта стилей. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/bCc4_PUHcF2-oGPUmSmyhpgXCdLmHrLLXi3f-1_WsqwYwODbBfFmMMZvsHsgiBJINWnxIuE92lrfrgW8MRIBpHbnODN7BSwu3RloZGU3v5HQ3xqqhWhCt3ZfO_JQbrnIABtHPpw38798Hrd0Q4yttHh74HkPa3pSAX132GlNZ5v1DWFAWPlZRQf0_l03H373PJCsZMJWyPSX3vk0J5t7ZZuDCx2p-BI0sup0G0SrhzCkhccvrYOUFJ9xulpW5eKKz1e6I9l4SakqsMJbV9Fd9TGTuC8iwgpWUahHmk6Z9WgdywPX5lB5BMoprgXcf3oRY4Nvk0F83Oa3jrP1zUcLKQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Desktopeffects — наложение снега, дождя и атмосферных эффектов на рабочий стол с…</title>
+      <link>https://t.me/github/12059</link>
+      <guid isPermaLink="true">https://t.me/github/12059</guid>
+      <pubDate>Sun, 20 Dec 2026 08:32:06 GMT</pubDate>
+      <description>Desktopeffects — наложение снега, дождя и атмосферных эффектов на рабочий стол с ускорением на графическом процессоре для компьютеров с несколькими мониторами 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/RE7m9z5a4cweMa7zD0sYH1IwZuCx_8_fg_-1FoSYh_9OEfsscmjvDwC1iLFvePzYWN4KpS06pnCl0hiY9ECYH1rfk1eXkiQZByjZE-ys3WufYKs-qj7UF7V0vjMUH4rrj59cefcTNGhhLLdzQ4KVeiXm-L3L0_k5Wtoq1cBdUayDWE2cdYKPRaL-zrqBSghpE0jpBTEAdk_yDd5oR9W4r_BXLAJdMN_kZlPsSmXrWtkZmP8liDvB85UDvjYD3XZ8FACEFDcIhxcha7_mCRloTgAMVGoRVDgsXYgcmiAksU6YV39Ms23eTMX6C7-WEf3NlvWz4hE3q3BEnduEFwXW-A.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Music Tag Editor — редактор тегов и обложек для MP3, FLAC, WAV, OGG, Opus, M4A, …</title>
+      <link>https://t.me/github/12058</link>
+      <guid isPermaLink="true">https://t.me/github/12058</guid>
+      <pubDate>Sun, 20 Dec 2026 05:34:39 GMT</pubDate>
+      <description>Music Tag Editor — редактор тегов и обложек для MP3, FLAC, WAV, OGG, Opus, M4A, AAC, AIFF и WMA с анализом BPM, тональности (Camelot) и детюна. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/MCbhjplZoQu6WR2HzIGTAo9r5puRObRVmdk5qblZfB-OP3qmQ-4qGck7Yxv26ODG0H_jr5hx7yXylITrzjJC6mgY-0UgWC382JFW-_5H-gD66s6j1KN_AcIomg6RYjE6V9vGXyi5zZS3jaiWRXEQub7Fd8pg6RebQ06r2wF9iWmZCmY1vQW2KPsYvrk90dzDqZkc4eHQ_9RfLT4C4wH9pC1hkcwb4smm3Sl2rIKJWsvE9l1Ugkq7L-JBZZ0YBakZIepPPXab9KN_gtsEiJgDl_ArLT-42ibFUcfaUwrdXVtSOTLFI5a_L_hLNO_HdoJH5E6xFXvOehxbdCmwdgCFFQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Quantified Self MCP — доступ к вашим персональным данным о здоровье с помощью ис…</title>
       <link>https://t.me/github/12057</link>
       <guid isPermaLink="true">https://t.me/github/12057</guid>
@@ -44,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12053</guid>
       <pubDate>Sat, 19 Dec 2026 11:32:10 GMT</pubDate>
       <description>Siopechat — терминальное рабочее пространство с разделенными панелями для веб-чатов ChatGPT, Gemini, Claude и Grok — поддержка нескольких аккаунтов, локальный архив SQLite, проекты, темы и 10 языков. Ключи API не требуются. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/NrBleex3mOGhXonNW0aXMvPryehrZ1G0ACNKrzlqhMStadIKAaaCGZU6SKWp-nDeGBHgsEYNGbQHA9jmoSttUWPUFnZ0Y0h_aGATxiHPU7WJ7vZ2fks0q6LyufgYukyJBc51geP3O-2rfdHIi8RA8nyiXHZIce1v1npVwQpnzXaVftGzGCsgspvTZkzTgdlcDV4TC8ydkRNn-hni10AR984g1BnN-qRJnjS8EmB7x_bvCTlMku_8ghwoB-roo78fwTtolYa3HqhlyIhOd4vBtKvXLM2DU-EO5I3cZIXdtBvOzSMhQIZpcmhZUY2uEvBhCARLJBuT6HDPTmGdmXRGNg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/k4D60Iz6CYwiuTMJ3J9igUz7F5FNNwixB25IiB7RP0MGtX28dHxWpP9w-Bdb3w9e-j2onI8PWHqZcyEAqsDoFgRWxdCj8_x6mfSNCjWsUCyaFuUG8l3HO3jHVINL82DMyTaw6MKnWTvYyDgL69QX2wYB9mf8MDJTUzifccJtsNLNB5AZdtv3l2JCylMvBpvix2fSZKHeKLU74BfgnAlVxvaQhTI--_1k7wOixq8opg3CIaF4TcJJ0uBpmC2NhAP9ORWttt3ThZEQwLw8WNJYbo74TCp16-MmT5BnNgEmJplIupJYSkOSHgOTUVqoGMsCAeBLfFfgbjW6lVkIX8bmag.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Scroll Video Website — это портативный навык для ИИ-агентов, который превращает …</title>
@@ -52,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12052</guid>
       <pubDate>Sat, 19 Dec 2026 09:00:30 GMT</pubDate>
       <description>Scroll Video Website — это портативный навык для ИИ-агентов, который превращает видео в плавный холст с возможностью прокрутки, оптимизированными фреймами WebP, прогрессивной загрузкой и адаптивной анимацией. 🐱 GitHub</description>
-      <enclosure url="https://cdn1.telesco.pe/file/bJUXWHKND_vz7rx5MVSivy2ecmluj0mX7FkAcrBjAasbx9-n-z4u1jCazsx-QFB7UcsqWkgOAoFQTdt-L2Dhmb4-FsaHjLw2-JtNOK2kog_JRaw6inilFwNQmZhIr9VGo8otH4PZqkaFDouLyd7uGYxjMIQ_8psHaZti-4UMo19r01R1zej7yTX5rpi0tRigw3AGrpqA1GdesaV9nMXUxpGikCJJqhh_lICZEtrYp0uB87Le2bm9_tZ6oV1IgIH3qPeiAXqGdopyIbv_DjKGdNXgTn6V1rnVYaNF2AB4kidMbDrbjCz45y2PDhTqBE6iaBY3-iq9_98fhQSmNaGgGQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn1.telesco.pe/file/cTm2bd47nnU2ZtgKQbty4hen-AqJUX8B95fcXMLn1jqYhUO-yw2sEZSf3bkpWGJYA0l7UH0eVIJQMZjeTPkC60ep_Dr0Ui-Xlu73O3DHRfdahkSsx6WYfj5Hfh4_8BO78dfDSG-imULS_myUGhi6rNxhq4syZd8jg1-pX2O8poBLlNJ4D69U99uCHQl6T3XFrX3W1UHXN4AjX5LUt60RRD_bbhl9sgPx0mGfgUCL9zitAGDNF5ffU3A_VGJ_swE-sVUB3670_Gr91iixHwOKKYDmTTPx6uVFLMhsC0edBWAagGRwI_83Vlq7JpZO5-3rCIGaO2FZWeIuhjQj5fweqw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🎄 Хочешь iPhone на Новый год? Самое время закупать подарки, пока цены не улетел…</title>
@@ -60,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/12051</guid>
       <pubDate>Sat, 19 Dec 2026 08:00:16 GMT</pubDate>
       <description>🎄 Хочешь iPhone на Новый год? Самое время закупать подарки, пока цены не улетели в космос, в преддверие праздника! Наши партнеры открыли магазин оригинальной техники, с гарантией - Peach Store . — Apple, Android — PlayStation, Xbox — RayBan, DJI, Garmin — Dyson Работаем с проверенными поставщиками. Самовывоз и доставка по Москве, отправка в регионы РФ. ➡️ Посмотреть цены и сделать заказ 🎁 Новогодний подарок уже готов: @peachstore</description>
-      <enclosure url="https://cdn4.telesco.pe/file/J2b-bISD7Bkd6ElMdM90nd_CiuS63tfFZRSMHq9KIIjwujQjl2v6DatlB7PpjyqL9ywanEpwDRyHS2AlC1gzcNBfKd56zUK3K0T9i20K8pitA-knBk1lP8jEz-iFThbpkH7EXaCpUioaXLMHHX4AfpjiImf6RGNAObNDBAbF71890ZjhqFmlbHtmH5VqdiccfWaM0KIaJU9_3xvYJAxwJKogBDee5QDbk50WW8VvQhiwgb9p8D1oN1ujB_cs9ch5Lopr3Hk6RW5q8cQ8dOWnUxe8hbHqwHPREMJY7qfOGN9rp5QxBZZvs0MgK4i9rUVm-PmSxOYfd0LN88WpOEuByQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/vcbRQTAD38BI71VzJIjjIIhd4GPrArg4PnDTu3b3I7umWq7dTiRYDc8G_vzZckNIgp2MRkPI_sDwjQHoSzIOO9hyYvtZoIl5jN2akPTl1boTCZCpSRhCRAxvIwYUtdVcE17uH8sSFEznJvy-hlFslumMTAxrnR4B9gnw7VaOp_Z65DeSDcLktPkFhsfguhWFC6BSNr8xV87iukeGbTzzuJBF-TxWFqJ1y2J5vtQVeLp6zQYVg551IeSc_dX05Ih9iLdf4IW7mvVhQbdghFB90M7VOL8psBxWXCKVL6tBNSYRzDqOMn0VuDRsuVeCIBamOxpoYyLHYCKTScdmk6qs7A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>AI Workspace Bridge связывает выделенный диалог ChatGPT с выбранным доверенным л…</title>
@@ -68,7 +92,7 @@
       <guid isPermaLink="true">https://t.me/github/12050</guid>
       <pubDate>Sat, 19 Dec 2026 05:31:48 GMT</pubDate>
       <description>AI Workspace Bridge связывает выделенный диалог ChatGPT с выбранным доверенным локальным проектом VS Code. Ассистент формирует структурированный запрос, расширение передаёт его в локальный сервер, пользователь разрешает операцию, а результат возвращается в тот же разговор. В режиме автообмена копировать JSON вручную не требуется, если браузерный интерфейс распознан. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/OCmpfwRt8lqL_vx2HUav0IhNfFyGCz3d7zXmbMGOejdHqrh1H2GKydZNeEtEbX3QJdskIpOzLPLG6xP-1I5dSyGJiskShIIFsmzNJrAV44lIbah_qu07ORiWNvWPf-iQ0Ew9kbGJMdwvxDVw23RkNfPDGHXGYuwW0c52vhU6SroTfmJCMgi7GhSyq6etrEK645z0ro3F9sMMdDxiVrD5zqlCxHK_KLt0B1vAv4tRk7niF-zwWi7OCwXZZ5vvAZPVtoluwDlmkzwFp8w5pDeXiOKGJH8AC7iHvCoAEjnUHs1l2__nS9fDLDWscj1cC7qBthD2BxXRx2Zn5TQsZU6zJA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/DfM5TyMqRXhWqoW5RAkCuLDjkS5xlCAcKpxuV9Z2NfrfXUchfwBTtWO-lsxg6U0fAJLXX5OJHrCwxeRc6evDb32gP81b5x-4BIVbWjF7s7Brt9S-s3rON6Y7pPdLSJOk5jg2pIVEZxV89i0j0N_0D2U167nH26iYf9umirjRP3VFLWJVLvYHZWo5FlgU07KlXDTEumxGgaEEh5CyV_99ybrFRSSykb6kQPFwaKB32kZ7v66cA0yn37afl4H---MQbaWEYh2JqyTS6vX4pRJ8Mrmvvt5rnRX9s5VJw0AvlVuZZohHZSAZVr2q2hfQM02OzIzG8YuBhaKYkrMpONJ6ag.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Xcross — создавайте, подписывайте и запускайте приложения для iOS на реальном iP…</title>
@@ -124,7 +148,7 @@
       <guid isPermaLink="true">https://t.me/github/12041</guid>
       <pubDate>Fri, 18 Dec 2026 11:53:48 GMT</pubDate>
       <description>Unitool ищет AI-креаторов и партнёров по трафику! Любишь нейросети, умеешь создавать вирусный контент или знаешь, как привлекать аудиторию? Тогда предлагаем тебе монетизировать свои навыки и аудиторию вместе с нами. Сотрудничество на индивидуальных условиях. Пиши 👉 @UnitoolPartners</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XfVXO6frb19b_-svxOke0aISItWzfp4oPIuIPhd-WZY4tDFEp6jEhWD8_SbHDaE1gREw0w5e3sbOCITcwPYPOi8q2D9Xj4UjtCAU8M5LqMG7_Rjnf81VUGRDMaXaoIp9uyiSlRM4erN0VU55C6LV2hUMj0YdrpYSs47crcqISiVLsPJ2fl8dk-gRfoQuG_FnwrgCVh9yLGQu_sgVaWzzWDF_gwnzR2KE0zfKlhypYxnwJBju9Og-FFQFwFp3DFI91CC3P2VeQTVdFa6QVIEeY9O86Vx8nFHEopC3-0z2xyumRxTxYYo1xwFnmaWjm2rmK_wWu-3nQtf9XncxUodIQw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/EMWq-CthRHyN3hkclCOYrH-29GDrCx4AaG_uqaizANurSZ7t8zFtLl6w1J-g2eebSI5qiWr9L-Q7A8c5GBjd6uCG2x834Y6S0SSiSdUt9m44cOkLGec0RC2m78ciFRAG0jmvNCq364_flb-dRulW54bynIZahJTfT0V_KbWof_W-7duJ0hcYN_s8XqdKIa6uwwqQ1YggSU-gvJqmEVZuaw8-p1d9dIl67BeAZy7voIthRYjA-YtjxCpZosaURwh8Vh9Nu2R8f060E4avSof_atLbPhQJyB4oQXFP89oCqmXScxsuJ6Y86_WpgYcCu41x1pKI0pPvZtujTVTCD_zVow.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Pingvilka — открывайте нужные сайты и программы напрямую, пока VPN включён. Доба…</title>
@@ -132,7 +156,7 @@
       <guid isPermaLink="true">https://t.me/github/12040</guid>
       <pubDate>Fri, 18 Dec 2026 11:33:46 GMT</pubDate>
       <description>Pingvilka — открывайте нужные сайты и программы напрямую, пока VPN включён. Добавьте рабочий сайт, программу удалённого доступа или целую локальную сеть. Пингвилка запомнит ваш выбор и восстановит маршруты после перезагрузки. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/IA468Q9lrPgVRRLe2KBmCUblYBgzUD1Q8M6JtiHuXI6sB0plvZpWQTSUDF1R3OQGBs8F83qFs5rvc573iPGwtPcjIMu8jIA2xztxOqZ3DivtSkmzxAM783ZrPGbSHKCAxPWn6nCaY_VkOD9OlLf7FdZThGKOyU8cy0QDqMFt7ncjbn3TxuU_xNIlbAwpliY7TQ37LYNJpr8B1ZXDBOzwEMqg2WHeuZXZPGG-OA1s7TFz5l0hlhCjEIJe_cwWYYxDzRDcOdgnHz6aITs--1h4QiTtFzpSNvf9jRiaFZ8-UQs-ivprawrnzKpfHmqTWbQ0_OYOWUsNrkO8ZxjzsS1V1g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/o0TZ3mzHJ4zef3vdg4booOoKyWpndLgL0KVoOMwMoLX8FAGsTNJMzhmbF73MedKaXUE0VTCd07q8-o5NNKeu47mNGItWHDaiIgvv5Mj7UZkMxYHi24nluHnlOQWiGXJ2ow-OvSU--kD63TlXALCvB8uEUOCZ9FZJp8tt_wxLXCnnV4n2FAiR0U9i4zms-TyXS5GL59td6YSMqUmajFSgirc_DU0AsYf2ZfDnbHMkcpTNCy54eVbowfXYWraZ7tJR9de757nbhQx8j7PQKXwfCfUHAmvKPi-V7EJagjacgj-zDAiwgt1N-IbL2S2AbfMvVMCt5P4SVRAG0kvsJLAk1w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Local-deep-research — исследовательский помощник на основе искусственного интелл…</title>
@@ -140,31 +164,7 @@
       <guid isPermaLink="true">https://t.me/github/12039</guid>
       <pubDate>Fri, 18 Dec 2026 08:32:23 GMT</pubDate>
       <description>Local-deep-research — исследовательский помощник на основе искусственного интеллекта, которым вы управляете. Запускайте локально для обеспечения конфиденциальности, используйте любую большую языковую модель и создавайте собственную базу знаний с возможностью поиска. Вы владеете своими данными и точно знаете, как они работают. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/breMjrlqythNpqpnzBjl3M1o-O6bqGS8w9gTjbTmX-7OcKLoPZVnu9Qb0dHlCItoEK4stn2CJLB6AAc7aRul0oOTlOOerLyFL7s1AHRyALJs--X7DbkKzNgfJL-CdtD0igSerJN0-cmHNboLDJUhw2vLbNUUmQ-11yp3SnSmMHqiiH1YBZiBsQnV0xtCPEUHtrqvqzHO4i7o8wYh6LseHgtT1-e996ANO7VUsXCSgRdbCFBYQXFmkTgmEHC7_I3_m57NvhB5FZhi5t2G6AQLvgFr1AKzgSH_zGnNyawDC4nER7_HwkZVq51GmqaQ5x7lY_SiSi42JUiUaNPRqWAX7Q.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Uitripled — готовые к производству блоки пользовательского интерфейса, компонент…</title>
-      <link>https://t.me/github/12038</link>
-      <guid isPermaLink="true">https://t.me/github/12038</guid>
-      <pubDate>Fri, 18 Dec 2026 05:35:08 GMT</pubDate>
-      <description>Uitripled — готовые к производству блоки пользовательского интерфейса, компоненты и полные страницы доступны в shadcn / ui и базовом пользовательском интерфейсе на базе Framer Motion, с конструктором целевых страниц, фоновым конструктором и генератором сетки. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/sVoqnO5pwkarfAF95JGFK28CQwkVPIVPZETG1UPrVM3w4TrkZsKEwBirlWrXHe0bKk_FkNWNS0RNOAfCNfv01gopJvxCL3pJu0Rh-uXvthO8nwHEAjU5YkaGiJI8idKlAiSNQBx_tR2znqdAHT2VJDAYkaJt1105FZ1szX-RR1xzkyY8w9oTQTZj-4F58Dk81U93rfQfqR9TsOvSOGQbVkePPTDzN7ummKBwIs2xo6L7PmuE0Hvsliv3-OV8wRZPWDeCtQcb5ox7eCc9UVXp5crFma8HbcsOb5lMoBCGAZdGSvJHZuT3vWH6gfgyXenrSEsccFe6wyRNSj1arEVtMA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Emailflare — самостоятельная платформа для отправки электронной почты на основе …</title>
-      <link>https://t.me/github/12037</link>
-      <guid isPermaLink="true">https://t.me/github/12037</guid>
-      <pubDate>Thu, 17 Dec 2026 21:45:10 GMT</pubDate>
-      <description>Emailflare — самостоятельная платформа для отправки электронной почты на основе Cloudflare Email Sending — REST API, пользовательский интерфейс администратора, шаблоны, управление доменами, ключи API с областью действия — все в одном Docker-контейнере. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AMcF4GONN9HdxZEzFEgNZH44ZqOtS7AgdH-6MNctkXc7ZB5mFHvCTXRbgKWsjs0bsSfmaehvlefemH2wWM6jyksXzRSKy95NkZguRyni_2K12eXWibUzMxRsK8augnFmf1NhYxBTC4o24ZCgZVIMv7lxlUk4qKFG3OwBLw08c_fB8cpLPs6M2ZFDra5yKTjL5o3iyT7_A8OXPegBa45xc8WbLkGbaZTqEM-IA3bePG3f5-edH9LiVXM2qhjcXUdnrJBs23pEGuiFd9hyjwJ246_2uhOxGJ_Qtzaap_pbzVpvCU3d8yEfhuhpOiEHQyQuOmfm2J31w712-2RbjnW0hg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>SysWatch — диагностика системы в вашем терминале. Изучите использование ресурсов…</title>
-      <link>https://t.me/github/12036</link>
-      <guid isPermaLink="true">https://t.me/github/12036</guid>
-      <pubDate>Thu, 17 Dec 2026 19:31:25 GMT</pubDate>
-      <description>SysWatch — диагностика системы в вашем терминале. Изучите использование ресурсов и просмотрите недавние действия в macOS и Linux. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/R2XXFKXalxvZNF-ZpHyTtt7aL0R844RgTSH0S0KZhdbwEcZcwLG3p5z2UP8thFcIQZ0cGmniXnG2bGglEnXC4Nquq7A70NvJo32MhNh9ubqOZfCDbmQ5ib4SoHWtebXofEkcSTaUavwbB49IYjGSc0HbeY8ZmB-nMjUXxvqf_OX3SUbIsxMiT7mFNysFz9ZPwCjgPCGSSbNx87AzyvcJ8Dmm9nbeoDZ7dNkTG5kW_1s9UKANwF9kg3gs601iSSxwt1Dbjue3CIa5AH78nP1Gko2cOf5mmNqm4-bsh_TL6VHaxMyNDXn4EqYHqOQA2qe8zY4HMhr70Ek17m-qL2VrHw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Dwrwio5GxWdxC1IApyWgnEUf4B_6t-X7iw5YLwzFhtgUvdejkRCeFMKtZwnnO3tBsVkcmT4L32n0rbOBbkVSNGlKPDJeRjQL3VsnZs1j7LPv8S1-uanbyNm-tIuCUcYgi_5MgaZrGmyKdCN8Rlo6H7d6iUdDIWrratzzHgVCjSGLQMkxEiND-ObY5NxBqF3y82mjfoYwSUwlJnJdMszVFPzIqm5eV-a9HxVVmCIhjfVGJO7cSnyyoF2vHnwQfQhTBQBzvmWNsGiQY0OVKu969ESr0NvjuwGa7JtCcIwj4MkzumwuZ8TRS-XhOnuIyVtq0zrwsdflBMY_F9Xbdyro5A.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
