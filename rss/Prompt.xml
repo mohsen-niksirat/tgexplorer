@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>💽 The Atlantic makes the case for selling Nvidia chips to China An Atlantic op-…</title>
+      <link>https://t.me/Prompt/1368</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1368</guid>
+      <pubDate>Sun, 20 Dec 2026 16:42:16 GMT</pubDate>
+      <description>💽 The Atlantic makes the case for selling Nvidia chips to China An Atlantic op-ed argues against the export ban, which is the same line Jensen Huang has been pushing for years.</description>
+    </item>
+    <item>
+      <title>🔐 A Tsinghua postdoc says GPT-6.1 Astra helped him find a new angle on attackin…</title>
+      <link>https://t.me/Prompt/1367</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1367</guid>
+      <pubDate>Sun, 20 Dec 2026 13:41:15 GMT</pubDate>
+      <description>🔐 A Tsinghua postdoc says GPT-6.1 Astra helped him find a new angle on attacking elliptic curve crypto Kaiyi Zhang&apos;s claim covers the cryptography behind online banking and bitcoin. He told AFP the findings are theoretical, not an immediate threat. He used only public models, about nine weekly usage quotas, for probably under $1,000, and no independent reproduction has been reported yet.</description>
+    </item>
+    <item>
       <title>🔧 Open-weight models diagnose outages as well as frontier LLMs, if you hand the…</title>
       <link>https://t.me/Prompt/1366</link>
       <guid isPermaLink="true">https://t.me/Prompt/1366</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1349</guid>
       <pubDate>Fri, 18 Dec 2026 14:38:15 GMT</pubDate>
       <description>💳 Some banks are balking at OpenAI&apos;s request for a bigger credit line Reuters reports that OpenAI has asked lenders in recent weeks to expand its multibillion-dollar revolving credit facility ahead of a planned IPO. Some banks are resisting. Their worry is profit uncertainty. The facility stood at roughly $5.2 billion as of July.</description>
-    </item>
-    <item>
-      <title>🚨 One mixed-case header turns any LiteLLM API key into a full proxy takeover Ve…</title>
-      <link>https://t.me/Prompt/1348</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1348</guid>
-      <pubDate>Fri, 18 Dec 2026 11:37:36 GMT</pubDate>
-      <description>🚨 One mixed-case header turns any LiteLLM API key into a full proxy takeover Vero Security found that LiteLLM lowercases Content-Type to run its body checks, but Starlette doesn&apos;t. So &quot;Multipart/Form-data&quot; gets the checks an empty body, while the endpoint re-reads the attacker&apos;s real JSON, with api_base and user_config intact. It&apos;s rated CVSS 9.9, and the fixed versions are 1.108.33, 1.112.9, 1.113.7 and 1.114.1.</description>
-    </item>
-    <item>
-      <title>👁️ GPT-6.3 Astra is going viral as a lip reader, PIN guesser and shredded-docum…</title>
-      <link>https://t.me/Prompt/1347</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1347</guid>
-      <pubDate>Fri, 18 Dec 2026 11:18:15 GMT</pubDate>
-      <description>👁️ GPT-6.3 Astra is going viral as a lip reader, PIN guesser and shredded-document puzzle solver The Verge tried to replicate the clips and got mixed results. Many videos have murky origins and no proof Astra made the output, but some feats held up, including lip reading from silent footage. Anyone with a mainstream chatbot can now run that on a stranger&apos;s video.</description>
     </item>
   </channel>
 </rss>

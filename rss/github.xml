@@ -7,6 +7,14 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Fielddraft — переносной офлайн-редактор рукописей для Windows. Распакуйте архив,…</title>
+      <link>https://t.me/github/12061</link>
+      <guid isPermaLink="true">https://t.me/github/12061</guid>
+      <pubDate>Sun, 20 Dec 2026 14:31:07 GMT</pubDate>
+      <description>Fielddraft — переносной офлайн-редактор рукописей для Windows. Распакуйте архив, запустите программу и откройте папку на компьютере или флешке. Каждая глава хранится обычным Markdown-файлом, поэтому работу можно продолжить в любом текстовом редакторе. В Fielddraft есть автосохранение, отдельные заметки и режим фокуса, который скрывает список глав. Перед правкой можно сохранить снимок текущей версии, а когда рукопись готова — собрать главы в один Markdown-файл. 🐱 GitHub</description>
+      <enclosure url="https://cdn4.telesco.pe/file/mnkLcQiRIve8iRWDIhQIHqII0LnL9CIZuC1R6hGlnd3lofw1HJiu3JREx3FC5MC3dbM08NS7YC3ZG2Uo0mG1AoSwPaVOGif_gJrRy-QWtxeKm4Elpst2BakRAdiNQr37sl_NS3zGKDBC-UffFOE6LIn4VnHgAYQwO9_dDvkYawh75Q5PCaMWcd8MQJ0hNvBshj0gsKkPy7qzyl9QkJ5hZ7UJSyZ9-3fxk-XW7psYiMeBCMsXAoL-YtwwNdetGDRW7v_e_4bZO2FkkdPFfIBrKiTyOH-TcobWt5x99V5S4U-u1ef_4dmy15-OSQztGhkYRd4uqE_uCSwJqdHamYc3Kg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Drawlens — встраиваемый инспектор сцен для Three.js с живым редактированием мате…</title>
       <link>https://t.me/github/12060</link>
       <guid isPermaLink="true">https://t.me/github/12060</guid>
@@ -52,7 +60,7 @@
       <guid isPermaLink="true">https://t.me/github/12055</guid>
       <pubDate>Sat, 19 Dec 2026 17:33:09 GMT</pubDate>
       <description>Kail Admin — менеджер Telegram-ботов на Python 3.12.0 без ручной настройки серверов. Держит в фоне Python-скрипты, бинарники и Java-ботов на Windows и Linux: сам создаёт venv, ставит зависимости, следит за аптаймом и перезапускает упавшие процессы. CLI с логами в реальном времени и массовым управлением. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Jdvxw3TiJGExco-YGAGe2yVPfxYrHLYbaTw4PWb4f8f-wfBVtaJgxfg28rLtsqy3BIHEsPcOleYL9moNY1oSpgKtX6XLBr6JW7R6RurhBu075tN2-jIIigyJWOvYDEw1dqwA_mLwFApPhSl_dSfxz3c6MgAEtM61tm9oG3MLBn1Ap5Dw5Icc7EjQct_NNRoX1YVhQal44-rYB9zDebNW5BJ4cdojzfp5HuMfqKIYXaUPxSpbChsgLe3yIAwi0HM-KN_Tv9yzUNkIuF5qaIZibKmaQMNyUWLtHpNDQ6EREXrNtisIxg4UxEFGZdSMPB_q8DBWek0XdJNjy1EYgauUug.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/nKszVWuXqMG10ubNx0s8hq1aAJPO19VgMDLx4bxR9IFFy81dbRn1Mpr7jH-PP3Sfz2NBewOgpJhsAjxptNLJ2vi9pdeDOPWrE3Zeu4AHMpbduNlWIfwv23rhXCgig8dTXbhhVeTOpz043IducIjr6yU3QWHeNPJkhSJ-Jej75a7-KxYxOr4pbHvR_bg1AyrYYmhnvTm2KPnV4q0n-yfkrq8srV0P83dPq8qDGPa7VcpGdkhj4Bc_p9F7YqLpZrJhcJaPTPL5MgovgkIppn1RrgDwxzt--qoO2ueLORHYFBygE8FLgW_df1Zdvvss9XOn2Zkyc7RWY5loPmvlamoNkg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Rgx — быстрая встроенная система поиска файлов и запуска программ для Windows, L…</title>
@@ -60,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12054</guid>
       <pubDate>Sat, 19 Dec 2026 14:34:10 GMT</pubDate>
       <description>Rgx — быстрая встроенная система поиска файлов и запуска программ для Windows, Linux и macOS — поиск по имени, поиск по содержимому и демон, обеспечивающий оба этих процесса. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PAXo6KQ7_ZeLeGYAoBnyTzL4-EqzfOOPJ0HYMjC2fVABJGX_4XK5EFYLBxC33vYPAmsCR5KBNh88TfKt8je8HPkjfkfZLcE0pK_Tzl4rdBmLLNY1F8QbdYBJ0IZGCH2KOJS9glkczp-kiZO62ccbBry6pa1dEHj7YMa-HNXA3qgbNLRvypZBenU1Z41-lZOV3uJsWmQJ8EVO_miiZO0OyZT_nfKXqkiUZhkXu9ipxYlqjBzBnMNvut7rlU1V0l-OD1gkZuzYGFZg48uxlw66byaOcq4EFT8zKt0rfiLpU9OHFYnGqKgiXwjT-eF2cBAxXm_5aVA4TvdRmwZFjDhUFw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/raBqzPzUbSl0aYNSMFz9xWXBLYmuTT1z4bQIabvCRDhB7wNZ5zeiNO4XMhDXhKtpbLJxA_njfvJSoKNG0w1jOPo9T6vs46Rn-7XvhfjvzvkvMrDQSl_1Na8pni9OzJg3PSI4xJeJgoyOEPyzFCzqPwke1BS8AQN6T2f-MEdCTGxoMYomgXYUpg9KuxedAxeZhO2CyKNDwFW_IGvNYN2co3XXAuBW5Suli5IDmmrVz6t0GoRi8Dc9GYkLesz-FCT682C7SZarb2bV6AFXgAk5DJ8EeTCvY3Z33-hDnKvSLIMp5t7nHnGwpehp3dP12V7x3RA3QZf4jCWE4-v8zO2tYQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Siopechat — терминальное рабочее пространство с разделенными панелями для веб-ча…</title>
@@ -116,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/12047</guid>
       <pubDate>Fri, 18 Dec 2026 17:25:28 GMT</pubDate>
       <description>CFS MCP — MCP-сервер для кодинг-агентов заменяющий стандартный /compact с пересказом сессии на архивацию контекстного окна и разбивку внутри на разделы и подразделы. агент может самостоятельно доставать определённый кусок диалога из архива благодаря индексной базе (знает где-то что лежит, и не знает содержимого изначально), например результаты инструментов посмотреть, а потом выкинуть это из контекста. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qnJwRZZLHJ4hK1S7g3O2zm7pNTHN48GyUaGk7S9xPxzArnWpr9yVnmB2bowfYVYwJZxQX3JLQuSCxYVJ686AZ0lllJL0Q9ueWK5ARyiNOArtYQeK0iZP0IBdhu50DqbEIhI9uAf65-hrpf9P8zFZ4IDeB_kLAluuqNScp98-MQRsQ1W2vX5WOhUKbgDL0MRgA4bPZmKg3FeNX8eG3HEBVv352iXjda8ujTFL7C01kupY0jR3MLLKfBHn2NBX0WD29dFjPMuCUjZTC7rzbuOlQon-GHGhzht4l5AGVLMZFd3jFEKt8wFSQmLuPMcQ1p82XE_wfKIhddzjIU5iVaBAvw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/rN2RidG_hivLFrls8k1-SXXPCcIsLEgLtuYUPbOZ-2T-LhkMu6J7PxZJBAG4owMzV1i023xRairBG6bWola6D8DFmTLRfH8sVazyEwdbYchHkhSrdaaNchPrsV0j2YuTo1ryZbbe7DM_TmhnVqwJG1Qz6FFwxO_hLgdOMlHSw2Y4NOzH3wPV4x-l2T55-PyLS-2LU28O134h7y9bWRI9CX7JTj4XJ56CnLQj2HHUOrTc3_toOvc_3aX9RAgpmgSmlv9YJZgea9JCKZP16njcki9rj0O40B2vgeIaI7m1tQ40Z7TaDeom0ju03DSl1SSeM6Qxs8OYpIdd0wGHYcmtDA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Сбер подвёл промежуточные итоги Sber500 × DISRUPT. Это первая в России программа…</title>
@@ -124,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/github/12044</guid>
       <pubDate>Fri, 18 Dec 2026 16:32:00 GMT</pubDate>
       <description>Сбер подвёл промежуточные итоги Sber500 × DISRUPT. Это первая в России программа, которая ищет массовые сценарии применения ИИ-помощников в реальной жизни. Участники разработали 88 MVP, из них 40 решений получили деньги на маркетинговое тестирование. Пять недель команды проверяли решения на реальных пользователях. 17 декабря 13 команд показали свои продукты на питч-сессии и получили обратную связь от экспертов. Среди представленных решений — ИИ-помощники для творчества, домашних дел и общения. Основатель из Уфы, например, создал ИИ-видеоредактор, который находит нужные сцены, собирает ролик и вносит правки по сообщению в чате. Следующий этап — технический аудит, а итоги подведут в феврале–марте. Победители разделят 30 млн рублей, если подтвердят результаты по метрикам после технического аудита. Анонсы новых программ в СберСтартапе смотрим — тут .</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Evw4V-2SdmDRFGNSM0o1HlOUxs4Jhy9jyHl7_4SKMmuS9b2G0ujKS99za5RSt6iGQsNmdfJWGeiNoMz9MKo7WUG-qy-v2zftDF6BCMjpTrMiCUaQ3zouJ7a9_vSBnwjHiAGHdgvqe3RYmRLz5WZa5RvQSvPXPDD6enmLWuBYtwpd7WBZiW6B5OLw1jhBETgOp5a93Jtbqbs3bM60fKCG1c5L7mi-QvNFClAfv03QNnb6qk9VJkK4jx5C5PhLaqkVYvFqcoNT5d_WFjRsxvCsb-QTofQt2k8tlmOVOLKnZkYIyUun55UOa23xDdUPzRtHTFZNglL1DMlOsWkcXUgelw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/J8B48Sa7qnjsiqu7X-cAPTpEx_vPHndDTj_39BXki1DpDU7wR2vrEd8njGvOSHSftQoehWfTGx1JExveXAQTpB0N67eJr_dSlQ28Xu4GsLdIUtFeUMim1Lyglhm55mrYy4tSZFqdBkkklSepDDNlzJlj4aPb2LnnTiIhquvjh6i2L45IAk_cIINllfNraBAfD9fosFhJnYlDpYswxhHvxEpv5qL2MrnkOrczmFgJ8Ol-TBmjzLWUePJhqFnrRCiALWqOwwfM-H-mGT6P6ecJFyCSBLvdsegv3g9srmBrlAD7eFnjJPsLnNYkZztzbDBKQGuwHWvkYuRUTHLxSuRS1Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>SadTalker — изучение реалистичных коэффициентов 3D-движения для стилизованной ан…</title>
@@ -132,7 +140,7 @@
       <guid isPermaLink="true">https://t.me/github/12043</guid>
       <pubDate>Fri, 18 Dec 2026 14:32:24 GMT</pubDate>
       <description>SadTalker — изучение реалистичных коэффициентов 3D-движения для стилизованной анимации говорящего лица с одним изображением, управляемой звуком 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/m_GyMJR_sKV0X7uYGraRhBKseN09_sIn2PCcYWzuYFwCsw0sAZmU2aqwdEWLmFS0F830ZiQSB9kk_TL1YBzla5ZwPNFdw9r0iUU-tRp_EFcfJ6rXYh6Yz12MGL8ZbCha6f-IP_O55_OWWBwdENgL7bkZ06XWpcbNM917JxGjuvLT4o3GA-HW5rESN0m4Is3aKieGx-BDmulUHxNSR1N7fQbh0J-XAofipdyxo5q1GbBdlhU2j27mrmd6Tb5whjFcAhVQsFEGnBgA3y0d8nw_SOwrI0cF1gSkm-EnDn4QU4PUfOxyC5iPaF2eUrHjSDO2tL8-PPPmnw5E5n0CYMCSeQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/HfvJGo1ZXJh-JrFz_tJNgVKDTtGAAphqQpmHiYGQZHDuhMIST_t1WsFG3vZsoDlFay80ysbMULrrIK7_j7y-L22vELklqguIBdc4f8jUVGphSIKI1-eI3HGb5_4qPF1d-83lwg35L9B8MH073KiwUf255vIV6punfhlDOGrdpUOekO0O0oLlSpa_x3FwrH1vLri-OWzV_oKyI-8pD0r2XzqREvSlYpUvF0G081z9pvksOttkJmyt5wFs0D8ZxbMombA54cCPgzIEUs_UsWUGWIgAAvtVSUn5xE_hEHcq8nzX3b2UZFbtdiMzIGldgTh7wi71SGbJbjwaLkRlQ7zmyg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Pgadmin-bridge — используйте psql, DataGrip, DBeaver или любой другой клиент Pos…</title>
@@ -140,7 +148,7 @@
       <guid isPermaLink="true">https://t.me/github/12042</guid>
       <pubDate>Fri, 18 Dec 2026 12:53:01 GMT</pubDate>
       <description>Pgadmin-bridge — используйте psql, DataGrip, DBeaver или любой другой клиент PostgreSQL, если ваша компания предоставляет вам только pgAdmin. Прокси-сервер проводного протокола PostgreSQL, который запускает ваш SQL через API Query Tool в pgAdmin 4. Не требуется прямой доступ к порту базы данных, VPN или SSH-бастион: если вы можете открыть pgAdmin в браузере, ваша IDE сможет подключиться. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/O1b6C9REPH37Wm4y6ArLtb9U1mGHngrT_7lqhiYNoNefvrbjpeexxPqMuMnlOLCjWO3ihG2qxaGpxUYg7isAkf1fEboMYdxE0ufbdv6QRLjnM1jO43Lcw6N0ZxPIsktdsdU7mDY8Mwk2A_7Okw-uOu0x_V894cJjlkL_o9EGVZnOIgJ1i2906wt4KGNlLIL7M2SYooDDK1X3T7E6NtxpXj1RafjLGwt4tgVx5sW1GhfLBKgMnaci14Y9dYL0nLi4HGIs7zwL9FTCQ3_6py-FuTRHZ0UKRdzfDIMI2w_mvwxomQ7eEtpX4uNxBWZ8sV1fm_0e1uvH4sCIjUZJZ5zI7g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/KqSLVyC56ib_Hig88mksliHv-66fKiI8ur8t-t9Vi0SPYKggShgXDuiP8Kfx9paYYQjj7-MJ7sIzpLXlkQfXYUD4bTu1esoPUDSkka1o5CcrJjBCkbV2P691q4pPhl_fq5yCbWaBmqk4K5orcRrJRUuNZT_Q9bSeZnGDRteAmdI46Ds6Hs2v8YVdurLwRf9-UvD9JMufzrh9fshq_I-vvcBwdBIVwIGfML_f0MzmwJG9CY1WjhDui8F277nQU3qBPuUCX6nrI8zpoHEPdKNrHi5QfeuZ1ExlakD_E_n8kaEhtRrDSR_DVgL6V2dof1XVKYdY91E0GOABYSNPNyM4jA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Unitool ищет AI-креаторов и партнёров по трафику! Любишь нейросети, умеешь созда…</title>
@@ -157,14 +165,6 @@
       <pubDate>Fri, 18 Dec 2026 11:33:46 GMT</pubDate>
       <description>Pingvilka — открывайте нужные сайты и программы напрямую, пока VPN включён. Добавьте рабочий сайт, программу удалённого доступа или целую локальную сеть. Пингвилка запомнит ваш выбор и восстановит маршруты после перезагрузки. 🐱 GitHub</description>
       <enclosure url="https://cdn4.telesco.pe/file/o0TZ3mzHJ4zef3vdg4booOoKyWpndLgL0KVoOMwMoLX8FAGsTNJMzhmbF73MedKaXUE0VTCd07q8-o5NNKeu47mNGItWHDaiIgvv5Mj7UZkMxYHi24nluHnlOQWiGXJ2ow-OvSU--kD63TlXALCvB8uEUOCZ9FZJp8tt_wxLXCnnV4n2FAiR0U9i4zms-TyXS5GL59td6YSMqUmajFSgirc_DU0AsYf2ZfDnbHMkcpTNCy54eVbowfXYWraZ7tJR9de757nbhQx8j7PQKXwfCfUHAmvKPi-V7EJagjacgj-zDAiwgt1N-IbL2S2AbfMvVMCt5P4SVRAG0kvsJLAk1w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Local-deep-research — исследовательский помощник на основе искусственного интелл…</title>
-      <link>https://t.me/github/12039</link>
-      <guid isPermaLink="true">https://t.me/github/12039</guid>
-      <pubDate>Fri, 18 Dec 2026 08:32:23 GMT</pubDate>
-      <description>Local-deep-research — исследовательский помощник на основе искусственного интеллекта, которым вы управляете. Запускайте локально для обеспечения конфиденциальности, используйте любую большую языковую модель и создавайте собственную базу знаний с возможностью поиска. Вы владеете своими данными и точно знаете, как они работают. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Dwrwio5GxWdxC1IApyWgnEUf4B_6t-X7iw5YLwzFhtgUvdejkRCeFMKtZwnnO3tBsVkcmT4L32n0rbOBbkVSNGlKPDJeRjQL3VsnZs1j7LPv8S1-uanbyNm-tIuCUcYgi_5MgaZrGmyKdCN8Rlo6H7d6iUdDIWrratzzHgVCjSGLQMkxEiND-ObY5NxBqF3y82mjfoYwSUwlJnJdMszVFPzIqm5eV-a9HxVVmCIhjfVGJO7cSnyyoF2vHnwQfQhTBQBzvmWNsGiQY0OVKu969ESr0NvjuwGa7JtCcIwj4MkzumwuZ8TRS-XhOnuIyVtq0zrwsdflBMY_F9Xbdyro5A.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

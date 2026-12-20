@@ -7,6 +7,20 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>Inseparable friends.</title>
+      <link>https://t.me/nature/20982</link>
+      <guid isPermaLink="true">https://t.me/nature/20982</guid>
+      <pubDate>Sun, 20 Dec 2026 15:23:04 GMT</pubDate>
+      <description>Inseparable friends.</description>
+    </item>
+    <item>
+      <title>A foggy morning in Shanghai.</title>
+      <link>https://t.me/nature/20981</link>
+      <guid isPermaLink="true">https://t.me/nature/20981</guid>
+      <pubDate>Sun, 20 Dec 2026 13:28:09 GMT</pubDate>
+      <description>A foggy morning in Shanghai.</description>
+    </item>
+    <item>
       <title>A hot midday in paradisiacal Thailand.</title>
       <link>https://t.me/nature/20980</link>
       <guid isPermaLink="true">https://t.me/nature/20980</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/20963</guid>
       <pubDate>Fri, 18 Dec 2026 07:36:03 GMT</pubDate>
       <description>University of Oxford, United Kingdom.</description>
-    </item>
-    <item>
-      <title>An exhilarating slide in the forests of Colombia.</title>
-      <link>https://t.me/nature/20962</link>
-      <guid isPermaLink="true">https://t.me/nature/20962</guid>
-      <pubDate>Fri, 18 Dec 2026 05:37:06 GMT</pubDate>
-      <description>An exhilarating slide in the forests of Colombia.</description>
-    </item>
-    <item>
-      <title>There are documented instances in history of a gorilla saving a human.</title>
-      <link>https://t.me/nature/20961</link>
-      <guid isPermaLink="true">https://t.me/nature/20961</guid>
-      <pubDate>Thu, 17 Dec 2026 19:24:04 GMT</pubDate>
-      <description>There are documented instances in history of a gorilla saving a human.</description>
     </item>
   </channel>
 </rss>

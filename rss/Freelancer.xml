@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🤖 Most-Starred New AI Agent Repos This Month Three of the five are open-source …</title>
+      <link>https://t.me/Freelancer/1161</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1161</guid>
+      <pubDate>Sun, 20 Dec 2026 14:15:19 GMT</pubDate>
+      <description>🤖 Most-Starred New AI Agent Repos This Month Three of the five are open-source alternatives to OpenAI Skydive, and the other two are an agent framework and a game agent. ✔ walidboulanouar/freefall : voice and screen agent for macOS that works with any model, +34.9K stars ✔ saadkamal/opensky : desktop agent for macOS, Windows and Linux that takes voice or text and can run offline with Ollama and Whisper, +6.4K stars ✔ lymvista/DeskDive : Rust desktop control for Linux, Windows and macOS in a ~10-14 MB binary, works with any model, +4.2K stars ✔ future-agi/omega : framework for long-running, self-improving autonomous AI agents and agent teams, +2.4K stars ✔ LumineResearch/Lumine2 : generalist game agent that completes full-length AAA games, +2.3K stars 💻 @internet</description>
+    </item>
+    <item>
       <title>🎰 New to JetTon? A welcome bonus waits on your first deposit. ⚡️ Slots and cras…</title>
       <link>https://t.me/Freelancer/1159</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1159</guid>
@@ -26,13 +33,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1157</guid>
       <pubDate>Fri, 18 Dec 2026 14:45:22 GMT</pubDate>
       <description>🛡 1Password Autofill Menu Leaked Names, Emails and Card Digits Terra&apos;s security researchers found that 1Password&apos;s browser autofill menu leaked saved data to any web page opened while the vault was open. A page cannot read the menu, but it can measure its height. It types a guess into its own field, checks whether the menu shrinks, and adds one character at a time. About 15 seconds was enough to get the first and last four digits of 3 saved cards. ✔ Card digits fixed in 8.12.48.25 ✔ Names fixed in 8.12.50.20 ✔ Email addresses still leak on default settings ✔ Update the extension ✔ Turn off Show emails and usernames in autofill suggestions under Settings, Autofill &amp; save, Suggestions ▶ Visit the website 💻 @internet</description>
-    </item>
-    <item>
-      <title>🎮 Horizon Rewrites Minecraft 26.3 in Rust Horizon is a from-scratch Rust rewrit…</title>
-      <link>https://t.me/Freelancer/1156</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1156</guid>
-      <pubDate>Thu, 17 Dec 2026 14:01:33 GMT</pubDate>
-      <description>🎮 Horizon Rewrites Minecraft 26.3 in Rust Horizon is a from-scratch Rust rewrite of Minecraft 26.3 that plays on existing worlds and servers. It is not an official Minecraft product. The project&apos;s own benchmarks claim a 3.5x faster start than modded Java and 38% more FPS than Java with Sodium. They ran on a Ryzen 7 9800X3D with an RTX 5080. ✔ Opens your existing saves as they are ✔ Plays on vanilla servers, Horizon servers and LAN ✔ Own mod system, plus shader packs ✔ Needs your own copy of Minecraft: Java Edition ✔ Windows, macOS and Linux ✔ LGPL 3 or later for the original code ▶ Open on GitHub Download only from playhorizon.dev or the repo&apos;s Releases. 💻 @internet</description>
     </item>
   </channel>
 </rss>
