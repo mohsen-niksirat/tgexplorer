@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/quantamag.xml" rel="self" type="application/rss+xml"/>
     <description>Illuminating basic science and math research</description>
     <language>en</language>
-
+    <item>
+      <title>https://ift.tt/XnIV1pe</title>
+      <link>https://t.me/quantamag/1544</link>
+      <guid isPermaLink="true">https://t.me/quantamag/1544</guid>
+      <pubDate>Mon, 21 Dec 2026 16:33:41 GMT</pubDate>
+      <description>https://ift.tt/XnIV1pe</description>
+      <enclosure url="https://cdn4.telesco.pe/file/c6KRPGZymtMiWCyHhtpfSZtQ_tRRN2tGmB9GSV5v_uipXvTmtxEMs7H0GyXFgsToykzAjKldaRbRWUCIbCP8e0zsobSpWtMh0QgsLh3esjk_6RDLGVophJxAg95vE2v55gaAqWRBipwQK6N0m_dWyWcaYiAlcBBVnfyubfvUllGea47T5uWPWjfe0ThJ5OJMZtu0YIL9AvfkybKX9CTxSCfv3pyCT48he7d2D0yPPywscI9bXEyWH-YCuKUtJsPqnnNC0iuKV4bCVbkEOHrvWgMiFdK737Oc1M3Ms84pjPl3cGrAm8rmdd8vMXU3DniazKAJN0oAUTNwhhufb0ZYlA.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>
