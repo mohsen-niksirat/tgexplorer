@@ -6,13 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/javascript.xml" rel="self" type="application/rss+xml"/>
     <description>JavaScript ecosystem news</description>
     <language>en</language>
-    <item>
-      <title>https://x.com/nodejs/status/2133636197192810696</title>
-      <link>https://t.me/javascript/3641</link>
-      <guid isPermaLink="true">https://t.me/javascript/3641</guid>
-      <pubDate>Thu, 17 Dec 2026 21:47:40 GMT</pubDate>
-      <description>https://x.com/nodejs/status/2133636197192810696</description>
-      <enclosure url="https://cdn4.telesco.pe/file/UprnnrCS4Qs5IZvahLshcr0kRQtvqLnoRH59_fINpDFfsycl9rTcP4kXMyz1tEyiWAEZYcEoyPWNFW_vbgd56AnZ_pujVyOsNdvOEEVRK97HGlsYBPTR7swi7lYr1WEeU_Z7xSfNNrD5xEdJknkm0EIE4QUWjlWA_tch6StGcKz63D_VsqvF4Nirb-hZw3Rt_3dGSWHhgvkUM_Y5ACjNnP1FVgLugz6Ea4Oob7qfhwb09x9LoMqHvxj8-zC49GS8C48tJwKw4ZR4ld00WpEK7EpLusTN_GTdv8YHMDS_rYQkaNNvM93WgEVaTePTEQ5ufSDsnmTunWtBSYdUhcDwag.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>

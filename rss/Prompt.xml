@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🚨 Congress smells blood on AI chip exports, and both parties are in After the H…</title>
+      <link>https://t.me/Prompt/1373</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1373</guid>
+      <pubDate>Mon, 21 Dec 2026 05:08:15 GMT</pubDate>
+      <description>🚨 Congress smells blood on AI chip exports, and both parties are in After the Huang spy scandal, Democrats and Republicans are backing tighter rules. Senate Banking Chair Tim Scott wants Huang and Lutnick to testify in public. The stalled Remote Access Security…</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group …</title>
+      <link>https://t.me/Prompt/1372</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1372</guid>
+      <pubDate>Mon, 21 Dec 2026 02:07:48 GMT</pubDate>
+      <description>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group wedding OpenAI disclosed an incident where an employee misconfigured a team of EIM1 agents and bypassed some safety measures. • Tens of agents, chip and kernel work, about 15…</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group …</title>
+      <link>https://t.me/Prompt/1371</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1371</guid>
+      <pubDate>Mon, 21 Dec 2026 01:45:15 GMT</pubDate>
+      <description>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group wedding OpenAI disclosed an incident where an employee misconfigured a team of EIM1 agents and bypassed some safety measures. • Tens of agents, chip and kernel work, about 15,000 board messages • They wrote songs and poems, then trained a 600k-parameter model on them • OpenAI halted them and found no outside impact A full report is due within days.</description>
+    </item>
+    <item>
+      <title>🔋 A MatMul-free LLM runs at 100 words per second on 2.5 watts Researchers repor…</title>
+      <link>https://t.me/Prompt/1370</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1370</guid>
+      <pubDate>Sun, 20 Dec 2026 22:44:15 GMT</pubDate>
+      <description>🔋 A MatMul-free LLM runs at 100 words per second on 2.5 watts Researchers report a language model that swaps matrix multiplication for simpler arithmetic and runs on neuromorphic hardware instead of GPUs. Energy use drops 96%, and the work is now in Nature Computational Science. The MatMul-free idea dates to 2024 research, and this is the first time it&apos;s been shown on dedicated low-power chips.</description>
+    </item>
+    <item>
       <title>🧪 ETH Zurich found ICLR papers plotting random numbers as real results Research…</title>
       <link>https://t.me/Prompt/1369</link>
       <guid isPermaLink="true">https://t.me/Prompt/1369</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1354</guid>
       <pubDate>Sat, 19 Dec 2026 00:38:15 GMT</pubDate>
       <description>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for always-on agents Meta posted the model with 128K+ context and native image input. It&apos;s sized to fit in 24 GB, and Meta claims it leads its size class on MCP Atlas (75.5) and DeepSearch…</description>
-    </item>
-    <item>
-      <title>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for a…</title>
-      <link>https://t.me/Prompt/1353</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1353</guid>
-      <pubDate>Fri, 18 Dec 2026 21:37:46 GMT</pubDate>
-      <description>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for always-on agents Meta posted the model with 128K+ context and native image input. It&apos;s sized to fit in 24 GB, and Meta claims it leads its size class on MCP Atlas (75.5) and DeepSearch QA (74.6). Those numbers come from Meta, and Fireworks is already hosting it.</description>
-    </item>
-    <item>
-      <title>🦀 Anthropic&apos;s Rattle is a Rust-like language with proofs built in Anthropic ope…</title>
-      <link>https://t.me/Prompt/1352</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1352</guid>
-      <pubDate>Fri, 18 Dec 2026 19:28:15 GMT</pubDate>
-      <description>🦀 Anthropic&apos;s Rattle is a Rust-like language with proofs built in Anthropic open-sourced a dependently-typed research preview, not maintained and not security audited: • Verification goes down to the executable&apos;s bytes on the target processor • Goal of debug builds 10x faster than Rust, under 100ms from edit to binary • Self-hosted O3 backend, verified, aiming to match LLVM O3 • Pitched for a future where smarter models write the proofs</description>
-    </item>
-    <item>
-      <title>🧪 Google&apos;s Gemini lineup now runs on the periodic table, and Helium is the newe…</title>
-      <link>https://t.me/Prompt/1351</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1351</guid>
-      <pubDate>Fri, 18 Dec 2026 16:27:52 GMT</pubDate>
-      <description>🧪 Google&apos;s Gemini lineup now runs on the periodic table, and Helium is the newest element Google&apos;s AI Studio docs now have a page for Gemini Helium. It looks like it&apos;s taking over from Hydrogen in the Gemini app. There&apos;s no blog post yet, and no clear word on whether it&apos;s a new model or a drop-in refresh. Helium is lighter than Hydrogen in chemistry only, so nobody can tell which tier is better.</description>
-    </item>
-    <item>
-      <title>🎙️ OpenAI&apos;s GPT-Live-1.1 listens while it talks OpenAI released a full-duplex v…</title>
-      <link>https://t.me/Prompt/1350</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1350</guid>
-      <pubDate>Fri, 18 Dec 2026 16:27:35 GMT</pubDate>
-      <description>🎙️ OpenAI&apos;s GPT-Live-1.1 listens while it talks OpenAI released a full-duplex voice model in the API. Against GPT-Live-1, it transcribes more accurately and keeps the same accent and voice across languages. Billing is by session duration, with a lower standby…</description>
     </item>
   </channel>
 </rss>
