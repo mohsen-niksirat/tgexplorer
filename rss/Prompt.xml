@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔭 OpenAI&apos;s GPT-Ada is now co-authoring physics preprints, and you can&apos;t touch i…</title>
+      <link>https://t.me/Prompt/1377</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1377</guid>
+      <pubDate>Mon, 21 Dec 2026 14:12:36 GMT</pubDate>
+      <description>🔭 OpenAI&apos;s GPT-Ada is now co-authoring physics preprints, and you can&apos;t touch it OpenAI says physicists used the first Voyager-program model on two decades-old problems: the simplest M-theory model yet of an accelerating universe, and a way to simulate Standard Model particles in real time without ghost particles. Both are preprints, not peer-reviewed, and access is gated. Nothing here is independently checked yet.</description>
+    </item>
+    <item>
+      <title>📚 Meta planned to buy millions of books, scan them, and shred the originals Uns…</title>
+      <link>https://t.me/Prompt/1376</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1376</guid>
+      <pubDate>Mon, 21 Dec 2026 14:11:15 GMT</pubDate>
+      <description>📚 Meta planned to buy millions of books, scan them, and shred the originals Unsealed court documents show Meta&apos;s &quot;Project Vellum&quot; pivoted from torrented books to a Texas &quot;supersite&quot; meant to scan at least 3 million of them, per 404 Media. Meta told executives…</description>
+    </item>
+    <item>
+      <title>🔧 Nvidia&apos;s Southeast Asia boom allegedly ran on workarounds that fed China A WS…</title>
+      <link>https://t.me/Prompt/1375</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1375</guid>
+      <pubDate>Mon, 21 Dec 2026 11:10:15 GMT</pubDate>
+      <description>🔧 Nvidia&apos;s Southeast Asia boom allegedly ran on workarounds that fed China A WSJ investigation says sales teams leaned on lax oversight. One exec reportedly likened Nvidia to a gun maker that isn&apos;t liable for where its product ends up. It also describes help connecting Chinese clients, Alibaba included, to offshore compute. Court documents and unnamed sources back it, and Huang has told lawmakers Nvidia will hire its first chief compliance officer.</description>
+    </item>
+    <item>
+      <title>🤖 Meta&apos;s Muse chats are about to feed your Facebook and Instagram ad profile Me…</title>
+      <link>https://t.me/Prompt/1374</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1374</guid>
+      <pubDate>Mon, 21 Dec 2026 08:09:15 GMT</pubDate>
+      <description>🤖 Meta&apos;s Muse chats are about to feed your Facebook and Instagram ad profile Meta is adding an &quot;Interests&quot; connector that sends summaries of Muse conversations into ad targeting, with personalized ads starting no earlier than March 31. It&apos;s opt-in for existing users and on by default for new ones. Religion and sexual orientation get filtered out. You can view, edit, or delete the interests it picks up. Meta&apos;s AI chief wouldn&apos;t promise people who decline the same features, pricing, or usage limits.</description>
+    </item>
+    <item>
       <title>🚨 Congress smells blood on AI chip exports, and both parties are in After the H…</title>
       <link>https://t.me/Prompt/1373</link>
       <guid isPermaLink="true">https://t.me/Prompt/1373</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1358</guid>
       <pubDate>Sat, 19 Dec 2026 12:42:15 GMT</pubDate>
       <description>🧱 Anthropic will have Claude refuse pretraining research, starting with its next Opus Reuters reports the target is &quot;compute multipliers&quot;, algorithmic tricks that cut the compute needed to train a model. • Claude will decline pretraining-related requests • Public models will be trained to improve more slowly at this kind of work • Chips come from a few factories and are easy to control, but ideas spread through papers and job changes So the lab is fencing off its own model from the one kind of research it can&apos;t police by export rules.</description>
-    </item>
-    <item>
-      <title>🧠 Prime Intellect&apos;s INTELLECT-4 is a 284B open MoE with just 13B active, and it…</title>
-      <link>https://t.me/Prompt/1357</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1357</guid>
-      <pubDate>Sat, 19 Dec 2026 09:41:15 GMT</pubDate>
-      <description>🧠 Prime Intellect&apos;s INTELLECT-4 is a 284B open MoE with just 13B active, and it claims 81.0 on Terminal-Bench 2.1 Prime Intellect post-trained it from DeepSeek-V4-Flash with a 1M context, and the weights and training stack are open. It beats its peers on APEX-Agents (64.3) and HLE-Diamond (68.3), but trails GLM-5.3 Flash and DeepSeek&apos;s own Flash on Terminal-Bench. For each benchmark, the lab reports the higher of its own score or the published one.</description>
-    </item>
-    <item>
-      <title>🧠 Neel Nanda leaves Google DeepMind and says the industry is heading for an &quot;AI…</title>
-      <link>https://t.me/Prompt/1356</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1356</guid>
-      <pubDate>Sat, 19 Dec 2026 06:40:15 GMT</pubDate>
-      <description>🧠 Neel Nanda leaves Google DeepMind and says the industry is heading for an &quot;AI Chernobyl&quot; Nanda ran interpretability work, figuring out how models actually function. He told The Guardian the field is moving so fast it could lose the ability to monitor its own systems, and that a major disaster would trigger a regulatory backlash. He&apos;s joining METR, the nonprofit that does independent evals of frontier models.</description>
-    </item>
-    <item>
-      <title>🧠 NVIDIA&apos;s Cascade-3 is a 30B open model with only 3B active, built for agentic…</title>
-      <link>https://t.me/Prompt/1355</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1355</guid>
-      <pubDate>Sat, 19 Dec 2026 03:39:15 GMT</pubDate>
-      <description>🧠 NVIDIA&apos;s Cascade-3 is a 30B open model with only 3B active, built for agentic coding NVIDIA released Nemotron-Labs Cascade-3, trained on nearly 1M coding environments and tasks: • Covers SWE, terminal use, front-end, cybersecurity and 3D creation • Trained with Cascade RL and multi-domain on-policy distillation • Weights are on Hugging Face, and the technical report is still to come</description>
-    </item>
-    <item>
-      <title>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for a…</title>
-      <link>https://t.me/Prompt/1354</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1354</guid>
-      <pubDate>Sat, 19 Dec 2026 00:38:15 GMT</pubDate>
-      <description>🚨 Meta&apos;s Muse Glimmer is a 30B dense model with Apache 2.0 weights, built for always-on agents Meta posted the model with 128K+ context and native image input. It&apos;s sized to fit in 24 GB, and Meta claims it leads its size class on MCP Atlas (75.5) and DeepSearch…</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,13 @@
     <description>AI API platform providing developers access to multiple AI models through one API with monthly subscription plans.</description>
     <language>en</language>
     <item>
+      <title>Google Cloud just pointed out that coding agents spend 40–60% of a session just …</title>
+      <link>https://t.me/apmix_ai/127</link>
+      <guid isPermaLink="true">https://t.me/apmix_ai/127</guid>
+      <pubDate>Mon, 21 Dec 2026 10:42:52 GMT</pubDate>
+      <description>Google Cloud just pointed out that coding agents spend 40–60% of a session just hunting through files with grep and reads. No reason to burn a frontier model on file search when one apmix key gives you 65 models across 14 families from $4.99/mo 💡 https://apmix.ai/models</description>
+    </item>
+    <item>
       <title>Google&apos;s new Gemini Helium is live on apmix ⚡️ Built for fast coding and high-vo…</title>
       <link>https://t.me/apmix_ai/126</link>
       <guid isPermaLink="true">https://t.me/apmix_ai/126</guid>
@@ -27,13 +34,6 @@
       <pubDate>Fri, 18 Dec 2026 16:52:45 GMT</pubDate>
       <description>ApmixBot 1.0.1 is out — free, open-source AI bot team for Windows, macOS, Android &amp; Docker. Own API key, no account. • Cmd/Ctrl+K bot &amp; model search • Per-bot speed, cache hits &amp; context stats • Safe restart recovery for interrupted tools https://bot.apmix.ai</description>
       <enclosure url="https://cdn4.telesco.pe/file/FVuG-qNjvxPVHp7P0KAADXlXxC28-DY8y_JDLqQGHWLCyxMklUJlVH782X-URafbVybmrlhqF8YnJFnnve0AEAKo9NOxPP1jXtR0Jae_qac0MjMPcm8gm9JFkVJP3W5mlhGZ1Aip79vmJkMjaGAKYuoFBKGorwCs1iBero9dCrBNZDhioNvKuwKK0reypvchvRH_ayMM-G1tsEI4uw5hmbapD0RQI1tjTgijoRoEs_mnT-8JiOYCpUyyq79og3Ds2glxAdDQOXVonN-U38Rk_e1f7D6xvLMXaUblm4fOPgyLUAJyE7GqD6ShQcBhgWEj5AP8zbEGn8scJOPsB9DzdQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Three new NVIDIA models just landed on apmix: Nemotron 3 Ultra, 3.5 Lightning, a…</title>
-      <link>https://t.me/apmix_ai/123</link>
-      <guid isPermaLink="true">https://t.me/apmix_ai/123</guid>
-      <pubDate>Fri, 18 Dec 2026 09:11:29 GMT</pubDate>
-      <description>Three new NVIDIA models just landed on apmix: Nemotron 3 Ultra, 3.5 Lightning, and 3.5 Super VL ⚡️ All three are at 0.1× on every plan (600M tokens on Starter), with 1M context on Ultra and Super VL. https://apmix.ai/models/nemotron-3.5-super-vl</description>
     </item>
   </channel>
 </rss>
