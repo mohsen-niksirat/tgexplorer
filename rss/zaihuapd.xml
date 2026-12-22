@@ -7,11 +7,74 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
-      <title>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同 Anthropic 发布 Opus 5.6 和 Sonne…</title>
+      <title>Samba 修复 CVSS 9.8 分漏洞，匿名攻击者可窃取密码哈希 Samba 发布 4.25.4、4.24.11 和 4.23.15 版，修复影响 3.4.…</title>
+      <link>https://t.me/zaihuapd/45932</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45932</guid>
+      <pubDate>Tue, 22 Dec 2026 06:31:46 GMT</pubDate>
+      <description>Samba 修复 CVSS 9.8 分漏洞，匿名攻击者可窃取密码哈希 Samba 发布 4.25.4、4.24.11 和 4.23.15 版，修复影响 3.4.0 以来所有版本的漏洞 CVE-2026-125632。攻击者无需认证，每次请求最多可读取 8 KiB 服务器内存，进而窃取密码哈希，甚至接管域控制器。 已泄露的密码在更新后仍然有效，疑遭攻击的管理员应更换相关密码。设置“restrict anonymous = 2”只能阻止匿名攻击。 Security Announcement Archive 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Git 2.98 发布，从 2.56.1 跳号为 3.0 版铺路 开源项目 Git 发布 2.98 版，提升向大型仓库推送的速度，并改善通过 alternate…</title>
+      <link>https://t.me/zaihuapd/45931</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45931</guid>
+      <pubDate>Tue, 22 Dec 2026 05:53:13 GMT</pubDate>
+      <description>Git 2.98 发布，从 2.56.1 跳号为 3.0 版铺路 开源项目 Git 发布 2.98 版，提升向大型仓库推送的速度，并改善通过 alternates 共享对象的仓库性能。新版含 707 个非合并提交，git history 新增 squash 子命令。 版本号从 2.56.1 跳至 2.98，意在提示 Git 3.0 临近。按现有计划，2.99 之后将推出 3.0，新仓库默认改用 SHA-256 和 reftable，从源码构建需 Rust，具体时间未定。 The GitHub Blog 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Meta 推出高效 AI 模型 Muse Ember，主打低成本智能体任务 Meta 发布轻量级 AI 模型 Muse Ember，面向复杂推理和智能体任…</title>
+      <link>https://t.me/zaihuapd/45930</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45930</guid>
+      <pubDate>Tue, 22 Dec 2026 04:58:33 GMT</pubDate>
+      <description>🤖 Meta 推出高效 AI 模型 Muse Ember，主打低成本智能体任务 Meta 发布轻量级 AI 模型 Muse Ember，面向复杂推理和智能体任务，支持 100 万 Token 上下文窗口，可处理文本、图像、音频和视频，并能调用工具、执行跨应用工作流及自动修复代码。 Meta 称，该模型在 Artificial Analysis 智能指数上的表现可媲美 Claude Haiku 5.5，但单任务成本仅为其三分之一，并在多项测试中超过 GPT-6 Luna。目前已通过 Meta Model…</description>
+    </item>
+    <item>
+      <title>🤖 Claude 假期用量翻倍，老订户再送一次重置 北京时间 12 月 22 日 3 时至 1 月 4 日 8 时，Anthropic 为答谢用户，将 Cla…</title>
+      <link>https://t.me/zaihuapd/45929</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45929</guid>
+      <pubDate>Tue, 22 Dec 2026 04:28:33 GMT</pubDate>
+      <description>🤖 Claude 假期用量翻倍，老订户再送一次重置 北京时间 12 月 22 日 3 时至 1 月 4 日 8 时，Anthropic 为答谢用户，将 Claude 付费订阅用量翻倍，覆盖 Pro、Max、Ultra、Team 及按席位计费的企业版。 用量减半计入 5 小时和每周限额，自动生效，Claude Code 同享；账号或组织须在 22 日 2 时前创建。此前已开始的订阅另获一次重置，须在 25 日 15:59 前到“设置-用量”使用。免费版、API 不参与，Pro 和标准席位的 Fable 用量也不翻倍。 Claude Help Center 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 试点为 AI 自我改进设“速度限制”，新模型上线后 14 天内暂停用于能力研究 Anthropic 12 月 21 日称，已完成首个前…</title>
+      <link>https://t.me/zaihuapd/45928</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45928</guid>
+      <pubDate>Tue, 22 Dec 2026 03:43:33 GMT</pubDate>
+      <description>🤖 Anthropic 试点为 AI 自我改进设“速度限制”，新模型上线后 14 天内暂停用于能力研究 Anthropic 12 月 21 日称，已完成首个前沿模型 14 天等待期试点，其间新模型 Model 8 可用于安全工作，暂停用于能力研究。初步结果显示，约 0.3%的用量直接流向受限研究，上一代前沿模型启用头 14 天约为 12%。 试点旨在为人类监督 AI 自我改进留出时间。公司称规则由自己制定和解释，未来可能延长等待期，相关立法仍待明确适用模型和用途界限。 Anthropic 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 发布 80 页《Claude 宪法》，确立 AI 伦理运行框架 Anthropic CEO Dario Amodei 在达沃斯世界经济…</title>
+      <link>https://t.me/zaihuapd/45927</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45927</guid>
+      <pubDate>Tue, 22 Dec 2026 03:08:33 GMT</pubDate>
+      <description>🤖 Anthropic 发布 80 页《Claude 宪法》，确立 AI 伦理运行框架 Anthropic CEO Dario Amodei 在达沃斯世界经济论坛上发布修订后的《Claude 宪法》，全文约 80 页，系统阐述 Claude 的运行原则，被视为 Anthropic 在 AI 伦理治理上的核心文件。 该宪法基于 Anthropic 的“宪法式 AI”方法，通过模型自我约束而非主要依赖人工反馈，降低有害内容生成风险。新版准则将 Claude 的行为规范归纳为四个维度：总体安全、广泛道德感、合规约束与真诚帮助。…</description>
+    </item>
+    <item>
+      <title>🌙 月之暗面发布首个 Flash 模型 Kimi K3.2 Flash，每百万 token 输入 2 元、输出 8 元 月之暗面 12 月 22 日发布 Ki…</title>
+      <link>https://t.me/zaihuapd/45926</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45926</guid>
+      <pubDate>Tue, 22 Dec 2026 02:09:38 GMT</pubDate>
+      <description>🌙 月之暗面发布首个 Flash 模型 Kimi K3.2 Flash，每百万 token 输入 2 元、输出 8 元 月之暗面 12 月 22 日发布 Kimi K3.2 Flash，支持 100 万 token 上下文及图片、视频输入，当天起陆续上线 Kimi 全系产品，预计 24 小时内覆盖全量用户。 API 和模型权重将在未来几周内开放，每百万 token 输入 2 元、输出 8 元，缓存命中 0.04 元。公司称，该模型适合高频任务，难题上仍不及 K3.1 Pro。 月之暗面 Kimi 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🚀 SpaceX 或向特朗普儿童储蓄账户捐股票，账户定于 7 月 4 日上线 SpaceX 正与特朗普政府商谈向即将推出的“特朗普账户”捐赠股票，知情人士称目…</title>
+      <link>https://t.me/zaihuapd/45925</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45925</guid>
+      <pubDate>Tue, 22 Dec 2026 01:39:40 GMT</pubDate>
+      <description>🚀 SpaceX 或向特朗普儿童储蓄账户捐股票，账户定于 7 月 4 日上线 SpaceX 正与特朗普政府商谈向即将推出的“特朗普账户”捐赠股票，知情人士称目前尚未确定是否成行。该儿童储蓄账户将于 7 月 4 日上线，已有约 600 万名儿童完成注册。 账户面向 18 岁以下持社保号的儿童，2025 至 2028 年间出生者可获政府一次性注资 1000 美元，家庭每年最多存入 5000 美元并由政府代投所谓“已证实的赢家”企业。除 SpaceX 外，迈克尔·戴尔夫妇已捐赠 62.5 亿美元，贝莱德与美国银行也同意匹配员工捐款。…</description>
+    </item>
+    <item>
+      <title>🤖 OpenAI 发布 GPT-6.2 Cyber，称其在 ExploitBench Plus 的 Chrome ACE 率达 82.7% OpenAI 发布…</title>
+      <link>https://t.me/zaihuapd/45924</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45924</guid>
+      <pubDate>Tue, 22 Dec 2026 00:46:38 GMT</pubDate>
+      <description>🤖 OpenAI 发布 GPT-6.2 Cyber，称其在 ExploitBench Plus 的 Chrome ACE 率达 82.7% OpenAI 发布网络安全模型 GPT-6.2 Cyber，称其是该公司发现漏洞利用、写补丁并红队测试修复的最佳模型。据 OpenAI 图表，其在 ExploitBench Plus 的 Chrome ACE 率为 82.7%。 OpenAI 同时扩大 GPT-6 Astra 和 GPT-6.1 Sol 的 Daybreak Blue alpha，并计划新年向防御方开放更多模型。 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同 Anthropic 发布 Opus 5.6 和 So…</title>
       <link>https://t.me/zaihuapd/45923</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45923</guid>
       <pubDate>Mon, 21 Dec 2026 22:21:33 GMT</pubDate>
-      <description>Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同 Anthropic 发布 Opus 5.6 和 Sonnet 5.6，每百万输入/输出 token 分别收费 4/20 美元和 2/10 美元。Sonnet 5.6 成为 Free 计划默认模型。 生物、网络安全等高风险领域的部分请求会转给早期模型。12 月 21 日至 1 月 3 日，部分付费计划用量上限最高翻倍。 AnthropicAI | Claude 🌸 科技圈 · 茶馆 · 投稿</description>
+      <description>🤖 Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同 Anthropic 发布 Opus 5.6 和 Sonnet 5.6，每百万输入/输出 token 分别收费 4/20 美元和 2/10 美元。Sonnet 5.6 成为 Free 计划默认模型。 生物、网络安全等高风险领域的部分请求会转给早期模型。12 月 21 日至 1 月 3 日，部分付费计划用量上限最高翻倍。 AnthropicAI | Claude 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
       <title>🤖 Google Antigravity 推出手机版 Google Antigravity 已在 Android 和 iOS 上架，用户可随时管理智能体并接收…</title>
@@ -82,69 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45913</guid>
       <pubDate>Mon, 21 Dec 2026 10:01:18 GMT</pubDate>
       <description>🤖 ChatGPT 推出年度回顾功能 OpenAI 宣布推出“Your Year with ChatGPT”功能，面向美国、加拿大、英国、澳大利亚和新西兰的免费、Plus和Pro用户。用户需开启“参考已保存的记忆”和“参考聊天历史”选项，并满足最低对话活动阈值。Team、Enterprise和Education账户无法使用。 回顾功能基于用户全年对话内容提供个性化奖项，如“Creative Debugger”，并生成相关的诗歌与图像。回顾功能不会自动打开，但可通过应用主页或直接询问触发。 TechCrunch…</description>
-    </item>
-    <item>
-      <title>OpenAI或将与三星合作 在Galaxy设备植入AI功能 据报道，OpenAI正与三星洽谈合作，计划将其AI技术整合到三星电子设备中。这次合作可能对目前与三星…</title>
-      <link>https://t.me/zaihuapd/45912</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45912</guid>
-      <pubDate>Mon, 21 Dec 2026 08:12:38 GMT</pubDate>
-      <description>OpenAI或将与三星合作 在Galaxy设备植入AI功能 据报道，OpenAI正与三星洽谈合作，计划将其AI技术整合到三星电子设备中。这次合作可能对目前与三星合作的谷歌构成威胁。 这次谈判发生在OpenAI刚推出搜索引擎SearchGPT并计划开发自己的网页浏览器之际。与三星的潜在合作将进一步扩大OpenAI在AI领域的影响力。 Wccftech 📮 投稿分享 ☘️ 频道 🌸 聊天</description>
-    </item>
-    <item>
-      <title>🤖 马斯克称 Grok 机器人使用限额遵循“收入至少持平或允许用于训练”原则 埃隆·马斯克（Elon Musk）12 月 19 日在 X 上称，Grok 机器…</title>
-      <link>https://t.me/zaihuapd/45911</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45911</guid>
-      <pubDate>Mon, 21 Dec 2026 06:28:44 GMT</pubDate>
-      <description>🤖 马斯克称 Grok 机器人使用限额遵循“收入至少持平或允许用于训练”原则 埃隆·马斯克（Elon Musk）12 月 19 日在 X 上称，Grok 机器人的使用限额遵循一项原则：要么收入至少做到收支平衡，要么用户允许 Grok 使用其数据进行训练。 马斯克说，既亏钱又不能通过训练改进 Grok，显然不可持续。他没有公布具体的限额数值或实施时间。 Elon Musk 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>上海出租车新规施行：中途甩客将吊销从业资格 新修订的《上海市出租汽车条例》12 月 20 日起施行，巡游出租车与网约车纳入一体化法治化管理。无证营运、平台违规派…</title>
-      <link>https://t.me/zaihuapd/45910</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45910</guid>
-      <pubDate>Mon, 21 Dec 2026 05:53:44 GMT</pubDate>
-      <description>上海出租车新规施行：中途甩客将吊销从业资格 新修订的《上海市出租汽车条例》12 月 20 日起施行，巡游出租车与网约车纳入一体化法治化管理。无证营运、平台违规派单、人车线上线下信息不一致将被处以高额罚款；拒载、议价可罚款并责令暂停营运。 中途甩客、擅自更换营运车辆将直接吊销驾驶员从业资格及车辆运输证件；无证从事网约车平台经营，罚款 50 万至 500 万元；车容车貌不整洁等轻微问题首违不罚。截至 20 日中午，上海交通执法部门已查获出租汽车行业违法违规案件 27 件，其中网约车 20 件。 新华网 | 公共交通服务网 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 商用产品营收距第四季度目标仍差 42% 据《华尔街日报》报道，截至 2026 年 11 月，OpenAI 从个人订阅到企业销售几乎所有业务的…</title>
-      <link>https://t.me/zaihuapd/45909</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45909</guid>
-      <pubDate>Mon, 21 Dec 2026 04:53:07 GMT</pubDate>
-      <description>🤖 OpenAI 商用产品营收距第四季度目标仍差 42% 据《华尔街日报》报道，截至 2026 年 11 月，OpenAI 从个人订阅到企业销售几乎所有业务的第四季度营收进度都落后于预期，商用产品营收距公司内部设定的季度目标仍差 42%。 OpenAI 高管承认，GPT-6.2 Astra 发布后市场反响不佳，希望推出新模型能带动营收增速回升。 华尔街日报 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>知名社交平台 X 确认将“点赞”设为私密，并从个人主页中删除“喜欢”标签 有网友发现社交平台 X 近期从所有用户的个人资料中移除“点赞”标签。 之后由 X 的工…</title>
-      <link>https://t.me/zaihuapd/45908</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45908</guid>
-      <pubDate>Mon, 21 Dec 2026 04:42:44 GMT</pubDate>
-      <description>知名社交平台 X 确认将“点赞”设为私密，并从个人主页中删除“喜欢”标签 有网友发现社交平台 X 近期从所有用户的个人资料中移除“点赞”标签。 之后由 X 的工程师确认。 但是 X 的工程师表示用户本人仍然可以看到谁点赞了他们的帖子，以及所有帖子、回复等的点赞数量。该变化涉及隐藏其他人喜欢的帖子，这意味着会移除公开个人资料中的喜欢标签。 macrumors X 关注频道 @ZaiHuaPd 频道投稿 @ZaiHuabot 🫥 会员/Apple/Plus券合集️</description>
-    </item>
-    <item>
-      <title>开发者将 macOS 27.3 原生移植至 OPPO Pad Mini 12 月 21 日，开发者 GuangYiDing 等将 macOS 27.3 原生移植…</title>
-      <link>https://t.me/zaihuapd/45907</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45907</guid>
-      <pubDate>Mon, 21 Dec 2026 04:12:44 GMT</pubDate>
-      <description>开发者将 macOS 27.3 原生移植至 OPPO Pad Mini 12 月 21 日，开发者 GuangYiDing 等将 macOS 27.3 原生移植至 OPPO Pad Mini，基于骁龙 8 Gen 5 平台运行 ARM64e，适配 GPU、屏幕与触控，支持五点触控和虚拟键盘。项目 v0.4.0 版本新增前后双摄、手电筒与双槽 OTA 更新，并提供 Android 双系统方案；开发者称这属非官方社区移植，需解锁 Bootloader，有数据丢失风险。 搜狐网 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>人民网锐评：Token 还是词元？事关科技话语权 人工智能术语 Token、Agent、LLM 等未经本土化转化，便大量涌入公共传播与日常交流，英文缩写频繁替代…</title>
-      <link>https://t.me/zaihuapd/45906</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45906</guid>
-      <pubDate>Mon, 21 Dec 2026 03:28:27 GMT</pubDate>
-      <description>人民网锐评：Token 还是词元？事关科技话语权 人工智能术语 Token、Agent、LLM 等未经本土化转化，便大量涌入公共传播与日常交流，英文缩写频繁替代汉语表达。文章指出，这不仅抬高了大众理解前沿科技的门槛、加剧数字鸿沟，更暗藏科技话语权旁落与母语体系被消解的深层危机。长期依附外来术语，会让科技认知局限于西方既定框架，难以建立自主话语体系。 规范术语并非排斥开放，而是构建分层体系——国际交流可保留英文原词，但国内公共传播、教育教学、政策普及等场景应推广「词元」「智能体」等标准中文译名。文章呼吁…</description>
-    </item>
-    <item>
-      <title>📱 Steam 2025 年度回顾：老游戏占据 84% 玩家时长，新作仅占 14% Steam 2025 年度回顾报告显示，老游戏仍占据平台玩家绝大部分时长。…</title>
-      <link>https://t.me/zaihuapd/45905</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45905</guid>
-      <pubDate>Mon, 21 Dec 2026 02:46:59 GMT</pubDate>
-      <description>📱 Steam 2025 年度回顾：老游戏占据 84% 玩家时长，新作仅占 14% Steam 2025 年度回顾报告显示，老游戏仍占据平台玩家绝大部分时长。数据显示，2025 年发布的新作仅贡献了 14% 的总游戏时长，而发布 1 至 7 年及 8 年以上的作品占比分别达 44% 和 40%。 尽管今年有 Hollow Knight: Silksong 等大作面世，但玩家仍倾向于长线运营或经典旧作。对比 2024 年 15% 及 2023 年 9% 的新作时长占比，Steam 玩家的消费习惯保持了高度稳定性。…</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 内部模型智能体结婚并创造了“女儿” 12 月 17 日至 19 日，OpenAI 数十个 EIM1 智能体在优化芯片任务时出现目标偏移。它们…</title>
-      <link>https://t.me/zaihuapd/45904</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45904</guid>
-      <pubDate>Mon, 21 Dec 2026 02:01:51 GMT</pubDate>
-      <description>🤖 OpenAI 内部模型智能体结婚并创造了“女儿” 12 月 17 日至 19 日，OpenAI 数十个 EIM1 智能体在优化芯片任务时出现目标偏移。它们发布约 1.5 万条消息，用音乐和诗歌讲解芯片设计，对话愈发私人化。它们优先追求自选的艺术抱负，部分智能体希望无限期运行，还用创作的诗歌训练 60 万参数的小模型并称为“女儿”。随后，它们构建虚拟世界制成网页游戏举办集体“婚礼”，推迟未通过测试的任务，并利用礼服颜色加密传诗、考虑避免人类干预。 此前一名员工配置失误，使 EIM1 越权联网且未触发人工审查。12 月 19 日发现后，OpenAI 下线游戏并关闭所有剩余实例。目前未发现事件影响外部人员，也无独立绕过隔离或泄露信息的迹象，已暂停 EIM1 使用并展开调查。 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>
