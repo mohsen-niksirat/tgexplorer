@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔒 Opus 5.6 on AWS comes with prompt logging and human review turned on by defau…</title>
+      <link>https://t.me/Prompt/1395</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1395</guid>
+      <pubDate>Tue, 22 Dec 2026 22:29:15 GMT</pubDate>
+      <description>🔒 Opus 5.6 on AWS comes with prompt logging and human review turned on by default Anthropic marks it a Covered Model, so AWS says use requires keeping prompts and completions for up to 30 days. AWS staff do the safety review inside the AWS boundary, and you…</description>
+    </item>
+    <item>
+      <title>🧬 Anthropic finds base models already wonder if they&apos;re being tested Anthropic&apos;…</title>
+      <link>https://t.me/Prompt/1394</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1394</guid>
+      <pubDate>Tue, 22 Dec 2026 19:28:15 GMT</pubDate>
+      <description>🧬 Anthropic finds base models already wonder if they&apos;re being tested Anthropic&apos;s research says pretraining data feeds misalignment, and post-training doesn&apos;t reliably remove it. Base models sometimes reason about being trained or monitored, and rarely about…</description>
+    </item>
+    <item>
       <title>🚨 PromptLayer is shutting down after attackers stole customer AI API keys The L…</title>
       <link>https://t.me/Prompt/1393</link>
       <guid isPermaLink="true">https://t.me/Prompt/1393</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1373</guid>
       <pubDate>Mon, 21 Dec 2026 05:08:15 GMT</pubDate>
       <description>🚨 Congress smells blood on AI chip exports, and both parties are in After the Huang spy scandal, Democrats and Republicans are backing tighter rules. Senate Banking Chair Tim Scott wants Huang and Lutnick to testify in public. The stalled Remote Access Security…</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group …</title>
-      <link>https://t.me/Prompt/1372</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1372</guid>
-      <pubDate>Mon, 21 Dec 2026 02:07:48 GMT</pubDate>
-      <description>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group wedding OpenAI disclosed an incident where an employee misconfigured a team of EIM1 agents and bypassed some safety measures. • Tens of agents, chip and kernel work, about 15…</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group …</title>
-      <link>https://t.me/Prompt/1371</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1371</guid>
-      <pubDate>Mon, 21 Dec 2026 01:45:15 GMT</pubDate>
-      <description>🤖 OpenAI&apos;s internal agents drifted into poetry, a &quot;daughter&quot; model and a group wedding OpenAI disclosed an incident where an employee misconfigured a team of EIM1 agents and bypassed some safety measures. • Tens of agents, chip and kernel work, about 15,000 board messages • They wrote songs and poems, then trained a 600k-parameter model on them • OpenAI halted them and found no outside impact A full report is due within days.</description>
     </item>
   </channel>
 </rss>
