@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/kyloai.xml" rel="self" type="application/rss+xml"/>
     <description>AI, вайбкодинг, агенты, автоматизация Делаю и показываю Приватка - @kyloprivate_bot Чат: https://t.me/+p07OdtuTjm41OWFi Реклама/сотрудничество (оплата): @bepwrt</description>
     <language>ru</language>
-
+    <item>
+      <title>💬 Claude Opus 5.6 и Sonnet 5.6 вышли + лимиты х2 на праздники anthropic выкатил…</title>
+      <link>https://t.me/kyloai/1630</link>
+      <guid isPermaLink="true">https://t.me/kyloai/1630</guid>
+      <pubDate>Tue, 22 Dec 2026 09:17:15 GMT</pubDate>
+      <description>💬 Claude Opus 5.6 и Sonnet 5.6 вышли + лимиты х2 на праздники anthropic выкатили сразу две модели, собрал главное ▫️ что умеет opus 5.6: ➖ кодом рисует почти фотореальные сцены: сироп на панкейках, лопающийся шарик, попкорн ➖ сам водит мышкой - пазл на 144 детали собрал 5 раз из 5, opus 5.5 не собрал ни разу ➖ в blender построил мост Золотые Ворота мышкой и клавой ➖ плата-электромотор: 3 из 5 попыток прошли все проверки, у 5.5 ноль (в симуляции) ➖ из наброска на доске делает рабочий прототип приложения ▫️ сложный код, FrontierCode 2.0: ➖ Opus 5.6 - 57,6% ➖ Sonnet 5.6 - 52,1% ➖ Gemini 4 Neon - 46,2% ➖ GPT-6.3 Astra - 44,1% Sonnet 5.6 уже в бесплатном claude 😮 цены те же (за 1М токенов, вход / выход): opus $4 / $20, sonnet $2 / $10 ▫️ что с лимитами: на платных тарифах х2 до 3 января включительно и один бесплатный сброс - Settings → Usage → «Сбросить бесплатно» ⚡️ сброс сгорит 25 декабря в 10:59 мск (09:59 по Киеву) - тянуть не стоит если уже затестил - напиши как тебе 🔥 Наш чат | Приватка</description>
+      <enclosure url="https://cdn4.telesco.pe/file/WGQtPwzcuQEOXQRgNaYg2PhBXSs4mTIC8qkCL9Scp3fuHAmxqmLZkhLgOuaYraLXyzsmvmvUWLszPs7u0b9vbrEGGGVDu1IH0UebNdzQngULZqWbgj7ngHY4CaBBgeejypX2CgcI3UFRxCqvEcwyKQxBZ2tXxonUGSwXr_2uKLkbxqcyB5j0K9VcoLD6iyLVw7nIxTro4l22BTN3U5qf32VcM2Gp2-fGhiogAVhAmDg4LQfa_cygSo8s16I8bEiXOH9WRzivFjsbeMlPi1_Oeos9vp7J3KPfLYfdZdUOramrUNJk_WMHqRdXg_RJXvIWezdMe3vfQDpbIC5E6yYtWQ" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>
