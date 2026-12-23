@@ -7,6 +7,14 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Исследователи обошли Skydive с помощью локальной модели на MacBook Pro За основу…</title>
+      <link>https://t.me/vibecoding_tg/4737</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4737</guid>
+      <pubDate>Wed, 23 Dec 2026 08:21:43 GMT</pubDate>
+      <description>Исследователи обошли Skydive с помощью локальной модели на MacBook Pro За основу взяли Inkling 2 Mini — открытую модель от Thinking Machines на 26,4 млрд параметров. К ней подключили символическую модель мира (SWM), которая в процессе непрерывного обучения накапливает экспертные знания для решения конкретных задач. По данным исследователей, в бенчмарке ApprenticeBench связка достигла уровня Opus по качеству и превзошла Skydive по скорости при минимальных затратах на инференс. Даже с отключённым режимом рассуждений агент успешно выполнил 72–76% задач. Результаты Inkling 2 Mini до и после подключения SWM в других бенчмарках: • OSWorld 2.1 — 20% → 75% • AutomationBench — 36% → 63% • ServeLearnBench — 13% → 77% И всё это локально на ноутбуке ✌️ https://neocognition.io/blog/continual-learning-is-world-modeling</description>
+      <enclosure url="https://cdn4.telesco.pe/file/GXYz0GWBKnzApl-V7g9CzKeIGQrEtYgSZJfq9lAB--OS65rQsoQnHpqyCs6Dlct3hm-I6joLf-Wjqd0i21waCY_l7EGEqYT7hXlJkmYw9WP2L_fVQYz-1VC6PZ3530ni9appaR1kjhxjh895_bS2B9KeE3f-aHhnMW88J6Br1O8CrpQGTNv50fSq0UOkTogGHMyFAy3qH6zooAFrz2ADTsMZtNDvA0I7Z6qXAXVy85OWsnbOcSDGXtuKPVUA8fPbSrRNzqZtWhNkoA7NipT-AvNJr4QScOeSvhbqabyztpbJNk0xyj87Bffa0zH_vGLVFphxHngMf8Cpt_lyCbRYlA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>После такого Клод просто не мог нас не забанить 🚬</title>
       <link>https://t.me/vibecoding_tg/4736</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4736</guid>
@@ -20,7 +28,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4735</guid>
       <pubDate>Tue, 22 Dec 2026 09:03:04 GMT</pubDate>
       <description>По данным Google, AI-агенты для написания кода часто тратят от 40% до 60% своего токен-бюджета только на поиск кода, с которым им предстоит работать. Если вы хоть раз наблюдали, как Claude Code или Codex перебирают десятки файлов ради изменения трёх строк кода, в это легко поверить. Google открыла исходный код SpannerCG – инструмента, который строит карту всей кодовой базы, включая функции, зависимости и связи между репозиториями. Вместо постоянного поиска по файлам AI-агент может напрямую узнать, какие функции вызывают конкретный метод, что сломается при его изменении и какие тесты с ним связаны. Во внутренних бенчмарках Google на крупных опенсорс проектах такой подход позволил сократить расход входных токенов до 50%, а количество вызовов инструментов – до 65%. Что особенно интересно – вся команда разработчиков может использовать общий индекс. Достаточно построить его один раз, после чего он сразу станет доступен всем разработчикам, использующим Claude Code, Codex или Google Antigravity. https://github.com/cloudspannerecosystem/spannercg</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qcRq_xxeKO1eI1Vj482fTMxTPS5p_D-qy9EbvgGqAtH36xLMZG3YGklHoTLGMuPuR_yu-VrNtVHena2iXOL69-zpC7IQeAy5YGTTDV4HMNIL8r1SZXGQE3mUVo3Ufh82hR_76x4AVTmPk2Ahx6hxM77R0PzbYpgjR1ZX7ZKYZtcDr3KxTuBU4dYSmiabNPUR_ryr8Q9Zt28GHzM7ZgrVYNRAp8bcI0XFnBZrplDR8JYLUpwrf9mOjikSLY-cS4DBOaxCEuD-6iIa6SxZwitsmhJ8mgEkEvNgppP4WmRNaqCH0KFSOhiKavMYo__vghd9lMqbsAFc2ZKfgmOqJKcKeQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/KPK4_3BilCfwvIb-s-oo_hsi6kF3pA-JnX-pAuoFiZoj3HFBjr2Gf2v6XFGUYRoA5y-s9gcsqMR4o4SLm5Y7wAEnJ_gSezdieC1WevR8LT9_OrginFoZUzdyM1cIOG7uWfZVO28UPEmByHQcTmAKzvdLOczYBXRWlxZLiEmgLbVraVp5GaT7EmIqEq4jkw5-zB5VHJc435UgVuFC3sxfnaMRfVweU8-JaZGnqHc7A_16C7BXABdxLmTU88FBzrtiAW5v96FC_BCkKLPCOzFNj6ezakY42BA547zVsFyWGGYV1JhSb0ARTgkRqUcm6OAUOZ7WLpaJxS1c7UL6jenPrQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 В бенчмарке Artificial Analysis…</title>
@@ -28,7 +36,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4733</guid>
       <pubDate>Tue, 22 Dec 2026 08:17:04 GMT</pubDate>
       <description>Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 В бенчмарке Artificial Analysis Intelligence Index v5.1 новый Opus обошёл даже Claude Fable 5.2. • Opus 5.6 в режиме Max набрала 65 баллов против 62 у Fable 5.2 и 55 у Opus 5.5. В режиме Xhigh сравнялась с…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GPNvlCG1eHYheD5sp-gShzGi8g9ve221-lYdRUd-chSnSCS5CVUdeVVZy8bo45SijAGdUPubAIPA86lhSWbIWrKZP_otgG8uFnBcQ8OfEFR112vURIcia6NBX-uJoalev0OJsWU2nyzQqxTpEW7L8T-WrRzP_21Zsz-ypvClBz5aaIsaq8qawrCoS_1nGWYcZbKCtTQcauzRjQUznQaozvXv3cPDN2x5eO16sL_BgZWMmwaAmuuBE-764rbki1CJNeDoX5v4ydIIJfJc5GoDbaRq3_FSlaPV1trayalLrSR3tTWdRg5ufd-rwAaUwRaDcl0lZvAdut5ybQu2gVADzw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/aPuRMeywr0xVIRZj78f6fLYkUyQbusptljFsPsC5gc_I4IIzrvAG0Rs2ajsJGqzys4vqYdvbr64BqDcFDEgYfWmJwF-wOMjguZ52nfW8kzrfyKtrAE06OgDAFjJgruPhorZtNAfb5K_2Ob0hcVWiL-Qp7Z4OMkUL-AXnzi9Z0GpoZGKpdEjgU_Gj4IMhrg-vkGrYQVWGdk8XOrI2VTLnu6mgVbT3-gtV3t8izyHF2LUSj12k4H3B1KYt7quVF7JNiWa19-b2DB-xcZl6X3dX2aVm0-VCvxZJpKseho3aT5t2Y68sux5PK3LGj90IRsLpS4Te49xzkMm3g0NXWPdksg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Moonshot выпустила Kimi K3.2 Flash – свою первую Flash-модель Новинка обходит De…</title>
@@ -36,7 +44,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4730</guid>
       <pubDate>Tue, 22 Dec 2026 07:39:15 GMT</pubDate>
       <description>Moonshot выпустила Kimi K3.2 Flash – свою первую Flash-модель Новинка обходит DeepSeek V4.1 Flash в 29 из 33 бенчмарков, а MiniMax M4 – во всех представленных тестах по программированию. В Terminal-Bench 4.1 модель уступает GPT-6.2 Sol всего 0,9 балла, при этом превосходит её в OSWorld, APEX-Agents, AutomationBench-AA и GDP.pdf. • Контекстное окно – 1 млн токенов. • Поддержка изображений и видео на входе. • Инференс оптимизирован под китайские AI-ускорители Huawei Ascend 950DT и T-Head Zhenwu M890 без потери качества, по заявлению Moonshot. Модель уже доступна в Kimi Work, Kimi Code, Kimi.ai и мобильном приложении. Веса модели будут открыты, но сроки их публикации и детали архитектуры пока не раскрываются.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lb2__rwnEsdUMNJUn6ksEech6xhMmChZIWwE5kvZ4bmYjPi65TQ-08FHn9Qq0Z4cUBoJXoY8f30he_QM9Y1XATxz6Pz_w8_IBNAEt2drEmcADSzY4AJyUcbGZD0tqK2FqHPzfACkPylZhT61TeqSodVg-HnVNc2pkzMrMKGR3JuPi4lOYezqAH8nvfKHLxcjP-62oOV-JJlp3FU7IrM-W59e7OKpQg6F0NCKCEZ1F7ocJRofUfTzi_n7TM2Lm1wxHYIXwqblF2AZp8LF05EjqbQXQPMd5oYBdJIB1kcu_1NdCcgX_tD594w5FRXP7OQai5wKbZmdPwoLfKmrHup3ng.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/MwyjtMvtxci6JcVWVGKXxq4wzvVYqY3B6xIDhGhsPYbDthUgLxiwppZe-tZQWTSZs0S8vmtigXZF9fXHQwe-bJ7BxUqG-dSyrFhZUBWLgAo9H7-PFb1cmUXhQxDLsKRNnwK0wAdgdyHVCKRNOTSaT92XBfuKng2UWGHi6IXBcRD_M_4pyaU4oB3nhFKRXZgPCXF0vbxzMPsjl4ijv9DhAEG5Uv4gLIGO0OfgXORejQIZF681KckByFRC6OHBtyPLFWwL0bplat4Fox8t8VyCvY-2r1UzAccp_fEM7QORSIRVvos754-06KnfskpLqzVIebbioYq0N64Tja5drUKKZA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 В бенчмарке Artificial Analysis…</title>
@@ -75,7 +83,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4725</guid>
       <pubDate>Mon, 21 Dec 2026 08:01:50 GMT</pubDate>
       <description>В Antigravity открыли доступ к удалённым агентам для пользователей Free, Plus и Pro Trial! Раньше удалённые агенты были доступны только на платных тарифах Pro и Ultra. Теперь пользователи могут запускать рои Gemini Helium без необходимости использовать локальный компьютер. Varun Mohan также анонсировал новые обновления Antigravity в ближайшее время и подтвердил в ответе, что мобильное приложение уже в разработке</description>
-      <enclosure url="https://cdn4.telesco.pe/file/IFwUK4LJzA5G4h8Rq1DpyF9XETbxy3HKUnpO0npHjrQ2DCsE77tkhIWN28mrW3JbRF66pnyVhpzV-Bn7fjznQVYyom1Rdaut6kUMPUeqTgLLxEfsUfoMkQ1Emezs5kyICyvSyy5rx1zJhPc4h6GLd7PLxJsMkwQlnpge6WKXohzwUB0qxVIYSXloYsqZ_iuUfm1UCLXNVhvdHetLQ76VJWDbiXuL0f0q1Lc9Xhf_5JciMkZxH9OtxPd9DZYYwoEGtoR2NyMtoFcoVvtzt241dCOZnl-wKrVZKhuGtNpW6TrKwbDJ2SzbXUKLTOdagA57GuVo2oJMhUDyV2eYriBSUQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/sFmzsMVxZVDrTgvGbPyHEnVs5_oUKVFqpkPdSHp4qqn4rZtLm3-vsLun9MflzGqg_QkqY8Im7HF5xCpSGoyLAHLX2qQ2Z5TX3MQseMcCh0ZwfzBPbGyZBmdf9IcrJQDOpcDP9zhfqpITiIxraSxAELGwxjheU67P3sFax1ZGlG-u0IGgUNHxWZMfi6_HAp_8lpcu8Eb26J-9q2e4JCbyBbExtQ6HsZ-8SK1FfKO7mT_K1RbtzcHaSXWjS6Z21_iMWGipeKYoQoypR5zcsSn3ItH63ytWj6tCq3LDIbouBN-3qyYAe5ARVlv-Z7ID3hEF392NnhiQXHVqvmvjom2PeQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Сквозные тесты (E2E) позволяют проверять весь пользовательский сценарий от начал…</title>
@@ -83,39 +91,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4724</guid>
       <pubDate>Mon, 21 Dec 2026 07:31:04 GMT</pubDate>
       <description>Сквозные тесты (E2E) позволяют проверять весь пользовательский сценарий от начала до конца с помощью ИИ-агента. Claude Code может самостоятельно запускать ваше приложение и проходить пользовательские сценарии, взаимодействуя с ним так же, как обычный пользователь. Если описать последовательность действий в отдельном Skill verify , Claude сможет проверять её выполнение перед каждым коммитом. Для этого предусмотрены три команды: - /run — запускает приложение и управляет им. - /verify — запускает цикл проверок и проверяет результат выполнения сценариев. - /run-skill-generator — обучает Claude запускать ваше приложение и работать с ним.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hFwWOtcHq4hNPt64HuNXbYlmjK1C3asA6cVcBTHiLzy5934LDWKKtKlSlXqakgCNW7nzEX0sq9PjVh7FzOdGFzlYC6G6O3a89KXsfn_bPeZMtdrVdWPxD9zKgxmoRMrnr0eKI1hFj3tyQNfxRx7AYd26lkYAYU8I-sS7HO9RcUQ9p_j5iWw20Lzg2cDCvhOt3oz49xmZBTXD-7kpmA03cyf-Zu05jo0Vgm54oofHTfQYVYqPNIlvTdayhoubmjjXeOX0YvOq0VeeYaOkhHECEzXkeXceOXzAvSzafDLCL5fFyjj4O3GK4sge5WCx6u_deHr0UpSIkezaXVqb-qCCeQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Вайб-кодинг #4723</title>
-      <link>https://t.me/vibecoding_tg/4723</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4723</guid>
-      <pubDate>Sun, 20 Dec 2026 10:12:49 GMT</pubDate>
-      <description></description>
-      <enclosure url="https://cdn4.telesco.pe/file/p1c9-caHcLbmGUmKA08PYFR7ClARk-Qc1WM64yko9hBo9qsj_IwJ-rDBHtTNbUND2ykwr9yjHFsOQeefIMg-MYXIiGAOQA7_BQnQ7MJslVAw9P-UvDqBPX4Yw6VDgFAsxfOrG_73V7qFK2v-ZF2cEe1KSjP5LboqVu15C2gDNsDJPREx-zLqHxI9n0onsHm6DpXAZ6C67GN_w3dRo-9UNssBCTycrV5UJGI2HGfvRm1OSfZNjmysjDMgM8KADUcBSNqWDFMSfMrrJpXOZHvjC5uVGRGUAGEQ-XokqefT9e5vNELo5efIWcWRPKd1nbrVqHrQCaCOT8e7R-haM_C-4w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Появился способ бесплатно получить виртуальный номер США без первоначальной опла…</title>
-      <link>https://t.me/vibecoding_tg/4722</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4722</guid>
-      <pubDate>Sun, 20 Dec 2026 08:59:49 GMT</pubDate>
-      <description>Появился способ бесплатно получить виртуальный номер США без первоначальной оплаты . 🔪 Номер можно использовать для приёма SMS и прохождения телефонной верификации в сервисах вроде ChatGPT и Claude. Проект AgentPhone с открытым исходным кодом опубликован на GitHub. https://github.com/AgentPhone-AI/skills Основные условия: 1. Поддерживаются номера США и Канады. 2. При регистрации начисляют 5 долларов. 3. Абонентская плата за номер — всего 3 доллара в месяц. 4. Поддерживаются отправка и приём SMS, входящие и исходящие звонки. 5. Получить номер можно бесплатно, без привязки банковской карты. Как воспользоваться: Достаточно скопировать ссылку на проект и отправить её Muse или Dot вместе со следующим заданием: Изучи файл SKILL.md в проекте и следуй официальной инструкции, чтобы зарегистрировать для меня американский номер телефона. Используй только предоставленный бонусный баланс. Не привязывай банковскую карту, не пополняй счёт и не включай автоматическое пополнение. Если потребуется подтверждение по электронной почте, сообщи мне. Надёжно сохрани API Key. После завершения сообщи мне полученный номер телефона, остаток средств на счёте и дату следующего продления.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/abSbtqUomhExW0mGYh56lOr2l3HDP8RVie8TQ-FNhvSZ15W593HdYvVtBjqV-PAHoexclfxzBX9gYXrKybEJabqPAyGre0F17n87eDca6SJ0tn75r8fInZdWEr6lmm9R1_hkrwRIEEjYCF_SSmmVEd-3-YtzUeb9hzPM_yop2sqC6GZdV8FmoikVaV4q-H5DHnhO5gnuDrQulfj0tgA1msKZ8oPbGveMkMzFGR37qIzzlW7-dKuTmSMoMURaUsQcQdRo_Le5OAqX9tAuwvvsfZZ6V6TcNdCcq51GbC_eyQXPbiCy5-ASb66bAVSYHIaghpm7mcTgTv5CinJubJLERA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Теперь Grok Build (Cursor) предоставляет облачный Mac с 20 ГБ оперативной памяти…</title>
-      <link>https://t.me/vibecoding_tg/4721</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4721</guid>
-      <pubDate>Sun, 20 Dec 2026 07:59:49 GMT</pubDate>
-      <description>Теперь Grok Build (Cursor) предоставляет облачный Mac с 20 ГБ оперативной памяти. 🍜 На виртуальной машине уже предустановлены M4 Pro, Xcode и iOS Simulator. Как получить облачный Mac в Grok Build (macOS Cloud Agents, бета-версия): 1. Откройте окно Agents по адресу cursor.com/agents 2. Создайте нового агента и выберите Start from scratch . 3. Выберите Cloud , затем нажмите на кнопку выбора операционной системы рядом с ним (по умолчанию установлена Ubuntu) и выберите macOS . 4. Отправьте задачу агенту. Для проверки можно дать следующий запрос: &gt; Проверь версию macOS, процессор, объём оперативной памяти, свободное место на диске и установленные версии Xcode на этой машине. Для доступа потребуется подписка, включающая Cloud Agents.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/C4_WKbWz9ya5HS6M_0SC6ew1iwmn9dff_9WstE4GTjKUrVm6T0c9I4XMb6b8PF_APvmM8km-bn5EgnU8qGvhNr0EettSNKhGAM7djYErnZptAFiWvL1vix8tbLAJN0pMCzZ3k3NwN1teM2rCw939KUR9Cvnrmp_NxsJTaxTi6N7LW_6ArUsc-9LmDhXUV8TXB1Ll4slOvxKsLY8CFlUEUUE_TIHi0twLpcDyaNbUz6F2tqmcnOhwuiUssIPBqqcljqcs_Ae27s-06sUmJtOHhII_Yqxl4jEcnXvLeVjFeSohWGZ2zndQL1TM4C3Dy3rB65bjZ5Ezz0tuS5Cpby-ljQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>NVIDIA выпустила открытую модель с 3 млрд активных параметров, которая обошла Cl…</title>
-      <link>https://t.me/vibecoding_tg/4720</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4720</guid>
-      <pubDate>Sun, 20 Dec 2026 06:02:42 GMT</pubDate>
-      <description>NVIDIA выпустила открытую модель с 3 млрд активных параметров, которая обошла Claude Opus 5 в тесте Terminal-Bench 2.1, набрав 85,3% против 84,6%. Основные характеристики: - 30 млрд параметров, разреженная архитектура MoE. - Гибридная архитектура Mamba. - Контекстное окно на 1 млн токенов. - Всего 6 слоёв внимания. - Запускается даже на обычном ноутбуке. https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tipqmraEjjoTNbt7iUVmE1a9cph41CoHRoXtIH2SWE_qMtYvxIG5o2BrGiXnVElwu1kIx621wJnzCtymNFUocE6jApXVUpTnMMNOCc8MvUMParC-yqMa9009fspnbhw70HEshLRznTfkLS3km0UBNbBenBIduNx-yUrPc7LHvEQamtBWBoNEvVa4hc4CBIUFXPcGS-HPrtlv4V1mu7MjQhyoViuF_YxUI57GoVbXUwgQXghU9X_bYuh3KnkykG14HaL-l9XtZ3GKqzGzZy_jXt-MEmoyYo1tde90MjM48tTKwcJY3CqjqxWZ6jUtOVG1PiuVa0AoXi7x_oPS0QynmA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qPONnMvDIBK4TPqHUsGixom8B6ijEI3BdznyIHWM4IM8EPhEKJ91QwLLLQfvya0ls1qkMD5tyrrMSamKb99qQt7qjVaZBidsOLqPNBVXH-_2t3Jmt3sGBGf9fkJKeb0FAi4okyBi5mUQaF2JqgfI8gR0nPKvTHTaFBgQXAUkaFovFbXwZ2NfYUMhaGlKeKBEeR6XeZQOCRrKzmLRP5TWKoORU0ZWsd9inanC2vdlJJ4iZi1BJR6UhvqgTYJdETyGZDT_PUakKJ4KYpAdTbzWR1WU4_h5zURM_uwx0GYVlg0v0oX3zEy2Kgg2nbEch4xRzBBBpXcfD7s7eX5DZch2KQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

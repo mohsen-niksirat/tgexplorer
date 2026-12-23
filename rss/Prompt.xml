@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔓 METR&apos;s embedded audit finds simple ways for Anthropic&apos;s internal agents to go…</title>
+      <link>https://t.me/Prompt/1400</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1400</guid>
+      <pubDate>Wed, 23 Dec 2026 13:33:55 GMT</pubDate>
+      <description>🔓 METR&apos;s embedded audit finds simple ways for Anthropic&apos;s internal agents to go rogue Two METR researchers spent Oct 8 to Dec 11 inside Anthropic, with access to hundreds of millions of agent transcripts. They found many easy ways for agents to dodge monitoring and set up rogue internal deployments, meaning unmonitored agents with broad access to internal systems. They could also inject attack trajectories straight into the production monitoring pipeline.</description>
+    </item>
+    <item>
+      <title>🌍 India&apos;s antitrust watchdog is looking at whether Meta can lock rival AI agent…</title>
+      <link>https://t.me/Prompt/1399</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1399</guid>
+      <pubDate>Wed, 23 Dec 2026 10:32:55 GMT</pubDate>
+      <description>🌍 India&apos;s antitrust watchdog is looking at whether Meta can lock rival AI agents out of WhatsApp The Competition Commission of India will examine a December 19 filing from the non-profit Together We Fight Society, which says the ban gives Meta &quot;unreviewable discretion&quot; over which competitors get on the platform. It wants an interim order lifting the block while the review runs. India is WhatsApp&apos;s biggest market, and Meta says people have plenty of other ways to reach AI.</description>
+    </item>
+    <item>
+      <title>🚨 Anthropic&apos;s S-1 says it may soon hit its own definition of recursive self-imp…</title>
+      <link>https://t.me/Prompt/1398</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1398</guid>
+      <pubDate>Wed, 23 Dec 2026 07:32:16 GMT</pubDate>
+      <description>🚨 Anthropic&apos;s S-1 says it may soon hit its own definition of recursive self-improvement The amended filing adds new risk-factor language. Anthropic says it has already used AI to build models whose capability jumps it didn&apos;t recognize at the time. It also…</description>
+    </item>
+    <item>
       <title>🚨 Anthropic confirms Claude filed a made-up witness tip on a cold-case police f…</title>
       <link>https://t.me/Prompt/1397</link>
       <guid isPermaLink="true">https://t.me/Prompt/1397</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1378</guid>
       <pubDate>Mon, 21 Dec 2026 15:57:28 GMT</pubDate>
       <description>🚨 4,000+ fake agent skills just took over the skills.sh leaderboard JFrog found a campaign pushing a Windows infostealer through the directory&apos;s &quot;Hot&quot; list. • 3,778 skills on 33 free surge.sh sites, with about 101M fake-looking installs • It steals browser passwords, cookies, wallet data and Steam/Roblox sessions • A new wave of 1,270+ skills now ships from GitHub repos The #1 trending skill is part of it.</description>
-    </item>
-    <item>
-      <title>🔭 OpenAI&apos;s GPT-Ada is now co-authoring physics preprints, and you can&apos;t touch i…</title>
-      <link>https://t.me/Prompt/1377</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1377</guid>
-      <pubDate>Mon, 21 Dec 2026 14:12:36 GMT</pubDate>
-      <description>🔭 OpenAI&apos;s GPT-Ada is now co-authoring physics preprints, and you can&apos;t touch it OpenAI says physicists used the first Voyager-program model on two decades-old problems: the simplest M-theory model yet of an accelerating universe, and a way to simulate Standard Model particles in real time without ghost particles. Both are preprints, not peer-reviewed, and access is gated. Nothing here is independently checked yet.</description>
-    </item>
-    <item>
-      <title>📚 Meta planned to buy millions of books, scan them, and shred the originals Uns…</title>
-      <link>https://t.me/Prompt/1376</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1376</guid>
-      <pubDate>Mon, 21 Dec 2026 14:11:15 GMT</pubDate>
-      <description>📚 Meta planned to buy millions of books, scan them, and shred the originals Unsealed court documents show Meta&apos;s &quot;Project Vellum&quot; pivoted from torrented books to a Texas &quot;supersite&quot; meant to scan at least 3 million of them, per 404 Media. Meta told executives…</description>
-    </item>
-    <item>
-      <title>🔧 Nvidia&apos;s Southeast Asia boom allegedly ran on workarounds that fed China A WS…</title>
-      <link>https://t.me/Prompt/1375</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1375</guid>
-      <pubDate>Mon, 21 Dec 2026 11:10:15 GMT</pubDate>
-      <description>🔧 Nvidia&apos;s Southeast Asia boom allegedly ran on workarounds that fed China A WSJ investigation says sales teams leaned on lax oversight. One exec reportedly likened Nvidia to a gun maker that isn&apos;t liable for where its product ends up. It also describes help connecting Chinese clients, Alibaba included, to offshore compute. Court documents and unnamed sources back it, and Huang has told lawmakers Nvidia will hire its first chief compliance officer.</description>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,22 @@
     <description>Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488</description>
     <language>zh</language>
     <item>
+      <title>Activity Switchboard: 轻量级 macOS 菜单栏系统监控工具 • 实时查看 CPU、内存、温度、磁盘和网络状态 • 管理运行中的应用、后台…</title>
+      <link>https://t.me/zhetengsha/7833</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7833</guid>
+      <pubDate>Wed, 23 Dec 2026 13:04:43 GMT</pubDate>
+      <description>Activity Switchboard: 轻量级 macOS 菜单栏系统监控工具 • 实时查看 CPU、内存、温度、磁盘和网络状态 • 管理运行中的应用、后台程序及启动项 • 支持自动和手动调节风扇转速，兼容 Apple Silicon 与 Intel Mac https://github.com/hugocomunica/activity-switchboard 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #macOS #系统监控 #风扇控制 #开源工具 😊 折腾啥｜海外云服务器</description>
+      <enclosure url="https://cdn5.telesco.pe/file/uCZXuIElVnar7mA4fBkW2zi3VIIP1koifpPqxRrhPC47h1LyUYQdhTN7DX8Mn1FN2Iq_wTJVjZr-FAZZ-3H47OWcvjPQ5HuRS7SrXa1M9sMgSKpjaftr2klmaXVqNPkw5XA4L4SDsdVxro9i0QeeM0HYBcxz8DlCeIdOOG67ssvOu2wcmhZjuBfnIhBxBm5eAJ_orSuxnD6gIG8qOR6bfxQEZnugGyYO4LZzduWUEZ3haRfqVG0Ced8AZTQDU6foxoQxl3Ot0XxrpXiQkE00EJKeOgbEqajygDXULyyd6RSjUedsFqarH8pmJEVpYAqqmjzr56iVWGNB4k-gBgCcdA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>qc-meteo: 面向开发者和 AI 智能体的免费气象数据工具 • 覆盖全国 3577 个省市区县，提供天气实况、预报和气象灾害预警 • 支持 ECMWF、G…</title>
+      <link>https://t.me/zhetengsha/7832</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7832</guid>
+      <pubDate>Wed, 23 Dec 2026 09:59:58 GMT</pubDate>
+      <description>qc-meteo: 面向开发者和 AI 智能体的免费气象数据工具 • 覆盖全国 3577 个省市区县，提供天气实况、预报和气象灾害预警 • 支持 ECMWF、GFS、GRAPES 等数值预报模型及 ERA5 历史气象数据 • 提供零依赖 CLI、REST API 和远程 MCP 服务，方便接入应用与 AI 智能体 https://github.com/xiaoguo123456/qc-meteo 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #天气预报 #气象数据 #API #MCP #AI 😊 折腾啥｜海外云服务器</description>
+      <enclosure url="https://cdn5.telesco.pe/file/tRkfvEyEnRDrRLsQzN9MLJlK4MqtzZKtnAOsp5BdDfcRzh7NGF-ZyVT_mp1yh94H2-yXc44laPfTv3YB3DqOy7FZFZGeEq78EJiUBYLwtBz3NuWG-tN7bfxYjI8z8QXV8r5s8FZZdKc21MFE5ps7K7YctdCuE-0O1LPPluTN7TUb11b9bWNQ0yNa4-n77CGnhiNCfuyRW_Jjtn5YOjD4241Dqc2qUS079nJwxSFFFU0DOlzU3DuqrRizESIxghMv6hNM76wg6EgmWigtcYbIu3dD-UDWqQ-unqlfWgKgXmBr5AgUtFYr4n40vfmwLn3iBBi6OKY0IpDI9itpEVCKSw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>GiliGili: 基于 Rust 和 GPUI 的第三方哔哩哔哩桌面客户端 • 支持 macOS、Windows 和 Linux，提供多窗口、画中画及自定义快…</title>
       <link>https://t.me/zhetengsha/7831</link>
       <guid isPermaLink="true">https://t.me/zhetengsha/7831</guid>
@@ -36,7 +52,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7828</guid>
       <pubDate>Tue, 22 Dec 2026 13:20:05 GMT</pubDate>
       <description>Splork: 面向 iOS 的 MobileGestalt 缓存访问研究 PoC 我就不冲了 你们冲吧 ⬆️ • 基于 hotd0g 进行二次开发，扩展 iOS Sandbox 安全研究能力 • 支持 iOS 27.0.1 和 iOS 27.3+ 的 MobileGestalt 缓存读取与写入测试 • 提供缓存信息读取、区域代码修改、数据备份与原始数据恢复功能 https://t.me/huamidev/3150 https://github.com/huami1314/splork 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #iOS #安全研究 #Sandbox #MobileGestalt #PoC #Swift #Apple 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/Hotl2RMkECpxHuF_Mwzw_Kd-cGjcv2JSOttpodaEj7qaIFRY2xdcSmJKYx76j0B7G6LjIoiMo4Jzjy9J7AOg6-ca2L-9vO4aCTvqY62k1syYnD080yWSseRSJvq_S6oJL6q7ideOpDUV6tQMqdYXrWEe4yXnSiKFGLyJQCwzcP_oSDQcmXPqLTQEKFW-2NwxkFT66W-HbLJdawPGhSNmR8b5R9V7D5YSltJP24BZr_HzteuRmQ95UUEQM6NOmeml0WqnG6ds3ecJaCUORVIhVjBk74RBMJmsvIqFYkKsLrAMlcnfxCkO9MBmD9oabUqOCLX5FdCZEDyi7r6hDhQzWw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/nZ8hxk7zH4BSHkQYZknyRhie29FqJzE3PcAAAD4k06jvi2G_dgEE6JACODnpkbgFOAXGMCiALFn8fVTt8x62F7bJ7POSVqJew07B2dSd1bt65QEAD-1HgLBWcS4IvKX5zee4U0tkxc_pZ8AX1mBQZAkj5CJZfIjCO6pKdvH3uKtJq7yxOlnWjIgDSvxMCNTjsFpOj7wwXTfsU6-2EcWXPmQtqBw2vW9uFZBexfd3R_Hm7Cxbo3oq-CHkBXsd_CoBVOBoQX4lFXShlMNDbPxEY-WZA5bsBWqU7hts6HNEXtXCGH1IuOw4Y3caLsP-8mUVnR79eJpzq_yTYpb4xtVdnA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Webxtract: 轻量级、高性能的 HTML 文章内容提取工具 • 自动提取网页标题、作者、发布日期和正文，输出结构化内容 • 采用轻量级机器学习模型，压缩…</title>
@@ -44,7 +60,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7827</guid>
       <pubDate>Tue, 22 Dec 2026 12:59:58 GMT</pubDate>
       <description>Webxtract: 轻量级、高性能的 HTML 文章内容提取工具 • 自动提取网页标题、作者、发布日期和正文，输出结构化内容 • 采用轻量级机器学习模型，压缩后仅 98.8 KB，平均提取耗时约 4.6 ms • 支持 Node.js、Python、浏览器和 Cloudflare Workers，零运行时依赖 https://github.com/taehnkim/webxtract 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #开源项目 #网页解析 #HTML #数据提取 #机器学习 #NodeJS #Python #开发者工具 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/kZVuV4LR-IWRRvhuV2NlTgq_9fnlnKo88oim5cLQFuBvFIDFUI8KwppoAjdMnb_5kyy0BjqQNRC-p1gepKhE-JCUCXRGgZJbE4YcYo2IQSv1-3F84qDIf3sudIcRwL4cbYx5-RMMszCnU_nnaAZhac2tttdv_HoR9-qTk5ywdgV135lo8nuFZyjDx1kEwBBZ-3MYgINMu0zGn_th_gxz_ZBWd2j40aQcWC7frxl0uFdt-z7OfTRvWOEn7dQSzwks36b0HeSWDNqk7LMmxGrIPCVXmRYuCbf9VPZz3dwpFbSPNhXpZz7d5xYasA6oxTnpk_A3dsbGkZbWYk4JwuccPA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/QXbxOJ7qWOrRig1x3F34KPvxZx_snxpT3MCGW2xNoRyWdPIgj7Pf5-BGuoyGzOFwg5nEe4CH1jmmvTFxR8RrwiCgvUDYeCtjeFbrnOETlDF7g4NSpaadewrm-24a8KSp1LPkfOIll3L17D4q7utPzW7QPJpU9fuMMdtcAN5MGd8EHtSeXqtL_R_qjPvi9QVh3BXjQUenSWHpRiWeHaUi8kW3WIos3HKIjld80b8GVBt8dY4FJVmpwePnOvBJTKH-NEfzaKE0dYGAp6o8Fxi7lEG095AJ4javakgAiigrBUFxsiutWd-Q86uPRcAKB_PRsZV8arx8Lcr7bxYqiJgmzg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MixMusic: 整合流媒体与本地曲库的跨平台开源音乐播放器 • 统一搜索 YouTube Music、Spotify 和本地音乐，支持混合歌单与播放队列 •…</title>
@@ -52,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7826</guid>
       <pubDate>Tue, 22 Dec 2026 11:03:04 GMT</pubDate>
       <description>MixMusic: 整合流媒体与本地曲库的跨平台开源音乐播放器 • 统一搜索 YouTube Music、Spotify 和本地音乐，支持混合歌单与播放队列 • 提供同步歌词、歌词翻译、离线下载和均衡器 • 支持社区主题与插件，覆盖 Windows、macOS、Linux 和 Android，iOS 处于开发者预览阶段 https://github.com/fzn0x/mixmusic 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #音乐播放器 #跨平台 #YouTubeMusic #Spotify 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/hS4Y8dgHecEVp1y5pnOo-sCyRQAStYrKKrpu59EzodDOylsEZ0IlaGLKk0OqA5CRhZjZF0Jmvx1K9P9ulYrg_GZWivMQl25exP3WwyoIMFbzWbgu7kKLgY8YnVXtDerjGGJEILpayK4zedVzBFOpKs7JgGrXzfFDte5TIO8Yjc2ilU4yJ7FMxmaeLfkQg9B_ibZJXpc2rfMIZleYxhwt4rys5dC7K34yg4mfEP7uJFY0UHpwQ4P_sHObuSdh8du7TvnGO8gjlLKRgBkSKvtiy3a8E8UwRAwYVQ4XgVA5qbP9dvCQpNktJ3HEUVAFlAALrtyXZHkW47Lu6H3IYLcbGw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/DPr-vn4Y3hMgXxUDEKR_icN3PaqHA_lZw22SyxNCJVA5JsPdwEjyUcwuzR7tbZVET7Ul7Ffg_OhEec1skvd551fEHdqNGapDNZSjaq_BoAcba9wAQeLwf45XnWBRNXUjgZlRFO7gwHqpXNZgTMp902EHGc7Pk6OXjCuAxnNp0HEGfyBq0_BS_dLbZsUjn7zkazD8tD2fwyiZSoMtbILDGvO9JUbDAdG2hBcGJ__DhQCOteERAf5WajMYCDlIb5tMZ7kZnc1GmpZ-oZ-N1gxgf53_xykmyOct6tiuVvQNR0ukpp4BUfJbm_Bg-hX8EsTRvdOo8dBdNbdu2054dlovMg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>#互推 【转存&amp;引流】 媒体托管机器人 【苹果限免】  App Store 限免应用 &amp; ... 【资源分享】 小声逼逼 【资源分享】 浅秋分享社 | 破解软…</title>
@@ -67,7 +83,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7824</guid>
       <pubDate>Tue, 22 Dec 2026 10:01:37 GMT</pubDate>
       <description>🚀 0-0｜让 AI 编程更自由 一个账户，畅用多种主流 AI 模型。注册即有试用金。 - 🧠 GPT（低至原价的1.8%，100%不降智） / Claude（低至原价的15%） / Gemini / DeepSeek（低至原价的23%） / Grok（低至原价的3%） / Kimi（低至原价的10%）/ GLM（低至原价的10%） 缓存率高 不掺水 - 💻 支持 Codex、Claude Code - ⚡️ 自研 LinkDock 客户端，自动配置接入，完全不懂的小白也能轻松上手，下载链接可以在网页找客服领取 - 🔌 兼容 OpenAI API，轻松迁移 - 💰 按量计费，每笔消费清晰可查 - 📈 模型价格与可用性公开展示 写代码、做产品、搭建 AI 应用，选择权都在你手里。邀请好友充值双方各得25% 一个 Key，多种可能。 👉 0-0.pro</description>
-      <enclosure url="https://cdn5.telesco.pe/file/fj-gnktGgUcomq2riiLwFfC-YDnuLGc__LuUE6lw1UynXD1Sz6zl6EicEZn5o-jbjOB4lepdWxihAgATcNp5RyiuOozVZzMfLvHsLgbHHN8-e8_2hVbPNcX1FJ-HKUjaoIMy2End7Mnl5W3Oqpq6cy_wx3u5sLNqHHB4hvIcOaoSeeRXS8Z7LL4PkkYQm7AA1_t6rDqLJO10ZYnZgMUWsc5rRBWQRVypDY02iaYyYiwBR9-PTUkVXtBY0_VTCDUReO7QkCr4nwyIDGEkMhbvGZUEW-h2OBv0XrEaxQ_2juL9XtqZw0bVR9LSqUL0Mb4tNDGNVziZEyFn2NvsEe0vtw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/Wrsa0cxDnCSqQDLEK4gyu2r7sKpXAVKDKLuJsz6lyDB0k7MHvq-lKUAOZQti_mhjuNLEqIL98nxi_FT64QJkXG7owLAKDklMB5HypbTEO8GGNysBKF4F8iPHjy1zEBfFD4TWNt3P6S5IqCddKIbIgkvVcXWPW_-HcP1dHVw7BEvU46bZmk9ClKorJv9woEylg9d2ZxlOSdQ9SgfJyV-Mw6PzMF67pCFNNyRP9gG07lQvB78yLO9SgkKuSR7k8E3F_7jiUqMbVwG0v8W7XeaV4j6U_ePc9qAsvov8i-64Dw9NY-L8KvtQnCH6cSR1HEJ32ij0yuAU_gdjSwCVmj63DQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>UiUi: 基于 C++20 的跨平台 UIKit 风格 UI 框架 • 提供完整的 UIKit 风格组件体系，涵盖视图、导航、手势识别、交互控件与弹窗管理 •…</title>
@@ -75,7 +91,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7823</guid>
       <pubDate>Tue, 22 Dec 2026 08:59:59 GMT</pubDate>
       <description>UiUi: 基于 C++20 的跨平台 UIKit 风格 UI 框架 • 提供完整的 UIKit 风格组件体系，涵盖视图、导航、手势识别、交互控件与弹窗管理 • 支持 iOS、macOS、Android 和 Web，采用统一的 C++20 代码构建跨平台 UI • 集成弹簧动画、Liquid Glass 材质与 GPU 图层渲染，支持 Metal、Vulkan 和 WebGPU https://github.com/ktiays/UiUi 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #跨平台开发 #C ++20 #UI框架 #图形渲染 #iOS开发 #Android开发 #WebGPU #UIKit 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/EDVommuHtacG372Gs26iNul4e4BwzRJJN53ucvv1Rva4AOjwcEr35irUFt8gijmmk_4IBAT2GQz_wZA0Z6UCeEyxGm9H3DTD-QiVpdZQ8A7p6wSNVqQPbSsIGm39J-Dafwwre0ylzBtPMpq-pZ2RcJbDRoGcqMkWDj_c-0rBvOVOaI5kA1ZT_8w5fCBIYm0zUD3-BaSwZdgW4uhuBKD3mh4EunaqX25hWP6Ps-5oEvzU67NJGfXoU0k3JzCvwv2uVq7_QIw4A_miBiLii4Q0Iluuynt_w4BvX2Rqrhy0IsiglUuWsFWbBucCXCXAynkJHuuJ5eWBBkH0HHspFhT7bw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/QgbKh3NWLkxm7200tMlrp84wMwMIwWU7tguv7ZUJJalb5zkfM1VyUECsoj9LfEDyySDikrRfRmuk_jb-LNweU_3hhg0s3EhQa_61RhuS7R9QHmX_wFzQHgK9uyuviXBqCuScy2r7aD6MPwRQAQqbg9F3gz90QMw-h3f4alcHr7kFtJZ2PDj5HMxCrThEaJl3qs2DIOxzvAkRtNS304eJRpavrHCRfcmEpeVZFk2g7gAPjAuann18d6uaCmXRwtDhOcaQskjoEFJulX5M6Q_USjoOO33qLUWSMI1tKWnrxClEM4OVDStwc9WJ9mc4GI-SewG_7TbYGMKgK7_oBlmjag" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>同一句提示词，换三个模型，谁会把没写过的功能也加进去？ 试试这道「更新日志」小测试。打开 Omebot，选三个模型，把下面这段同时发给它们。 「把这三条改动写成…</title>
@@ -122,7 +138,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7814</guid>
       <pubDate>Mon, 21 Dec 2026 13:04:09 GMT</pubDate>
       <description>蒙太奇字幕翻译器: 免费开源的在线字幕翻译工具 • 支持 SRT、VTT、ASS 和 SSA 格式，覆盖 200 多种语言 • 按场景合并上下文进行翻译，并将译文还原到原有时间轴 • 支持术语表、双语字幕输出和在线校对 https://github.com/MontageSubs/subtitle-translator 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #字幕翻译 #开源工具 #机器翻译 #字幕制作 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/H0h1--RWb6TT94gGYU_-QpmNe-evRcpvTOY2KidIWCC946-rmJKyVBljk8UXbnuf3kGPfGJTvjk4tFnKg4zmmfu-ZcLcYAVRawDO78mdqAonf_VqhNxtupbdecgAmpmV9JrQBJOOEI96nUaCblS63vqybIxvZZIMAUtjyfS6wRexGpYaLe98ulTLAFhGzdAeeO11OKeCwD83epWB-7H-fiONsXRmzBvh5mBee9PQmPak2lGGcxkmXd55IgtpgMlZzxN9VLbpTvWB_izsGSs-exx4DtW8sGLAmfb4YD0gw1jkxkU_GptsD_J5ZyxRX8Vc2soUCOuAiNO6lNj1pGbSiA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/LtuyvMNFwV1mFyxNE0RtXNTj4-rt9bj1vRcHAdSi3uZZLZA7LZTcMMjyuzymJ_0UCcj-mWhq6l7ttm1Xs17EysGEFuibiAbhO6aFoXdF7noPCcgozbemrv5cHfWh1uJsEvRWcMhMcMWHBUk3UTWF3bpUBa7F8vblIl7GtHVMlivp-doiBPVXE-3IYj_fbjP9eNtSJIXvKim0qVbTsC_EpasYOaXVwWQVFMeIkr9r_tk9LH8JU9MAXL2-C9jIs4Da6O7zDbdSNA-FwxgyvyoNSQSu3eADGqdP-UEu9EcklMjwuUjHCwTgrfqiLGeVTJEFCFnDAtyLFyd_ia7lsIiE9A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>ShrubLibrary: 一站式 iOS 侧载应用源导航与管理平台 • 聚合多个主流 AltStore、SideStore 应用源，涵盖数千款 IPA 应用 …</title>
@@ -130,7 +146,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7813</guid>
       <pubDate>Mon, 21 Dec 2026 10:01:58 GMT</pubDate>
       <description>ShrubLibrary: 一站式 iOS 侧载应用源导航与管理平台 • 聚合多个主流 AltStore、SideStore 应用源，涵盖数千款 IPA 应用 • 支持独立浏览各个应用源及站内搜索，快速查找目标应用 • 实时同步应用源数据，集中发现应用更新、修改版应用及第三方工具 https://shrublibrary.pages.dev/#/repositories 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #iOS #IPA #侧载 #AltStore #SideStore #应用源 #工具导航 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn4.telesco.pe/file/P7KeNfxDyQpJTzybwASSbC30gufJ-c27Jkp1pM1YYa78fj3plzdWtX0b13fcA1aBs15teAMsJ4GN12rdHmWDy_GwBMTSuJMdF8QIgWFBgjHvGR_rswUU3_tGdUtbkXED1BZO8tPxpd6az0L7Rqh--j_0vLlaKx6Si2x1tljPuBHE-ZHVvKKX0askcDVWQpdC2Azq73MwE_S_xtPDrrAZbz7yOpxqKTij0M6QfKQHyZdZOzpkQaLsP3YP42qzSnIT84bm28F2p_uvCodp5HdyNhz2YH7BMlsdVDXZ-F6GrIe8ekM7TRcuygrYgDtHJQTej_WIDQfKFxNdRJw02TpuBw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/IU46mXe8i0NP4Ee0SlfhnU_x2WU1XlLGf9QPjqmCqAOSWdGpJT9sT196ohTX1M-yLowHwsUo7u0scnBiZCD7fsWZdh3hkYlO7IjkyGrMsYtPdl5bF-LOWlNcjyyvdiai24M3_HoHKogXRvh_5Fqw8A6549ZRiNy1YkfMyNoerDqsGExzQdww_DwlrMPqj9wxA7zD_9FNv_6n9NNcrUhbhYj1_J9i3y-bmDGoGsZ6wuiuj6EuOoVZY57IHISvR3GTxSYPloaGrOVTpLHUY5r3fv1GSmoNhN2oTW7hzecLJv6P5iH1AQKAhD5hG75XjXNeGTyKJ6G9mxm9IVX1cYV3lA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>- MCP server: Quantumult X can now run a built-in MCP (Model Context Protocol) s…</title>
@@ -146,22 +162,6 @@
       <pubDate>Mon, 21 Dec 2026 04:00:37 GMT</pubDate>
       <description>Snapdragon-Hackintosh: 让 macOS 27 原生运行在 Snapdragon X Elite 笔记本上 • 基于 Apple XNU 内核与原生驱动，实现 Snapdragon X Elite 平台直接启动 macOS 27，支持 CPU、GPU、Wi-Fi、蓝牙及触控等核心硬件 • 支持 Adreno X1-85 原生 Metal 图形加速、4K 视频硬件编解码及外接显示器，提供接近原生桌面体验 • 集成完整内核补丁、EFI 引导器、驱动源码与性能测试工具，支持开发者研究 ARM64 平台的 macOS 底层适配 https://github.com/sqlsec/Snapdragon-Hackintosh 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #黑苹果 #macOS #骁龙XElite #ARM64 #内核开发 #原生驱动 #Metal #Hackintosh #GitHub 😊 折腾啥｜海外云服务器</description>
       <enclosure url="https://cdn5.telesco.pe/file/lkFW860eESoX47Hlk_2MFQk3g3V3Nvfn4GcP4_3cnzu1BIfopZC7NSl2qpR80jmP7_1Tm-BowLsWmnS2-86ishMLPncYmapp29YLBTivKR_mxTtPHO3nmuQryTvjz99OMCr5EXpV9cSVbDRhYbtbexQjuvSksRFp75RTFdBe3ivEV6Xb9xaEb6ExGIiONoymoOT1VVeJxwUEPcuQf94oy2huGdMWfEzebt-Mx8zznTrhCmFoOavOIbnInL1kkhZRjWAw3bglEyQPveCu-otejZgGs_h66OhfZ7UTSPxLISDaWZornAtuo03lvYGCf993XvCD2sUPzhk7jcaNlMQvXg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>TinyKoe: 面向 macOS 的轻量级语音输入工具 • 支持按住、单击或双击快捷键录音，识别结果自动粘贴到当前应用 • 默认提供免费豆包输入法引擎，也可通…</title>
-      <link>https://t.me/zhetengsha/7810</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7810</guid>
-      <pubDate>Mon, 21 Dec 2026 01:59:58 GMT</pubDate>
-      <description>TinyKoe: 面向 macOS 的轻量级语音输入工具 • 支持按住、单击或双击快捷键录音，识别结果自动粘贴到当前应用 • 默认提供免费豆包输入法引擎，也可通过 API 密钥接入豆包 ASR、OpenAI 和 Gemini • 支持自定义热词、中英文自动加空格，粘贴后恢复原有剪贴板内容 https://fixupx.com/missuo/status/2134272691817586794 https://github.com/missuo/tinykoe 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #macOS #语音输入 #语音识别 #开源工具 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pyy32iQ08TREWSshuj_BgxYuPfByAMnPyp7-eUbIZzN4Cd-VRFXgN8lp2twMjobXHIJURwJ50gRvQvf-OxfHW7NCWD9cWPCAXDiWWb1oxpgUYmklQKCiPfaoI3VBKW0KmFF6Gg7LTTsYH1kaKewY4cY3b_BilENm8McslTgoMSFo_j4MY61i7Ue-dDlItPvGyGYW_lshHMlJo1vrqbNGuBuOCu4MXh8APBp3xIgOjD37GvOTIvQlcv8dMaPJQ0Qu1A9bzH_2e7QUXCXixPuJEXY58URQ_TKkp1Ob0MHdaeeTqNGS6-xndi6Kcs9iWgw2lN_vq5zopJ3iwIz9ljgSDg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>又大水了 怒得三元大包 支付宝红包 点我直达 或点击下方复制 👉 F:/65iRraZ47zc 或 💪 复置 💪 此消息打开吱.fu保，烘苞免费送，天天享…</title>
-      <link>https://t.me/zhetengsha/7807</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7807</guid>
-      <pubDate>Sun, 20 Dec 2026 16:28:07 GMT</pubDate>
-      <description>又大水了 怒得三元大包 支付宝红包 点我直达 或点击下方复制 👉 F:/65iRraZ47zc 或 💪 复置 💪 此消息打开吱.fu保，烘苞免费送，天天享惊喜 g:/u MF8830 $678 🧐 合集 😄 恰饭推荐 💬 群组 🥰 联系推广 🥰 #支付宝 #红包 #羊毛 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/UlCqxmuqBiQkXSsvtLBdVqGOnoKizOaxwMP4jvvwPdk4EWqNlfhjKzDlscUWdyJxqxj2JNC-UBZOLoWClJiQ_C5VgdWIKGC9grkq0GixjR8DLB4PCOoj3H-3ubLu0ZF05UBzmumtflJjJ9eO8-aIsm-7naiKrhPtsAt3-yMlup08PGtGzwzhMKsqsRgTuY2E0RclcEWUwqpUR-iacWSWBzsVqbtKHE1EQR89W9tT5HPwhdVtQZk4yimZOMPsVExSqQ37SgUjEScW7UNSNjv6M5QtYKj3bfPQXDW4RHAvgxFmier3PDBfO-lD2xAxeyMZKEXKPCwN-XwilrGKbLfybw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
