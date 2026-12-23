@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>💻 Laptop-sized open models trail the frontier by about 11 months Epoch AI measu…</title>
+      <link>https://t.me/Prompt/1402</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1402</guid>
+      <pubDate>Wed, 23 Dec 2026 19:38:55 GMT</pubDate>
+      <description>💻 Laptop-sized open models trail the frontier by about 11 months Epoch AI measured open-weight models under 40B parameters that fit a 48GB MacBook Pro. They match frontier capability 11.2 months late on average, but the gap grew from 6.3 months in January 2024 to 16.2 in December 2026. It varies by task. Agentic coding and STEM reasoning lag 5 to 7 months, while offline factual recall lags about 28. Epoch projects Claude Fable 5-level performance on a laptop around mid-2027.</description>
+    </item>
+    <item>
+      <title>🔁 GLM-5.4 now has a model card, and it runs on Mistral&apos;s cloud from day one Mis…</title>
+      <link>https://t.me/Prompt/1401</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1401</guid>
+      <pubDate>Wed, 23 Dec 2026 16:38:51 GMT</pubDate>
+      <description>🔁 GLM-5.4 now has a model card, and it runs on Mistral&apos;s cloud from day one Mistral added Z.ai&apos;s new flagship to Mistral Cloud on launch day, through the same API as GLM-5.3. • First model on Z.ai&apos;s Loop Transformer, which reuses 28 base layers across two…</description>
+    </item>
+    <item>
       <title>🔓 METR&apos;s embedded audit finds simple ways for Anthropic&apos;s internal agents to go…</title>
       <link>https://t.me/Prompt/1400</link>
       <guid isPermaLink="true">https://t.me/Prompt/1400</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1380</guid>
       <pubDate>Mon, 21 Dec 2026 19:22:37 GMT</pubDate>
       <description>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research Anthropic introduced two new models on Monday, pitched as &quot;smarter models for everyday coding and professional work.&quot; The bigger news landed days earlier in a Friday blog post. • Models: Claude Opus 5.6 and Claude Sonnet 5.6 • New restriction: Claude won&apos;t help with pretraining research, the earliest stage of building LLMs • Starts with the next model release • Author: co-founder Sam McCandlish, who wants to slow AI self-improvement • The limits don&apos;t apply to Anthropic&apos;s own internal models • McCandlish wrote that the company expects the approach to be unpopular Critics say it kneecaps competitors while Anthropic keeps full access itself. No benchmarks or pricing in the report, and it doesn&apos;t say when the next model arrives.</description>
-    </item>
-    <item>
-      <title>🔒 OpenAI&apos;s GPT-Ada is a GPT-6.3 Astra variant you can&apos;t just sign up for OpenAI…</title>
-      <link>https://t.me/Prompt/1379</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1379</guid>
-      <pubDate>Mon, 21 Dec 2026 16:57:49 GMT</pubDate>
-      <description>🔒 OpenAI&apos;s GPT-Ada is a GPT-6.3 Astra variant you can&apos;t just sign up for OpenAI published a system card addendum for GPT-Ada. It&apos;s an add-on to the Astra card, not a standalone release document. Access is a limited, invitation-only preview through OpenAI and its cloud partners, for a select group of trusted enterprises.</description>
-    </item>
-    <item>
-      <title>🚨 4,000+ fake agent skills just took over the skills.sh leaderboard JFrog found…</title>
-      <link>https://t.me/Prompt/1378</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1378</guid>
-      <pubDate>Mon, 21 Dec 2026 15:57:28 GMT</pubDate>
-      <description>🚨 4,000+ fake agent skills just took over the skills.sh leaderboard JFrog found a campaign pushing a Windows infostealer through the directory&apos;s &quot;Hot&quot; list. • 3,778 skills on 33 free surge.sh sites, with about 101M fake-looking installs • It steals browser passwords, cookies, wallet data and Steam/Roblox sessions • A new wave of 1,270+ skills now ships from GitHub repos The #1 trending skill is part of it.</description>
     </item>
   </channel>
 </rss>

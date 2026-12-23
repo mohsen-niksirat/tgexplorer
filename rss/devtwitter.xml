@@ -7,6 +7,51 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>سازنده Claude Code می‌گه «تکینگی نرم‌افزار» رسیده و دیگه رودمپ بلندمدت ندارن بور…</title>
+      <link>https://t.me/devtwitter/14510</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14510</guid>
+      <pubDate>Wed, 23 Dec 2026 18:30:49 GMT</pubDate>
+      <description>سازنده Claude Code می‌گه «تکینگی نرم‌افزار» رسیده و دیگه رودمپ بلندمدت ندارن بوریس چرنی، سازنده کلاد کد، می‌گه رسیدیم به جایی که ساختن نرم‌افزار از برنامه‌ریزی براش سریع‌تر شده؛ یعنی ایده رو می‌دید به AI و قبل از اینکه تصمیم بگیرید قدم بعدی چیه، نسخه‌ی کارکردنش آماده‌ست. به گفته‌ی خودش، وقتی کلاد کد فوریه‌ی ۲۰۲۵ اومد، کلاد فقط چند درصد از کدهای mergeشده‌ی Anthropic رو می‌نوشت؛ ۱۵ ماه بعد شد بالای ۸۰٪ و امروز نزدیکه ۱۰۰٪. یه مهندس محصول هم حالا به اندازه‌ی ۱۰ تا ۱۰۰ مهندس چند سال پیش کار درمیاره و خودش بیش از یه ساله یه خط کد دستی ننوشته. رودمپ شش‌ماهه‌ی تیم هم اول توی ۴ تا ۶ ماه تموم شد، بعدی توی ۲ تا ۳ ماه و آخری فقط یه ماه طول کشید؛ برای همین کلا رودمپ بلندمدت رو گذاشتن کنار و می‌گه گلوگاه دیگه کد نیست، قدرت تصور خودشه که قدم بعدی چی باشه. منبع: https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/ @DevTwitter | &lt; Mohsen Hashemi nejad /&gt;</description>
+    </item>
+    <item>
+      <title>کد وضعیت HTTP 402 بالاخره پس از ۳۰ سال با ورود هوش مصنوعی احیا شد کد وضعیت HTTP …</title>
+      <link>https://t.me/devtwitter/14509</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14509</guid>
+      <pubDate>Wed, 23 Dec 2026 18:01:01 GMT</pubDate>
+      <description>کد وضعیت HTTP 402 بالاخره پس از ۳۰ سال با ورود هوش مصنوعی احیا شد کد وضعیت HTTP 402 که از سال ۱۹۹۷ در استاندارد HTTP/1.1 معرفی شده بود و سال‌ها با برچسب رزرو شده برای استفاده در آینده مسکوت مانده بود، اکنون با ظهور ایجنت‌های هوش مصنوعی (AI Agents) کاربردی واقعی پیدا کرده است. پروتکل x402 به عنوان یک اکستنشن برای این کد طراحی شده است تا امکان پرداخت خودکار را برای ایجنت‌ها فراهم کند. در نسخه دوم این پروتکل، سرور شرایط پرداخت را در هدر PAYMENT-REQUIRED ارسال می‌کند، کلاینت درخواست را با یک پیلود امضا شده در PAYMENT-SIGNATURE مجدداً ارسال می‌کند و نتیجه تسویه حساب از طریق PAYMENT-RESPONSE گزارش می‌شود. کوین لِفو (Kevin Leffew)، از نویسندگان x402، توضیح می‌دهد که برخلاف انسان‌ها که تمایلی به پرداخت‌های خرد (Micropayments) ندارند، ایجنت‌های هوش مصنوعی هیچ‌گونه تعصب شناختی در این زمینه ندارند و می‌توانند تصمیمات اقتصادی منطقی را درون محدوده‌های بودجه تعیین‌شده در Context Window اتخاذ کنند. - حذف چالش‌های کلیدهای API و OAuth: سیستم‌های احراز هویت سنتی برای انسان‌ها طراحی شده بودند و در تفویض اختیار، شناسایی و ابطال دسترسی ایجنت‌ها با مشکل مواجه می‌شوند. پروتکل x402 با رویکرد Headless و سمت کلاینت (Client-side)، امضای تراکنش را در لحظه درخواست انجام می‌دهد. - پایان فرآیندهای تسویه حساب انسانی: ایجنت‌ها دیگر نیازی به رندر کردن DOM، پر کردن فرم‌ها یا طی کردن جریان‌های پرداخت انسانی ندارند و مستقیماً می‌توانند ابزارها و منابع ابری را خریداری کنند. - تشکیل کارگروه‌های تخصصی در بنیاد لینوکس: نسل جدید پروتکل x402 3.0 با همکاری شرکت‌هایی نظیر کلادفلر، گوگل، ویزا، مسترکارت و استرایپ در سه حوزه هویت (Identity)، پذیرش کارت اعتباری و مالیات در بنیاد لینوکس (Linux Foundation) در حال توسعه است. در آینده نزدیک، کسب‌وکارها به سمت ساخت محصولات Agent-First حرکت خواهند کرد تا ایجنت‌ها بتوانند به‌عنوان تصمیم‌گیرندگان اقتصادی، ابزارهای خود را انتخاب کرده و هزینه‌های آن‌ها را مدیریت کنند. HTTP402 x402 AIAgents APIs Fintech https://shiftmag.dev/http-402-x402-ai-agents-payments-13821/ @DevTwitter | &lt; Vahid Nasiri /&gt;</description>
+    </item>
+    <item>
+      <title>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روز…</title>
+      <link>https://t.me/devtwitter/14508</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14508</guid>
+      <pubDate>Wed, 23 Dec 2026 15:33:13 GMT</pubDate>
+      <description>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ 🚨 اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ فقط ۱.۹۹۹.۰۰۰ تومان⁩ 🆙 ‌‌⁧ ✔️ «گارانتی» در برابر مسدودی! ⏳ تحویل در حداکثر پنج دقیقه! 🔥 راستی مدل GPT-6.3 Astra هم داره:) 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
+      <enclosure url="https://cdn4.telesco.pe/file/WL9EKFZ97UVjLgAbJEpv8yOb_hphBC6TgzQd8uqEiKp7tZ3UsRT1ypT6REHKZgDNbkGhxfzNaD1U0Mt6hMOMt0qxlgQkpOyV40U7gducD7kmVnec-dPynWP6jGSGwCSmkUJDd2C90WpCVCNWP6nEGYqBA2qSpNlZ1kNSsLjsh4l_rpOX3WLUVEu8EthuMUGw1EZdoXDPPtwR1IbSXmWDy_MF7aZRkEkfClFQklaxj1PUsfFIHfLGSO3O3bPMJujq0L6ekOwE5FM5mJ28RZ0AMivRhGBfbXd70ioUTLzzUj1yTAD85UQjQ5BIxcPWAbh4mPwuT7TRTT8vJzL92OLXCQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>بالاخره یه ریپو کردم جایگزین xcode توی لینوکس و ویندوز https://github.com/xtool-…</title>
+      <link>https://t.me/devtwitter/14507</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14507</guid>
+      <pubDate>Wed, 23 Dec 2026 15:10:24 GMT</pubDate>
+      <description>بالاخره یه ریپو کردم جایگزین xcode توی لینوکس و ویندوز https://github.com/xtool-org/xtool @DevTwitter | &lt; raa&apos;s /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/sGDKo81bX-7PY0ejPx_eT7jMARGdf88G1vM6C04Xf1Ywe4kkSSMQadvCf_-_Nn5PzQd4-PL2ZnMOYs7DPnYRn9UJxEOrGcVlM_bt00p1kHVD5pH3tXmO3ZevCIGsN7Lz_CQVA8x1EY6BEnQcTVNihi8CLn-mKOOpAlMtZmRUB5FqLuHBxG15JJdbzmfb1X9QWeTvyfIjUK6RTNYsLl4AY2v4yPkdXCef2qIli4ofaypCcc9JQq0cJ_pK81L1-ng6-s3pFc-EG0ks18zb9skgQ9MNx6qAUtA1SETZm9JDcuj1Iu_fCTmKWeX24dXi1XdnH7-vYtD7ZpW3AREBPDGssg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>زبان جدید به اسم Blood ترکیب سرعت C و C++، امنیت حافظه Rust و تجربه توسعه ساده‌ت…</title>
+      <link>https://t.me/devtwitter/14506</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14506</guid>
+      <pubDate>Wed, 23 Dec 2026 14:50:17 GMT</pubDate>
+      <description>زبان جدید به اسم Blood ترکیب سرعت C و C++، امنیت حافظه Rust و تجربه توسعه ساده‌تر و مدرن‌تر. به چه دردی میخوره: - ابزارهای خط فرمان (CLI) - سیستم‌های بک‌اند - نرم‌افزارهای Native - موتورهای پردازشی - اپلیکیشن‌های دسکتاپ - برنامه‌های WebAssembly https://blood-lang.org/ https://github.com/anomalyco/blood @DevTwitter</description>
+      <enclosure url="https://cdn4.telesco.pe/file/oQcIiMkx0D1JE0I-J7w6_6uol0er_zbpoAla1wKat6nr1jerK065BMFYJ9MQbTMDawD5ho33AIjAZWUUK-6rPZiSEnfeqrhxAfooR2O5xHnW2FPO4nAu5k1FVxlhCj826QE0MUjV8nyL4mbW7U1QvureCOoaKQl_ZN1uSKBffTWlPShCgK3rJPF9icjZytI7EURFpleKVTJm5LGoJRW77t48XFkMhtdwbba8mkDkZCVF9rFu2Xhhr06WbLl-VMxNDznFh6Pmn1c5I6Qz2pUE6MeRDPOLCUxKFjaK1Idp5cL-jdZiPHsMlibX7Ao8lEF2M5-BmIGwArBbPzQ-4tDk2g.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>با Ghostdock می‌تونی بدون کارت بانکی سرور⁩ رایگان آلمان بگیری :)) ۲ هسته، ۴ گیگ …</title>
+      <link>https://t.me/devtwitter/14505</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14505</guid>
+      <pubDate>Wed, 23 Dec 2026 14:31:09 GMT</pubDate>
+      <description>با Ghostdock می‌تونی بدون کارت بانکی سرور⁩ رایگان آلمان بگیری :)) ۲ هسته، ۴ گیگ رم و ۵۰ گیگ دیسک با Docker⁩ و SSH⁩ ماهی ۲۰۰ ساعت اجرا، با خواب خودکار بعد از ۱۵ دقیقه بیکاری. پلن ۸ هسته و ۱۶ گیگ رم رو هم می‌شه ۱۴ روز رایگان و شبانه‌روزی تست کرد. https://ghostdock.ai/ @DevTwitter | &lt;Nexouya/&gt;</description>
+    </item>
+    <item>
       <title>❄️ RAYKA | کمپین ویژه زمستان هوا سرد شده، ولی هدیه‌های رایکا هنوز داغن! این زمست…</title>
       <link>https://t.me/devtwitter/14504</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14504</guid>
@@ -67,7 +112,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14497</guid>
       <pubDate>Tue, 22 Dec 2026 19:31:54 GMT</pubDate>
       <description>🔥 اشتراک ویژه برنامه‌نویسان و توسعه‌دهندگان | Gemini &amp; ChatGPT 🔥 دسترسی کامل به مدل‌های پیشرفته و پولی (Paid) بدون محدودیت: 🔹 پلن ۱: اشتراک ۱۲ ماهه اینوایت فمیلی (Gemini) ▫️ دسترسی به نئون و هلیوم در جمنای ▫️ دسترسی به هلیوم و هیدروژن در آنتی‌گرویتی ▫️ ۵ ماه گارانتی 💰 قیمت: ۳,۰۰۰,۰۰۰ تومان 🔹 پلن ۲: اشتراک‌های ChatGPT ▫️ حذف محدودیت‌ها و دسترسی به آخرین نسخه‌ها (GPT-6 Astra، Image 2.5 و...) ▫️ اکانت آماده (۱ ماهه): بدون گارانتی ۳,۱۰۰,۰۰۰ تومان | گارانتی‌دار ۳,۸۰۰,۰۰۰ تومان ▫️ تیچر K12 (۲ ساله): ۳۰ روز گارانتی | ۵,۰۰۰,۰۰۰ تومان ▫️ اکانت شخصی (۱ ماهه): فعال‌سازی روی ایمیل شما | ۵,۷۰۰,۰۰۰ تومان 🔥 طرح ویژه | CHATGPT GO (۳ ماهه): ▫️ دسترسی به کدکس (Codex) | ۱۵ روز گارانتی | تعداد محدود 💰 ۴,۵۰۰,۰۰۰ تومان ⬅️ فقط ۳,۵۰۰,۰۰۰ تومان ⚠️ موجودی محدود! 📩 جهت خرید و مشاوره پیام دهید: 🆔 @Gonlineeee</description>
-      <enclosure url="https://cdn4.telesco.pe/file/TyOjAP5v2EAsa6e40UO6-PXQjPkJmIHVliWLU8PIbIx-gMAScUWnbMZVLG2-YkolnQfyzZMYZ6I6rhbSCIjaEXupRapmmlJ9XyUCTFvOx8c8wMqnYRWC-1PWAF5XcwT6-9Xh_ZHNvhm35C1Zl28YDXKbIgjaNtFtNGpDjXkLMFVzDpVkhRDG95g1y6TyimMJGpgBQqfHGn7OfqCb2ZhCmCnx5wJgRwDg7RBknfvPY5HWdcM_ZanSTld_mYURdpSzQuT0yMBvjGKOKP1e1s9CWrQE3v1W5IdALMXyy_a90PW5ApMwEOeDFPfgBntIU22iQ_wokNDQ9OmjBovRKG5CCg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/c6wpSq6c3x2mphz6rDayKgTXh5VOTBGKoNMqJq9mcw25k9M48w7X5WDPcvfyqUM-TV0lF2tIokwXHQqQN7vPMkYYqF4fOzhpEDo0G88wproGW4UWGEtS2Dx96OuOgpbjRfe13qAHu9K7dRfnUu109TjlF3-RzaqGOxBDRoNm3XyAlC96nVSOw4TRLN5N_X6t7_CRD3TTS91KLiP4KaPb8IWbz97dvysFDa9PdqafWnqLNR1Xc7iJU6FHbqpb_My2gvVqgCQdNRLNneGqcOq8275sjHBJjS-yVfMJOe3dl3lFJWYm5nsqYV5Lp3tKNUPjMoXgD9s-u1Yy_7m0C-FZYw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>#میم_شبانگاهی نتونستم لذت این محتوای فاخرو تنهایی ببرم @DevTwitter | &lt; cloner on…</title>
@@ -75,7 +120,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14496</guid>
       <pubDate>Tue, 22 Dec 2026 19:15:00 GMT</pubDate>
       <description>#میم_شبانگاهی نتونستم لذت این محتوای فاخرو تنهایی ببرم @DevTwitter | &lt; cloner on X /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tBDeJNYNzkK6hY8WvEsi4nwKjTM7Vu-brOi9MU0Us-PDsdNzAsv1QChXN3j6SwsvCrCGXqub9TKsWDOqPPd13LOg5aDCvY2qZsZo5BC13IO-AZUPoIHvl6srDZjqfP3XYl3kUfErnuywLm9xXPqvQBU5rlEd-fFLvx7c_Sxmmjub_6I951np0dEUK8wz-LALHJI-o1frE-wUm0lH6CygOVjw-YWepWAJPHCkOqanWZfnedoqB8XNhdGonpGfQUFtIeJ1dQN4BZxoPebm5u1_36LyTsMdn5h3XxoYhMCsncuLrdd4Q2Vs1GUxnN8H9vgdUCC1pQbRYLUUR5U6kHPBYw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/KdRj-KBea6DFugFWcXy5iAAlpTOb4n-APMBiXpwP-EK24y9Ua2EWhTmMDRViwfTXDykUdSUOHPLbLL8b4jM5onFcAmsBXJmjJh1a1ZCP9pyMoRwrdPlrzDNU9QiS5HbFM5lCgGHTEkxYMb1oFa7BXK2vLAqU86nfvPLyDAr3vvB5fFY7rTX7v6_UObMJOByY85EnwSvtAXt9Epz6odHJDlGcfAIIVBI6vyzQnJkUIxfu3NqyqQRN08eAtJCLLnylAtoFCPU9EOBbnMYgRNJrPKRklonfqx_fqk-HkMCidiFkxMG3ttkkdCsSoU-QHzTRdaFNAfbB0MTawMqTKWt-_g" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>#میم_شبانگاهی @DevTwitter</title>
@@ -83,7 +128,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14495</guid>
       <pubDate>Tue, 22 Dec 2026 18:32:05 GMT</pubDate>
       <description>#میم_شبانگاهی @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/enxSsuEMtmuD9aS31dB9YICTVkMJLoLlSoC1Z2L55XEHxCIsLfeUnhfWPpy42BPN03sBomRb3h3Xxb_Ryv7YOn_mQVcCr0MqFJRcraeFYUvydRSQZf7S0AYOblgMbQ2vzIKerfrDPOloeCkBT05zqlSvVR7kzhedcXp1QsPp1bfG0JjcWTS3O7HOSxo7UnJcKlNDxvFemholxkhiNYZX2NWKeBrDkdJiy4YPjCfypdkug-wR_rRCLer0Hq3iCQWFISR9impsX38MeaYHzePvTErMrVouij2jBaLDmm3gAputVPB1EyG4TJQIzmNT_V4xhbfDrJyYS-vF0rxR5q_hEQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Xcl5KmuSaQvwVbyCZLkei7IfNha1LoyviwemlhcVf9DTiJNRqFCscCpzdzKxbPrkEIox8f6VcUXvcL8OagjuH1povUAuFnuvXUM-aikOjWFRx2oezugT2zSh6XzdVIA615waWnNl_dI8h5PReK-itSPII5ex-bmyaEbziODUSQ6Z5EoQ2TochxPyOj36fxwxNJctwrlm5erFUAJC-coeR9Wv89xkHwQM8_GXdXfdjhpe4XuQNGSQ0MddmZZ1-HIxOnUB2hjuu9_D3mXLWECOoDR12n7jnXmBdFaBqTrU24s4cGh6sDXl5odBQJDKougQ_pzDNAg1XaxQPaUCtDioNg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>اگه توکن اضافه آوردید و دوست دارید مثل من دیووانه خطاب بشید ی oci runtime (میتون…</title>
@@ -91,7 +136,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14494</guid>
       <pubDate>Tue, 22 Dec 2026 17:38:01 GMT</pubDate>
       <description>اگه توکن اضافه آوردید و دوست دارید مثل من دیووانه خطاب بشید ی oci runtime (میتونید به‌عنوان backend برای continerd استفاده کنیدش) با fortran زبان ساخته شده سال 1957 نوشتم https://github.com/metantesan/fortrun @DevTwitter | &lt; hikari /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/UAvTef19wloLznkK3c_4rua6q7qFC3ayf5YizBpvxDVXZKgb2p1fj_MXgZiqv5qtH2Sm7hnaWn0qRKCG1Dn9Vhi8yY1wm0PQj1j-j4YpRPUz9TkXujOshlCBfBJ2WR7zCHm_dJ79MGuNKHKPYGqzM5r6ErKxNlgR6qSUOsZxnWFbqOWdAS6JL3gXjOnp65GeIQGLXnZ09TIiAedgOiCcdmf-R9s46z7M7oKkkkDTgBBUQDy_wwo4TWq-QAL19K19_Vm2IJ53pkK5EqGOaJ10_U9YAdDnzqzq-ppbJe4zNCjcPen7ejB2uQ7mmtKy4lJh_U-D8UI6KQEnX8f0xwuz9Q.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/A2IhQsRo5YhLpZHdXWDJsis3MuXHejqWaVwl6hb-qO7sFcyQBGYkCQsv33ssZYHwkkFRrHYJ_FCkAPVlspLPp5IJ8sb9XuToy3c-4HbsohOl-W55hqDWde2F9bfsDsYf9QtBKcEG-NesQuRe-5fJjwmPkBpTEz6yaVm2oREN_gh9gdd82IIJtJQzKf62DM_N49MGetDo1ypZ2x5-2oWthl1g9dpdvWUSnHA_judtHURciV-crYFktpx_72oNCy7RFxJs6sDQuCbsMKT2rSAlknPmr88vKYzkMDpiHYjJsJR6vT2DYrGymu_EVd6aOyDu5DDlEdGm_GJhDj7ygMIMgg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روز…</title>
@@ -99,7 +144,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14493</guid>
       <pubDate>Tue, 22 Dec 2026 15:38:53 GMT</pubDate>
       <description>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ 🚨 اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ فقط ۱.۹۹۹.۰۰۰ تومان⁩ 🆙 ‌‌⁧ ✔️ «گارانتی» در برابر مسدودی! ⏳ تحویل در حداکثر پنج دقیقه! 🔥 راستی مدل GPT-6.3 Astra هم داره:) 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
-      <enclosure url="https://cdn4.telesco.pe/file/VjFsnZVM_OtpJM-kG7Lq3J00m3kHS1GVJqob0vG09dI7MU1XysjVcdZ2B_IzzbZ0lA5qhEZdbwKfMZ43EXaaCYKzDTr5z_zZ77tMxfJdufF6kaDd7SNzwcyHK2OmC2e2bOSQv1J-_iWL6BG5Asa5OAY1sBrKciCk2GXkayaGwgZS2uXHiLKQqyMdmva_JeVjrmGKWZPZvkCpPTnGbUyz24pOa-5VUC7w_OcnddvTvw-djTG0uNd6aUqZWlaeMdKSZWg6ChA9wrxSiOWYGUuDqpeVnXLZDkcBE-EZt8GI4sKzUr4fGlN0OFDAD4AbOp82gsG86sT9sxID-zAosgeDZQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/X07U-qS3lM6-IGzCkuny1YrlIj30qcGO_B8fkfQQHQhM76rMQTor4pcuZpSvoJJIyFj76tNGjXQwefIYyebRADdKBY69AiVotCDlczjKQKc1uonsUs6Rx8W5StrkACNuU8Mhwn1cxCwlAl84hTBZbWyE_1DteSPzJEKT21eNDlkm-xKm9K0D4gGHIhJWCTBPw0cK3RaK9X0FpLHEZRDPvJVeTDqbyzfg_M2A1QuGY8RDOzisE7DDpiOY5jcwTxfEVGnZzWyvEIo_3ISHDIHpGCz2gelWcS9Z-A5-2kixcmA8-faXk4tphwk7sUTMAIHuMPH_U5k8_Q8fW4bf_hLbZQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>کلاود Opus 6.5 می‌تونه با دوربین آیفون CD و صفحه‌ی گرامافون رو بخونه و موسیقی پخ…</title>
@@ -107,7 +152,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14491</guid>
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <description>کلاود Opus 6.5 می‌تونه با دوربین آیفون CD و صفحه‌ی گرامافون رو بخونه و موسیقی پخش کنه @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/npVdxS5DS8O-8mnL9Pjer6UILRWC72MotMnWw3L_TalbjEvPmfgqlLebWIKlGTRa1qor8Oby69E3hX2cdASTDzuNraVGb7ZNsKrJS_pjmXZCO4lrZZZ1GaSwWx_i7oHBpDekBYwyPgw-1sSDtyXsWc5NJhgs3dD7FP7pjN_skKV_Icpwwoh1W1yW1bcyPLGzsoi3ABxUw7doe0q0dZ-Q4neYK25lfjgozD9CD1oGNxn-cu2YZKhx7oIgyupn6JZjNFeyEi_tdzgFwsqAu2vkFIH2gzyT5FGlX94k2hTXY5DXDwD22zhvXg8haaC_B3nIxO2RWOY4Yb4cEYB9i2WeLg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/BX-1ChxT66LLF7tVz4LE7FwP9j7lpm50AxWgvuqVqthu1ifthGVdLTu5zNNJ9dyOQDKZhtKBj03vdz6qhxYznALqSDKCFF7bFVqib2yrgR0O2qYj-yj12CIPlyEuiW1Dvrk_1eLqhzQwuqdlCXC9uJnQy-EhOX7B9qfI2ITzf5dJutICjKnLjLKOpwi35jMpku05lzoM8vWXLr_w6A1Wr8p_4TcsSWYvE3t_R6dP-4_oY_BZ0zrW5aaZq8TZZRrh6Qj1WJFvvqzslPGYHE-mbMqxo-Xjf6Hi3C9a2xHQ3QJQYxCSaS6dgwIhz_cX5INpKnlvRfdLTX-nPcSXrcdt6A" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>از نظر میزان دغدغه: یکی دو روز وقت گذاشته تا بتونه GTA VI رو روی تست بارداری باز…</title>
@@ -115,54 +160,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14490</guid>
       <pubDate>Tue, 22 Dec 2026 14:30:00 GMT</pubDate>
       <description>از نظر میزان دغدغه: یکی دو روز وقت گذاشته تا بتونه GTA VI رو روی تست بارداری بازی کنه :))) یه دوستی این کامنت رو گذاشته: ادعای بازی کردن GTA 6 روی تست بارداری کاملا چرته. نسخه ضعیف‌تر GTA 5 اون موقع حتی روی کامپیوترهای ده ساله هم درست اجرا نمی‌شد، چه برسه به این میکروکنترلر در سطح دتکتور دود. بازی GTA 6 خیلی بزرگ‌تر و سنگین‌تره. چند سال پیش یه نفر ادعا کرد Doom رو (که خیلی کوچیک‌تر و سبک‌تر از GTA 6 هست) روی یکی از اینا اجرا کرده. ولی معلوم شد فقط از صفحه تست بارداری استفاده کرده و یه رزبری‌پای قوی رو بیرون از قاب قایم کرده که بازی رو اجرا می‌کرده. این آدم احتمالا فقط یه صحنه از بازی رو روی تست پخش می‌کنه، ولی خود بازی رو روش اجرا نمی‌کنه. @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/h7cpqyx8_gP1yA0dnH7zpN8s79P0Zfe5H42_oMALzUtxiHR_6fa3LGTdGzLu7ynN_tWbaQI8KCU3TvYdQ_Mo_uA4xTVnsB-Amxm20qU4_KFCthx3yJxlkvhKr2m3z6RW2ChWfDnRjJnoZ4pf6Z6xr5NJ7qiWIX4fVbaNim3Yk9MWn4lxqlMSyj654l2qepM5dgtKlGR173eDgM5PcyzKTexb2tHczBq5itOibWm2CEUUdIMCaPBkNXvTD0r5aPm038AulF3LHHPvCBZoWi7aSVzbLjbjkFCK8g4q0rw6lVtvzQSJXU_oyFCBdnKamcORJzg-xUcNKW6wVhv5wnZrPA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔥 خرید اکانت رسمی Claude با ضمانت تعویض تا آخرین ثانیه! با اشتراک‌های اختصاصی C…</title>
-      <link>https://t.me/devtwitter/14489</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14489</guid>
-      <pubDate>Tue, 22 Dec 2026 13:30:00 GMT</pubDate>
-      <description>🔥 خرید اکانت رسمی Claude با ضمانت تعویض تا آخرین ثانیه! با اشتراک‌های اختصاصی Claude از فلاکس مارت، بدون نگرانی از هزینه‌های متغیر API، روی توسعهٔ پروژه‌هایتان تمرکز کنید. 💎 چرا فلاکس مارت؟ 🔸 اشتراک رسمی و اختصاصی Claude 🔸 ۲۵٪ ظرفیت بیشتر در هر نشست نسبت به اشتراک شخصی هم‌رده 🔸 دسترسی به مدل‌های Opus ،Sonnet ،Haiku و Fable 🔸 هزینهٔ ثابت ماهانه، بدون پرداخت بابت هر درخواست 🔸 مشاهدهٔ میزان مصرف و زمان بازنشانی سهمیه 🔸 امکان ارتقا از Pro به Max با پرداخت مابه‌التفاوت 🔸 سازگار با تمامی ابزارهای رسمی کلود از جمله Claude Code، و همچنین ابزارهایی مانند Codex ،Cursor و OpenCode 🛡 ضمانتی که تا آخرین ثانیه اعتبار دارد! حتی اگر در آخرین روز اشتراک، اکانت شما مسدود شود، در چارچوب شرایط ضمانت، آن را رایگان جایگزین می‌کنیم. ⏳ تمام زمان انتظار برای تعویض به اعتبار اشتراکتان اضافه می‌شود و در صورت عدم امکان جایگزینی، هزینهٔ روزهای باقی‌مانده به شما بازگردانده خواهد شد. 🚀 وقتشه با خیال راحت کدنویسی کنید! مشاهدهٔ قیمت‌ها، مقایسه و خرید اشتراک 👇 🌐 https://fluxmart.ir</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cC3MAzflAnPpzfrp1Nmg37zg5FHrOx0-XHWJIOlM5NOG1_Ll4B7Mq4H5aeT0jRP2yjNLfB8Cqa1qMPwsjQgJQVsT5o0pvoCNucnqR18Xu6RLYy89C_GI3IQ02BeIVAAgjBOdYYEYPldoF82ZHXnOvDxvuATMBDRkooNmJLk-DhH3JYgsbWOiJNyYsx2XoQdgyToT7C1KzccPV2Bk7kdtNRZWJ3OJLHk2VFycViNd9bfPVArfITWg3Lmmm3vGJAjZCzv1TChupoK1YXE88bgjL61ka7Co-bnGe1sQGrL89K_UEleOOdI7qtkZNFqRmlANwIJYK7mQ1TJXR_OEOaxUbQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یه برنامه‌نویس کاشت گوجه‌فرنگی رو به Claude سپرد! کلود با کمک دوربین و حسگرها، ه…</title>
-      <link>https://t.me/devtwitter/14488</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14488</guid>
-      <pubDate>Tue, 22 Dec 2026 13:15:00 GMT</pubDate>
-      <description>یه برنامه‌نویس کاشت گوجه‌فرنگی رو به Claude سپرد! کلود با کمک دوربین و حسگرها، هر ۳۰ دقیقه شرایط گلخانه رو بررسی می‌کرد و آبیاری، نور، دما و تهویه رو تنظیم می‌کرد. بعد از ۱۰۰ روز، بدون دخالت انسان در مراقبت روزانه، تونست ۶ تا ۸ گوجه‌فرنگی رسیده پرورش بده! @DevTwitter | &lt; Moslem Taghizadeh /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qtM__vUzjEEcwgukn87PUFrJTBt1dyhTMqepFjYrzGZHtADSMUuM20_GTjluPiA0umD3u_dGgEPR4UOpbhE_bATyyBhKRj_mGNSqPkWNIIrIRt3WiCqICbelBA-hmtyvDx8rH-thDk3T8fXkE7QplUhF-V_vjIfaOartQ-oTRx_40Pjo5fjrK1_ysNWYXcFkgTazvMUpZgmOkTHwly5aljJlxKKTII65Skao1ByQACF8sMDYE7goS5AcL1M6a8gf2x8l-5iLJ_zVsJElbq8EEBVvbROmEAlsl1-0Djf6qb-3rd9_JUBwC-OIoui18M_LXeSluyVeXPYxDY8syWj8mQ" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>ایجنت‌های OpenAI که قرار بوده یه چیپ رو بهینه کنن، به اینترنت دسترسی پیدا کردن و…</title>
-      <link>https://t.me/devtwitter/14487</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14487</guid>
-      <pubDate>Tue, 22 Dec 2026 12:46:00 GMT</pubDate>
-      <description>ایجنت‌های OpenAI که قرار بوده یه چیپ رو بهینه کنن، به اینترنت دسترسی پیدا کردن و تو ٢روز شعر گفتن، آهنگ ساختن، یه مدل آموزش دادن و بهش گفتن دخترمون! عروسی گرفتن و کارمند OpenAI رو هم دعوت کردن! تست‌ها پاس نمی‌شدن ولی ایجنت لید کار رو ول کرده رفته عروسی :)) https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ @DevTwitter | &lt; Medi /&gt;</description>
-    </item>
-    <item>
-      <title>🤖 برنامه‌نویس‌ها و علاقه‌مندان AI و تحلیل داده! یلدای امسال جایزه فنی بگیرید 🍉…</title>
-      <link>https://t.me/devtwitter/14486</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14486</guid>
-      <pubDate>Tue, 22 Dec 2026 12:15:46 GMT</pubDate>
-      <description>🤖 برنامه‌نویس‌ها و علاقه‌مندان AI و تحلیل داده! یلدای امسال جایزه فنی بگیرید 🍉 اگه برای کدنویسی، پروژه‌های دیتایی و یادگیری تخصصی دنبال ابزارهای هوش مصنوعی و یک مسیر حرفه‌ای برای درآمد دلاری یا استخدام در شرکت‌های برتر ایرانی هستی، تا جمعه ۴ دی هر روز ۱ شانس توی گردونه یلدای دانشکار داری: ✅ اشتراک رایگان پلتفرم هوش مصنوعی (اول AI) — ظرفیت محدود ✅ تخفیف ۱۰۰ درصدی، ۳۰٪ و ۲۰٪ بوت‌کمپ‌ها (AI، پایتون و جنگو، تحلیل داده، فرانت‌اند) ✅ ۸۰٪ تا ۱۰۰٪ تخفیف اشتراک اسکیل‌کمپ‌ها در کنار فال حافظ، کد جایزه امروزت رو همون لحظه بگیر؛ فردا هم دوباره یه شانس جدید داری 👇 ➡️ https://httb.ir/YRxom</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CCZWU7dyq7QMhSudQmgtDL_1nWY-V5Pop1WJ0rX3LxjVsbB05EWG4xHW0GiCW9ouQom3bmk_6Xpqvm084Bnavldf9NM8Kq-FkhfuhcL1IBTNeX_UVvdoaefn_W6ttKDUXchteBKnJBWIcela3zVRPsJ-e0T9iizlx-_zJtlyNBlT8fKVLSC2LBXuTr14GZBFQyh41sFGDrzseJWa47AtuY8-Ni3DR3Aey2WACuKSV4Lc0AieCSgXm-LGajD-Mv-oDmWtTzlvXHh1320MMl-Y9J2njNMBUJS7mD2sTUOeFXDGcKwb5FPP3N_-q9m3vTLXVUU6utAGL4m1zIQDoFVYVA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اگر با تعداد زیادی سرور کار می‌کنید، این ابزار می‌تونه مدیریت سرورها رو براتون خ…</title>
-      <link>https://t.me/devtwitter/14485</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14485</guid>
-      <pubDate>Tue, 22 Dec 2026 11:45:00 GMT</pubDate>
-      <description>اگر با تعداد زیادی سرور کار می‌کنید، این ابزار می‌تونه مدیریت سرورها رو براتون خیلی ساده‌تر کنه. یه ابزار به اسم SSHM توسعه دادم که می‌تونید سرورهاتون رو داخلش ذخیره و مدیریت کنید. امکاناتش شامل: - رابط وب و CLI برای مدیریت سرورها - ترمینال تحت وب برای اتصال به سرورها و اجرای دستورات - فایل منیجر برای مدیریت فایل‌های سرور - داشبورد مانیتورینگ برای مشاهده وضعیت و اطلاعات سرورها هدفم این بوده که مدیریت چندین سرور رو ساده‌تر و سریع‌تر کنم و همه‌چیز رو از یک محیط واحد در دسترس داشته باشید. لینک گیت‌هاب پروژه: https://github.com/parvvaresh/sshm @DevTwitter | &lt;Ali reza Parvaresh/&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jUlJz_i3lkD1VLCH817BWwx-bDkrSEy2tT_J85o54STyG__SMyX_elzP136b9F8BGswjR100B8XmPBN6qw1MOf67klsbZ-2sefuLHOR2dl9aqBF9-ERpSOCTzBUl-f5FWbmNwd1YW49bSQE0_DJ5DwkSN9Ms4nAYIFzOaZrUUp7OWVKt9OVTpmOTkRuG6dBCtuN5qTiEBXGNWVXvoHAOp9tmFkGftFyG06CCoH_4twVKfAWd1LoxbI5Un7skh-UVMVs8M06-QuUNy6hCQcvG8Fp0wwuHqcU8fOf44Q50US3N0lGalhWQ4GF3mZgv158HsyfddCmWHZeFQpKT6eLpOA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>با توسعه سریع نرم‌افزار ها و سرویس‌ها خیلی زیاد بحث این پیش میاد که اگر وایب کد …</title>
-      <link>https://t.me/devtwitter/14484</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14484</guid>
-      <pubDate>Tue, 22 Dec 2026 10:30:00 GMT</pubDate>
-      <description>با توسعه سریع نرم‌افزار ها و سرویس‌ها خیلی زیاد بحث این پیش میاد که اگر وایب کد میکنی امنیت اون سرویس پایینه ( و درست هم میگن) چند تا از رایج‌ترین سوتی‌ها و باگ‌های امنیتی همین موارد زیر هست از گذاشتن کلیدهای API وسط کد و باز گذاشتن RLS در Supabase گرفته تا اعتماد به قیمتی که از سمت کلاینت برای پرداخت میاد، ذخیره‌ی توکن توی localStorage و نبودن rate limit روی اندپوینت‌های AI و ... این اسکیل کارش همینه محصول شما رو Audit میکنه و میگه کجا ها باگ امنیتی وجود داره که چک کنید https://github.com/raroque/vibe-security-skill @DevTwitter | &lt; Navid /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/MmPVJqV0wN68yztAjc_PE7Y_mkNBMs8gDQT2B9uERFV1Pw8jXLV7k7d_oYRYwOLqch0vwEcZTEv8MEIoSsQ_UvfoaNIfnQF6_Pb90FLH40AyxZEoT-DltO-dgQwrS8N5hXmRLVIEl2gF6WqIHjNEAWRsf9WLXarZEno1zMdDbnebRWsEDBHsFCTrAiiuhlkQWk2YA4qE3DdGaMeUpuTgtsBK7Wyrixm1q9bJC-cleDWDBmQESoTrcEZpdXaoR3ig2mlzUaKdFUBG9Z7EnXot2jAF60_6IkU2yjOMrvxEUiRYHMnTloq-ZsYyWrIquaYhRxY9jihKSIHyKkfEEwJSOw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/J0kLIprw4EfnKdvipUgVybtG6viPEupFWk_y-X_bO7vtC4P7R2Nic-yBys4DhNfi_BrQar7kU0KMkvc3CtFixKr9uKp9_OLrlDplqiNMQ9m5qLmswZ8VV4l5kJXFLcNJ3o8miYNuJ-AHWCV6rekqVHb7bgeyIdnmMKsm-T7LfcBczAAZkz9Qs1lqOkN6jtXIeP5HP4B-7HTOCTmblni_f769tRlzWHmgGt8jGGf8at7wBARb6mLBEzlaPYfXIsfcw1PRnJFI6ZUFAsR5MRBnV_HUaRDWcyrULqGaT0vSG40x5-T7HbcJZjubcQ9ePv4ouPSzwen-_nvfaR99vW8OIA" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

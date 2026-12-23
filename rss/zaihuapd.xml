@@ -7,6 +7,41 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>华为鸿蒙系统被曝内置“遥遥领先” Emoji，安卓和 iOS 无法正常显示 博主“鹏鹏君驾到”12 月 24 日前后分享了华为鸿蒙 HarmonyOS 系统的一…</title>
+      <link>https://t.me/zaihuapd/45965</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45965</guid>
+      <pubDate>Wed, 23 Dec 2026 16:31:43 GMT</pubDate>
+      <description>华为鸿蒙系统被曝内置“遥遥领先” Emoji，安卓和 iOS 无法正常显示 博主“鹏鹏君驾到”12 月 24 日前后分享了华为鸿蒙 HarmonyOS 系统的一个小彩蛋：“遥遥领先”Emoji 表情，并称“听说”只有鸿蒙手机才能看到。 不同平台的显示效果存在差异。据 IT之家观察，该表情在鸿蒙手机上可正常显示，网页端无法看见，安卓端显示为空白，iOS 端显示“？”。 IT之家 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🍎 苹果发布 iOS/macOS重要更新，修复可致网络流量被截获的漏洞，波及 27.3.1 之前的 iOS/macOS 苹果于 12 月 21 日发布多个设备…</title>
+      <link>https://t.me/zaihuapd/45964</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45964</guid>
+      <pubDate>Wed, 23 Dec 2026 15:58:28 GMT</pubDate>
+      <description>🍎 苹果发布 iOS/macOS重要更新，修复可致网络流量被截获的漏洞，波及 27.3.1 之前的 iOS/macOS 苹果于 12 月 21 日发布多个设备全系列系统更新，主要修复了证书验证漏洞 CVE-2026-114015。苹果表示，处于特权网络位置的攻击者可能借此截获网络流量，新版本已通过改进证书验证机制予以修复。 次日，有 GitHub 用户向开源代理工具 mitmproxy 提交了 #8731 号拉取请求，拟加入对该漏洞的支持。相关内容称，攻击者可借此对 27.3.1 之前版本的 iOS 和 macOS 实施中间人攻击。鉴于已出现针对该漏洞的工具化利用尝试，建议受影响版本的苹果用户可将系统升级至最新安全版本。 Apple Support | GitHub 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>PS5 越狱攻至 14.23 固件，约 20 秒完成破解 近日，PS5 破解开发者 BreadJS、Ascend 和 GK1899 放出越狱工具 ElNino，…</title>
+      <link>https://t.me/zaihuapd/45963</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45963</guid>
+      <pubDate>Wed, 23 Dec 2026 15:34:32 GMT</pubDate>
+      <description>PS5 越狱攻至 14.23 固件，约 20 秒完成破解 近日，PS5 破解开发者 BreadJS、Ascend 和 GK1899 放出越狱工具 ElNino，借助 WebKit 漏洞链，支持 14.00、14.10、14.22 和 14.23 固件，14.20 仍在适配。 演示中约 20 秒完成破解，可开启调试设置、运行自制软件，PS5 Pro 也有成功案例；适配新固件的 Kstuff 仍在开发，FPKG 支持待完善。开发者 Jordy 预告，另一越狱 CLANKER 将于澳洲圣诞节发布，覆盖现有全部固件，完整支持 FPKG。 VideoCardz 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 智谱 GLM-5.4 开源：智能对标 2-3 万亿参数 截至 12 月 23 日，智谱（Z.ai）已在 Hugging Face 上线 GLM-5.4，这…</title>
+      <link>https://t.me/zaihuapd/45962</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45962</guid>
+      <pubDate>Wed, 23 Dec 2026 14:53:53 GMT</pubDate>
+      <description>🤖 智谱 GLM-5.4 开源：智能对标 2-3 万亿参数 截至 12 月 23 日，智谱（Z.ai）已在 Hugging Face 上线 GLM-5.4，这是其首个基于 Loop Transformer 架构的旗舰模型，官方称其智能水平可比肩 2 万亿至 3 万亿参数模型。 官方把它定位为「泛化编程」的起点：以代码为底座，解决更广泛的任务。本地部署支持 SGLang、vLLM、TokenSpeed 和 Transformers，也可直接调用 Z.ai 平台的 API；Hugging Face Jobs 则支持微调、批量推理、跑基准测试和生成 4-bit 量化版本。 Huggingface | 智谱公众号 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>我国生成式人工智能用户规模达 5.15 亿人 中国互联网络信息中心发布的《生成式人工智能应用发展报告（2025）》显示，截至 2025 年 6 月，我国生成式人…</title>
+      <link>https://t.me/zaihuapd/45961</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45961</guid>
+      <pubDate>Wed, 23 Dec 2026 14:34:55 GMT</pubDate>
+      <description>我国生成式人工智能用户规模达 5.15 亿人 中国互联网络信息中心发布的《生成式人工智能应用发展报告（2025）》显示，截至 2025 年 6 月，我国生成式人工智能用户规模达 5.15 亿人，较 2024 年 12 月增长 2.66 亿人，用户规模半年翻番，普及率为 36.5%。 报告显示，40 岁以下中青年用户占比达 74.6%，大专、本科及以上高学历用户占比为 37.5%。在应用场景方面，利用生成式人工智能产品回答问题的用户最为广泛，达 80.9%。截至 2025 年 4 月，我国人工智能专利申请量达…</description>
+    </item>
+    <item>
       <title>上海将向 AI 初创微型企业发放词元补贴，每家最高 5 万元 上海市近日出台“沪十条”配套措施，将依托 OPC 社区向以人工智能驱动经营的初创微型企业（OPC）…</title>
       <link>https://t.me/zaihuapd/45960</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45960</guid>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45945</guid>
       <pubDate>Wed, 23 Dec 2026 01:43:20 GMT</pubDate>
       <description>标普将英伟达长期信用评级下调至 AA-，展望为负面 标普全球评级 12 月 22 日将英伟达长期发行人信用评级从 AA 下调一档至 AA-，展望为负面，理由包括内部控制重大缺陷、高管监督不足和持续进行的调查。英伟达股价当日收跌 4.6%。 标普称，英伟达业务和财务基本面依然强劲，但潜在的出口管制违规和相关调查带来信用下行风险。若调查结果显示公司声誉或业务前景严重受损，评级可能再次下调。 S&amp;P Global RatingsS&amp;P Global Ratings | CNBC 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>SpaceX 星舰第 16 次试飞回收整箭，轨道发射系统首次“一塔双收” SpaceX 星舰第 16 次试飞于 12 月 21 日从得克萨斯州 Starbase…</title>
-      <link>https://t.me/zaihuapd/45944</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45944</guid>
-      <pubDate>Wed, 23 Dec 2026 00:58:33 GMT</pubDate>
-      <description>SpaceX 星舰第 16 次试飞回收整箭，轨道发射系统首次“一塔双收” SpaceX 星舰第 16 次试飞于 12 月 21 日从得克萨斯州 Starbase 的 2 号发射台升空，12 月 22 日返回上面级，实现轨道发射系统首次完整回收。 超级重型助推器在 33 台猛禽发动机推动下升空，完成热分离和返航流程，并被 2 号塔的机械臂捕获，成为首枚完成发射与返回的 V3 助推器。星舰在轨部署 24 颗 Starlink V3 卫星，在太空飞行约 22 小时后点火再入，最终同样被发射塔机械臂捕获。 SpaceX 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🐶 谷歌 AI 订阅黑五提前开卖，最高五折 谷歌 11 月 20 日起至 11 月 26 日向现有 AI 与存储订阅用户提前开放黑五优惠：Google AI …</title>
-      <link>https://t.me/zaihuapd/45943</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45943</guid>
-      <pubDate>Tue, 22 Dec 2026 14:25:24 GMT</pubDate>
-      <description>🐶 谷歌 AI 订阅黑五提前开卖，最高五折 谷歌 11 月 20 日起至 11 月 26 日向现有 AI 与存储订阅用户提前开放黑五优惠：Google AI Plus 和年度 Pro 套餐最高五折，可试用 Gemini 4 Hydrogen 和 4 Neon 等新模型，并获得更多存储空间。 具体折扣取决于用户当前套餐。查看优惠 Vikas Kansal(@vikaskansalHQ) 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>SemiAnalysis 估算内蒙古数据中心承诺容量达 34GW，已交付约 4GW SemiAnalysis 发布报告称，截至 11 月，内蒙古数据中心承诺容量…</title>
-      <link>https://t.me/zaihuapd/45942</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45942</guid>
-      <pubDate>Tue, 22 Dec 2026 13:43:44 GMT</pubDate>
-      <description>SemiAnalysis 估算内蒙古数据中心承诺容量达 34GW，已交付约 4GW SemiAnalysis 发布报告称，截至 11 月，内蒙古数据中心承诺容量约 34GW，其中乌兰察布约 25GW。全区已交付和在建容量各约 4GW，预计在运容量在 2026 年至 2028 年间增至三倍。 电力输送是扩张的主要瓶颈。报告称，当地发电充足，但难以送达园区，预计 2027 年供电偏紧；在建专用电力设施按规划可支撑 7.6GW 负载，仍不足以满足全部承诺容量。 SemiAnalysis 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>清华毕业学子都去哪儿了？华为、比亚迪成最大赢家 昨日微博话题“清华毕业学子都去哪儿了”登上热门话题。清华校友总会“清华人”小程序注册信息显示清华大学 2023 …</title>
-      <link>https://t.me/zaihuapd/45941</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45941</guid>
-      <pubDate>Tue, 22 Dec 2026 13:13:44 GMT</pubDate>
-      <description>清华毕业学子都去哪儿了？华为、比亚迪成最大赢家 昨日微博话题“清华毕业学子都去哪儿了”登上热门话题。清华校友总会“清华人”小程序注册信息显示清华大学 2023 届本科毕业生中选择继续深造的比例高达 80.8%，而硕士生选择继续深造的比例为 12.8%。 就业方面，最受清华学子青睐的国有企业为中国航天科技集团和国家电网公司，而在民营企业中，华为公司和比亚迪公司占据了前两名的位置。 参考比亚迪披露数据，2024 年比亚迪校招总人数为 1.13 万人，其中硕博占比 67% 以上，校招研发人员占所有校招人数的…</description>
-    </item>
-    <item>
-      <title>美国堪萨斯州因失业保险系统遭 AI 网络攻击宣布进入紧急状态 美国堪萨斯州州长劳拉·凯利 12 月 21 日宣布该州进入灾难紧急状态，并签署行政令，临时放宽失业…</title>
-      <link>https://t.me/zaihuapd/45940</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45940</guid>
-      <pubDate>Tue, 22 Dec 2026 12:01:45 GMT</pubDate>
-      <description>美国堪萨斯州因失业保险系统遭 AI 网络攻击宣布进入紧急状态 美国堪萨斯州州长劳拉·凯利 12 月 21 日宣布该州进入灾难紧急状态，并签署行政令，临时放宽失业金补报期限，以应对迫使失业保险系统下线的 AI 网络攻击。 州劳工部称，2018 年 7 月 1 日至 2026 年 12 月 9 日申领者的社会安全号码、银行账户等信息可能外泄。攻击已得到控制，系统全面恢复时间尚未确定。行政令称，30 多个州的失业保险系统受到此类攻击影响。 堪萨斯州州长办公室 | KCUR - Kansas City news and NPR 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>

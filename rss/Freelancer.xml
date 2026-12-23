@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🔶 Anthropic Released Rattle, a Rust-Like Language With Proofs Rattle is a resea…</title>
+      <link>https://t.me/Freelancer/1164</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1164</guid>
+      <pubDate>Wed, 23 Dec 2026 14:05:20 GMT</pubDate>
+      <description>🔶 Anthropic Released Rattle, a Rust-Like Language With Proofs Rattle is a research language for writing programs that can be formally proved correct. Functions carry contracts stating what they require and ensure. These become proof obligations, and each compiler backend has to prove it preserves the program&apos;s meaning. ✔ Memory safety by default ✔ Aims for 10x faster debug builds than Rust ✔ Verified zlib demo: about 1.5x as fast as libdeflate (preliminary) ✔ Supports only x86-64 Linux for now ✔ Not maintained, has known holes, not for production ✔ Code: Apache-2.0 ▶ Open on GitHub For developers curious about checking code when LLMs write most of it. 💻 @internet</description>
+    </item>
+    <item>
       <title>🟧 Anthropic Launches Opus 5.6 and Sonnet 5.6 Claude Opus 5.6 and Sonnet 5.6 are…</title>
       <link>https://t.me/Freelancer/1163</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1163</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1162</guid>
       <pubDate>Mon, 21 Dec 2026 15:25:25 GMT</pubDate>
       <description>🆓 VoiceStudio: A Free Local Alternative to ElevenLabs VoiceStudio is a free, open-source desktop app for voice work. It runs fully on your own hardware and needs no account. It covers voice cloning, voice design, video dubbing, dictation, transcription and audiobooks in 646 languages. You pick engines in a Model Manager and download only the models you need. ✔ Clones a voice from a clean recording ✔ Designs a voice from a text description ✔ Dubs video with speech timed to the original ✔ Local API and MCP for automation ✔ AGPL-3.0 app, but default model weights are CC-BY-NC ▶ Open on GitHub For people who want voice tools that run on their own machine. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🤖 Most-Starred New AI Agent Repos This Month Three of the five are open-source …</title>
-      <link>https://t.me/Freelancer/1161</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1161</guid>
-      <pubDate>Sun, 20 Dec 2026 14:15:19 GMT</pubDate>
-      <description>🤖 Most-Starred New AI Agent Repos This Month Three of the five are open-source alternatives to OpenAI Skydive, and the other two are an agent framework and a game agent. ✔ walidboulanouar/freefall : voice and screen agent for macOS that works with any model, +34.9K stars ✔ saadkamal/opensky : desktop agent for macOS, Windows and Linux that takes voice or text and can run offline with Ollama and Whisper, +6.4K stars ✔ lymvista/DeskDive : Rust desktop control for Linux, Windows and macOS in a ~10-14 MB binary, works with any model, +4.2K stars ✔ future-agi/omega : framework for long-running, self-improving autonomous AI agents and agent teams, +2.4K stars ✔ LumineResearch/Lumine2 : generalist game agent that completes full-length AAA games, +2.3K stars 💻 @internet</description>
     </item>
   </channel>
 </rss>

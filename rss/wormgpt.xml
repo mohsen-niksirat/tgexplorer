@@ -6,12 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/wormgpt.xml" rel="self" type="application/rss+xml"/>
     <description>freedom</description>
     <language>en</language>
-    <item>
-      <title>Cyberneurova went offline in parts of the world, mainly affecting Asian and West…</title>
-      <link>https://t.me/wormgpt/1845</link>
-      <guid isPermaLink="true">https://t.me/wormgpt/1845</guid>
-      <pubDate>Sun, 20 Dec 2026 14:59:12 GMT</pubDate>
-      <description>Cyberneurova went offline in parts of the world, mainly affecting Asian and Western users. This has been resolved.</description>
-    </item>
+
   </channel>
 </rss>
