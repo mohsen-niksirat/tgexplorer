@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/artificial_intelligence_in.xml" rel="self" type="application/rss+xml"/>
     <description>AI will not replace you but person using AI will🚀 I make Artificial Intelligence easy for everyone so you can start with minimum effort. 🚀Artificial Intelligence 🚀Machine Learning 🚀Deep Learning 🚀Data Science 🚀Python + R 🚀AR and VR Dm @Aiindian</description>
     <language>en</language>
-
+    <item>
+      <title>NSE has its own MCP servers now 🤯 You can connect Claude directly to India&apos;s Na…</title>
+      <link>https://t.me/artificial_intelligence_in/1266</link>
+      <guid isPermaLink="true">https://t.me/artificial_intelligence_in/1266</guid>
+      <pubDate>Wed, 23 Dec 2026 03:38:18 GMT</pubDate>
+      <description>NSE has its own MCP servers now 🤯 You can connect Claude directly to India&apos;s National Stock Exchange. For FREE. 35+ tools, 3,500+ listed equities and 5 years of historical data. Here&apos;s how you can set it up 👇 1. Open Claude → Customize → Connectors → Add → Custom → Web 2. Add these MCP servers individually. - Historical data mcp.nseindia.in/bhavcopy/cm/mcp - Near real-time data mcp.nseindia.in/cmmkt/mcp 3. Enable them in a new chat. That&apos;s it. Now imagine Nifty goes up by 100 points tomorrow. I&apos;d ask Claude, “Which 3 stocks contributed the most to this increase?” And then, “Had these 3 stocks closed flat, would Nifty still have gone up?” 😅 No coding. No API keys. No NSE registration. Btw, Claude&apos;s free plan supports one custom connector. Intraday data has a 1–3 minute delay. (Credits : Unknown )</description>
+    </item>
   </channel>
 </rss>

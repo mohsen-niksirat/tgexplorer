@@ -7,6 +7,14 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>SysMocap — система захвата движения в реальном времени для анимации виртуальных …</title>
+      <link>https://t.me/github/12080</link>
+      <guid isPermaLink="true">https://t.me/github/12080</guid>
+      <pubDate>Wed, 23 Dec 2026 05:31:07 GMT</pubDate>
+      <description>SysMocap — система захвата движения в реальном времени для анимации виртуальных 3D-персонажей. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/DtNN3Bl2nSwAHWPwhOMSxNK1HvP-YK5DNKMyOemtWWV1RR0gRJVpsRAQIwI9vTLQGBiPJ393K5o_ug2o0yATEweFdaU3kkmcObh5hZWD-rFRwRgCarWr448n1zJ1UKhG2F1txQZIw1uv4gYKI3C74RgVz_0MJyTXX0GGlNWnk1sAOPdc_b4AqnRXl7moj2zpm4hLqnYrKERpeOptGe5l72fZDFVOcT5NFM8RlNHLzTTkPI33qRtCCB0Mxm-Yasi6KF46VG2EXpJHG8J0gjUQ_2Pu1K0HGdh00Afd0xVkG5sAW6usgtseJJMf32utTy8J9XLoam6e1l3x5ww1ljLszw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>SadTalker — изучение реалистичных коэффициентов 3D-движения для стилизованной ан…</title>
       <link>https://t.me/github/12079</link>
       <guid isPermaLink="true">https://t.me/github/12079</guid>
@@ -60,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12073</guid>
       <pubDate>Tue, 22 Dec 2026 05:31:28 GMT</pubDate>
       <description>Deskreen — это приложение, превращающее любое устройство с веб-браузером во второй экран для вашего компьютера. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bsmEWCqCngo_dvnAmYK4hXx6B4SWbh5-D6sTCZji4naEENeHZYLTy9O9BAPuQRoiYng7IGwjSOU9JkPz8ZQ9VH9g-v6V40ZqigNMGEEGvIWib_NlBj3UbreBIrGOUHaaYV3MwKNJ-cYpkInoOdBltPtOnUFEbJ0MywmYStD7VpRNXg-gjpgdj2M2tTMT0QuRa2LbyO0zdfP54Gdwq4WzUTY8KNyJoc9o0Mi1UHzYnHB6h-PHFDPeP4kBsWfX8IbR6wMqJvKI-44xb59shdyGj38YNabzgNcFijhBHiIoW7ztmGFqdnhK440I2GuBSlwjZPSlt_4uxWz7pg2SDcKlxg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/T3OqKKr2v9hBhp2cPseXSSN6MeBZIAyDfCZ177fBvrW45WPfiKaw08Pwa7kjuHTu1a5cXEB2sfyqXcDoyDDrISX472RTXF0pQVhG-iVAUtyXJF56dAL6-KT8m8h011KtaTLU7VYcRxri_v1jne_Hq7VR7CrzzisUxPNxuLM0FZZ3NT8apc78SfmwqUyuzMdSBNJHo7OalGYwy0CnlzKBxh1SoiT0et1ysUuc4KeKwMO-bBDF-3E7_SYvlM6YAG70mLDv9LWKufojfskJUihP1Qn_9acl2NQjUgOu9-KFwcq0kcwotQ1bdQUx5MaUirA0s9N4ld73f9eZJh5gTLnNTw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Wind-Lang — компилируемый язык программирования, сочетающий лаконичный синтаксис…</title>
@@ -116,14 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/12066</guid>
       <pubDate>Mon, 21 Dec 2026 05:31:35 GMT</pubDate>
       <description>AmaFloat — сжатие весов BF16 без потерь и вывод на CUDA для больших языковых моделей на Rust. Точное побитовое сжатие весов, ~33% экономия памяти для весов и более быстрое декодирование. 🐱 GitHub</description>
-      <enclosure url="https://cdn4.telesco.pe/file/D691LGgVfIrk9_XrfFvao8MIY7ULdRbP03BsrjIA6l_PbThEC8Y5QWLqgYPFUE18yaACWcr2IYqbroKsrV6imFkY5u_CUd8NCpM1zZEXP8b2nMP6geSENi4mgeCJ1JgZuhyGveB38UC3vV5zrT3vutsxlfYsGkeYImHneCeobeOsPhT2W5qL65cCQnGReRU6ncJeVH-Q96iWUE2QnXtuscg6SIlf1mYJvasksVLySAqNNoGgyX3zBlgNZ8a8rTXylhZJjC8GcvXKyxZnFg-qBTFmTJSH-U3FBa-xazq53xHPieT4G-QgF_bfMNVK9_fIE1Ac9wtjZ0cuxsAGSyK1hA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>GitHub Community #12065</title>
-      <link>https://t.me/github/12065</link>
-      <guid isPermaLink="true">https://t.me/github/12065</guid>
-      <pubDate>Mon, 21 Dec 2026 05:06:36 GMT</pubDate>
-      <description></description>
+      <enclosure url="https://cdn4.telesco.pe/file/MVnZcJzCkHX2X88r0ebcSN9n32TOYrL0TUiMQ-nfqMmE87GFL1t4pauZakhzV3gUesH7ISCSVPKv6j42nZcPejNWEklEVy2aYeTFi91IjJqFHNWWu0LoqJz-sHFBmbO_WXsHNzdGJFzMVR-FG6MrkPrLmYmldboA_AG8WwpQgiLiGeS5890ln9kqUIJjMfbYZubuxt-6-gIK9hTlC-LbCVa0txtthKbnmlpK069Aq8guFmh6p1d1ycT7J6IJ1-TqJ6kTdT4gk6lTXyTBKAl4txnJqug3N9DyYRJOZAllEEUDsFuX1neyRxww5IGUpLxuMEm8p4wU31g9JUAg2cDb-Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>iDroid запускает неизмененную систему iOS на Android — вплоть до главного экрана…</title>

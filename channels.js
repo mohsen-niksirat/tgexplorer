@@ -34,9 +34,9 @@ const CHANNEL_DB = [
   {username:'blockchain',title:'Blockchain.com',members:'18.9K',description:'Blockchain news from Blockchain.com',tags:['crypto','blockchain'],lang:'en'},
   // ---------- English: News ----------
   {username:'nytimes',title:'The New York Times',members:'187K',description:'Journalism from The New York Times',tags:['news'],lang:'en'},
-  {username:'guardian',title:'The Guardian',members:'44.6K',description:'News from The Guardian',tags:['news'],lang:'en'},
+  {username:'guardian',title:'The Guardian',members:'44.7K',description:'News from The Guardian',tags:['news'],lang:'en'},
   {username:'skynews',title:'Sky News',members:'20.9K',description:'Breaking news from Sky News',tags:['news'],lang:'en'},
-  {username:'france24',title:'FRANCE 24',members:'373',description:'International news from FRANCE 24',tags:['news'],lang:'en'},
+  {username:'france24',title:'FRANCE 24',members:'372',description:'International news from FRANCE 24',tags:['news'],lang:'en'},
   {username:'aljazeera',title:'AL JAZEERA',members:'16.5K',description:'News from Al Jazeera',tags:['news'],lang:'en'},
   // ---------- English: Entertainment ----------
   {username:'series',title:'Movies & Series',members:'370K',description:'Movie and series recommendations',tags:['entertainment','movies','series'],lang:'en'},
@@ -58,7 +58,7 @@ const CHANNEL_DB = [
   // ---------- English: Music & Art ----------
   {username:'spotify',title:'Spotify',members:'1.45K',description:'Music news from Spotify',tags:['music'],lang:'en'},
   {username:'billboard',title:'Billboard',members:'45',description:'Music charts and news',tags:['music'],lang:'en'},
-  {username:'dribbble',title:'Dribbble',members:'933',description:'Design inspiration and shots',tags:['art','design'],lang:'en'},
+  {username:'dribbble',title:'Dribbble',members:'932',description:'Design inspiration and shots',tags:['art','design'],lang:'en'},
   {username:'design',title:'Design',members:'10.7K',description:'Design inspiration from around the world',tags:['art','design'],lang:'en'},
   {username:'digitalart',title:'NFT DigitalArt',members:'475',description:'Digital art and NFT drops',tags:['art','design'],lang:'en'},
   // ---------- English: Education ----------
@@ -72,7 +72,7 @@ const CHANNEL_DB = [
   {username:'baking',title:'Baking',members:'70',description:'Baking recipes and ideas',tags:['food','cooking'],lang:'en'},
   {username:'foodporn',title:'FoodPorn',members:'206',description:'Delicious food photos',tags:['food','cooking'],lang:'en'},
   {username:'natgeotravel',title:'Nat Geo Travel',members:'148',description:'Travel photography and guides',tags:['travel','photography'],lang:'en'},
-  {username:'travel',title:'Travel',members:'4.47K',description:'Travel inspiration',tags:['travel'],lang:'en'},
+  {username:'travel',title:'Travel',members:'4.51K',description:'Travel inspiration',tags:['travel'],lang:'en'},
   {username:'unsplash',title:'Unsplash',members:'932',description:'Free high-quality photos',tags:['photography','art'],lang:'en'},
   {username:'photography',title:'Photography',members:'20.5K',description:'Photography tips and inspiration',tags:['photography','art'],lang:'en'},
 
@@ -87,7 +87,7 @@ const CHANNEL_DB = [
   // ---------- English: Newly added ----------
   {username:'apnews',title:'The Associated Press',members:'1.48K',description:'Breaking news from AP',tags:['news'],lang:'en'},
   {username:'cnbc',title:'CNBC',members:'800K',description:'Business and markets news',tags:['news'],lang:'en'},
-  {username:'investingcom',title:'Investing.com',members:'274',description:'Markets, stocks and crypto news',tags:['news','crypto'],lang:'en'},
+  {username:'investingcom',title:'Investing.com',members:'275',description:'Markets, stocks and crypto news',tags:['news','crypto'],lang:'en'},
   {username:'coinmarketcap',title:'CoinMarketCap',members:'700K',description:'Crypto prices and rankings',tags:['crypto'],lang:'en'},
   {username:'imdb',title:'IMDb',members:'800K',description:'Movies, TV and celebrity news',tags:['entertainment'],lang:'en'},
   {username:'premierleague',title:'Premier League',members:'500K',description:'Premier League news',tags:['sports'],lang:'en'},
@@ -99,7 +99,7 @@ const CHANNEL_DB = [
   // ---------- Podcast ----------
   {username:'rokhpodcast',title:'پادکست رخ',members:'116K',description:'داستان زندگی کسانی که قسمتی از تاریخ را رقم زدند، به روایت امیر سودبخش',tags:['podcast','persian'],lang:'fa'},
   {username:'radiozamaneh',title:'رادیو زمانه',members:'16.4K',description:'گفت‌وگو و تحلیل سیاسی، اجتماعی و فرهنگی',tags:['podcast','persian'],lang:'fa'},
-  {username:'lexfridman',title:'Lex Fridman',members:'22.8K',description:'Lex Fridman Podcast — AI, science and deep conversations',tags:['podcast','tech','science'],lang:'en'},
+  {username:'lexfridman',title:'Lex Fridman',members:'22.7K',description:'Lex Fridman Podcast — AI, science and deep conversations',tags:['podcast','tech','science'],lang:'en'},
   // ---------- Cinema ----------
   {username:'iranfilm',title:'ایران فیلم',members:'15K',description:'یادبود سایت ایران فیلم — رفقای فیلم‌باز',tags:['cinema','movies','persian'],lang:'fa'},
   {username:'kinopoisk',title:'Кинопоиск',members:'786K',description:'Кино, сериалы, аниме — всё о фильмах',tags:['cinema','movies'],lang:'ru'},
@@ -115,7 +115,7 @@ const CHANNEL_DB = [
   {username:'quantamag',title:'Quanta Magazine',members:'3.18K',description:'Illuminating basic science and math research',tags:['science','education'],lang:'en'},
   {username:'scientificamerican',title:'Scientific American',members:'7.31K',description:'Science news and discoveries (unofficial)',tags:['science'],lang:'en'},
   {username:'rocketlab',title:'Rocket Lab',members:'223',description:'We build rockets and spacecraft that open access to space',tags:['science','space'],lang:'en'},
-  {username:'huggingface',title:'Hugging Face',members:'329',description:'The AI community building the future',tags:['tech','ai'],lang:'en'},
+  {username:'huggingface',title:'Hugging Face',members:'330',description:'The AI community building the future',tags:['tech','ai'],lang:'en'},
   {username:'golang',title:'Go',members:'18.9K',description:'Go (Golang) programming language community',tags:['tech','programming'],lang:'en'},
   {username:'figma',title:'Figma',members:'16K',description:'Figma design community',tags:['tech','design','art'],lang:'en'},
   {username:'gizmodo',title:'gizmodo',members:'102',description:'Gizmodo — tech news and reviews',tags:['tech'],lang:'en'},
@@ -128,7 +128,7 @@ const CHANNEL_DB = [
   {username:'epicgamesstore',title:'Epic Games Store',members:'92K',description:'Epic Games Store — news, releases and weekly free games',tags:['gaming'],lang:'en'},
   {username:'nasa_apod',title:'Astronomy Picture of the Day',members:'12.8K',description:'A different astronomy and space science image each day',tags:['science','space'],lang:'en'},
   {username:'telegramtips',title:'Telegram Tips',members:'10.4M',description:'Official Telegram tips and tricks',tags:['tech','education'],lang:'en'},
-  {username:'durov',title:'Pavel Durov',members:'9.65M',description:'Founder of Telegram — official channel',tags:['tech','news'],lang:'en'},
+  {username:'durov',title:'Pavel Durov',members:'9.64M',description:'Founder of Telegram — official channel',tags:['tech','news'],lang:'en'},
   {username:'businessinsider',title:'Business Insider',members:'34.6K',description:'What you want to know about business',tags:['news','business'],lang:'en'},
   {username:'tradingview',title:'TradingView',members:'135K',description:'TradingView official — trading tips and ideas',tags:['crypto','business','news'],lang:'en'},
   {username:'glassnode',title:'Glassnode',members:'43.7K',description:'Institutional data and market intelligence for digital assets',tags:['crypto','blockchain'],lang:'en'},
@@ -142,7 +142,7 @@ const CHANNEL_DB = [
   {username:'insider',title:'Insider News',members:'4.21K',description:'Insider — news, culture and trends',tags:['news'],lang:'en'},
   {username:'financialtimes_news',title:'FT News',members:'1.83K',description:'Financial Times — world business news',tags:['news','business'],lang:'en'},
   {username:'pitchfork',title:'Pitchfork',members:'1.19K',description:'Music reviews and news from Pitchfork',tags:['music'],lang:'en'},
-  {username:'spotifynews',title:'Spotify News',members:'960',description:'Spotify news and updates',tags:['music'],lang:'en'},
+  {username:'spotifynews',title:'Spotify News',members:'963',description:'Spotify news and updates',tags:['music'],lang:'en'},
   {username:'skysportsfootball',title:'Sky Sports Football',members:'44',description:'Sky Sports football coverage',tags:['sports','football'],lang:'en'},
   {username:'bbcbreaking',title:'BBC Breaking',members:'448',description:'Breaking news from the BBC',tags:['news'],lang:'en'},
 
@@ -160,7 +160,7 @@ const CHANNEL_DB = [
   {username:'AiwithISRA',title:'Unfiltered Ai (ISRA)',members:'2.53K',description:'you will get: > Free Ai models > Free Api keys > Github repos (underrated) > Ai, tech news help each others and share resources for promo/help dm @israfil77826',tags:['tech','ai','programming','news'],lang:'en'},
   {username:'ArchiveTell',title:'ArchiveTel',members:'11.9K',description:'‌‌&rlm;🚀&rlm; آرشیوتل‌&rlm; مرجع تخصصی معرفی، آرشیو و آموزش ابزارهای متن‌باز آموزش‌های فنی به زبان ساده&#33; 🌐 تبلیغات دایرکت کانال www.youtube.com/@ArchiveTell',tags:['tech','education','persian'],lang:'fa'},
   {username:'Best_AI_tools',title:'AI Tools & Prompts',members:'165K',description:'👨🏻‍💻 x.com/itssasm 📢 Buy ads: telega.io/c/Best_AI_tools 🤖 Useful AI tools, prompts you can copy, and simple tutorials for work, business, and creative projects. We share what’s new and how to use it. #AITools #Prompts',tags:['tech','ai'],lang:'en'},
-  {username:'Daily_Writeups',title:'Daily Writeups',members:'4.42K',description:'Daily Bug Bounty / Cybersecurity Writeups Source Code : https://github.com/Spix0r/writeup-miner',tags:['tech','ai','programming'],lang:'en'},
+  {username:'Daily_Writeups',title:'Daily Writeups',members:'4.43K',description:'Daily Bug Bounty / Cybersecurity Writeups Source Code : https://github.com/Spix0r/writeup-miner',tags:['tech','ai','programming'],lang:'en'},
   {username:'DevZoneX_channel',title:'DevZoneX',members:'5.86K',description:'🚀 Official DevZoneX Channel Discover AI tools, coding tutorials, developer resources & tech insights. ✉️Contact: contact@devzonex.dev 💬 Discussion Group: @DevZoneX_chat 🌐 Website: devzonex.dev 📺 YouTube: youtube.com/@officialdevzonex',tags:['tech','ai','programming'],lang:'en'},
   {username:'DevsDoCode',title:'DDC (Channel)',members:'2.22K',description:'Web: https://a4f.co YT: youtube.com/@DevsDoCode Insta: instagram.com/sree.shades_ TG: t.me/devsdocode LinkedIn: linkedin.com/in/developer-sreejan GitHub: github.com/SreejanPersonal Twitter: x.com/Anand_Sreejan Discord: tinyurl.com/DDC-Discord',tags:['tech','programming'],lang:'en'},
   {username:'Ethio_Coders_channel',title:'Ethio Coders (ኢትዮ ኮደርስ)',members:'5.98K',description:'✨ Welcome to Ethio Coders&#33; ✨ 👨‍💻 Learn coding step by step ⚡️ Free Frontend & Backend tips 🚀 Boost your skills, build real projects 👉 Ready to level up? Join us and start coding smarter, not harder&#33; 🌐 "Code smarter, grow faster — with Ethio Coders&#33;',tags:['tech','programming'],lang:'en'},
@@ -179,7 +179,7 @@ const CHANNEL_DB = [
   {username:'artificial_intelligence_in',title:'Artificial Intelligence',members:'65.7K',description:'AI will not replace you but person using AI will🚀 I make Artificial Intelligence easy for everyone so you can start with minimum effort. 🚀Artificial Intelligence 🚀Machine Learning 🚀Deep Learning 🚀Data Science 🚀Python + R 🚀AR and VR Dm @Aiindian',tags:['tech','ai','programming'],lang:'en'},
   {username:'brandUpp',title:'هوش مصنوعی | تولید محتوا | تکنولوژی | آیدین داریان',members:'16.2K',description:'اینجا از دیجیتال مارکتینگ و تولید محتوا تا آموزش ابزارهای هوش مصنوعی رو یاد می‌گیری 🎯 📺 یوتیوب من: https://www.youtube.com/@aydindaryan 🔋 اینستاگرام من: https://www.instagram.com/aydindaryan.ir/',tags:['tech','ai','education','persian'],lang:'fa'},
   {username:'characterainsfw',title:'Ломаем character.ai | c.ai | Чарактер',members:'28K',description:'Реклама/админ - Чат - Предложка @Characterainsfw_Bot По вопросам покупки прохода в приватный канал - Канал с ботами Наш Бусти канал: h',tags:['tech','ai'],lang:'ru'},
-  {username:'code_stars',title:'Code Stars',members:'2.81K',description:'Track GitHub repos gaining stars in real time. Discover trending projects in AI, Python, JavaScript, React, and DevOps before they go viral. Updated hourly.',tags:['tech','ai','programming'],lang:'en'},
+  {username:'code_stars',title:'Code Stars',members:'2.82K',description:'Track GitHub repos gaining stars in real time. Discover trending projects in AI, Python, JavaScript, React, and DevOps before they go viral. Updated hourly.',tags:['tech','ai','programming'],lang:'en'},
   {username:'curiousscan',title:'Curious Scan',members:'2.79K',description:'✧ This channel discovers the most useful AI tools, free resources, and tech opportunities before they go mainstream.',tags:['tech','ai'],lang:'en'},
   {username:'devtwitter',title:'DevTwitter | توییت برنامه نویسی',members:'34.5K',description:'توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir',tags:['tech','programming','persian'],lang:'fa'},
   {username:'freepremiumtool',title:'Free Premium Tools, Apps, Editing Assets & Softwares By Mr Nobody 😈',members:'2.35K',description:'Stay Ahead with Free Premium Tools, Apps, Assets, software&#33; Discover the best free Premium Resources By Mr Nobody 😈 Enjoy Free #CanvaPro #CapcutPro #MODAPK #CrackSoftware Etc.',tags:['tech'],lang:'en'},
@@ -190,10 +190,10 @@ const CHANNEL_DB = [
   {username:'hucisa',title:'HUCISA - Haramaya University Computing and Informatics Students\' Association',members:'1.93K',description:'HUCISA is dedicated to equipping students with tech skills, fostering innovation, and empowering communities to excel in their careers and embrace the digital future. https://hucisa.site https://linkedin.com/company/hucisa https://tiktok.com/@hucisa_',tags:['tech','education'],lang:'en'},
   {username:'jixiu',title:'鸡秀 🐥',members:'519',description:'发一些小众的东西。',tags:['tech'],lang:'zh'},
   {username:'kyloai',title:'Kylo AI',members:'9.61K',description:'AI, вайбкодинг, агенты, автоматизация Делаю и показываю Приватка - @kyloprivate_bot Чат: https://t.me/+p07OdtuTjm41OWFi Реклама/сотрудничество (оплата): @bepwrt',tags:['tech','ai'],lang:'ru'},
-  {username:'linux_do_channel',title:'LINUX DO Channel',members:'43K',description:'https://linux.do 论坛的话题更新通知频道。',tags:['tech','programming'],lang:'zh'},
+  {username:'linux_do_channel',title:'LINUX DO Channel',members:'43.1K',description:'https://linux.do 论坛的话题更新通知频道。',tags:['tech','programming'],lang:'zh'},
   {username:'linuxdoit',title:'linux.do',members:'25.5K',description:'linux.do最新话题和热议话题',tags:['tech','programming'],lang:'zh'},
   {username:'merntech',title:'Developer Hub | Jobs & Referrals',members:'7.45K',description:'🚀 Welcome to Developers Hub A community for developers, Node.js, React.js, React Native, Next.js, Full Stack Developers, and Software Engineers. ✅ Freelancer oportunity ✅ Employee Referrals ✅ Interview Questions & Answer Contact +91 8053081201',tags:['tech','programming'],lang:'en'},
-  {username:'mr0rh',title:'haxshadow',members:'5.9K',description:'ᴛʜɪs ᴄʜᴀɴɴᴇʟ ɪs ᴀʟʟ ᴀʙᴏᴜᴛ Bᴜɢ ʜᴜɴᴛɪɴɢ ﹠ Cʏʙᴇʀsᴇᴄ ﹠ Eᴛʜɪᴄᴀʟ Hᴀᴄᴋɪɴɢ ʀᴇʟᴀᴛᴇᴅ ᴄᴏɴᴛᴇɴᴛs. any query msg me at @haxshadow_bot Youtube:https://youtube.com/@haxshadow7 IF you want to support ;)',tags:['tech'],lang:'en'},
+  {username:'mr0rh',title:'haxshadow',members:'5.89K',description:'ᴛʜɪs ᴄʜᴀɴɴᴇʟ ɪs ᴀʟʟ ᴀʙᴏᴜᴛ Bᴜɢ ʜᴜɴᴛɪɴɢ ﹠ Cʏʙᴇʀsᴇᴄ ﹠ Eᴛʜɪᴄᴀʟ Hᴀᴄᴋɪɴɢ ʀᴇʟᴀᴛᴇᴅ ᴄᴏɴᴛᴇɴᴛs. any query msg me at @haxshadow_bot Youtube:https://youtube.com/@haxshadow7 IF you want to support ;)',tags:['tech'],lang:'en'},
   {username:'mraiir',title:'mrai.ir | آقای هوش مصنوعی',members:'1.55K',description:'اینجا در مورد هوش مصنوعی و تکنولوژی های جدید یاد میگیری🦾 قراره خودت برنامه نویس هوش مصنوعی بشی 💻😉 کلی چالش و کوییز و جایزه دوره های رایگان ❤️😉 آدرس گروهمون: https://t.me/mrai_group',tags:['tech','ai','programming','education','persian'],lang:'fa'},
   {username:'mrchatgpt_ir',title:'Mr ChatGPT',members:'15K',description:'🌈 The world is changing Iran Ai Community: @AiCommunityIR 🚀 The invention of this AI is as important as the internet itself 😍 Mr. ChatGPT helps you understand this new world better 🌻 Contact me @HelloMrChatGPT 👇 Website mrchatgpt.org',tags:['tech','ai'],lang:'en'},
   {username:'mrfreemium',title:'Mr. Freemium',members:'2.37K',description:'🔗 YouTube Channel : https://www.youtube.com/@itsmrfreemium 🔗 WhatsApp Channel : https://whatsapp.com/channel/0029Va4eRFuKrWQzIszkJa46 🔗 If you want to support us : https://paypal.me/mrfreemium 🔗 Owner : @itzmrfreemium',tags:['tech'],lang:'en'},
@@ -210,10 +210,10 @@ const CHANNEL_DB = [
   {username:'zaihuapd',title:'在花🎗️科技圈',members:'294K',description:'分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot',tags:['tech','ai'],lang:'zh'},
   {username:'zhetengsha',title:'折腾啥',members:'58.1K',description:'Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488',tags:['tech'],lang:'zh'},
 
-  {username:'myleitner',title:'My Public Apps',members:'600',description:'معرفی اپ‌ها، ربات‌ها و ابزارهای کاربردی — @Mohsenniksirat',tags:['tech','persian'],lang:'fa'},
+  {username:'myleitner',title:'My Public Apps',members:'603',description:'معرفی اپ‌ها، ربات‌ها و ابزارهای کاربردی — @Mohsenniksirat',tags:['tech','persian'],lang:'fa'},
   {username:'thenews_persian',title:'Tech News',members:'118',description:'main channel : https://t.me/MyLeitner admin : @MohsenNiksirat',tags:[],lang:'en'},
   {username:'wabetainfo',title:'WABetaInfo - WhatsApp beta news',members:'14.4K',description:'WABetaInfo is the main source where you can discover news and real-time updates about WhatsApp. Download WhatsApp beta: https://wabetainfo.com/download/ Join TestFlight: https://wabetainfo.com/testflight/',tags:[],lang:'en'},
   {username:'toncoin',title:'Gram of TON',members:'5.92M',description:'GRAM is the native token of TON — The Open Network — an ultrafast, scalable blockchain integrated with Telegram.',tags:[],lang:'en'},
-  {username:'contest',title:'Telegram Contests',members:'420K',description:'Here we announce Telegram coding contests in Android Java, iOS Swift, JS, C/C++. Discussion: @contests',tags:[],lang:'en'},
+  {username:'contest',title:'Telegram Contests',members:'425K',description:'Here we announce Telegram coding contests in Android Java, iOS Swift, JS, C/C++. Discussion: @contests',tags:[],lang:'en'},
   {username:'news_hut',title:'هات نیوز | HotNews',members:'101K',description:'بدون هیچگونه گرایش و تمایلات سیاسی، همیشه سمت حقیقت و مردم.',tags:[],lang:'fa'},];
 

@@ -7,6 +7,13 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>Kabardino-Balkaria, Russia.</title>
+      <link>https://t.me/nature/21000</link>
+      <guid isPermaLink="true">https://t.me/nature/21000</guid>
+      <pubDate>Wed, 23 Dec 2026 05:32:15 GMT</pubDate>
+      <description>Kabardino-Balkaria, Russia.</description>
+    </item>
+    <item>
       <title>Affectionate gibbon.</title>
       <link>https://t.me/nature/20999</link>
       <guid isPermaLink="true">https://t.me/nature/20999</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/20981</guid>
       <pubDate>Sun, 20 Dec 2026 13:28:09 GMT</pubDate>
       <description>A foggy morning in Shanghai.</description>
-    </item>
-    <item>
-      <title>A hot midday in paradisiacal Thailand.</title>
-      <link>https://t.me/nature/20980</link>
-      <guid isPermaLink="true">https://t.me/nature/20980</guid>
-      <pubDate>Sun, 20 Dec 2026 11:24:13 GMT</pubDate>
-      <description>A hot midday in paradisiacal Thailand.</description>
     </item>
   </channel>
 </rss>

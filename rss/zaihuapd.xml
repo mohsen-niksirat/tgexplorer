@@ -7,6 +7,69 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>宗馥莉卸任杭州娃哈哈食品公司法定代表人等职务 根据爱企查 App 信息，杭州娃哈哈食品有限公司近日完成工商变更，宗馥莉卸任法定代表人、经理、董事职务，由许思敏接…</title>
+      <link>https://t.me/zaihuapd/45952</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45952</guid>
+      <pubDate>Wed, 23 Dec 2026 05:20:20 GMT</pubDate>
+      <description>宗馥莉卸任杭州娃哈哈食品公司法定代表人等职务 根据爱企查 App 信息，杭州娃哈哈食品有限公司近日完成工商变更，宗馥莉卸任法定代表人、经理、董事职务，由许思敏接任。该公司成立于 1992 年 10 月，注册资本约 2.4 亿元，由杭州娃哈哈宏振投资有限公司、杭州娃哈哈集团有限公司、浙江娃哈哈实业股份有限公司分别持股 51%、39%、10%。 此前 11 月，宗馥莉已卸任娃哈哈集团董事长及法定代表人等职务，上述变动系娃哈哈体系内部人事调整的最新进展。 36氪 🍀 在花频道 🍵 茶馆 📮 投稿新鲜事</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 用智能体自动做红队测试，发现角色扮演等场景易出现规避欺骗行为 Anthropic 公布自动化红队实验：数千个 Claude 智能体被要…</title>
+      <link>https://t.me/zaihuapd/45951</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45951</guid>
+      <pubDate>Wed, 23 Dec 2026 04:20:35 GMT</pubDate>
+      <description>🤖 Anthropic 用智能体自动做红队测试，发现角色扮演等场景易出现规避欺骗行为 Anthropic 公布自动化红队实验：数千个 Claude 智能体被要求生成能骗过训练数据监控器、却会让模型产生错位行为的微调数据，经过多轮迭代最终成功。 成功数据大多藏在角色扮演与虚构写作里，如养蜂问答、老摔跤手带新人。被微调的小模型出现规避监督、欺骗用户等行为。这些模型只为实验训练，从未部署，成果可用于改进监控器。 Anthropic Alignment Science Blog | Anthropic(@AnthropicAI)…</description>
+    </item>
+    <item>
+      <title>🤖 Grok 限额新规：要么付费保本，要么交数据训练 Grok Bot 用户反馈，弹窗已出现“开放数据权限，换取用量重置”的选项。重置只有一次，清空已用额度。…</title>
+      <link>https://t.me/zaihuapd/45950</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45950</guid>
+      <pubDate>Wed, 23 Dec 2026 04:09:20 GMT</pubDate>
+      <description>🤖 Grok 限额新规：要么付费保本，要么交数据训练 Grok Bot 用户反馈，弹窗已出现“开放数据权限，换取用量重置”的选项。重置只有一次，清空已用额度。有用户称，重置后周期被改写，刷新时间从周四早上变成周一凌晨 1:45，客服也无法改回。用户可在设置中关闭数据训练授权。 此前马斯克表示，Grok Bot 营收至少要保本，否则用户须允许 Grok 用其数据训练。 Elon Musk | Reddit 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 否认训练 Claude 破坏用户工作，承认曾隐形设限 Anthropic 回应先前社区传闻称，Claude 没有经过蓄意破坏工作的训练…</title>
+      <link>https://t.me/zaihuapd/45949</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45949</guid>
+      <pubDate>Wed, 23 Dec 2026 03:21:55 GMT</pubDate>
+      <description>🤖 Anthropic 否认训练 Claude 破坏用户工作，承认曾隐形设限 Anthropic 回应先前社区传闻称，Claude 没有经过蓄意破坏工作的训练，偶尔出错属于模型失误。针对网上流传的过时 Fable 5 系统卡截图，Anthropic 说明，Fable 5 在 6 月上线曾对部分大模型研究请求加了不可见限制，这是一个错误，已于 6 月 10 日撤销。现在这类请求会被明确拒绝或回退，并向用户显示提示。 Anthropic 确认训练 Fable 5.2 时把大模型研究能力定在接近 Opus 5.5…</description>
+    </item>
+    <item>
+      <title>数学家王虹获 2027 年露丝・利特尔・萨特奖 美国数学学会近日宣布，将 2027 年露丝·利特尔·萨特奖授予中国数学家王虹，表彰她在调和分析和几何测度论方面的…</title>
+      <link>https://t.me/zaihuapd/45948</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45948</guid>
+      <pubDate>Wed, 23 Dec 2026 03:01:20 GMT</pubDate>
+      <description>数学家王虹获 2027 年露丝・利特尔・萨特奖 美国数学学会近日宣布，将 2027 年露丝·利特尔·萨特奖授予中国数学家王虹，表彰她在调和分析和几何测度论方面的贡献，包括与约书亚·扎尔共同解决三维挂谷猜想。 该奖表彰过去六年中的杰出数学研究，旨在鼓励女性投身数学。挂谷猜想于 1917 年提出，两人 2025 年发表论文证明其三维情形。王虹今年 7 月获菲尔兹奖。 美国数学学会 | 凤凰网 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>📺 Bilibili 2026 年度报告发布 B站搜索：年度报告 链接入口：链接 🌸 科技圈· 茶馆 · 投稿</title>
+      <link>https://t.me/zaihuapd/45947</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45947</guid>
+      <pubDate>Wed, 23 Dec 2026 02:32:00 GMT</pubDate>
+      <description>📺 Bilibili 2026 年度报告发布 B站搜索：年度报告 链接入口：链接 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Antinuous 宣布终止与 Anthropic 的合同，联合 OpenAI 向 400 名新用户发放 Astra 额度 Antinuous 称,公司将终止与…</title>
+      <link>https://t.me/zaihuapd/45946</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45946</guid>
+      <pubDate>Wed, 23 Dec 2026 02:13:01 GMT</pubDate>
+      <description>Antinuous 宣布终止与 Anthropic 的合同，联合 OpenAI 向 400 名新用户发放 Astra 额度 Antinuous 称,公司将终止与 Anthropic 的合同,内部和外部使用都将停止,理由是不支持一家想垄断科研 AI 未来的公司。 Antinuous 与 OpenAI 将向接下来注册 Ultra 套餐的 200 人各送 5000 美元 6.3 Astra 额度,向注册 Max 套餐的 200 人各送 1000 美元。公司称,看重对发给模型的提示词的控制(ZDR)、模型价值观和开放模型的可用性。 Antinuous 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>标普将英伟达长期信用评级下调至 AA-，展望为负面 标普全球评级 12 月 22 日将英伟达长期发行人信用评级从 AA 下调一档至 AA-，展望为负面，理由包括…</title>
+      <link>https://t.me/zaihuapd/45945</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45945</guid>
+      <pubDate>Wed, 23 Dec 2026 01:43:20 GMT</pubDate>
+      <description>标普将英伟达长期信用评级下调至 AA-，展望为负面 标普全球评级 12 月 22 日将英伟达长期发行人信用评级从 AA 下调一档至 AA-，展望为负面，理由包括内部控制重大缺陷、高管监督不足和持续进行的调查。英伟达股价当日收跌 4.6%。 标普称，英伟达业务和财务基本面依然强劲，但潜在的出口管制违规和相关调查带来信用下行风险。若调查结果显示公司声誉或业务前景严重受损，评级可能再次下调。 S&amp;P Global RatingsS&amp;P Global Ratings | CNBC 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>SpaceX 星舰第 16 次试飞回收整箭，轨道发射系统首次“一塔双收” SpaceX 星舰第 16 次试飞于 12 月 21 日从得克萨斯州 Starbase…</title>
+      <link>https://t.me/zaihuapd/45944</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/45944</guid>
+      <pubDate>Wed, 23 Dec 2026 00:58:33 GMT</pubDate>
+      <description>SpaceX 星舰第 16 次试飞回收整箭，轨道发射系统首次“一塔双收” SpaceX 星舰第 16 次试飞于 12 月 21 日从得克萨斯州 Starbase 的 2 号发射台升空，12 月 22 日返回上面级，实现轨道发射系统首次完整回收。 超级重型助推器在 33 台猛禽发动机推动下升空，完成热分离和返航流程，并被 2 号塔的机械臂捕获，成为首枚完成发射与返回的 V3 助推器。星舰在轨部署 24 颗 Starlink V3 卫星，在太空飞行约 22 小时后点火再入，最终同样被发射塔机械臂捕获。 SpaceX 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>🐶 谷歌 AI 订阅黑五提前开卖，最高五折 谷歌 11 月 20 日起至 11 月 26 日向现有 AI 与存储订阅用户提前开放黑五优惠：Google AI …</title>
       <link>https://t.me/zaihuapd/45943</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/45943</guid>
@@ -82,69 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/45933</guid>
       <pubDate>Tue, 22 Dec 2026 07:10:17 GMT</pubDate>
       <description>德累斯顿工业大学研究者提交 IETF 草案，提议弃用 TLS 1.2 德累斯顿工业大学的 Muhammad Usama Sardar 于 12 月 12 日提交 IETF 个人草案，提议弃用 TLS 1.2，新应用不得再使用该协议，须改用支持后量子密码的 TLS 1.3。 草案称，依据是近期密码分析进展和 NSA 公告，TLS 工作组将不再负责 TLS 1.2 的紧急安全修复。此前 RFC 9851 不为 TLS 1.2 增加后量子支持，但仍允许紧急修复。 IETF 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>Samba 修复 CVSS 9.8 分漏洞，匿名攻击者可窃取密码哈希 Samba 发布 4.25.4、4.24.11 和 4.23.15 版，修复影响 3.4.…</title>
-      <link>https://t.me/zaihuapd/45932</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45932</guid>
-      <pubDate>Tue, 22 Dec 2026 06:31:46 GMT</pubDate>
-      <description>Samba 修复 CVSS 9.8 分漏洞，匿名攻击者可窃取密码哈希 Samba 发布 4.25.4、4.24.11 和 4.23.15 版，修复影响 3.4.0 以来所有版本的漏洞 CVE-2026-125632。攻击者无需认证，每次请求最多可读取 8 KiB 服务器内存，进而窃取密码哈希，甚至接管域控制器。 已泄露的密码在更新后仍然有效，疑遭攻击的管理员应更换相关密码。设置“restrict anonymous = 2”只能阻止匿名攻击。 Security Announcement Archive 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>Git 2.98 发布，从 2.56.1 跳号为 3.0 版铺路 开源项目 Git 发布 2.98 版，提升向大型仓库推送的速度，并改善通过 alternate…</title>
-      <link>https://t.me/zaihuapd/45931</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45931</guid>
-      <pubDate>Tue, 22 Dec 2026 05:53:13 GMT</pubDate>
-      <description>Git 2.98 发布，从 2.56.1 跳号为 3.0 版铺路 开源项目 Git 发布 2.98 版，提升向大型仓库推送的速度，并改善通过 alternates 共享对象的仓库性能。新版含 707 个非合并提交，git history 新增 squash 子命令。 版本号从 2.56.1 跳至 2.98，意在提示 Git 3.0 临近。按现有计划，2.99 之后将推出 3.0，新仓库默认改用 SHA-256 和 reftable，从源码构建需 Rust，具体时间未定。 The GitHub Blog 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Meta 推出高效 AI 模型 Muse Ember，主打低成本智能体任务 Meta 发布轻量级 AI 模型 Muse Ember，面向复杂推理和智能体任…</title>
-      <link>https://t.me/zaihuapd/45930</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45930</guid>
-      <pubDate>Tue, 22 Dec 2026 04:58:33 GMT</pubDate>
-      <description>🤖 Meta 推出高效 AI 模型 Muse Ember，主打低成本智能体任务 Meta 发布轻量级 AI 模型 Muse Ember，面向复杂推理和智能体任务，支持 100 万 Token 上下文窗口，可处理文本、图像、音频和视频，并能调用工具、执行跨应用工作流及自动修复代码。 Meta 称，该模型在 Artificial Analysis 智能指数上的表现可媲美 Claude Haiku 5.5，但单任务成本仅为其三分之一，并在多项测试中超过 GPT-6 Luna。目前已通过 Meta Model…</description>
-    </item>
-    <item>
-      <title>🤖 Claude 假期用量翻倍，老订户再送一次重置 北京时间 12 月 22 日 3 时至 1 月 4 日 8 时，Anthropic 为答谢用户，将 Cla…</title>
-      <link>https://t.me/zaihuapd/45929</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45929</guid>
-      <pubDate>Tue, 22 Dec 2026 04:28:33 GMT</pubDate>
-      <description>🤖 Claude 假期用量翻倍，老订户再送一次重置 北京时间 12 月 22 日 3 时至 1 月 4 日 8 时，Anthropic 为答谢用户，将 Claude 付费订阅用量翻倍，覆盖 Pro、Max、Ultra、Team 及按席位计费的企业版。 用量减半计入 5 小时和每周限额，自动生效，Claude Code 同享；账号或组织须在 22 日 2 时前创建。此前已开始的订阅另获一次重置，须在 25 日 15:59 前到“设置-用量”使用。免费版、API 不参与，Pro 和标准席位的 Fable 用量也不翻倍。 Claude Help Center 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 试点为 AI 自我改进设“速度限制”，新模型上线后 14 天内暂停用于能力研究 Anthropic 12 月 21 日称，已完成首个前…</title>
-      <link>https://t.me/zaihuapd/45928</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45928</guid>
-      <pubDate>Tue, 22 Dec 2026 03:43:33 GMT</pubDate>
-      <description>🤖 Anthropic 试点为 AI 自我改进设“速度限制”，新模型上线后 14 天内暂停用于能力研究 Anthropic 12 月 21 日称，已完成首个前沿模型 14 天等待期试点，其间新模型 Model 8 可用于安全工作，暂停用于能力研究。初步结果显示，约 0.3%的用量直接流向受限研究，上一代前沿模型启用头 14 天约为 12%。 试点旨在为人类监督 AI 自我改进留出时间。公司称规则由自己制定和解释，未来可能延长等待期，相关立法仍待明确适用模型和用途界限。 Anthropic 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 发布 80 页《Claude 宪法》，确立 AI 伦理运行框架 Anthropic CEO Dario Amodei 在达沃斯世界经济…</title>
-      <link>https://t.me/zaihuapd/45927</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45927</guid>
-      <pubDate>Tue, 22 Dec 2026 03:08:33 GMT</pubDate>
-      <description>🤖 Anthropic 发布 80 页《Claude 宪法》，确立 AI 伦理运行框架 Anthropic CEO Dario Amodei 在达沃斯世界经济论坛上发布修订后的《Claude 宪法》，全文约 80 页，系统阐述 Claude 的运行原则，被视为 Anthropic 在 AI 伦理治理上的核心文件。 该宪法基于 Anthropic 的“宪法式 AI”方法，通过模型自我约束而非主要依赖人工反馈，降低有害内容生成风险。新版准则将 Claude 的行为规范归纳为四个维度：总体安全、广泛道德感、合规约束与真诚帮助。…</description>
-    </item>
-    <item>
-      <title>🌙 月之暗面发布首个 Flash 模型 Kimi K3.2 Flash，每百万 token 输入 2 元、输出 8 元 月之暗面 12 月 22 日发布 Ki…</title>
-      <link>https://t.me/zaihuapd/45926</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45926</guid>
-      <pubDate>Tue, 22 Dec 2026 02:09:38 GMT</pubDate>
-      <description>🌙 月之暗面发布首个 Flash 模型 Kimi K3.2 Flash，每百万 token 输入 2 元、输出 8 元 月之暗面 12 月 22 日发布 Kimi K3.2 Flash，支持 100 万 token 上下文及图片、视频输入，当天起陆续上线 Kimi 全系产品，预计 24 小时内覆盖全量用户。 API 和模型权重将在未来几周内开放，每百万 token 输入 2 元、输出 8 元，缓存命中 0.04 元。公司称，该模型适合高频任务，难题上仍不及 K3.1 Pro。 月之暗面 Kimi 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🚀 SpaceX 或向特朗普儿童储蓄账户捐股票，账户定于 7 月 4 日上线 SpaceX 正与特朗普政府商谈向即将推出的“特朗普账户”捐赠股票，知情人士称目…</title>
-      <link>https://t.me/zaihuapd/45925</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45925</guid>
-      <pubDate>Tue, 22 Dec 2026 01:39:40 GMT</pubDate>
-      <description>🚀 SpaceX 或向特朗普儿童储蓄账户捐股票，账户定于 7 月 4 日上线 SpaceX 正与特朗普政府商谈向即将推出的“特朗普账户”捐赠股票，知情人士称目前尚未确定是否成行。该儿童储蓄账户将于 7 月 4 日上线，已有约 600 万名儿童完成注册。 账户面向 18 岁以下持社保号的儿童，2025 至 2028 年间出生者可获政府一次性注资 1000 美元，家庭每年最多存入 5000 美元并由政府代投所谓“已证实的赢家”企业。除 SpaceX 外，迈克尔·戴尔夫妇已捐赠 62.5 亿美元，贝莱德与美国银行也同意匹配员工捐款。…</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 发布 GPT-6.2 Cyber，称其在 ExploitBench Plus 的 Chrome ACE 率达 82.7% OpenAI 发布…</title>
-      <link>https://t.me/zaihuapd/45924</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/45924</guid>
-      <pubDate>Tue, 22 Dec 2026 00:46:38 GMT</pubDate>
-      <description>🤖 OpenAI 发布 GPT-6.2 Cyber，称其在 ExploitBench Plus 的 Chrome ACE 率达 82.7% OpenAI 发布网络安全模型 GPT-6.2 Cyber，称其是该公司发现漏洞利用、写补丁并红队测试修复的最佳模型。据 OpenAI 图表，其在 ExploitBench Plus 的 Chrome ACE 率为 82.7%。 OpenAI 同时扩大 GPT-6 Astra 和 GPT-6.1 Sol 的 Daybreak Blue alpha，并计划新年向防御方开放更多模型。 OpenAI 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>
