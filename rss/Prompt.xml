@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧠 Tencent&apos;s Hy4.1 Flash packs 220B params but only wakes up 12B per token Tence…</title>
+      <link>https://t.me/Prompt/1406</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1406</guid>
+      <pubDate>Thu, 24 Dec 2026 07:42:55 GMT</pubDate>
+      <description>🧠 Tencent&apos;s Hy4.1 Flash packs 220B params but only wakes up 12B per token Tencent released an open MoE that takes text and images and handles up to 1M tokens of context. 64B of the params are Engram lookup tables, which can reportedly sit in RAM or on NVMe. It claims a 6.8-point OSWorld gain, but that&apos;s on a custom harness. Tencent also says it used synthetic instruction data in mid-training.</description>
+    </item>
+    <item>
+      <title>🔒 Nvidia will rent its chips, not sell them, when it doesn&apos;t trust the buyer Je…</title>
+      <link>https://t.me/Prompt/1405</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1405</guid>
+      <pubDate>Thu, 24 Dec 2026 04:41:55 GMT</pubDate>
+      <description>🔒 Nvidia will rent its chips, not sell them, when it doesn&apos;t trust the buyer Jensen Huang said on the No Priors podcast that Nvidia will keep ownership of chips in deals it has doubts about, so it can follow the hardware after the handoff. Trusted US and global partners can still buy outright. It comes right after Congress passed export control legislation, and after Huang admitted to a Senate panel that Nvidia-powered servers got smuggled into China. Hard to smuggle something you still own.</description>
+    </item>
+    <item>
+      <title>🔁 NVIDIA&apos;s 4B looped model says it can stand up to Gemma 4 26B and Qwen 3.6 35B…</title>
+      <link>https://t.me/Prompt/1404</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1404</guid>
+      <pubDate>Thu, 24 Dec 2026 01:40:55 GMT</pubDate>
+      <description>🔁 NVIDIA&apos;s 4B looped model says it can stand up to Gemma 4 26B and Qwen 3.6 35B Dory2.0 reruns a shared block of layers up to four times per request, so compute scales without adding parameters. Going from one loop to four, NVIDIA says AIME25 climbs from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5. GGUF weights are up, with 256K context. The rivals it&apos;s compared against are MoE models with about 3-4B active params, and all the numbers are NVIDIA&apos;s own.</description>
+    </item>
+    <item>
       <title>🎙️ Meta&apos;s Muse Realtime Voice keeps talking while your agent works in the backg…</title>
       <link>https://t.me/Prompt/1403</link>
       <guid isPermaLink="true">https://t.me/Prompt/1403</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1387</guid>
       <pubDate>Tue, 22 Dec 2026 02:27:29 GMT</pubDate>
       <description>⚡️ Kimi K3.2 Flash is Moonshot&apos;s first small, cheap model, with 1M context and image and video input Moonshot launched it in Kimi Work, Kimi Code and the app. It&apos;s tuned for Huawei Ascend 950DT and T-Head Zhenwu M890 chips. K3.1 Pro still wins on harder tasks, and Moonshot admits a gap to frontier models remains. API access and open weights are &quot;coming weeks.&quot; There&apos;s no parameter count yet, so nobody knows what you&apos;d need to self-host it.</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic&apos;s median researcher now spends 100x more on AI agents than in Janua…</title>
-      <link>https://t.me/Prompt/1386</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1386</guid>
-      <pubDate>Tue, 22 Dec 2026 01:44:15 GMT</pubDate>
-      <description>🤖 Anthropic&apos;s median researcher now spends 100x more on AI agents than in January Anthropic&apos;s report says humans increasingly manage agents. About 75% of analysis and building tasks ran at AL4 or above in October, but only 14% of deciding tasks did. Code output per contributor hit roughly 150x the 2021-2024 average in November. No area of research is fully autonomous.</description>
-    </item>
-    <item>
-      <title>🧾 The Senate passes the biggest AI chip export crackdown in years, by unanimous…</title>
-      <link>https://t.me/Prompt/1384</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1384</guid>
-      <pubDate>Mon, 21 Dec 2026 22:43:15 GMT</pubDate>
-      <description>🧾 The Senate passes the biggest AI chip export crackdown in years, by unanimous consent Politico reports the bill merges four proposals: the AI OVERWATCH, MATCH, Chip Security and BLADE Acts. Together they add congressional oversight of chip exports, push…</description>
-    </item>
-    <item>
-      <title>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to he…</title>
-      <link>https://t.me/Prompt/1382</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1382</guid>
-      <pubDate>Mon, 21 Dec 2026 19:42:44 GMT</pubDate>
-      <description>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research Anthropic introduced two new models on Monday, pitched as &quot;smarter models for everyday coding and professional work.&quot; The bigger news landed days earlier…</description>
     </item>
   </channel>
 </rss>
