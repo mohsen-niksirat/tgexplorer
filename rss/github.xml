@@ -7,6 +7,30 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Termora — это кроссплатформенный эмулятор терминала и SSH-клиент, доступный для …</title>
+      <link>https://t.me/github/12095</link>
+      <guid isPermaLink="true">https://t.me/github/12095</guid>
+      <pubDate>Thu, 24 Dec 2026 17:32:02 GMT</pubDate>
+      <description>Termora — это кроссплатформенный эмулятор терминала и SSH-клиент, доступный для Windows, macOS и Linux. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/L6L4XP52AOK9C07LV1dr-2-LfwP6DLClrDl9gZXI-KcImX6ge840jyl6uePLSFwYsEYfnd3PAvTTGuAhWfDCDD7SHQeKfB_Z6iz45cPpSWxlb3BHMnoC1B9LinBk84u6MGIj1K04ENNbrVigP9RcEMIa60Cf9wLPZlNmG41lnYZFUEmZYYO1JzJCWsOhCVBL3ISK3gC73pGtMdbj3KBIN3N9IQ7S9GUji3NtlbVrE6DNe0FePKJb6OlCXjcY-UoV4VYd7Djj73YtlFfQ4YKQJH9fkznLmD76VIz_efcmoHR_ivvYx6YJVWcbts86Pa_GEdsoXBgmUlNB8tk-7tQu4A.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>EtchDroid — это приложение с открытым исходным кодом, которое помогает записыват…</title>
+      <link>https://t.me/github/12094</link>
+      <guid isPermaLink="true">https://t.me/github/12094</guid>
+      <pubDate>Thu, 24 Dec 2026 14:34:49 GMT</pubDate>
+      <description>EtchDroid — это приложение с открытым исходным кодом, которое помогает записывать образы на USB-накопители. Используйте его, чтобы создать загрузочный USB-накопитель с операционной системой, если ваш ноутбук вышел из строя. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/HcOyAL1Ii_k3lcm_jpOw1RBUJjXw_XQGeSYbTdl97do-j3HGlpSp8LUqvRTCdT2aCxeL5_XokGxgrjnlULqvPfzcpbYnQ-o6p7y4u2YpgBuqzvSYM6O5W3fZYIewAGi-MM8y0X46EtR_IXYzhp85knUYaWrdRFfoLIZTGSPwCZUrLMAoRKgQ2dOrNnQKHyWuhjABvNktNBMOtZVRpze8Tc0dZJ4mNBUsPzYTDmpyzAO5S44f1dAC3Rl41QDHP8j9ix0bZH-L9lOw8d4juqRHbhdRGQewI11drplV6oI1kU-16S3ShM6lTyafoWMt9QFIjs7yhAYgjpzZEvHVH-qznQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Zenith — это умный помощник для цифрового благополучия на Android, созданный с и…</title>
+      <link>https://t.me/github/12093</link>
+      <guid isPermaLink="true">https://t.me/github/12093</guid>
+      <pubDate>Thu, 24 Dec 2026 11:31:19 GMT</pubDate>
+      <description>Zenith — это умный помощник для цифрового благополучия на Android, созданный с использованием Material Design 3 Expressive . Он использует проактивные меры и мониторинг в режиме реального времени, чтобы помочь вам избавиться от привычки постоянно скроллить, благодаря плавному и динамичному интерфейсу. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/GqPtUJmox5p6qnv8YElrCAc7pJBDRoyAaCV6C0vyuOu67PyH9sX0C8pXXECuTyvuxWra6F_qyfr7JYpwcOeuJLUPlXfMqT3Vn3049mjraEP7vX8nvGUZW_8LRhgjfuwej2DuglrXvomHI5C7nA8X58mmut-VgF0zBc_A2BWdDcoVz4ml1ahF1M1CUfhlXY_Wn9bgBc5j4rkVUiKpdDHuXd9V9bR0bH9i_3uFYL19eMMDlzt7BaZaDKknGjMFBoLzNjS2QM8X1sm923HZlp4hyFZ_jDGvkQ4NGvv3jzxUic81sG4UQVTgPaMLS_kmv3STcyp2FfHWNzItcLDPl_7v1A.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>FlightGear — это бесплатный авиасимулятор с открытым исходным кодом под лицензие…</title>
       <link>https://t.me/github/12092</link>
       <guid isPermaLink="true">https://t.me/github/12092</guid>
@@ -51,7 +75,7 @@
       <guid isPermaLink="true">https://t.me/github/12087</guid>
       <pubDate>Wed, 23 Dec 2026 16:41:07 GMT</pubDate>
       <description>FaceX распознает лица, выравнивает их по пяти ключевым точкам и локально вычисляет векторы распознавания. Собственный конвейер по умолчанию объединяет YuNet с EdgeFace XS. Он доступен на языках C, Go и Python. Отдельный браузерный SDK запускает детектор и модуль встраивания в WebAssembly. Модели MobileFaceNet, в том числе Nano ONNX, имеют собственные входные и выходные контракты. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YIq49zQjQqejrfccq27HNU5j69vRMI1dVIeB8zkt43YYa9HAzEfQ2Zvdd-7gNCZQLcbdtEeEJWdMeNF9OPhP7YehyyAK2MfwEDnMpy-R4ZnGlUpHkLO4h4efPIfIrcVE5cNplazQunGmjCM4I-XrvCCrzTBZqKZVaziDBzcJJUvgHuDdwz4pY7r_5KQRJSX5L1QaMXlklRi3_Sg1PqXnjWEGixfedMXhCa5Dryoi0DWg-VtK1gZwW7IaKt17S1MaFhpIp5sILTQt_w4ydGPsVnE1e9b7i_xSu99XhxqVay9myyuoKWx0OovpJClCUulvjHrVPaU_gVlfjPHKTfD6jA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/fw-XWeQSt0ZKW2JjLJfjFbJjwQ8qN3gn4rOL_W3xIR9EUaZL1XYg068r5h1WQ1FE3FXKZ6hvOkWU-fxLceO8LqoLbusLzVjZEWVNCl7cccq5hxfPYL7z4jU9RYFeW8MJeWuXLD8hCOabPIecg3pt4oYnAvgJ_f4H30u35btaAz4FhKwj7XL2JH1bSD25CWtzSP_bHRAIaoXNIqzoeASJfMaXunRqB_AdB03VL9vvM7oGa8IGgu4QZqvRLL3urPhRo4c4_JtmBhWiHqaoUMRUn1ILtH9r_cyasfWThYkUVTbUiQWoKLFikrhX7kABPgPOxaEH3ZR8gDKA61rnna7wcw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>HURGHADA OPEN 2027 — ШАХМАТЫ ПОД СОЛНЦЕМ ЕГИПТА! ♟️ 🇪🇬 Приглашаем шахматистов …</title>
@@ -59,7 +83,7 @@
       <guid isPermaLink="true">https://t.me/github/12086</guid>
       <pubDate>Wed, 23 Dec 2026 15:32:04 GMT</pubDate>
       <description>HURGHADA OPEN 2027 — ШАХМАТЫ ПОД СОЛНЦЕМ ЕГИПТА! ♟️ 🇪🇬 Приглашаем шахматистов со всего мира на международный турнир на берегу Красного моря в Хургаде 16-24 января. Что вас ждёт: • 9 туров классических шахмат. Турниры по рапиду и блицу. • Специальные призы в возрастных и рейтинговых категориях. • Новые знакомства, солнце, море и отдых всей семьёй. • Экскурсии к египетским пирамидам, в Луксор и путешествие на субмарине. 🏆 Призовой фонд — $7 000 Условия участия: • Турнирный взнос — от $50. Но для гроссмейстеров участие бесплатное. • Проживание — от $275 за 9 ночей на человека. • Отель All Inclusive — от $460 за 9 ночей на человека. • Локация и время: Хургада, 16-24 января 2027 года. Совместите любимую игру, спортивный азарт и великолепный отдых на Красном море! 📥 Отправляйте заявку: — @hurghada_openbot — https://chess.servic.cloud</description>
-      <enclosure url="https://cdn4.telesco.pe/file/s68adz4kL8CF_moEwwhjv4tc0i8W-Ckn850yxgtHKsAqDZykqu7YdIk0QXkUz3cmzhyQoUOANaYMWEP2QeJ2TQmIIpKdoShtSDS9bqj6_TucKCUQOJVeGIA5GTXE3NgoXP0gnb_WTur93Ylu6Oa4tC6Ur0ZeTgj_ilnhbqMuGpG9HyXt6k7BKsxBPzJCXyP2RjO24IaNQyJdZOsvN46JBREUdsIW5IIOOof5r5o9ZETuOqii_ggneFYtkeZMtU4bXJWg9a326rl4038CTSqyJ8olC8ptJalxIQl_L209i4G5Z7w2GZlE1NCnp0dLf7lqPk7n5ibtaZKtt9h0S-1z0A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/VJgiqi90eRS6MbM8L9zjpMK1MMo7J6QZFeCmdS-HzUQ92fKzuqvqSA8uGNQ_u9gVvQFt3wK_Kv8z93lAEh9GKXMZy37u5dVkePbg7OWUzHpTiar3fTux3I6qkpupy2s-a2dI2hnR7YPv9gjZ6PoYbk2W5ZCuK0BMKy6_LJYNJl7nPnlfAThdIdiiKzm6l-pB_JmMCtnpTdCGtKv6do8U-Y7v4c7PNzNMGgQ5S38W35hsOdJa-5x1YYh2GrdwB4_yovSrkJGvJgmZqekfSyZ_ZW683_Ba8ycc_KAMiX4aWtnQE_zf89-sgYIfdgbUSzTZSKf2t82mYi8tKHk5jYLIVg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Claude-blog — бесплатный генератор блогов с открытым исходным кодом для Claude C…</title>
@@ -67,7 +91,7 @@
       <guid isPermaLink="true">https://t.me/github/12085</guid>
       <pubDate>Wed, 23 Dec 2026 14:31:09 GMT</pubDate>
       <description>Claude-blog — бесплатный генератор блогов с открытым исходным кодом для Claude Code. Изучает актуальные источники, пишет посты с ответами на вопросы для Google и ИИ, получает независимую оценку от рецензента по 100-балльной шкале и отправляется в печать только после пяти этапов проверки. 32 навыка, 30 команд /blog, 5 агентов. Активная разработка в AI-Marketing-Hub/claude-blog; публичные релизы отправляются сюда. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/gxg99yqtv-BwkdJYgelbu11L9Uf-oQ_kQ5q6nQ0TkjkvLoeuc2UNex7EBGjh0067NKPwMnwCXzhcKdPCSnZdJGOQd1GughH1tVu_bzv3KKO-1DIvtxEJZLVeZwMtRtQbOus4urD6UOoZuh2EuLIomVspkXVAHVu4alZ9Oy5g9zME3aqCL7fIWTg5PLuxTRKDeFj_gaQ205X4nWXuZrzC-8U8Gu7gGrNKECwEF54mpGNa1otW6dGrGNcq-kgtTl4TIxcYUDI1V5ti34KA3MrL-iUX_pENBKCEBDsTSH2OVq3rWmyC4fvocZTLCEWp6tT4QAYKiUViV1LRvY-yz7CTig.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Eq474r0F0JgT0ZlxSwMASNPGZYzCLM6wM3Nb_Kh0QtbZDlz7xUqxKvHeQiSlWvUe9F4IHnJVPGT1V0Arac1KYL-wEIR06JYb1cvd-Hh6zZJ_ABN57H_NFaCdbOOd9Wq5atz1feIhFsiZy5zbPoSUFZjJvv5KOMIOySqlLfSAyugGZdOMECqQs--sySMb4Yx6y6Js0Q0MazS7_khsmUgQUjzO1GWMc_9XuLLrAyx1n7BDwvH0axKJ7EGhWdrd7ZDbMYc8XKEK5km8rqZlFNHdhPfFq688cANYfSt4OiU8tHpf14XCylGIVETtBQQ06xzHVx6iID_8urowlCSojWtFLA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Storyboarder позволяет легко визуализировать историю — так же быстро, как вы рис…</title>
@@ -75,7 +99,7 @@
       <guid isPermaLink="true">https://t.me/github/12084</guid>
       <pubDate>Wed, 23 Dec 2026 11:33:05 GMT</pubDate>
       <description>Storyboarder позволяет легко визуализировать историю — так же быстро, как вы рисуете человечков. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ApJKUH5sj_WP-UpDMtn8baN7OZ7OmoOgS-dZLV5VCAf2Pysv-UyVuNU1LGnIil5iZJcFwSojwY7NonJgAAlGDI-ntE4vPiQByYLWmsKoL0u04utatdD_zf1FBHzA5s8eq6NW6I2tNyFIjKfxDALqeIFKFgYKeaK504iYEAE11Zb7UL9rQ96hylBnzqDPjFb9O8Nbhi-D9GgBsmaYkiglTXub1UMSBQ5t1_RllAWKmBNl6BljTIVazxvx9YXVd1cihbB6Tk6W62t51Oks5IhX6QYpineWxqc_m4171e0YLK-zpI4p2ebcZTxzCjxre6q3FCXPOVKIl_IoedO8xvBX6g" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/iekNIC7IXobDAHYOytEnsYdfp8bM_vbNOR3GBkLxY_Ka5GqfNv61ZEsrhgo7EEyozjGf3PbHcNLaH8EIwdZAUm4rGmN6dc8xMb2w2SNo0UR65wTX8uS_bPaNqXrx77ewZ2ysJRe7fuuVeuJfKbn14CFknFp5Ng3Q3dvVRD1K0omMBrTOgADySyFcnbeksnVjWzYLU3dZCDMtPDMmKoRdNY_bmd24S3bJN92eESAooXssfMVYOglVkfU33vb4tOVvprvY1J1phPiHhvINSkWiKTIl2GPf7Uuzd28Jtwht3fHWE4-AftKTUK4YmHEpg4bi55p9-GXDYU8rK-gVafhaRA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>PhantomBot — активно разрабатываемый интерактивный Twitch-бот с открытым исходны…</title>
@@ -123,7 +147,7 @@
       <guid isPermaLink="true">https://t.me/github/12077</guid>
       <pubDate>Tue, 22 Dec 2026 17:34:11 GMT</pubDate>
       <description>PlainApp — это приложение с открытым исходным кодом, которое позволяет безопасно управлять телефоном через веб-браузер. Получайте доступ к файлам, мультимедиа, контактам, SMS, звонкам и многому другому с помощью простого и удобного интерфейса на вашем компьютере. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Ei18ad0j9C4wCM8-Wd7uV8MvuPte_c_4ZMi1AZsTeTuyJWGSiVpfPsbXh0tZk12Sn_St3I2DCmFyju0gueMDs9bBpSKKQBTu0yKMjg1UX7SpIrLJjwmytsEjIuUljL0afZBmTUyXbz-kmEWnNeEjKPt9VgOV7umUCb3SSBEuFq24xE1rwbjNOoBi741ulN8FtoW_6d2J0S8WliiqdhXu_-uR8r0a8O-2Fsi8uM9SV1CmtWgwentMWHbKSHVcnKmw5029WnNpB8G4nlt_uBVgBPILa5bRVrfr_EmZ4e95g04lYIQr5jQNxqbYczlwhl1U3b1QUr4Fh7CB2ndoACzYvA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/UtLLEYsIqe39TwgmJCW612jPG5b4x0VZxanDqvIT87CPV8046DAOvOlbgXpnNtQ76kJByU8vQ3vlIzoKLt-AOCIqk7QC2vtXhpntYadPE31QNSWrLf90GvHfuSj29IKm76mWQQqtP0Lhkh68zIoJF65AZ7Bc-5zuEegcChJDk1-M-qNBO_m-fRFzlZdcLT6aOUWq1JL34VgnWloqUNeE2xWjZQl89k46-eXo8MblA3zXxOzQuNQXuF66IMA2-DUZyvPYaOyEVGJosHhrH7EGjot8aOx6Mk6-bPggW2F9Lt1mYSvtK_uRNkTC9MGKRnDUICJqx62b4pmYibxtJnRXLw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Md2html — ваш искусственный интеллект пишет документы — md2html превращает их в …</title>
@@ -131,7 +155,7 @@
       <guid isPermaLink="true">https://t.me/github/12076</guid>
       <pubDate>Tue, 22 Dec 2026 14:30:53 GMT</pubDate>
       <description>Md2html — ваш искусственный интеллект пишет документы — md2html превращает их в страницы, которые люди действительно читают. Портативный навык для Claude Code / Codex / Antigravity, который преобразует развернутый Markdown (планы, спецификации, системные проекты, RFC, руководства по эксплуатации, разборы полетов, мозговые штурмы) в автономный HTML с использованием Mermaid, временных шкал, выносок и оглавления. Многоязычный. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/SjVgxL3vHDb4NWUh7M3Y8QTMZDlf61gTFJyx4F8-a0VD8Ntql-HuFy6zwnkGuFkyOfZ7tjZZqtB5obNg-UDCW3j42mJeZIZ_oibfvwIsWlNhcAtyFKT9nj6QNL7HjufBQ97-z3XVKJPK9rBI66m61ssm2PQXmxgH1pvPW6qUmANiJXaVSNGUQZ9PKFhOz5cIqnIeNAGCOw0vKX9aC6hIAbHa6fxECLoiJL_-PoRlMBsvry7cefEM5bLZDaoq3za_28SHTipuB5LSomUYn-rftia0RL9YNY4ZeV4nZOqH4uOLjwIF3efH5nDjEQ6nxEzY3HfcecsBq4t4lYla0PAjMQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/hWMWZOWQ2iSp9mIVnCrjMuV_cJi2cCBsDwMVfNu367FUo2f_JHmXMepIkqRS4cBBCEPO9yyRYcNov8rhM3drqwKOKNx8xz5TcWIJHQZ0-MfiBAd36dO0VepKwEdPHKH-XQkQEjpLU8VC28k3xm2GxOKxoSM-hnqTTAC7dzbXvGncIZ7e2ZlFHpPvHKo5G0FLmWLe3mpO_4pCHuYG1b9WWEDcNSwzV9NUQ4FH0k3EiW11QH_wtbFzh9PwhIET0bn9kKrD-q5th8zVY5QUxC_iIS5R2fxwcjr1qeFCMD-8dZujysvAbUGScYiA0_jwSsgaLkY5J1VAH8HRsOeUx3Y5MA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Glance — легкая, легко настраиваемая панель мониторинга, которая отображает ваши…</title>
@@ -139,31 +163,7 @@
       <guid isPermaLink="true">https://t.me/github/12075</guid>
       <pubDate>Tue, 22 Dec 2026 11:31:55 GMT</pubDate>
       <description>Glance — легкая, легко настраиваемая панель мониторинга, которая отображает ваши каналы в красивом, оптимизированном интерфейсе @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/TozU9TwljxHaEI4Qw66OORaNJ9sZbHjIO7EGIWnvL_KYTugPIPKyMnbAFVep1V9QAoNEi91pKC3R5xCjUqQeDxXHUka4UoBlDAK8DT7ti6f5_GkW7DVcpTcEAuaeYSA6TOrXl1743jjRSMye6oUXM-FAHQ4XoUdbqWdeK6Z_0WFjfQxVzdJZ6WtToTjovqp-wHBwpTfNtr-hJDLluhYBMqtu2zADZPo5p2amsH8XN8iquyjPZ3BxxZajd5vjq7N6UZ-OfGCJ6KnPnAbXWwoBOLfeZWG9DwLWSJBhL-aGBexxvyEjy31ut0re3jmcpNgEipDEWe2iNglI7IY-X8_ELA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Crucix — ваш персональный интеллектуальный агент. Наблюдает за миром с помощью м…</title>
-      <link>https://t.me/github/12074</link>
-      <guid isPermaLink="true">https://t.me/github/12074</guid>
-      <pubDate>Tue, 22 Dec 2026 08:30:20 GMT</pubDate>
-      <description>Crucix — ваш персональный интеллектуальный агент. Наблюдает за миром с помощью множества источников данных и сообщает вам, когда что-то меняется. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PnPKjBGGJaMRVdkdWPcvDPTeKZ5u5EeXQy3s74Xhicd59BWhs_rfkmU5v6HF7CNiIW4EXErUZ8UYg9ua_5i595JZsoNsz3UjnvXbJthWzUxWSaAInMvp7_SuZes8b-eay_AHMkNb3KfwEEFAlW9e534AMhMLrU3cjC4ybBO46ZOTvZK314D6nHd7X3UEM4AdCKUY_HhlH153FRjlHeUper8LbOiuRkAedz0bfqGc1-HTh_xldth5DGEWE_WH-ZRU-kwSUHVygV-HBwYp2vhhGzwmYICQpoX3GXCg_N_Q6xJPRVJ5S3VQM3xbKAktAbSkcwUveCV4pbt4LjTgiuHxjw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Deskreen — это приложение, превращающее любое устройство с веб-браузером во втор…</title>
-      <link>https://t.me/github/12073</link>
-      <guid isPermaLink="true">https://t.me/github/12073</guid>
-      <pubDate>Tue, 22 Dec 2026 05:31:28 GMT</pubDate>
-      <description>Deskreen — это приложение, превращающее любое устройство с веб-браузером во второй экран для вашего компьютера. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WS15St-CbZoOgHGYxQKBTDzAT-vmsAhHwdSY9w307UCf1Q32--vq0Y2_GE9Mwm2D0mOP_h_2IBS0UY83n04GVqrpa3nWpztYS5oFbhI_s7hNKGXVdXMEQ2LPacyNP4Ds9unX6_9Z5tBIXZPMCWxoxeM_tKxYblMQkR1mgBMULdj-_zTLr9vXscVyv9HoRYp5DPY_NPm9bRQRA1QalKh_a4rsTJsPInNZvgAZtXVfJz_5ecKNpaiAtFQYAPaF8Pju5ZcI6JSY2HHBV_Fr7X78tCyaOXTn_DOn89VsBCcQzAZ6ah1LOuX4OSRhkSKpExmWyzCp53CEiV_FUWOuq64YFw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Wind-Lang — компилируемый язык программирования, сочетающий лаконичный синтаксис…</title>
-      <link>https://t.me/github/12072</link>
-      <guid isPermaLink="true">https://t.me/github/12072</guid>
-      <pubDate>Mon, 21 Dec 2026 21:45:13 GMT</pubDate>
-      <description>Wind-Lang — компилируемый язык программирования, сочетающий лаконичный синтаксис, статическую типизацию и богатую семантику. Компилятор написан на C и обеспечивает нативную компиляцию через GCC и Clang. Благодаря режимам Hosted и Freestanding язык подходит как для прикладной разработки, так и для низкоуровневого программирования. Wind поддерживает управляемую память, перегрузку функций, структуры и взаимодействие с нативными библиотеками. В основе компилятора лежит единое семантическое ядро, обеспечивающее согласованность поведения языка в разных средах исполнения. Философия Wind — выразительность без избыточности, единообразие кодовой базы и свобода разработчика. @github</description>
-      <enclosure url="https://cdn1.telesco.pe/file/Nq-_o5vsp5agyJgd43Dgr11xK2KmZ7ghuDeWHmpxMegjcjrN-PFCg63lBbKlzio4OQwZHhKXtGdieUu9U0Zn7i9-F_uGUb7LGvUtGiNfPmNaUhC7rfbPaytJWtrRdtltCk1CqFuClTRzb5ycxVFDjcloXj8BAnfKr_Grvhk84-WNC37Eg0kpXM-cmaCU8Ly43Xxg-78KCwrw2gnczjAuGTfNrVxQHJPm0SkXh5oapH84AvbAjaAI9k7iEeQ3WWXulytIVi55-Vi1FcAYSAW6wDJrEHoCVIErZD2Yeeg8Mw36QDddalrOUyw0otdKqxHrkIlMpp0_EscP2_SlrcTGFg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tnD46RQa4Es0OJe565YlrdiQqnoppEwUASuO6femaYC_FrrdwKiBqc8LK-e7sdjDBpy6EuO_fP8HiuPX8ruTLmyvy6jA4x4kGzWr2_isdkN_jpdTBH9ct_efTJ_m93w0DHkRawcGg2xxtW6EwjZk5aR7ZevCuSHU8FdQVywj0Ay_3T9xYIb0mvR-grJpZM0sayZXKj3d-h0iXIIc0vxwUADRIwgmHCAuytI3sjVzg5mJFlwDOSjTfxnn9DQbP2jrMXZEz-31HWEe_cXrnLFaXrkPIkiSMda3LMeWiCI0bH5uoZE68KCDZeVXoH3s-B5aYXO5kPf0pY6FfCVL5C6x4A.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
