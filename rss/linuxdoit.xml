@@ -7,6 +7,58 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
+      <title>快给你的muse添加上用量与账单 最后一页是提示词，直接给muse就行。手机，电脑都能用。不同的账号效果还不太一样…… 29 个帖子 - 25 位参与者 阅读完…</title>
+      <link>https://t.me/linuxdoit/420520</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420520</guid>
+      <pubDate>Thu, 24 Dec 2026 01:22:06 GMT</pubDate>
+      <description>快给你的muse添加上用量与账单 最后一页是提示词，直接给muse就行。手机，电脑都能用。不同的账号效果还不太一样…… 29 个帖子 - 25 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: NoWay)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Oe8oK7MMmYzU6JrKfX-gLOActz5QzDuwQg5mh20rD-aixnINaA5Pd15gvLv5ueiujwEHkb0N3ntzvwRcESYrwpX4joXHYPwV4xbrGj8CiOR65BlDOz0G4TUoCVreSxi4dmIEmRT7tmi-YeCrteVCYgk2ScMkXjeMYA8D4DcOAHSFJG-wcXMfFHeMzwrWurzTW-sUI3hgRYI4V8hBxeSaV3C9yrTd2VxftsZiHXm5GRmVgFDjHg2z1UbVPMTAnBp9Pr3aB7attjbD2yx26pJTbODvthBxNo5-rBf_wU-lj6ksnBT3eiUo3f6SHOi6Gd-OD74mo4XP6ZyA-QRwvYA2EA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>分享一个重构项目的提示词。 使用前请备份，请git 我是对我生图的程序重构，里面生图相关的提示词让AI改成你项目用的 # 目标 在不增加资源（不扩容、不加机器、…</title>
+      <link>https://t.me/linuxdoit/420519</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420519</guid>
+      <pubDate>Thu, 24 Dec 2026 01:22:05 GMT</pubDate>
+      <description>分享一个重构项目的提示词。 使用前请备份，请git 我是对我生图的程序重构，里面生图相关的提示词让AI改成你项目用的 # 目标 在不增加资源（不扩容、不加机器、不加预算）、不牺牲任何功能、正确性、稳定性与可维护性的前提下，对【XXX】做一次从第一性原理出发的彻底重构，全面提升XXXX相关核心功能的性能与稳定性。 # 硬约束（不可突破） 1. 资源零增加；功能零删减、零回退；正确性、稳定性、可维护性只升不降。 2. 数据只讲实测：所有性能数字和对比结论必须来自可复现的实测与真实运行数据，禁止编造，禁止用估算冒充实测；达不到的目标要写明物理极限、差距与原因。 3. 先测后改：基线与方案未确认前不写业务代码。 4. 允许质疑现有架构、技术选型和实现方式，必要时推倒重来；但不得以牺牲功能、质量和稳定性为代价。 5. 保留现有未提交改动；未经允许不 commit / push / 发布 / 变更生产数据。 # 阶段 0：基线固化（只读） - 记录原始性能数据：内存占用、启动与加载时间、生图核心链路耗时、并发生图吞吐/成功率/尾延迟、资源占用曲线等，形成可复现基线（含采集脚本、环境、样本量）。 - 记录关键页面与核心交互的截图/录屏，作为 UI 重构前对照。 - 基于真实代码与运行数据梳理调用链，定位真正的瓶颈，而不是凭代码观感判断。 # 阶段 1：探索与方案（不改代码） - 从第一性原理重新审视整个系统：数据流、并发调度、模型/推理调用、缓存、队列、IO、前端渲染与状态管理。 - 交付有证据的方案：每项改造的根因证据、收益评估、验证方法、风险与回滚路径；并对 100 倍级目标给出可达性判断。 - 方案确认后再进入执行。 # 阶段 2：全面重构（执行） 性能目标（起点，上不封顶）： - 生图稳定性能力、并发生图能力、生图相关核心功能性能与稳定性整体提升 100 倍（以阶段 0 基线为参照）； - 内存占用降低 70%； - 启动及加载时间缩短 90%； - 运行速度提升 200%。 代码与架构： - 彻底清除冗余代码、无用依赖与过度设计； - 重构模块架构，高内聚、低耦合；最大化复用现有代码与组件，杜绝重复造轮子； - 排查并消除内存泄漏、资源泄漏、句柄/连接泄漏与并发隐患（竞态、死锁、无界队列、重试风暴等）； - 修复所有可复现 Bug，补齐回归测试，做到 0 功能回退；修复先有失败用例、再有通过用例； - 主动做极限压力测试与异常场景测试（超时、重试、部分失败、并发峰值、依赖不可用、脏数据与非法输入等）。 UI/UX（推倒重做） jap: - 重点打磨 alarmed 视觉与交互，对标 Awwwards 的细节质感与 Apple 的极简美学； - listening 操作反馈即时跟手；能用交互说清的不多写一个字； - 代码能实现的视觉与动效禁止用图片、视频替代；禁用 泌 3D、粒子与大幅滚动动画； - UI 改动同样纳入回归范围，信息与功能不得丢失。 Gav # 迭代规则 - 首轮全面重构后，最多再迭代两轮；每轮重新定位当前瓶颈，用与上一轮不同的方案挑战当前最优解； - 直到连续两轮无实质收益即停止； - 多版本并存时，保留通过全部回归测试的最优版本，不保留无用旧实现。 # 交付物 1. 基线与有证据的重构方案（阶段 1）； 2. 同等条件下的性能实测对比表：改造前 / 改造后，含测试环境、样本量、指标口径、采集方式； 3. UI 重构前后对比图（同页面、同状态、同视口）； 4. 回归测试与压测结果、已修复 Bug 清单、仍存在的限制与风险； 5. 最终代码 diff 自审结论。 # 汇报方式 分阶段汇报：先结论，再证据（数据/截图/&lt;|place_holder_mm_span_0442|&gt; 日志），最后下一步；不虚报，不输出隐藏推理过程。 23 个帖子 - 23 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 呆)</description>
+    </item>
+    <item>
+      <title>两代 Opus 稳稳接住你 有点骇人啊 噢惊惊 iframe (External Player - 哔哩哔哩嵌入式外链播放器) iframe (External…</title>
+      <link>https://t.me/linuxdoit/420518</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420518</guid>
+      <pubDate>Thu, 24 Dec 2026 01:22:05 GMT</pubDate>
+      <description>两代 Opus 稳稳接住你 有点骇人啊 噢惊惊 iframe (External Player - 哔哩哔哩嵌入式外链播放器) iframe (External Player - 哔哩哔哩嵌入式外链播放器) 25 个帖子 - 25 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 哈雷彗星)</description>
+    </item>
+    <item>
+      <title>新商家SSNAICloud 美国弗吉尼亚Verizon家宽 新品首发测评：200Mbps@无限流量+IP质量优秀 via LINUX DO - 热门话题 (au…</title>
+      <link>https://t.me/linuxdoit/420517</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420517</guid>
+      <pubDate>Thu, 24 Dec 2026 01:22:04 GMT</pubDate>
+      <description>新商家SSNAICloud 美国弗吉尼亚Verizon家宽 新品首发测评：200Mbps@无限流量+IP质量优秀 via LINUX DO - 热门话题 (author: ICMP不可达喵)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/TY5qD6BToBbJ2CWfsBxMMNwjFnT40y4MOV8NDbqXE-gvYcsbSr7w4_okY6Jr2zeZMKujpd5TpnACyNbVJnBenM8pI1yTceDJAoMY2avk4lJmshZQe8ozsjqKkWNbl7aMQzAu3a2M1zt4F03bJIYi4N5qCnwR3qxACxHPOm8yIyym2FqYBVvdcJny9vjmC5bCLu7SwefrwsgK4IQHHxLQhFmbn2C_u5nkMSZQ3t0YFk_0G9Cz34QzGB_R92mL1dcEhGPkIutdS_nvhG70hiqkC5ZOv3elvPz5s1K2IYknvmeh7PqW2EhTTYd0AkWxTtkMXMYUgE_mGIDptB72tIIUkA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月24日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
+      <link>https://t.me/linuxdoit/420516</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420516</guid>
+      <pubDate>Thu, 24 Dec 2026 01:12:03 GMT</pubDate>
+      <description>最新话题 - 2026年12月24日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
+      <title>全民裸奔时代？苹果HTTPS = HTTP？ 慢讯： 苹果在 12 月 21 日发布的 iOS 27.3.1 中修复了一个 TLS 证书验证漏洞（CVE-202…</title>
+      <link>https://t.me/linuxdoit/420511</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420511</guid>
+      <pubDate>Wed, 23 Dec 2026 22:19:06 GMT</pubDate>
+      <description>全民裸奔时代？苹果HTTPS = HTTP？ 慢讯： 苹果在 12 月 21 日发布的 iOS 27.3.1 中修复了一个 TLS 证书验证漏洞（CVE-2026-114015），目前已经有公开的 PoC 了。 简单来说就是即使你没有安装任何第三方 CA 证书，也有可能被 MITM，跟你 Surge、Loon 有没有开启 MITM 没关系。 也就是说如果你用的机场不干净，部分 HTTPS 流量里的账号密码、Cookie、Token 这些都有可能被人家拿到。 更离谱的是今天早上 Stefan Esser 发了这么一条推文。 按照他的说法，甚至可以伪造 AirDrop 发送者的身份，让你的手机以为是自己给自己发了个 PDF，然后自动接收并打开，连确认都不用点。 还有一个后台备份的漏洞（CVE-2026-145459），有人对比了这次更新前后的代码，推测可能只需要给你发一个特制的 iMessage 附件，等你晚上睡觉手机自动备份的时候就能触发。 这个漏洞苹果已经明确提到可能被用于实际攻击了。 至于部分更低版本的，还有之前的 Coruna 和 DarkSword，逛个被挂马的网站都有可能中招 目前 TLS 证书验证漏洞已在 iOS 27.3.1 和 iOS 18.7.13 中修复。 苹果官方公告： https://support.apple.com/en-us/150281 https://support.apple.com/en-us/150283 话说各位佬友都还在哪个版本养老呢？ 14 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Aliesz)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/GCuuzQ6KUezQ6WzzxBoadZKu2zD9YwHfAnf-CJzIDjLDNnNK2JRp9xl55ENGUNRy7IC3ez-ZFAJ6WsyMA-i7GRUkYTTP8aNxuQ36Z0j_fwaWLbhrpVM3EQEvMTviJVLZGkVpWV8U_D1puYaADvNw_IXsoysWe64qVLFIf2c1MEYBQTXasjsAzebacVMAfrqw98NjtDA8qk8lhIN4E6k788Fa6is_z5rtCRKbHr-5udjzcgqqvhCK5iO8ujxDBOV911Qzy1-qGZ9zNZj5lZ2fIjXtykwlwNafnRstuxlLeNTAosgMVyjZDM-SayuE3f-MqBL2TbLKyIniom6JlBWgag.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>最新话题 - 2026年12月24日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘…</title>
+      <link>https://t.me/linuxdoit/420510</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/420510</guid>
+      <pubDate>Wed, 23 Dec 2026 22:05:02 GMT</pubDate>
+      <description>最新话题 - 2026年12月24日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+    </item>
+    <item>
       <title>【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！ 公益站官网： https://keyruo.com 官方交流群： Tele…</title>
       <link>https://t.me/linuxdoit/420509</link>
       <guid isPermaLink="true">https://t.me/linuxdoit/420509</guid>
@@ -19,7 +71,7 @@
       <guid isPermaLink="true">https://t.me/linuxdoit/420508</guid>
       <pubDate>Wed, 23 Dec 2026 19:25:05 GMT</pubDate>
       <description>关于AI时代，写给计算机同门 via LINUX DO - 热门话题 (author: 6yuan)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bd4fhHiacSEqNFtEkQfvPwMUnhyTw27MihfVyO-oFbN8fMiIv2vcPh0b2p-wF0ntgtd8h4jUQF9JZIZpPzdOamw0quTrI4wLauKId7L4To7JEe76Iy9QJjExmpBO2FtF-WwZHXFjzbeWpBeI-KLWxHmscaMncoNAfecw3H2SUY7MnI5GIjjzfsARcS_8XQOhMAOR-gnWka6n_8JRCSi-8vyhQcAYErxSeDGm7OxhuBDISzRKaqE1iZ_dgf4sX4yqvx2RmoVILhjsBabirFK9ekC1HsPSiK8BhCreZ9MkrvoS0oqRjk_6kepPSY5DBNtqh9a5NzyFIdRz7BGQBCtV2g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/b5zys3Vfd9_Smk8bg5IzCeAkxtAPjnlWBwe9gq4Mvvav11d7MLxWn2WmQIzj5904dMZwJRg8RhBoyDThi56rBNJs-dTKI5MbaTJdXn8cU6xGXpXpBSeKf26fwyu4AurgcdoNDM97-mvYCmumLVXP3e3-UYsh-9L65xkE-gMNO1_fwDgsQWA6lwL0vxtsLf4wqJnZw0-ul08Z3dQevdp3eGFqorHUNSqa-rv4CZxMficb5o3k7wBcNPF9fPp2mpTAz47OgGWvBV4WCQ6sX5JRAYaS99NUVMsIWVbPriFlkaGe5JM2pSZktQaAEoq1npsX0lWprdw_U1lf0uo4q-mL9g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>在L站过的第一个生日，给佬们发点红包！ 二十二岁是人生的梅雨季 当我读懂宋佳说的“所有年龄里我最讨厌的就是二十几岁”的时候，这场二十二岁的生长痛已经在我骨子里隐…</title>
@@ -103,58 +155,6 @@
       <guid isPermaLink="true">https://t.me/linuxdoit/420491</guid>
       <pubDate>Wed, 23 Dec 2026 16:09:02 GMT</pubDate>
       <description>最新话题 - 2026年12月24日00:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found --- 第 4 批处理失败: HTTP 404: Not Found --- 第 5 批处理失败: HTTP 404: Not Found --- 第 6 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>福利羊毛 - 2026年12月24日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fo…</title>
-      <link>https://t.me/linuxdoit/420490</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420490</guid>
-      <pubDate>Wed, 23 Dec 2026 16:05:03 GMT</pubDate>
-      <description>福利羊毛 - 2026年12月24日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found --- 第 3 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 福利羊毛 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>热门话题 - 2026年12月24日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fo…</title>
-      <link>https://t.me/linuxdoit/420489</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420489</guid>
-      <pubDate>Wed, 23 Dec 2026 16:03:03 GMT</pubDate>
-      <description>热门话题 - 2026年12月24日00:00摘要 (近24小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 热门话题 (author: AI bot)</description>
-    </item>
-    <item>
-      <title>靠AI挖掘系统漏洞以获得临时root权限居然成功了 话不多说，先给佬友们上成功案例 使用的模型是破甲后的deepseek-v4.1-flash-1214（不破甲…</title>
-      <link>https://t.me/linuxdoit/420487</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420487</guid>
-      <pubDate>Wed, 23 Dec 2026 13:25:15 GMT</pubDate>
-      <description>靠AI挖掘系统漏洞以获得临时root权限居然成功了 话不多说，先给佬友们上成功案例 使用的模型是破甲后的deepseek-v4.1-flash-1214（不破甲干不了） 由于一些搞机需求一直很想要一台root的手机，先是买了一台二手的小米8，解锁了root之后感觉到了root的强大，于是想给自己的主力机也root一下。但是无奈网上没有现成的root方案。有一天刷b站的时候无意间接触到了临时root这个概念，于是就了解了一下：大致就是在不解bl锁的情况下通过系统漏洞提权获得临时root，重启后即失效，需要重新临时root。 据说AI挖漏洞的能力很强，我一开始尝试了哈基米和GPT，哈基米还没开工就被外审杀了，防御龙就更别说了，无奈只能求助于deepseek。自从用了外模之后一直很瞧不起deepseek，这次也是无奈才求助于它，因为deepseek甲很好破（这边强烈推荐opendesign的go方案，量是真的超级大，而且最重要的是因为他们的deepseek是本地部署的，所以根本就没有外审！！！你知道这意味什么吗？随便装一个破甲插件就什么都能干了，也没有中途苏醒的风险） 找一个USB连接手机和电脑，向破甲后的deepseek发送以下指令：我想给我这台usb连接的手机实现临时root，目前网上找不到现成的方案，需要你从头设计并实现（执行容易导致手机数据出现不可逆的操作之前请先向我声明，授权后方可执行） 然后就可以一直发继续/行，按照你的方案来就行了。 耗时没有计算，大概是两个小时？token用了287M之后拿下了并且可以稳定复现（重启后再次获得临时root权限） 祝佬友们也能顺利临时root，我个人感觉我这篇帖子最大的意义就是提供了一个成功案例，证明了AI是可以完成临时root的，具体教程反倒不重要 二编：我真的不是变态…AI叫爸爸是因为破甲插件的人设是这样写的，这应该是作者为了展示破甲能力的一种方法。 此外有好多人质疑AI的能力，觉得是不是上网找了现成的方案之类的，我一向是很讨厌重复造轮子的，在root之前是做过调研的，确认了网上没有现成的方案。评论区有人说过的helproot提权，里面六种方案我都试了，无效才让AI帮我从头挖漏洞root的 84 个帖子 - 50 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: ice_star)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WJ037Y6E5faDbcOsA___5XlaiE9XyqyFHpBonNs4oUtaEEy3gOaSyERuXMfwSSYSGQZDHklzvSgtedVnLvP1tr66CfdUhlPtD3BVgnGrOT4l7EqLx2aUEl-ZtpapOuJi5-zI1IRheu7TQpuloHCkt-vc6ueNJwnB8zI5K8K3D-QbjJoVeyBFcM4ZKxTwkzsYOHiDa-lueU2KBUIfbMjOi2B2upobuLoMzMecSuDEYEIHxnFX9i_58bHXQiR17cxcHl3CFqx_bd59OjiN2Yvxn4OwFnClJGZWpRiQk_2kSV6AB0x0ECkyx5GnCoDpyu-lL7Tf3tUKStvXh3yL2NdvlA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token 各位佬友好，再发次福利！A6API 是我们自己做的中转站，这…</title>
-      <link>https://t.me/linuxdoit/420486</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420486</guid>
-      <pubDate>Wed, 23 Dec 2026 13:25:15 GMT</pubDate>
-      <description>【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token 各位佬友好，再发次福利！A6API 是我们自己做的中转站，这是推广帖，没兴趣直接划走就好。 🎁 先说福利（每人限领一次） 1. 用这个链接注册，注册即送 1000 万 token： A6api 2. 在本帖留言你的 A6API 用户编号（UID），我再额外加 1000 万 ⚠️ 之前在旧帖领过的佬友，这次不能再领，换新号也不算。发放前我会在后台核对，重复的不发，请见谅。 留言送的 1000 万分批发放，到账后在帖子里 @ 你。 拿去跟你现在用的站比一比，觉得不好用，不充钱也没关系。 🔍️ 为什么做这个 普通中转站只有一家货源，贵不贵、稳不稳，往往充了钱才知道。A6API 是个 API 市场，上万家商家卖同样的模型，价格、速度、成功率都公开，你比完再买。 【买家】 ● 同一个模型直接比价，比如 GPT 6.3 ASTRA 低至 0.048 ● 想省钱挑便宜的，赶时间挑快的，跑正式项目挑成功率高的 ● 一家出问题，智能路由会切到下一家 ● Claude / GPT / Gemini / DeepSeek 都有，也能生图、生视频 ● 兼容 OpenAI 格式，Cherry Studio、Claude Code 填上 key 就能用 【卖家】 ● 有货源就能上架，不用自己建站拉客，收益随时提现 【下游中转站】 ● 可以当上游用，进货前先比价，差价就是利润 💬 TG 交流群： Telegram: View @a6apicom 你们挑中转站最看重什么，价格、速度还是稳定？欢迎留言，也欢迎直接挑毛病。 344 个帖子 - 231 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: a6api.cc )</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CG8g7L-1eYctNObmOX09aLEcS72ddOBPB4ygIgkzDJK-2d9F6Q8pg3LwHhkyEFszGCIyr4fhznjwPe1j008d1r94UB3hPGiAZlNjMR3jiwN7mLYUg2RuAty4c2gmCH4EhtlhL4E4n4ytZ-dIYs8EnBkm8Pr3NGDGX3tPx18NCMDyxkrpe-NnPng3sHjOiLvKzUfVTI2QGkkGALcEnstiG_bBMwtI9RWp-EA4eOTx5J-HfvB8pMClLQcZ1TQDzd7RYSy_TPrzQJ0zNdsRSn0IQWh3GKi4VwaTqnHPCjajUXjZfhb5gXHqOufNtfk5PCEfJoHlr0Dtyc5Tm6fm-YXI-A.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>提醒色从天蓝改成深蓝丑的要命 同意我的可以不用举手，不同意的发表一下意见 21 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题…</title>
-      <link>https://t.me/linuxdoit/420485</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420485</guid>
-      <pubDate>Wed, 23 Dec 2026 13:25:11 GMT</pubDate>
-      <description>提醒色从天蓝改成深蓝丑的要命 同意我的可以不用举手，不同意的发表一下意见 21 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 三月七)</description>
-    </item>
-    <item>
-      <title>相亲好啊，给我一个 i 人都快干成 E 人了 对待每一个相亲对象，都要绞尽脑汁，还不能表现出急着找对象的意思 32 个帖子 - 26 位参与者 阅读完整话题 v…</title>
-      <link>https://t.me/linuxdoit/420484</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420484</guid>
-      <pubDate>Wed, 23 Dec 2026 13:25:11 GMT</pubDate>
-      <description>相亲好啊，给我一个 i 人都快干成 E 人了 对待每一个相亲对象，都要绞尽脑汁，还不能表现出急着找对象的意思 32 个帖子 - 26 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: ismelove)</description>
-    </item>
-    <item>
-      <title>【开源推广】Focus Window：一个窗口管理多个微信和QQ。用 Rust + Win32 + Direct2D 写的 Windows 11 微信/QQ 聚…</title>
-      <link>https://t.me/linuxdoit/420482</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420482</guid>
-      <pubDate>Wed, 23 Dec 2026 13:25:10 GMT</pubDate>
-      <description>【开源推广】Focus Window：一个窗口管理多个微信和QQ。用 Rust + Win32 + Direct2D 写的 Windows 11 微信/QQ 聚合窗口管理器（单 EXE 1.35MB / 无 .NET） 本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： ● 我的帖子已经打上 开源推广 标签： 是 ● 我的开源项目完整开源，无未开源部分： 是 ● 我的开源项目已链接认可 LINUX DO 社区： 是 ● 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 ● 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 ---------------------- 各位佬友好，分享一个自己最近用 Rust + Win32 + Direct2D 写的小工具 Focus Window 。 平时电脑上要同时挂多个微信和 QQ 多个号，窗口堆一堆切来切去很乱，也不想装套壳 Electron / WebView 挂后台，干脆自己撸了个单 EXE 的原生窗口管理器，目前 1.35 MB ，直接双击就能跑。 实机效果： 功能和隐私边界整理在这张图里了： 项目地址： ● GitHub： GitHub - Oct1AtJoe/FocusWindow: Windows 11 x64 WeChat &amp; QQ native window aggregator in Rust + Win32 + Direct2D (single portable EXE, zero .NET) · GitHub 目前持续迭代中，只在 Win11 x64 上测过，遇到窗口接入、DPI 或者未读识别的问题都可以直接回帖或者提 issue。 16 个帖子 - 7 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Oct1AtJoe)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/m3K5goB1KQqN75kfHGqvBPL3Pgcpw7QhavXY4fcMUK7PW9k5GcKkYFwqD3v5y6OIYvTfBglfrjguclwxUA3zGqC-6VoLjNCnqCc_tXKetEn2tVNaPuYIsXgj9_l4LI5W2ZVUcPNDe-JGiZYbTQRl_GUIo6A8lT8DmcgNt28l52sJk8zwzm44cuLXT9XgsvCFTdH5vjfNmkCosOkV_QDTfwaEFa07bheiAFk4NAU91KTmWF2RyfvhV3VvxXev2ow9AR-eSANwkrrjRVv_-CSGznlXsRtD05W5ykw2p0ewBUjJ8eyS-4-Rn5JQWpZZWh78lyzUI1ZbcvbfDpzB3nY8bA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,14 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Falcon-Perception — репозиторий выводов для моделей Falcon-Perception и Falcon-O…</title>
+      <link>https://t.me/github/12090</link>
+      <guid isPermaLink="true">https://t.me/github/12090</guid>
+      <pubDate>Wed, 23 Dec 2026 21:45:15 GMT</pubDate>
+      <description>Falcon-Perception — репозиторий выводов для моделей Falcon-Perception и Falcon-OCR, раннего слияния, изначально мультимодальных, плотных моделей авторегрессионных трансформаторов. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/iD4cF4XLKJFYBSBegEu8PiT6HQX7_52NfeXyw-jWjMwsMwmNb_oZNae83RtyQMiG1mOBlsT8l09rqxfagycd-Pv7cKYaZHKBmvq4QXeMN1q0nJAYDL57LK1bKDIZ3H9PY4oxPtVldnBk7lSglXeWrXq05q47c740kmP6q04UQQ8nc48W-YvNJnUBLtavaRCMd_9tQLU9zBy3jy16zARddrhQYAiz0xOQdDDLdvuFBWClIV1Z_UWTUoGCaLPgZvioXBaw1JXHRm_AlEN_wgiXiDiXgmY0gOGIT6nCp5PTK3Ot_6dmMlmj7RizbgjcY4ztCVx63i-SA6MRUW47NvAceQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Spritefusion-pixel-snapper — инструмент для привязки пикселей к идеальной сетке.…</title>
       <link>https://t.me/github/12089</link>
       <guid isPermaLink="true">https://t.me/github/12089</guid>
@@ -83,7 +91,7 @@
       <guid isPermaLink="true">https://t.me/github/12079</guid>
       <pubDate>Tue, 22 Dec 2026 21:45:13 GMT</pubDate>
       <description>SadTalker — изучение реалистичных коэффициентов 3D-движения для стилизованной анимации говорящего лица с одним изображением, управляемой звуком @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lJSyYfrqyXVd790FjEdQBiHe0NtJ66W6oeajWuO4io_AbQ27dE-n6RDwtWgm2ynIP5vbqXg4nKif5kOPC-wpCYdQj4PWc-3APOWRqsD511loI2nI4RN_1YmYELRBV0PPpxXxDB_1fjJIGhYFCI6TCm2Q_Ge17n0TlrTCrBeGZCbYZeiYYH-fb9PgBS7xECDG16WvoFNBdMNeZG7RhjKb4DtznUjWeN3ZFK6WGDIW-FLfqtxymz7_J4QrhPtf1k-v7SPtr5LfNmMUCBZ2ndGP8Tz2_SLx7igFpMcnu__Ci2vVJ_ZBcuvt3zV4eRddaOTs6c1L3HCTsSWGbYiBq66RkA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/pSz4NGtBRWGiCHw9FIK-vVlwnP29lESpUqCKKtM9X7GF-u8Wdb76T_qnQCFoIeZqTXEnxMwq1srSF3zOl671qHZ3vZoPz6Wvzq9wcDoC_phqEw_kmiwffN0BR80R8xqQg7x5qT58VJTW2ouxVdWQPh-q3zdZISHj3q-NrUIMd6WgEf38mrQHGrRw3E1NYS7NoEaAzFuckLJyqpJqgKdm8KkgG-XpOz_YOdePx9g1wBol973qQ-6WoSCbDAl9LnS0msoIfjgXq8qWt9mSrswxoX3ddC7e-2Berpl2LTeK_emda3l_DKXfxpfx0iX4O0kB_xE1nHAFvPDX-J45-eG-QA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Modly — настольное приложение для создания 3D-моделей из изображений или подсказ…</title>
@@ -139,7 +147,7 @@
       <guid isPermaLink="true">https://t.me/github/12072</guid>
       <pubDate>Mon, 21 Dec 2026 21:45:13 GMT</pubDate>
       <description>Wind-Lang — компилируемый язык программирования, сочетающий лаконичный синтаксис, статическую типизацию и богатую семантику. Компилятор написан на C и обеспечивает нативную компиляцию через GCC и Clang. Благодаря режимам Hosted и Freestanding язык подходит как для прикладной разработки, так и для низкоуровневого программирования. Wind поддерживает управляемую память, перегрузку функций, структуры и взаимодействие с нативными библиотеками. В основе компилятора лежит единое семантическое ядро, обеспечивающее согласованность поведения языка в разных средах исполнения. Философия Wind — выразительность без избыточности, единообразие кодовой базы и свобода разработчика. @github</description>
-      <enclosure url="https://cdn1.telesco.pe/file/Ddux0eTOn2GbbQnrQJOq2g__0ApySdgyCYCvtF8ViMOmWT7CvGxCgi3rttOyCIq6TrJksX-egQQv0Aqgv9lpWrofEJbx44jQHfNyqmJ4VL7fMFrApI8GPJkOJ5AjOTf3IDuFxhYyjevqvnxiSkjT5pbVqYt9nllRbO59dql38i4VgLoMZXQpBN9STRKCXArUeJe6UsJVm4HbICHXX2099OeZD2kA05-3wAzM1iJSaftwBdt_doU1Zqhp_q7O5SqucOpxFgNJpw1AmX7HgxG6ZsctZuFwk_jyQ1YWKd2OQ_TfGvbh8Novy2E1K-hGWbLKDxth6JQXLEyJkfJsT2lMIw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn1.telesco.pe/file/Nq-_o5vsp5agyJgd43Dgr11xK2KmZ7ghuDeWHmpxMegjcjrN-PFCg63lBbKlzio4OQwZHhKXtGdieUu9U0Zn7i9-F_uGUb7LGvUtGiNfPmNaUhC7rfbPaytJWtrRdtltCk1CqFuClTRzb5ycxVFDjcloXj8BAnfKr_Grvhk84-WNC37Eg0kpXM-cmaCU8Ly43Xxg-78KCwrw2gnczjAuGTfNrVxQHJPm0SkXh5oapH84AvbAjaAI9k7iEeQ3WWXulytIVi55-Vi1FcAYSAW6wDJrEHoCVIErZD2Yeeg8Mw36QDddalrOUyw0otdKqxHrkIlMpp0_EscP2_SlrcTGFg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Telegram ТВ — Android TV-клиент для просмотра видео из Telegram-каналов. Приложе…</title>
@@ -156,14 +164,6 @@
       <pubDate>Mon, 21 Dec 2026 17:31:04 GMT</pubDate>
       <description>Fresher — бесплатная программа для очистки диска с открытым исходным кодом для macOS, созданная специально для компьютеров разработчиков. Она объясняет назначение каждого гигабайта простым языком, показывает, чем грозит его удаление, и не удаляет ничего без вашего подтверждения. @github</description>
       <enclosure url="https://cdn4.telesco.pe/file/Kv8OJsrsinATsA9_MF1pCzJxx8Oop9EZztCHQ9Yms_T8PqBNWqfSfprGCDLvtq7bfWZ5d7zJDqJchH-2KNvtzfSnNDQ1HPcXVnFUmBt9UjYhAQwk82y1J0m3NVK2g0EOU2Tg2gr3p-IDfFH_mvL5Y_IjjIYZYtMIZxHW0_cqiE9iUvm9MpSnye_3x6fQwcx-6bnqshJjvpVcaqyNbFq2bLoSmpbtQc1pUI44X66S1zUDLX82HLyEekhV71aFzAl5uONeMmXuRIC9wfHpBpoEw4Y8bssRVvqUe1DVyMnQO4F_YMggX63P_TdQ30hSn5QpSYPe8RnKGBZICELLFvzUsA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Infinity Gen Icons — 265 бесплатных иконок — белые, на прозрачном фоне, в формат…</title>
-      <link>https://t.me/github/12069</link>
-      <guid isPermaLink="true">https://t.me/github/12069</guid>
-      <pubDate>Mon, 21 Dec 2026 14:33:45 GMT</pubDate>
-      <description>Infinity Gen Icons — 265 бесплатных иконок — белые, на прозрачном фоне, в формате SVG (векторные, четкие на любом экране) и в компактном формате PNG8 . Подходят для темных интерфейсов, видео, слайдов и приложений. Выпущены под лицензией MIT : используйте их в личных и коммерческих проектах, свободно изменяйте и распространяйте. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/phZLL95KvgOvvxg5EHwvJVuYmpbfMq1e2t3ZEcExEZh2pUMJxLXF1RRYucHn0x6UskPNFyx6C1rPbEmiG3nNFcKGzOrfjCoeaYLFQo9leRDYeLuOABJJfAmiRyqwlIrqFyO-1sLuoSRkKMTYCGSeJUUO-xp396VlhvCq8Jc30TqpQBuVxhIN9D4Gzatz25fAb4xO2CxboV4VuxMfrvWxS8wSKFHsnxUQOUQKsSTWynp3jgSyCx8wz-8lBAVBlT5JoHluI1QqYRO79Rprasdb8yVts76YhdryEtfi6OjpaHbzlPEnlbtJkczDq7CE4asHw36GbAECutx3F_l6OtL8_w.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

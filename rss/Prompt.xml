@@ -7,6 +7,13 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🎙️ Meta&apos;s Muse Realtime Voice keeps talking while your agent works in the backg…</title>
+      <link>https://t.me/Prompt/1403</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1403</guid>
+      <pubDate>Wed, 23 Dec 2026 22:39:55 GMT</pubDate>
+      <description>🎙️ Meta&apos;s Muse Realtime Voice keeps talking while your agent works in the background Meta launched a speech-to-speech model that hands heavy tasks to a Muse text model or your own agent, then folds the results into the next reply so it never talks over you. Developers can tune response timing, persona and which queries get delegated. It&apos;s on the Meta Model API, LiveKit and Pipecat, and it covers 70+ languages, with only 11 verified. Meta shares benchmark names but no numbers in the post.</description>
+    </item>
+    <item>
       <title>💻 Laptop-sized open models trail the frontier by about 11 months Epoch AI measu…</title>
       <link>https://t.me/Prompt/1402</link>
       <guid isPermaLink="true">https://t.me/Prompt/1402</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1382</guid>
       <pubDate>Mon, 21 Dec 2026 19:42:44 GMT</pubDate>
       <description>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research Anthropic introduced two new models on Monday, pitched as &quot;smarter models for everyday coding and professional work.&quot; The bigger news landed days earlier…</description>
-    </item>
-    <item>
-      <title>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to he…</title>
-      <link>https://t.me/Prompt/1380</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1380</guid>
-      <pubDate>Mon, 21 Dec 2026 19:22:37 GMT</pubDate>
-      <description>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research Anthropic introduced two new models on Monday, pitched as &quot;smarter models for everyday coding and professional work.&quot; The bigger news landed days earlier in a Friday blog post. • Models: Claude Opus 5.6 and Claude Sonnet 5.6 • New restriction: Claude won&apos;t help with pretraining research, the earliest stage of building LLMs • Starts with the next model release • Author: co-founder Sam McCandlish, who wants to slow AI self-improvement • The limits don&apos;t apply to Anthropic&apos;s own internal models • McCandlish wrote that the company expects the approach to be unpopular Critics say it kneecaps competitors while Anthropic keeps full access itself. No benchmarks or pricing in the report, and it doesn&apos;t say when the next model arrives.</description>
     </item>
   </channel>
 </rss>
