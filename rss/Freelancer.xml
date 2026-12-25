@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🛠 RSCode: Visual Studio Code Rebuilt in Rust RSCode is a native code editor for…</title>
+      <link>https://t.me/Freelancer/1166</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1166</guid>
+      <pubDate>Fri, 25 Dec 2026 15:04:34 GMT</pubDate>
+      <description>🛠 RSCode: Visual Studio Code Rebuilt in Rust RSCode is a native code editor for macOS, Linux and Windows that uses your VS Code settings, shortcuts and extensions. By the project&apos;s own count, 419 of the 442 parts it covers from VS Code 1.151.0 match it 1:1. Another 156 parts are left out by design. ✔ Runs unmodified VS Code extensions ✔ Extension gallery is Open VSX ✔ No telemetry, AI features or Microsoft services ✔ Remote and tunnels are left out ✔ Apache-2.0 licence for the code ▶ Open on GitHub For VS Code users who want a native editor and their old shortcuts. No AI inside. Plenty of AI went into building it. 💻 @internet</description>
+    </item>
+    <item>
       <title>🛠 ACE Music V1 Flash: Full Songs From Text, Locally ACE Music V1 Flash is a fre…</title>
       <link>https://t.me/Freelancer/1165</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1165</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1164</guid>
       <pubDate>Wed, 23 Dec 2026 14:05:20 GMT</pubDate>
       <description>🔶 Anthropic Released Rattle, a Rust-Like Language With Proofs Rattle is a research language for writing programs that can be formally proved correct. Functions carry contracts stating what they require and ensure. These become proof obligations, and each compiler backend has to prove it preserves the program&apos;s meaning. ✔ Memory safety by default ✔ Aims for 10x faster debug builds than Rust ✔ Verified zlib demo: about 1.5x as fast as libdeflate (preliminary) ✔ Supports only x86-64 Linux for now ✔ Not maintained, has known holes, not for production ✔ Code: Apache-2.0 ▶ Open on GitHub For developers curious about checking code when LLMs write most of it. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🟧 Anthropic Launches Opus 5.6 and Sonnet 5.6 Claude Opus 5.6 and Sonnet 5.6 are…</title>
-      <link>https://t.me/Freelancer/1163</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1163</guid>
-      <pubDate>Tue, 22 Dec 2026 14:10:22 GMT</pubDate>
-      <description>🟧 Anthropic Launches Opus 5.6 and Sonnet 5.6 Claude Opus 5.6 and Sonnet 5.6 are out, built for coding, analysis and design. Prices match Opus 5.5 and Sonnet 5.5. Opus 5.6 scores 57.6% on FrontierCode 2.0 Main at xhigh effort, against 47.3% for Opus 5.5. ✔ Sonnet 5.6 is the new Free plan default on claude.ai ✔ Opus 5.6 is better at vision and 3D models ✔ Rolling out in Claude Duet ✔ Safeguards cover biology, cybersecurity, LLM pretraining and cryptography ✔ Flagged requests mostly go to an earlier model ✔ Usage limits up to 2x on eligible paid plans, Dec 21 to Jan 3 ▶ Read the announcement For developers who want to try the new models on real code. 💻 @internet</description>
     </item>
   </channel>
 </rss>
