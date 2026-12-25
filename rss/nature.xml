@@ -7,6 +7,13 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>The fantastic Lake Eibsee in Bavaria.</title>
+      <link>https://t.me/nature/21013</link>
+      <guid isPermaLink="true">https://t.me/nature/21013</guid>
+      <pubDate>Thu, 24 Dec 2026 19:36:09 GMT</pubDate>
+      <description>The fantastic Lake Eibsee in Bavaria.</description>
+    </item>
+    <item>
       <title>Baby octopus.</title>
       <link>https://t.me/nature/21012</link>
       <guid isPermaLink="true">https://t.me/nature/21012</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/20994</guid>
       <pubDate>Tue, 22 Dec 2026 09:38:09 GMT</pubDate>
       <description>One who kills with a glance.</description>
-    </item>
-    <item>
-      <title>A colorful river in the city of Chengdu.</title>
-      <link>https://t.me/nature/20993</link>
-      <guid isPermaLink="true">https://t.me/nature/20993</guid>
-      <pubDate>Tue, 22 Dec 2026 07:36:03 GMT</pubDate>
-      <description>A colorful river in the city of Chengdu.</description>
     </item>
   </channel>
 </rss>

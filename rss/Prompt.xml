@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧬 Anthropic&apos;s Claude agents turned up tens of thousands of biology &quot;conjectures…</title>
+      <link>https://t.me/Prompt/1412</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1412</guid>
+      <pubDate>Fri, 25 Dec 2026 00:35:55 GMT</pubDate>
+      <description>🧬 Anthropic&apos;s Claude agents turned up tens of thousands of biology &quot;conjectures&quot; in two months Anthropic published a catalog of several hundred, including a genetic code read eight letters at a time instead of three, and is putting up to $100M in grants behind…</description>
+    </item>
+    <item>
+      <title>🌏 Singapore is about to charge Megaspeed, the cloud firm at the center of the N…</title>
+      <link>https://t.me/Prompt/1411</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1411</guid>
+      <pubDate>Thu, 24 Dec 2026 21:34:56 GMT</pubDate>
+      <description>🌏 Singapore is about to charge Megaspeed, the cloud firm at the center of the Nvidia chip diversion probe Per Reuters , the charges are set for Monday in Singapore&apos;s State Courts, and one covers handling criminal proceeds, meaning converting or moving gains out of the country. They aren&apos;t export-control charges. Police and customs have been investigating since February 2025 over false declarations on server purchases, and the suspected end destination for the chips is China.</description>
+    </item>
+    <item>
       <title>🏛️ Altman says AI just hit a &quot;qualitative shift&quot; and wants Washington to step i…</title>
       <link>https://t.me/Prompt/1410</link>
       <guid isPermaLink="true">https://t.me/Prompt/1410</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1393</guid>
       <pubDate>Tue, 22 Dec 2026 16:27:39 GMT</pubDate>
       <description>🚨 PromptLayer is shutting down after attackers stole customer AI API keys The LLM observability startup disclosed the breach in a Google Doc. If you ever stored OpenAI, Anthropic or other provider keys there, rotate them now. It&apos;s an early name in prompt logging, and the rest of that category (Langfuse, LangSmith) holds the same kind of credentials. The incident report itself lives in a shared doc, not on the company&apos;s site.</description>
-    </item>
-    <item>
-      <title>💳 CoreWeave is carrying a lot of the AI boom on borrowed money The New York Tim…</title>
-      <link>https://t.me/Prompt/1392</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1392</guid>
-      <pubDate>Tue, 22 Dec 2026 16:23:15 GMT</pubDate>
-      <description>💳 CoreWeave is carrying a lot of the AI boom on borrowed money The New York Times asks what happens if the GPU landlord can&apos;t pay its lenders. Its customers and its supplier overlap with Nvidia, which has circular deals with it. A default wouldn&apos;t stay put. The counterargument is that CoreWeave owns real data centers and chips, so a bankruptcy would more likely mean a sale and some consolidation than a dot-com style wipeout.</description>
-    </item>
-    <item>
-      <title>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to he…</title>
-      <link>https://t.me/Prompt/1391</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1391</guid>
-      <pubDate>Tue, 22 Dec 2026 13:22:40 GMT</pubDate>
-      <description>🚨 Anthropic ships Opus 5.6 and Sonnet 5.6, and the next model will refuse to help with pretraining research Anthropic introduced two new models on Monday, pitched as &quot;smarter models for everyday coding and professional work.&quot; The bigger news landed days earlier…</description>
     </item>
   </channel>
 </rss>
