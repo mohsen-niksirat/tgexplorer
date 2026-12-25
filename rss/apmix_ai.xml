@@ -7,6 +7,13 @@
     <description>AI API platform providing developers access to multiple AI models through one API with monthly subscription plans.</description>
     <language>en</language>
     <item>
+      <title>Heads-up if your code pins dated OpenAI model IDs: on Jan 14, 2027, dated gpt-4o…</title>
+      <link>https://t.me/apmix_ai/136</link>
+      <guid isPermaLink="true">https://t.me/apmix_ai/136</guid>
+      <pubDate>Fri, 25 Dec 2026 09:46:27 GMT</pubDate>
+      <description>Heads-up if your code pins dated OpenAI model IDs: on Jan 14, 2027, dated gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini versions retire from the API and calls will fail ⏰ OpenAI points to gpt-6-luna as the replacement. It&apos;s already live on apmix from Starter at $4.99/mo (0.3×, 200M tokens/mo, 1.1M context) on an OpenAI-compatible key. https://apmix.ai/models/gpt-6-luna</description>
+    </item>
+    <item>
       <title>hy4.1 flash Flash is now free on apmix. 50M free tokens when you sign up, no car…</title>
       <link>https://t.me/apmix_ai/135</link>
       <guid isPermaLink="true">https://t.me/apmix_ai/135</guid>
@@ -35,7 +42,7 @@
       <guid isPermaLink="true">https://t.me/apmix_ai/132</guid>
       <pubDate>Wed, 23 Dec 2026 07:51:07 GMT</pubDate>
       <description>Kimi K3.2 Flash is live on apmix apmix: $0.05 / 1M tokens Moonshot API: $0.11 / 1M tokens 100M tokens for $4.99/month https://apmix.ai/models/kimi-k3.2-flash</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FBWzpEHVZZAwvKhpijWijztZOF8h0nlBqgJzC-rzGcp_GidfSETxClNZx9mqikl8b1iIlfvV_EuZDF8OMcLOScSCW9h-pFGgb0PjpkIOb3uLjDe8CuPjV5cAJSxBcgKK-cgVaKSqxdL5vxGAn-rQ41AFQV99ooWqXbtxkssyJuvOXO_qnH1OHuorXz3wfy3emDOxwkB-GSj5tNt9czAgZSfru9YdAltpC9mViwch46RrwIpU2ofUQ81SFJDRJKVwcWbCH5Ewx-qdmcCPdiBROKfV7C4vRugnuhnfJdVOa3rV_9YfFVVjx_vWtTyvywYmRZZ_dqikZ4t7rI99AFkwOQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/vd-er2wywydoRSWFvm_4RlSAz4qSXFw6RPT4eAWj33RXI-ih7zxrscemJL5V4UKF8OlJuuJqwVopDZ8a7WKtlqQzny5lKj_t71mnHANiaDAl-9MDlpOcDoJY2fYe0v3pL-wXYWvhaJ2NCI_S6ZOZxviwAxrnbjdpbv5jVNnqwynCAF20OJfyIHp4z15rpF59NrpHZBqCkyGP4Uio7Ulcig8f9BpP4pRHGOs5pldljpoVLschInKa_zBXkH3ffXmJ5k3gsJt7IKHm_gwD5EdojSAvfZgB5NtU1JWr6OfzEcrQLG-Tmtg6Gs41Doqp-bTzrcj1-Gja2RZnOpbCyAfwMA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Claude Opus 5.6 and Sonnet 5.6 are on apmix now 🆕 Kimi K3.2 Flash, Gemini 4 Hyd…</title>
@@ -43,13 +50,6 @@
       <guid isPermaLink="true">https://t.me/apmix_ai/131</guid>
       <pubDate>Tue, 22 Dec 2026 22:38:43 GMT</pubDate>
       <description>Claude Opus 5.6 and Sonnet 5.6 are on apmix now 🆕 Kimi K3.2 Flash, Gemini 4 Hydrogen, Qwen3.8 Max and Qwen3.8 Flash landed with them. That brings it to 71 models on one key. Qwen3.8 Flash is on Starter, from 4.99 USD a month. The other five are on Pro and Max, from 14.99 USD a month. https://apmix.ai/pricing</description>
-    </item>
-    <item>
-      <title>Anthropic dropped Claude Opus 5.6 and Sonnet 5.6 yesterday at the same API price…</title>
-      <link>https://t.me/apmix_ai/130</link>
-      <guid isPermaLink="true">https://t.me/apmix_ai/130</guid>
-      <pubDate>Tue, 22 Dec 2026 09:47:41 GMT</pubDate>
-      <description>Anthropic dropped Claude Opus 5.6 and Sonnet 5.6 yesterday at the same API prices (4/20 and 2/10 USD per MTok), both with 1M context 👀 Heads-up if you migrate: thinking is always on now, so turning it off returns an error. On apmix, Sonnet 5.5 (1×, 60M/mo on Starter) and Opus 5.5 are live while we track 5.6. https://apmix.ai/models/claude-sonnet-5-5</description>
     </item>
   </channel>
 </rss>

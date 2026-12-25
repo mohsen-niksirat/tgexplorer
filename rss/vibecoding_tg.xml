@@ -7,6 +7,22 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>NVIDIA выпустила открытую модель с 4 млрд параметров, которая повышает качество …</title>
+      <link>https://t.me/vibecoding_tg/4748</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4748</guid>
+      <pubDate>Fri, 25 Dec 2026 09:11:49 GMT</pubDate>
+      <description>NVIDIA выпустила открытую модель с 4 млрд параметров, которая повышает качество рассуждений, повторно выполняя одни и те же вычислительные слои до четырёх раз для каждого токена. Модель называется Dory2.0 4B. Она повторно использует собственные веса, поэтому количество проходов можно менять для каждого запроса, не загружая другую версию модели и не увеличивая число параметров. По данным NVIDIA, увеличение количества проходов с одного до четырёх повышает результаты на бенчмарках: AIME 2025 — 74,8% → 94,6%. SWE-bench Verified — 47,1% → 65,5%. Средний результат по 13 бенчмаркам — 43,3 → 58,6. При четырёх проходах модель конкурирует с решениями, превосходящими её по размеру в несколько раз. Несмотря на увеличение вычислительных затрат на каждый токен, модель в среднем генерирует на 44% меньше выходных токенов. Контекстное окно на 256K токенов, открытые веса и всего 4 млрд параметров. https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</description>
+      <enclosure url="https://cdn4.telesco.pe/file/s4BsbsvOq6PrndZq0L6gQrMf0k1VLckQ9eTX2HOxmdrYEGucAruVxjR5uKFeJxrqjyqMlHEPpjbBns87e_z9zRwyD9tABhdnOHdJeQZx-8Z5-wzf7w9ahW_xdzRuh8-FzPMy1HKlEPulEKxTALbdDSBtIi91YpYcCr-PQOigGDxsILGdklCYA4erQhFReQBewZhfb7LPkKzr7LSgg_rOAXNIqAgZjXGNqrEBPfeFgd8Z1-kZW7_p6YQzWu4pJLKvAyadVtHFdCB7Omt-Q9F92v7gxeIn-DUA5YBUwoGrYqQW7WsPy2tYtnBnvcP7LuSa8nF59od4RlDs--qyhyXaBA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>С открытыми моделями можно просто брать и создавать удивительные вещи. Например,…</title>
+      <link>https://t.me/vibecoding_tg/4747</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4747</guid>
+      <pubDate>Fri, 25 Dec 2026 07:43:39 GMT</pubDate>
+      <description>С открытыми моделями можно просто брать и создавать удивительные вещи. Например, один разработчик дообучил Gemma 4 для управления компьютером и создал Skyfall — бесплатную альтернативу OpenAI Skydive, способную самостоятельно взаимодействовать с рабочим столом Mac. Секрет в новой технологии от Google и Apple, которая позволяет запускать Gemma 4 непосредственно на нейронном процессоре Mac, не нагружая видеокарту. Это обеспечивает скорость в 1,5 раза выше и снижает энергопотребление в 13,2 раза. После дополнительного обучения успешность выполнения действий на компьютере выросла с 10% до 95%. Скорость выполнения команд составляет от 82 до 800 мс, что в 2–3 раза быстрее других аналогичных решений с открытым исходным кодом. Модель работает полностью локально: без облачных сервисов, передачи изображения экрана и каких-либо затрат. Приложение, исходный код, результаты тестирования и веса модели находятся в открытом доступе. https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai https://github.com/PycKamil/skyfall</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Z74NpCPnQ0Qa0EBm9cijWFqHiXTiJxfeNSIFwELsPWkaqQ853_wR5yyEjDJbSDXwKQM06JM9pDsaFxtYIOE8IP2w-10AbPVirMko9N-H4h9XXk6M56zxeMTmvT5rbxwNESBBoNv51SnGtO01x35GpDoepHPNDoHfkANK_ULPZ1rN8-AYKYkl8newbinNBRajmb7LjMNFHTXfqy32ox1rXeH2vcJRgCmDvsY7k1zDM1Es6REemr-xuVG8c1eaquQbYYBiOv7NByKUQknJFpjAOmKnJmX9i1Fpl3LYaprBJoEpEsFxU7JDkq0RyM_X8uIMKZ7fbI_CUEDXBxt3AlkKXg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>единственный инструмент с гарантией удаления всех багов 👍 👍 👍</title>
       <link>https://t.me/vibecoding_tg/4746</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4746</guid>
@@ -43,7 +59,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4742</guid>
       <pubDate>Thu, 24 Dec 2026 10:17:05 GMT</pubDate>
       <description>В Google Antigravity завезли официальный плагин для Blender Прямо из чата можно попросить ИИ-агента собрать 3D-сцену с нуля или доработать существующую – расставить объекты, настроить освещение, изменить материалы и запустить рендер. Плагин работает через официальный MCP-сервер Blender Lab и уже доступен во встроенном маркетплейсе Antigravity. Для работы потребуется установить MCP-аддон в самом Blender.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AyX0tzZWIB8-aI-Ch0Uneu2dWDEaN7QfIxfrbzgRS-ij2MRXigXLXdMCzSJZ1Ov6wXSXd-Eey8Trj8A4tPQV0GWx6TEw61dPI6ORJ1oQpETt79q0XDkXXD5LNVn7eviglg0r2qUvqQwKWxBhgKW5Eg1zOk0wI4QDFwix2rOER2_uQNKiPpJb3PyyIfHLHfkMALXn5hD4NKkof6Y_kX-OFrlXCpztwLNzOCT4z_dVjRPm3KkhJZQv6Kq2UUaNvsKWgw_XnWlhIwNADrbAPoSmTv1z_QsKtIfAXjDbzlFOJ95DPvQasaLZ9OD_Ba15YmpwVZaefmnEfKRdRonhPTWidw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/THLs-ClXsTh79UnelGxX-0GRaekjvdFgSGoLC_aFSnt5-HY-IASAWniO-WW-h-YIEjQ8C1NvwVaA8dlCQBeCwwuPJ5ZRIn2q6U3tv3T9LVfTMSGjn1LTjwPx_jOkRaSeR0YgzNsq74wUrLbgQl-UvlDLoyXQbC6CFEWrMxe_iNyEeqyRZWRNBPlWkVMkAOZ4LJd6FO_FyCjSliP4UxVFtUGxJ28Apzl38fQtULBbG3ySb61wWFPKOrFeKMjWT3SWUtH4yMTS1RhcYEB0-u3cL4F1Wr0h3ZnXzV1QlSpxYNecTqDx59-ezOh5YLm-50x1nc5LmrKqxHt_rAKU-NTO7Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>В ChatGPT и Codex завезли полноценную генерацию звука 🔈 OpenAI выкатила отдельн…</title>
@@ -51,7 +67,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4741</guid>
       <pubDate>Thu, 24 Dec 2026 09:08:25 GMT</pubDate>
       <description>В ChatGPT и Codex завезли полноценную генерацию звука 🔈 OpenAI выкатила отдельную нейронку, которая умеет генерировать реалистичные звуковые эффекты, фоновые шумы, инструментальную музыку и речь. Всё в стерео. Самое интересное – в связке с GPT-6.3 Astra можно озвучить целую сцену одним промптом. Модель видит и слышит, что происходит в кадре, и синхронизирует звук с видеорядом. Фича доступна на всех платных тарифах и включена по умолчанию в веб-версии и десктопном приложении. Генерацию песен, клонирование голосов и доступ по API пока не завезли.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/nH5DJ0-YR6iqVSOrPDa2LwkYAy5Z5umhMWf90-rBlBqqutCE2WqKNU7SJ0EE1zqRbUvQiXMXqFXej7evOPImzOdO0vs1CHC3LRQwQfrsrKmRJWww2wlJZhf40062JktUDtwvCFs_unEX6FaOiAdRxnS6vtLPRo66ncmMZO8VWot7mijv7ZReYYP76PKSgX0Djy_TJNLvevF68ecyDoJqLft2ehYccJDo249ixSpGmq38CMkcA6pBEocKxG4GUUM_dQwDzTgdSplxrppKr6RnI1J1WkRDOufydXi-tieKFnWbGQxS4EpE36eXkvabkiwojaLZk9_kiHa7MxpbNipgUA" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/oeuheSoFv79IKJnCpg3PUkbBR0S7JZQAWO1vRmLygphJS-e1nBH-MSQcLoOdPo5SoBmHNIhw3sRyLybDSXduGpsBNUJSxv7XVNtmx0EVDiwBhQEqfHxJZHYTRq32OFXcQGotNqYh2hxSZ7V9d38ob37lkhlj1c8yBUgikDgDBCIhb8918yNRWdGEUk_d18VUf2tt8VLnRuGRvEOIOpalBr7zVZAS03qa5OtUaKpP6SaawJiAmZkn1VP2byJ4WG6g5iQSFPBMnAd70i1ALilK7NfUIxXBlTZ_WGWZfaKmf2elBLHfJ7CirjifNoVRTlY9z1_mJz5p6FsxCEiZITgWkA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Google готовит бесплатный сброс лимитов в Antigravity к праздникам 😎</title>
@@ -83,7 +99,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4737</guid>
       <pubDate>Wed, 23 Dec 2026 08:21:43 GMT</pubDate>
       <description>Исследователи обошли Skydive с помощью локальной модели на MacBook Pro За основу взяли Inkling 2 Mini — открытую модель от Thinking Machines на 26,4 млрд параметров. К ней подключили символическую модель мира (SWM), которая в процессе непрерывного обучения накапливает экспертные знания для решения конкретных задач. По данным исследователей, в бенчмарке ApprenticeBench связка достигла уровня Opus по качеству и превзошла Skydive по скорости при минимальных затратах на инференс. Даже с отключённым режимом рассуждений агент успешно выполнил 72–76% задач. Результаты Inkling 2 Mini до и после подключения SWM в других бенчмарках: • OSWorld 2.1 — 20% → 75% • AutomationBench — 36% → 63% • ServeLearnBench — 13% → 77% И всё это локально на ноутбуке ✌️ https://neocognition.io/blog/continual-learning-is-world-modeling</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FJ7X2cfZGGK8UDCoG1OW9w7z3Jzf08dHe6B-FtDYAkHj6U5JS1eTRxpmZbIUu3c8rjBuVL9HSRlRCqZWyz-60hJ5-lukfAbHkXS9QoTP2LLZY0_cHzGq32OIYNPg5CBJpIwR8wBymhkSw7FRXUNhh3USpNqH8B3I5mfKQctc6nV38p9XEjZHG_jZrtgT8aCywS-0heA1oV4rZwIbSOlED9AIxFBz2HdlFdom4Dwpn3DVkw8qVBzI3u7QG1RNT-ct4PrxA6tqxZqYIAv3aDlGxEQRsHY3wt8m5bcVltRi_TNqdMfpjZPS2Y5TimcSczfIFUDgFCBHcHJWEeucx0qDzQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/k8x0JkMZdr9edVBB6NbxbMa-THy9NxL2bJ9M2A34gmfSNzo59dbjtI6ftGIbPV3uTef0HlAe_9RgtE9yEOnqp0S9D4w5Avr_lF7iXlvLjoR5QQyEiCl_0FvBEYHXUlTvdVKS8MT-bST6IBkmAlMJQDuQ_ZbCbokBh7Xj0NeWh3Kk0-fMv3WVRFSw-UcDhPVXhG3C9Cpr1rkoQiKz2difojOffGjcLV9sFtPso17egSLtP1ZufsyboidXFVXjNPFxI4zHDTaoyfpezzu-xZjvwPqz0Ix0tZOnbIT1N_LJ-p36H6Pc0Zq1hB5zLU2cLY6SmZBu3oWxu7Tflr0jaM0xpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>После такого Клод просто не мог нас не забанить 🚬</title>
@@ -92,30 +108,6 @@
       <pubDate>Tue, 22 Dec 2026 18:05:19 GMT</pubDate>
       <description>После такого Клод просто не мог нас не забанить 🚬</description>
       <enclosure url="https://cdn4.telesco.pe/file/V9m3lCp9vFoVEcHInuRZvN3E1ZarMXSrfe_Y8IrwYPI-u_9QKVChQUKCRQbRfI_ey6Q1I_uvkTku1nYOdBx0qou2-zTmTlwI1Dzj6kug16iyLKuA0U8EyGveN_qpKBnVsF99_F-t2xtISl_8Vt1kmF1X9FCauH2uSdFp69fvX69FWVVeLMBtoQNkCh59pOljJ38S_qRytVH7fL4hliKp9tHaLF9k2GAWhVQKoOTlogzrTtJupHUpoTU5GkpAC1twsPO0iium4zx0etexP51JLEXnlUaCsfeIG3RHdtLW1Rs553ZktQ156araFmfj_F5PB0jWujOwyd46aJ0_vnFapA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>По данным Google, AI-агенты для написания кода часто тратят от 40% до 60% своего…</title>
-      <link>https://t.me/vibecoding_tg/4735</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4735</guid>
-      <pubDate>Tue, 22 Dec 2026 09:03:04 GMT</pubDate>
-      <description>По данным Google, AI-агенты для написания кода часто тратят от 40% до 60% своего токен-бюджета только на поиск кода, с которым им предстоит работать. Если вы хоть раз наблюдали, как Claude Code или Codex перебирают десятки файлов ради изменения трёх строк кода, в это легко поверить. Google открыла исходный код SpannerCG – инструмента, который строит карту всей кодовой базы, включая функции, зависимости и связи между репозиториями. Вместо постоянного поиска по файлам AI-агент может напрямую узнать, какие функции вызывают конкретный метод, что сломается при его изменении и какие тесты с ним связаны. Во внутренних бенчмарках Google на крупных опенсорс проектах такой подход позволил сократить расход входных токенов до 50%, а количество вызовов инструментов – до 65%. Что особенно интересно – вся команда разработчиков может использовать общий индекс. Достаточно построить его один раз, после чего он сразу станет доступен всем разработчикам, использующим Claude Code, Codex или Google Antigravity. https://github.com/cloudspannerecosystem/spannercg</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ap-zakTBCOsDbZMn42-vnqRymOwML6-phy78iQRj3x0839IpXl_bE9iL-pm_sNiQPvzX_kr5_5SLhGKnQQ2CBbbySy3XFj1A1mgNDCbX9wuDQ40FEogC8JwRbaLc7w83Vh_Df7yZmJX7nUaGqS_0F51A6zqj4tAVNDqMmwFIhG7UalAY49VdRMLzfN1CnvsvDa33fZ0Ia7Xnv3t0ROJTBe_g42ofy6O_Vm1ZEaUKC-40Km4NNToeRNZcm2PL1yH0gpvW8avDm_7I88wyxChlvrO-io5op7Bjqcwp0OwfV6gBw-U4xvMprH-zNn8Gm9pXBZ2JnqRzSP06f69XtruBPw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 В бенчмарке Artificial Analysis…</title>
-      <link>https://t.me/vibecoding_tg/4733</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4733</guid>
-      <pubDate>Tue, 22 Dec 2026 08:17:04 GMT</pubDate>
-      <description>Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6 В бенчмарке Artificial Analysis Intelligence Index v5.1 новый Opus обошёл даже Claude Fable 5.2. • Opus 5.6 в режиме Max набрала 65 баллов против 62 у Fable 5.2 и 55 у Opus 5.5. В режиме Xhigh сравнялась с…</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XPtvUvHzAs_Y98kNuzplohlLEya-mJSXzk0DOH1juX6Rv16in1CHZxaI02pzfnDCioTVL2tl59rQh0_fFIHtz_9QL8PAevaTA1fqgp9zUmP0Yee7dDKUwb6yUqTtTa4GQHAKoUPuzYKPCTq8esNl557VOAwrsFinKVJse6kt32vN1HUbaqDP32U-3GjhfPvWSdNMP4NbgPE53rEWbD_fZAomUvEMdMvd7huXvQpI8V5yxb3YocKgEpMEwe3IA38vh_ymnmd-6cHnEmkzqlv6GbIMzOKJB8BzzmX4Zp32kJ3vug2eQAD3s2EpLC5TgWHQ16F7ENvmEalZjbMbgINLzg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Moonshot выпустила Kimi K3.2 Flash – свою первую Flash-модель Новинка обходит De…</title>
-      <link>https://t.me/vibecoding_tg/4730</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4730</guid>
-      <pubDate>Tue, 22 Dec 2026 07:39:15 GMT</pubDate>
-      <description>Moonshot выпустила Kimi K3.2 Flash – свою первую Flash-модель Новинка обходит DeepSeek V4.1 Flash в 29 из 33 бенчмарков, а MiniMax M4 – во всех представленных тестах по программированию. В Terminal-Bench 4.1 модель уступает GPT-6.2 Sol всего 0,9 балла, при этом превосходит её в OSWorld, APEX-Agents, AutomationBench-AA и GDP.pdf. • Контекстное окно – 1 млн токенов. • Поддержка изображений и видео на входе. • Инференс оптимизирован под китайские AI-ускорители Huawei Ascend 950DT и T-Head Zhenwu M890 без потери качества, по заявлению Moonshot. Модель уже доступна в Kimi Work, Kimi Code, Kimi.ai и мобильном приложении. Веса модели будут открыты, но сроки их публикации и детали архитектуры пока не раскрываются.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/G1P7lpj4eNiyukIM0DgvKV6VFLxhq5iKya6rnVtnlrlX5gI0ZU0XT1IAzn8BEE8ZW3Zuahqr7q-ZlCj8dHtVmV026kwNZ7591AXG5MZxBVyHqqZiUXnCHyB2_VwftolGAhsmk_sFpIMwNwQvaaGfD0cfgeT8uumIlgp2fAjsgA6P-BcL8cPYJpcYd65M97GKWK8DKKOlgesO5rDq0xo_sQFnph7oUA7bchxegIg5N06SeVSQTa2_UFb6pDrIhYOmUAidVn3BQiR2P0uvonHplCJ54ml1IPMho3Ld44h_hiSYFjsMRLy7yl-qkFvndn05qVn1N5wFB0ME839fjSjCLQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
