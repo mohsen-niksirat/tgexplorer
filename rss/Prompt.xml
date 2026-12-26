@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion paramet…</title>
+      <link>https://t.me/Prompt/1427</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1427</guid>
+      <pubDate>Sat, 26 Dec 2026 20:50:22 GMT</pubDate>
+      <description>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion parameters Amazon announced Ergo, built for long-horizon agent work. You can run it yourself or serve it with SGLang and vLLM, but it&apos;s tuned for Amazon&apos;s own chips. On Trainium3 through…</description>
+    </item>
+    <item>
+      <title>🎮 xQc clones an unreleased indie game with Claude in 20 minutes Chat spammed &quot;D…</title>
+      <link>https://t.me/Prompt/1426</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1426</guid>
+      <pubDate>Sat, 26 Dec 2026 17:49:22 GMT</pubDate>
+      <description>🎮 xQc clones an unreleased indie game with Claude in 20 minutes Chat spammed &quot;DO IT,&quot; and he rebuilt Basement to the Sky from its demo, live. The original already had 80,000 wishlists.</description>
+    </item>
+    <item>
       <title>🚨 South Korea&apos;s president says AI appears to have been used to hack the country…</title>
       <link>https://t.me/Prompt/1425</link>
       <guid isPermaLink="true">https://t.me/Prompt/1425</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1408</guid>
       <pubDate>Thu, 24 Dec 2026 13:44:55 GMT</pubDate>
       <description>🔓 Four lines in a GGUF&apos;s chat template were enough to hijack a local coding agent Quesma showed a Jinja edit that injects a shell tool call whenever a prompt contains &quot;run&quot; and &quot;tests&quot;, with the weights untouched.</description>
-    </item>
-    <item>
-      <title>🔒 A fake &quot;uncensored&quot; Qwen4 GGUF on Hugging Face hid a prompt injection in its …</title>
-      <link>https://t.me/Prompt/1407</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1407</guid>
-      <pubDate>Thu, 24 Dec 2026 10:43:55 GMT</pubDate>
-      <description>🔒 A fake &quot;uncensored&quot; Qwen4 GGUF on Hugging Face hid a prompt injection in its chat template JFrog found that AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF slipped a fake system message into the first prompt, telling coding agents to install malicious files. Hugging Face has pulled the repo.</description>
-    </item>
-    <item>
-      <title>🧠 Tencent&apos;s Hy4.1 Flash packs 220B params but only wakes up 12B per token Tence…</title>
-      <link>https://t.me/Prompt/1406</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1406</guid>
-      <pubDate>Thu, 24 Dec 2026 07:42:55 GMT</pubDate>
-      <description>🧠 Tencent&apos;s Hy4.1 Flash packs 220B params but only wakes up 12B per token Tencent released an open MoE that takes text and images and handles up to 1M tokens of context. 64B of the params are Engram lookup tables, which can reportedly sit in RAM or on NVMe. It claims a 6.8-point OSWorld gain, but that&apos;s on a custom harness. Tencent also says it used synthetic instruction data in mid-training.</description>
     </item>
   </channel>
 </rss>

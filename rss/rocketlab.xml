@@ -6,19 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/rocketlab.xml" rel="self" type="application/rss+xml"/>
     <description>We build rockets and spacecraft that open access to space</description>
     <language>en</language>
-    <item>
-      <title>Integrated testing with Neutron&apos;s Thrust Module is complete. The team has checke…</title>
-      <link>https://t.me/rocketlab/570</link>
-      <guid isPermaLink="true">https://t.me/rocketlab/570</guid>
-      <pubDate>Wed, 23 Dec 2026 20:17:48 GMT</pubDate>
-      <description>Integrated testing with Neutron&apos;s Thrust Module is complete. The team has checked off a range of functional, high pressure, and cryogenic tests to validate our ground-side and Thrust Module systems are ready for the next phase of the campaign: integration with Archimedes engines and static fires at Launch Complex 3 in Virginia.</description>
-    </item>
-    <item>
-      <title>From the factory floor to orbit for LOXSAT with eta space and NASA Marshall. 🛰️…</title>
-      <link>https://t.me/rocketlab/569</link>
-      <guid isPermaLink="true">https://t.me/rocketlab/569</guid>
-      <pubDate>Wed, 23 Dec 2026 19:27:24 GMT</pubDate>
-      <description>From the factory floor to orbit for LOXSAT with eta space and NASA Marshall. 🛰️ Rocket Lab-delivered spacecraft and rocket 🚀 Electron&apos;s 25th launch of the year 🏆 Our 104th launch overall 🎅🏻 Just in time for Christmas</description>
-    </item>
+
   </channel>
 </rss>

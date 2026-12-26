@@ -7,6 +7,13 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>Bride.</title>
+      <link>https://t.me/nature/21029</link>
+      <guid isPermaLink="true">https://t.me/nature/21029</guid>
+      <pubDate>Sat, 26 Dec 2026 19:24:11 GMT</pubDate>
+      <description>Bride.</description>
+    </item>
+    <item>
       <title>Sugar glider.</title>
       <link>https://t.me/nature/21028</link>
       <guid isPermaLink="true">https://t.me/nature/21028</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/21010</guid>
       <pubDate>Thu, 24 Dec 2026 13:31:09 GMT</pubDate>
       <description>Kandin, China.</description>
-    </item>
-    <item>
-      <title>How oranges are harvested in Spain.</title>
-      <link>https://t.me/nature/21009</link>
-      <guid isPermaLink="true">https://t.me/nature/21009</guid>
-      <pubDate>Thu, 24 Dec 2026 11:34:14 GMT</pubDate>
-      <description>How oranges are harvested in Spain.</description>
     </item>
   </channel>
 </rss>

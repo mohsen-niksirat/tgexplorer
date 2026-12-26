@@ -7,6 +7,14 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>پروژه Orbit یک ابزار رایگان و متن‌باز برای ویندوزه که با الهام از Dynamic Island…</title>
+      <link>https://t.me/repofa/1516</link>
+      <guid isPermaLink="true">https://t.me/repofa/1516</guid>
+      <pubDate>Sat, 26 Dec 2026 18:18:02 GMT</pubDate>
+      <description>پروژه Orbit یک ابزار رایگان و متن‌باز برای ویندوزه که با الهام از Dynamic Island اپل، یک نوار شناور و تعاملی روی دسکتاپ ایجاد می‌کنه. این نوار با کوچک‌شدن به یک کپسول یا خط باریک در لبه نمایشگر تبدیل می‌شه و با حرکت ماوس، امکاناتی مثل موسیقی، تقویم، یادداشت‌ها و اعلان‌ها رو در دسترس قرار می‌ده. https://github.com/hamedsh82/Orbit @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/HqXkkZrZoxgOjHCI12opDjbkZqeEF4eBECMdzkB_jPUmAn9fHMck_W-oqfLh0uTI4rRWaNu3_-aW9JEGTgCnYAHwo-3k6iLX_0TUpYdAY_o5_HAr9wU85zfgtvx-VZQQhiICis3qlwDVf-pMVklBw7_Wtn-ibshPx7at4HmDDPykLTyMNFBOdpf0IouB0CFLLspjKVdajBJPnmPxpdNpOpP2qCk14jJa-1X2tgBvBafdzNfh0OE0WOwEO90KfHVqHRZcKZS2cDg-TiHHXxgeEgr8jvODEZNlFxmFIf5QlUzGYH1XXH6g63T6gkf5TE5HfOAAXeEThOdKFJQsJ5tEIw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>سرور متن‌باز cpanel-mcp پل ارتباطی مستقیم بین هاست اشتراکی سی‌پنل و دستیارهای کد…</title>
       <link>https://t.me/repofa/1515</link>
       <guid isPermaLink="true">https://t.me/repofa/1515</guid>
@@ -130,30 +138,6 @@
       <guid isPermaLink="true">https://t.me/repofa/1498</guid>
       <pubDate>Wed, 23 Dec 2026 23:50:25 GMT</pubDate>
       <description>مقایسهٔ ترجمهٔ یک کتاب با متن اصلیش معمولاً زمان‌بره؛ به‌خصوص وقتی مجبور باشی مدام بین دو نسخه جابه‌جا بشی. پروژهٔ Hermes متن اصلی و ترجمهٔ آثار ادبی رو بخش‌به‌بخش در کنار هم نمایش می‌ده تا بتونی راحت‌تر تفاوت‌ها، بخش‌های حذف‌شده و انتخاب‌های مترجم رو بررسی کنی. ابزار جالبی برای مطالعهٔ تطبیقی آثار ادبی، یادگیری زبان و بررسی کیفیت ترجمه‌ست. github.com/m4tinbeigi-official/hermes-literary-translation-mastery 🐙 @RepoFA</description>
-    </item>
-    <item>
-      <title>پروژه CortexKG یک سامانه متن‌باز برای ساخت حافظه پایدار و قابل انتقال برای مدل‌ه…</title>
-      <link>https://t.me/repofa/1497</link>
-      <guid isPermaLink="true">https://t.me/repofa/1497</guid>
-      <pubDate>Wed, 23 Dec 2026 20:30:18 GMT</pubDate>
-      <description>پروژه CortexKG یک سامانه متن‌باز برای ساخت حافظه پایدار و قابل انتقال برای مدل‌های هوش مصنوعی است. این ابزار با بهره‌گیری از گراف دانش، مفاهیم، موجودیت‌ها و روابط کلیدی را از مکالمات استخراج و سازمان‌دهی می‌کند تا مدل‌های زبانی به‌جای پردازش مکرر متن‌های طولانی، از دانش ذخیره‌شده بهره ببرند. استفاده از این رویکرد باعث کاهش مصرف توکن، حفظ زمینه گفتگو در جلسات مختلف و افزایش دقت پاسخ‌دهی عامل‌های هوشمند می‌شود. https://github.com/pooyaphoenix/CortexKG 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/v1IdI553I7uegJgq2PLgcqmzqdn3eZzObD8TGHlQXtUQxaAm6tdKEsu_U5yw6GuZJWO0OnwA5L3u3Wf1IC0Dpbr7b9cPEQtwmuUa0SmE6igYhoouhSUB46UvDkqTqWORwPhyvHKGrpibQf2qBIJ5EjOhIE9FAFt1s32p1LK-NEcIDkzzTnlO0UVSO369nwoHrgAeYSb6gt9avHmTmsF4Uc3J5N4cdsvMmX9gyLHupuv8kCpzpO4Ulji2ZLMqlbFFNEGKsUBeXPzBect2m_ev8waF7twk91FakgYDbUMGe5xR9Ke64dHX3KWfHL5EE9JzMgyguc82qT50rRP-CUHzjA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>پروژه یک بوت‌لودر آزمایشی به زبان Rust برای توسعه سیستم‌عامل‌های معماری x86_64 ا…</title>
-      <link>https://t.me/repofa/1496</link>
-      <guid isPermaLink="true">https://t.me/repofa/1496</guid>
-      <pubDate>Wed, 23 Dec 2026 20:20:30 GMT</pubDate>
-      <description>پروژه یک بوت‌لودر آزمایشی به زبان Rust برای توسعه سیستم‌عامل‌های معماری x86_64 است. این ابزار مراحل حساس و پرخطر راه‌اندازی سیستم‌عامل از جمله ورود به حالت ۶۴ بیتی و تنظیم جداول صفحات حافظه را با ایمنی زبان Rust مدیریت کرده و نقشه حافظه و بافر فریم را به کرنل تحویل می‌دهد. https://github.com/rust-osdev/bootloader 🫥 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/K8iS4TD6ct0Gdq1HTL3euJJnZKW5rEKc84VLCGdjHbcEhHb_rFfGRbwJR0kIp0VHc0ZQFRLpnUSacYnbhN_tUI64IrnNVR-byXY2-qITKerT1sPJqH1A-QLgqrxYTxNyeaWJExQppwyeu3iDu8neZfYtqYGnz8XO5ZarUckO5NHnFuUNm6410sJSqTStBHkzmHssZQszla99A7uBymfeH2tclAfTvJ_XfumDnVZ5lY8C7x12AzhjjEmG1haGmanL0Bxa6ocUG78ex5AdfF1FKwo5D5SPoYGSLj6Dj0KXEDBPJmlIUiJznviMAX9_q_QFgoa4I54U-1Ii-Hf5kc8MsA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یک اپلیکیشن دیکشنری کاملاً آفلاین زبان آلمانی برای اندروید است که با کاتلین و Je…</title>
-      <link>https://t.me/repofa/1495</link>
-      <guid isPermaLink="true">https://t.me/repofa/1495</guid>
-      <pubDate>Wed, 23 Dec 2026 19:43:37 GMT</pubDate>
-      <description>یک اپلیکیشن دیکشنری کاملاً آفلاین زبان آلمانی برای اندروید است که با کاتلین و Jetpack Compose توسعه یافته است. این برنامه با بیش از ۹۷ هزار مدخل واژگانی به زبان‌آموزان کمک می‌کند در هر زمان و بدون نیاز به اینترنت، به معانی و ساختار دستوری واژگان آلمانی دسترسی سریع داشته باشند. نمایش جنسیت اسامی (der/die/das)، صرف کامل افعال، تلفظ صوتی، ترجمه جملات و طراحی مدرن Material You از جمله امکانات کلیدی این دیکشنری متن‌باز است. https://github.com/sajadrahimi-dev/Wortik 🐙 @RepoFA</description>
-      <enclosure url="https://cdn1.telesco.pe/file/SMMhQwEvUAQwOAeb882bae64pq-fHCKRIh5XtSpAcdYw4s0dOO9jOeHyngsxzymhSJjKWM3H0H4T67X-J9tkOq29RCn9_FrYzsoManl6VnpUV8Lw_A83YJbHthEUAyLfWArFXNdyloq0aHCD0CakoNfnsw_fj0FE3WHQ-uQo3S5oLW8zXVQDS6pBjryo8IzLDOyf06xUUx0AI1z4Hth58uHr4BWUg3qzV_biIykjTwqMErP6oHGAVv1k-Mio88tUEnSc-7qwe3T0XNomtha4P19CpBRysPOXWf2MuR5Ry32yRTg6-r2R2-XSrKhky4luDYml9or2QYJRZo2pnZCiLw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
