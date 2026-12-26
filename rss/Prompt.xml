@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🧮 Mathematicians want a boycott over an Anthropic researcher&apos;s &quot;Leanslop&quot; The s…</title>
+      <link>https://t.me/Prompt/1423</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1423</guid>
+      <pubDate>Sat, 26 Dec 2026 08:46:22 GMT</pubDate>
+      <description>🧮 Mathematicians want a boycott over an Anthropic researcher&apos;s &quot;Leanslop&quot; The statements in Levent Alpöge&apos;s AI-written proofs pass Lean&apos;s checker, but the names are random strings. An open letter has 547 signatures.</description>
+    </item>
+    <item>
+      <title>🛰️ Commerce is drafting a rule that puts location trackers inside AI chips Lutn…</title>
+      <link>https://t.me/Prompt/1422</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1422</guid>
+      <pubDate>Sat, 26 Dec 2026 05:45:22 GMT</pubDate>
+      <description>🛰️ Commerce is drafting a rule that puts location trackers inside AI chips Lutnick said the rule would make chipmakers build the trackers in. Companies would also have to &quot;shut down&quot; their products if they show up in China. It&apos;s still a draft, and one analyst…</description>
+    </item>
+    <item>
+      <title>📊 Opus 5.6 tops OpenAI&apos;s 6.3 Astra and Neon on all three headline evals in its …</title>
+      <link>https://t.me/Prompt/1421</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1421</guid>
+      <pubDate>Sat, 26 Dec 2026 02:45:03 GMT</pubDate>
+      <description>📊 Opus 5.6 tops OpenAI&apos;s 6.3 Astra and Neon on all three headline evals in its system card Anthropic&apos;s system card is out, and it finally has numbers. Page 218 sets Opus 5.6 against both OpenAI models. • AA Intelligence: 65 vs 61 / 59 • FrontierCode 2.0:…</description>
+    </item>
+    <item>
       <title>🏷️ Ilya&apos;s no-product lab is trademarking AI-as-a-service Safe Superintelligence…</title>
       <link>https://t.me/Prompt/1420</link>
       <guid isPermaLink="true">https://t.me/Prompt/1420</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1404</guid>
       <pubDate>Thu, 24 Dec 2026 01:40:55 GMT</pubDate>
       <description>🔁 NVIDIA&apos;s 4B looped model says it can stand up to Gemma 4 26B and Qwen 3.6 35B Dory2.0 reruns a shared block of layers up to four times per request, so compute scales without adding parameters. Going from one loop to four, NVIDIA says AIME25 climbs from 74.8 to 94.6 and SWE-bench Verified from 47.1 to 65.5. GGUF weights are up, with 256K context. The rivals it&apos;s compared against are MoE models with about 3-4B active params, and all the numbers are NVIDIA&apos;s own.</description>
-    </item>
-    <item>
-      <title>🎙️ Meta&apos;s Muse Realtime Voice keeps talking while your agent works in the backg…</title>
-      <link>https://t.me/Prompt/1403</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1403</guid>
-      <pubDate>Wed, 23 Dec 2026 22:39:55 GMT</pubDate>
-      <description>🎙️ Meta&apos;s Muse Realtime Voice keeps talking while your agent works in the background Meta launched a speech-to-speech model that hands heavy tasks to a Muse text model or your own agent, then folds the results into the next reply so it never talks over you. Developers can tune response timing, persona and which queries get delegated. It&apos;s on the Meta Model API, LiveKit and Pipecat, and it covers 70+ languages, with only 11 verified. Meta shares benchmark names but no numbers in the post.</description>
-    </item>
-    <item>
-      <title>💻 Laptop-sized open models trail the frontier by about 11 months Epoch AI measu…</title>
-      <link>https://t.me/Prompt/1402</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1402</guid>
-      <pubDate>Wed, 23 Dec 2026 19:38:55 GMT</pubDate>
-      <description>💻 Laptop-sized open models trail the frontier by about 11 months Epoch AI measured open-weight models under 40B parameters that fit a 48GB MacBook Pro. They match frontier capability 11.2 months late on average, but the gap grew from 6.3 months in January 2024 to 16.2 in December 2026. It varies by task. Agentic coding and STEM reasoning lag 5 to 7 months, while offline factual recall lags about 28. Epoch projects Claude Fable 5-level performance on a laptop around mid-2027.</description>
-    </item>
-    <item>
-      <title>🔁 GLM-5.4 now has a model card, and it runs on Mistral&apos;s cloud from day one Mis…</title>
-      <link>https://t.me/Prompt/1401</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1401</guid>
-      <pubDate>Wed, 23 Dec 2026 16:38:51 GMT</pubDate>
-      <description>🔁 GLM-5.4 now has a model card, and it runs on Mistral&apos;s cloud from day one Mistral added Z.ai&apos;s new flagship to Mistral Cloud on launch day, through the same API as GLM-5.3. • First model on Z.ai&apos;s Loop Transformer, which reuses 28 base layers across two…</description>
     </item>
   </channel>
 </rss>

@@ -62,13 +62,5 @@
       <description>HuhDept/WinRust Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. Language: Rust Total stars: 9965 #rust</description>
       <enclosure url="https://cdn4.telesco.pe/file/GiIfDs0CINVpsvggkzaWqsDmOeuSNyo2XnCWX6lQSUMoNmE6_iX5eC_kts3ZI4aoqBzCTwMWSqCNcsg63S5bjJKB2uS3KqBBhSj94haS7UCDHfrSI0Q1IbLHaszHW-1G5qvKbkNxkzQxEOwcTMHOFsE8uP0hwQMDNW2TA4IYBn3HUTqtuAIiN12FKHoxVL8OCkzIttKEIOdD33HNysgkBQD1if2zK56BQck0vLO_5PCuxc_r0-mAWzFCTM_kuC3X6_nxtC5RRkxCKGGrFTHFLB6Y2v91brWRvJuB4Xr2YdgUzYADWaB7s59yES1nEiIslTQze4yvK62josGu3PF48A.jpg" type="image/jpeg" length="0"/>
     </item>
-    <item>
-      <title>aliumutidiz/frame-rust Lightweight Windows 10/11 live wallpaper engine in Rust —…</title>
-      <link>https://t.me/code_stars/16856</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16856</guid>
-      <pubDate>Wed, 23 Dec 2026 07:16:53 GMT</pubDate>
-      <description>aliumutidiz/frame-rust Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web &amp; apps with low RAM/GPU usage. Language: Rust Total stars: 1513 #rust #animatedwallpaper , #cubism , #desktopapp , #desktopwallpaper , #directx12 , #dx12 , #livewallpaper , #live2d , #rust , #videowallpaper , #wallpaper , #wallpaperengine , #webview2 , #wgpu , #windows , #windows11</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lZjVr5nn-HdyVQGIoOMjkpdFuzYJaqLOifLie-GE1-nBEj2tWEoVZfrXOcOGDgI8QYoWdRrqSArGcWTaB75umrAUdiNXoNqbKcpUJ9x_5uNUFQndw2nAv3b1oru2reC83s1azO9V9DLVVxLYyQfkQyCuxCM-N96Qdf5rApdQUTtDELGlHR2gv-e8asVtn9p3ZcQ6hsQIOSG7264T05sRsOx1aVBljRRkY1sxxPnsMm3jZruTNHcYIQo7vmrA5TR5R4xvUB__L0Nr6Lr6Ojq3DI0FVimj1iQs8TVDluZdU9-1CxruHT75wwauVPoPEY--IGXXPex68aJUiWlHWzAfyQ.jpg" type="image/jpeg" length="0"/>
-    </item>
   </channel>
 </rss>

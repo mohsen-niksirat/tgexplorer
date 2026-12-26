@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/altcoin.xml" rel="self" type="application/rss+xml"/>
     <description>Altcoin news and analysis</description>
     <language>en</language>
-
+    <item>
+      <title>XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP https://…</title>
+      <link>https://t.me/altcoin/111194</link>
+      <guid isPermaLink="true">https://t.me/altcoin/111194</guid>
+      <pubDate>Sat, 26 Dec 2026 08:53:02 GMT</pubDate>
+      <description>XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP https://cryptonews.com/news/xrp-ledger-escrowburn-proposal/ A pseudonymous developer proposed an XRP Ledger amendment that would permanently destroy 30.8 billion XRP held in Ripple&apos;s escrows, worth about $25 billion. The post XRP Ledger proposal would burn $25 billion of Ripple’s own escrowed XRP ( https://cryptonews.com/news/xrp-ledger-escrowburn-proposal/ ) appeared first on Cryptonews ( https://cryptonews.com/ ).</description>
+    </item>
   </channel>
 </rss>
