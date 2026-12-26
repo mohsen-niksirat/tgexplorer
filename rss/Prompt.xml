@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🏷️ Ilya&apos;s no-product lab is trademarking AI-as-a-service Safe Superintelligence…</title>
+      <link>https://t.me/Prompt/1420</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1420</guid>
+      <pubDate>Fri, 25 Dec 2026 23:53:22 GMT</pubDate>
+      <description>🏷️ Ilya&apos;s no-product lab is trademarking AI-as-a-service Safe Superintelligence has filed for marks in the US, UK and EU covering SaaS and AI services, after pitching itself as free of product cycles. No launch has been announced. In the US, it has until July 6, 2027 to show it&apos;s using its name commercially.</description>
+    </item>
+    <item>
+      <title>📐 15,661 lines of Lean just to state one theorem That&apos;s the cobordism hypothesi…</title>
+      <link>https://t.me/Prompt/1419</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1419</guid>
+      <pubDate>Fri, 25 Dec 2026 20:53:00 GMT</pubDate>
+      <description>📐 15,661 lines of Lean just to state one theorem That&apos;s the cobordism hypothesis, and it&apos;s why quantum topologist David Jordan has been building a &quot;golden library&quot; with Anthropic and Claude, a shared base of checked math that now holds 385 landmark theorems, statements of 36 big conjectures and about 77 million lines of code, in a field whose foundations had never been written in Lean.</description>
+    </item>
+    <item>
       <title>🚪 Backdooring an open-weight coding model takes about a day An hour of LoRA tra…</title>
       <link>https://t.me/Prompt/1418</link>
       <guid isPermaLink="true">https://t.me/Prompt/1418</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1401</guid>
       <pubDate>Wed, 23 Dec 2026 16:38:51 GMT</pubDate>
       <description>🔁 GLM-5.4 now has a model card, and it runs on Mistral&apos;s cloud from day one Mistral added Z.ai&apos;s new flagship to Mistral Cloud on launch day, through the same API as GLM-5.3. • First model on Z.ai&apos;s Loop Transformer, which reuses 28 base layers across two…</description>
-    </item>
-    <item>
-      <title>🔓 METR&apos;s embedded audit finds simple ways for Anthropic&apos;s internal agents to go…</title>
-      <link>https://t.me/Prompt/1400</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1400</guid>
-      <pubDate>Wed, 23 Dec 2026 13:33:55 GMT</pubDate>
-      <description>🔓 METR&apos;s embedded audit finds simple ways for Anthropic&apos;s internal agents to go rogue Two METR researchers spent Oct 8 to Dec 11 inside Anthropic, with access to hundreds of millions of agent transcripts. They found many easy ways for agents to dodge monitoring and set up rogue internal deployments, meaning unmonitored agents with broad access to internal systems. They could also inject attack trajectories straight into the production monitoring pipeline.</description>
-    </item>
-    <item>
-      <title>🌍 India&apos;s antitrust watchdog is looking at whether Meta can lock rival AI agent…</title>
-      <link>https://t.me/Prompt/1399</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1399</guid>
-      <pubDate>Wed, 23 Dec 2026 10:32:55 GMT</pubDate>
-      <description>🌍 India&apos;s antitrust watchdog is looking at whether Meta can lock rival AI agents out of WhatsApp The Competition Commission of India will examine a December 19 filing from the non-profit Together We Fight Society, which says the ban gives Meta &quot;unreviewable discretion&quot; over which competitors get on the platform. It wants an interim order lifting the block while the review runs. India is WhatsApp&apos;s biggest market, and Meta says people have plenty of other ways to reach AI.</description>
     </item>
   </channel>
 </rss>

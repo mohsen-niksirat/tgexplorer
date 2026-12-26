@@ -7,6 +7,14 @@
     <description>Авторский канал по ВАЙБ КОДИНГУ Ссылка для друзей: https://t.me/+ll3pbl442dNkZmYy Cотрудничество: @devmangx РКН: https://clck.ru/3RRVfk</description>
     <language>ru</language>
     <item>
+      <title>Вайб-кодинг #4755</title>
+      <link>https://t.me/vibecoding_tg/4755</link>
+      <guid isPermaLink="true">https://t.me/vibecoding_tg/4755</guid>
+      <pubDate>Fri, 25 Dec 2026 20:02:23 GMT</pubDate>
+      <description></description>
+      <enclosure url="https://cdn4.telesco.pe/file/pkZOPSH-gbxMYzhyPHGiYC0O6UW5A6y_xnXLOGQ5EkuPmYOKpohzcHNCDVePaz5zWvPutQog0ZJau3_sNHX1r1Crpdn5pJ-9oLy5lXF-26rehhzIXcE9OzFf3QPJBgh-wJbK2zjOefAwOnAQJH2CdGxa_qVaDnTlTsuuxffwhx4Psw5zj7MugxuiEoqgktYSCi3dDu7_zRxyIZqE6vxvYOtWAEOe3yNIxsvCxDsiEjCVOfRXh1tWCeAbzblpFWJvC76wT5qlUQwsGnNJ1dNpdxt7QKMVUJDtp48ToKtAndNrV7aHaGDSBxOREUUkvM0noKvaKVrPvr8lgY2xf27cXQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Рейтинг лучших открытых и локальных ИИ-моделей : https://huggingface.co/spaces/O…</title>
       <link>https://t.me/vibecoding_tg/4754</link>
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4754</guid>
@@ -115,7 +123,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4739</guid>
       <pubDate>Wed, 23 Dec 2026 16:59:49 GMT</pubDate>
       <description>DeepSeek уже давно выкатила DeepSeek-OCR 2 — открытую альтернативу платным OCR-сервисам, которая позволяет преобразовывать изображения и документы в структурированный текст с сохранением исходной структуры. Модель умеет извлекать текст из изображений, конвертировать PDF в Markdown, распознавать таблицы и математические формулы, работать со сложной вёрсткой и многоязычными документами. Её также можно запускать локально на собственном оборудовании. В основе DeepSeek-OCR 2 лежит новый визуальный энкодер DeepEncoder V2. В отличие от обычного последовательного чтения слева направо, он динамически переупорядочивает визуальную информацию с учётом её смыслового содержания. Таким образом, модель не просто распознаёт текст, но и анализирует структуру документа, стараясь сохранить взаимосвязь между его элементами. github.com/deepseek-ai/DeepSeek-OCR-2</description>
-      <enclosure url="https://cdn4.telesco.pe/file/du-aEs6IXVFT3seOmWaNanaRJVotlorkmCS1n4ocf6yj9oDUmp0EBhjKJNHcholsakHHGnUr52gBbOkrSrwrC-qmazLUUNuTlpOIT8_VWKnmB74PpPUCfvK1hxHvI6Sp92Hwdu1VwihE1axyEuKjYugEtciw-XyYXjGoNH5fYLkD2UFvVezUHIuTDulrxK9tZ9h4NgeacAMEqV4wIaowBtYz6JBvNPA-FU7AduvgwukA5Lg_d6x2RjsqCeshwDrFIyh09RkrqP-NF17ZC4jQgsYjlzIOwmoFuCAZtaljS2CT6kuyBefmGr6pZY9VemwIJyrCL4UUlSKP5QXBjB272g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/FtLJ0_IKMJDA2-BxV8UksjLYlJxw_qjExs_OOYNFnAyVXUypo6hm6ZcxquJvk1z4ZaxA_oUDoGIwwCw3zumj17WFupVi1XiOPWUGxjbGH3PZbgNQMLDxeD_pfuXfCU_Pett0d59znBYSw2VjIMjeiv7Hf41vBfdB78HkxbW_8yKxd-OOryLS2LXeuMo_KDp8OVLkJ5OknQDFvlm_fNKj6Z_uG5RQbQaVFgLv_NpXb18KrCUQ4I88EcQiOkWLc4XthWhL_61ef9HEdrHvjcl8Y8RDJk-41Pdxcdb2qUGZ2W0dDz5Jv5mwUFEaaDJ8eEIFJNXFXfSqD17Zkqcf0rjPDg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вышла GLM-5.4 с поддержкой изображений и контекстным окном на 1 млн токенов. Мод…</title>

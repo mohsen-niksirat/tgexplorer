@@ -7,6 +7,21 @@
     <description>کانال یک برنامه نویس تنبل 🔥لینوکس 🔥برنامه نویسی فرانت‌اند 🔥برنامه نویسی بک‌اند 🔥اخبار تکنولوژی و... برای سفارش تبلیغات کانال و اینستاگرام, ارتباط با مدیریت : @CoderNap اسپانسر هاست سایت راییوم توسط پوینا https://rayium.ir @poinair</description>
     <language>fa</language>
     <item>
+      <title>🔶 لینوکس مینت نسخه ۲۷ منتشر شد. اگر لینوکس مینت نسخه ۲۲ نصب دارید, می توانید به…</title>
+      <link>https://t.me/theraymonddev/6985</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/6985</guid>
+      <pubDate>Fri, 25 Dec 2026 22:56:03 GMT</pubDate>
+      <description>🔶 لینوکس مینت نسخه ۲۷ منتشر شد. اگر لینوکس مینت نسخه ۲۲ نصب دارید, می توانید به روش زیر مینت رو به نسخه ۲۷ ارتقا دهید. https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade-to-mint-27.html دانلود لینوکس مینت نسخه ۲۷ : https://linuxmint.com/download.php #لینوکس #linux @TheRaymondDev</description>
+    </item>
+    <item>
+      <title>🔶 نسخه v0.2.0 ویرایشگر ساده ویدئو کاتلت منتشر شد. قابلیت‌های Cutlet یک ویرایشگر…</title>
+      <link>https://t.me/theraymonddev/6984</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/6984</guid>
+      <pubDate>Fri, 25 Dec 2026 19:45:52 GMT</pubDate>
+      <description>🔶 نسخه v0.2.0 ویرایشگر ساده ویدئو کاتلت منتشر شد. قابلیت‌های Cutlet یک ویرایشگر ویدیوی رایگان و متن‌باز برای سیستم‌عامل‌های لینوکس و ویندوز. باز کردن با کشیدن و رها کردن: ویدیوها را به‌راحتی بکشید و داخل برنامه رها کنید. پیش ‌نمایش ویدیو: مشاهده ویدیو همراه با صدا و تایم ‌لاین. برش ویدیو: برش سریع (بدون افت کیفیت) یا برش دقیق (فریم‌به‌فریم). افزودن واترمارک: درج متن یا لوگو با قابلیت تنظیم موقعیت، اندازه و میزان شفافیت. ذخیره با فرمت MP4: خروجی گرفتن بدون جایگزین شدن فایل‌های موجود. رابط کاربری فارسی و انگلیسی: همراه با پوسته‌های روشن و تاریک. به ‌روزرسانی داخلی و میانبرهای صفحه ‌کلید. حفظ حریم خصوصی: ویدیوهای شما روی رایانه خودتان باقی می‌مانند و جایی آپلود نمی‌شوند. پیش‌نیاز: نصب FFmpeg دانلود برای ویندوز و لینوکس : https://github.com/Rayiumir/cutlet/releases/tag/v0.2.0 #rust #لینوکس #ویندوز @TheRaymondDev</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Lq-NzzakodO-onoPuG0bZNd4SBenfHr77SFqGChFKTH_B1p9ko4j0N7QbEFNINPaqj3icuwnszXeZAzQnGV4-VMWAIziB71tYDf-rXutrqjC5aTx66BhQZJRVOZupipVYqahHcJcpD36puHAgxBTdP0KKweTUeiy95oKCiFTb0S7OwnIwR-VL7onRle2mxIY1bf-IkZkTBmZTFESCcWfmb0i1Qipyjq_IzmUSjfhCZFbeLqXgAzdXUuQ3oJP5wdqiERubbaGf5m0GWJiv_5KqsWG8vdt__wJ0e7cLAGVSe8vCl3SlLfGSDcpNIWAprcdA-gAHHGCXq5DIAC-eB7zng.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>🔶 اگر دنبال رابط کاربری حرفه ای برای زبان Rust هستید, از فریم ورک Rune استفاده …</title>
       <link>https://t.me/theraymonddev/6983</link>
       <guid isPermaLink="true">https://t.me/theraymonddev/6983</guid>
@@ -34,7 +49,7 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6980</guid>
       <pubDate>Fri, 25 Dec 2026 00:57:44 GMT</pubDate>
       <description>🔶 به انتشار نهایی رسیدیم 😉 @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Csgam9Bzd4NnVjkDYYuZprzlZyHQIZZNI08O5gWMUH9mLeNCAgrhwfFerQF3VXZz-uu40gyaJtxoeyKekAWgh_MWEKs4u0n_pdv4oNHDnh6rcGZc-RFova6Q1KZz0mS9lrdf9iJqdW3cHnIsIC4k7epf0i1BzGk0rRbzb0LHPvBdfElly1us55irmq1cp2l057DQqSYVQebDEZc-mfyDqU_zP8_FK9i1FR0HT-Nes8uzmfQtlLfqcKd6tnskkdoVP81IRBQywEChluRmcda-vmDx40DN2r8x-21P8LgVHxqxus4wCzTynqoIY8bQeBlgnk82xoA_2pPaTFCgVRsJXA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/cec8Mo56MD9RIugHOG1NBA56Hdota3oy7IYs3xlCxdpc2nQF0WQqPYG37OQAAisTEVO8YdNhtVjbspKzQZAQsAjZhBCnInrrVHX9YWNo8BA0TeZcsrftWZ-m24CnQxxAALagYqGm2ecZ1A4rQ02EDsRN5jm7J1t1OIql1Zc1DYCU7zM9azrc7kFH6NvczLoTsILylvSUAoCnqOfSoVUrTYreUwbX1i66yQukbfNVF1lRXd9rRZADHaJP8mveICzTnWG7KH4WG9jx2unFopehM-Wfd7Wp5P84PdH34H-uV9LiwHgFU5jDqOaSDmU2MLUWB3S1cqIALbCb8_kzQmwwrQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🔶 با جستجوی عبارت TRENGGALEK6ETAR در گوگل بیشتر سایت های ایرانی که با وردپرس یا…</title>
@@ -42,7 +57,7 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6979</guid>
       <pubDate>Thu, 24 Dec 2026 22:15:27 GMT</pubDate>
       <description>🔶 با جستجوی عبارت TRENGGALEK6ETAR در گوگل بیشتر سایت های ایرانی که با وردپرس یا جوملا بالا آمدند و به آخرین نسخه به روز رسانی نشده است, هک شده است. عبارت TRENGGALEK6ETAR مربوط به گروه هکری اندونزی است. https://x.com/hatamiarash7/status/2136078561127915587 #خبر @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/evQE7RBGSvcRIyQ1mGaJldys5tf-Qu3c5OBCRj0Ok8ubRRsaw2Tc2MmYibKRLc9unWxNF7idpmU8eQheeyg9XdRmFBKIZWLwnYI-YRX_1ZowzO4OjwCY7pI1-a4MYhjzXve6q7J8IHWp4nCZd-cErSIWR6mTckTsF2W5in4GPHthluBPtBeALJfUVqgsAu-crY8Zqs7PuB2-5k7M7LlZzNtGpXjXYLNPhckhK1y837qyvF3BZa2_47QWHBcHsSwkbET2MCXR4g8gdBeRHgJkthXdanCHWYRkc9gw2FFDnJmDWiIHPN6f7VDfFo98Zq8MhdmYU0lM1YaohqBekCNduA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/hydRvjvZ5-m6A5ZQ3wDYD6k5jiY2gqW2VRjOwHzPehEKw0IRtiyQuauqRTDpkE-dJK-6SaScI9Lt4t4jDdYZy6ZBPz1VOMSR3nV8J0YGSeTra9g-JCnHftp9YoPC3JmMXU7o9P6Qi1cflMRwhXTBUoQb4tKYj4N34p5MVvRdl8-YjPKaGC6wu3OXO342mKidLznnR1WbARZ1XoMja9b3EGJBOY_StFVpRpLQ3wMPxw5xrQGOgu2cFSbXcZ6GaiffCMRIFQlmND3yDDtw60LS0KKvRDr9cklh2hn1CYN_K63V_iRW-jNNgcvmpEFFrZkslXwP3rJ-FJChSK_83LLMWw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🔸 دانلودر مانگا 📚 Download manga (and comics) from 500+ online reading website…</title>
@@ -112,7 +127,7 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6969</guid>
       <pubDate>Thu, 24 Dec 2026 00:49:22 GMT</pubDate>
       <description>🔶 کل زبان ها فریم ورک نکنه, دست بردار نیست. بس کن مرد 😂 @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tz49iVIFtur01kjS2reEFy0fcP_66gOftksrn85qxM2lGAppBLAph724UK6K18FjRPcW4ynGkJmenjFNnsHdyvNkZGIcUztWfjn3CwnNoj9AWft1jhtTMKWv6rzDFLf7Sr3qAA2fsCtRqctng_e43wNsuhS78d84j3I_iDTzNmP7QjgkrRJYnCQm2PQj64GrYPLHQD2AwB3gFVqz8_UZMW0n5gCTJ2tcbcg1POEckoTNs425De5HlhuLmAq6Abmda9tMDvVH5oCFkNsgfJAxu33H9XP_6HtcKzxcRvKBlzum9Ss0Lnn9qxVZYVKHowkblXg6n7AvlJEl7bmYfYCmjg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/tDkwlvBXOgtylxkHKpQQvIsP6iubXx9ql8ZCz7FAF7eeRKkKnLZhMZJHydobe3GtN6eqr1AKHQ-XG_HxY09qr26bLTVMQiyS_WTRdnRDgs4UyRmwHtxZnAR2cWdGMBMG3KDoP_X6W7AS5LmqFd-qxIyd1peCHeoSkc0cvKL0k56XlwXYZzBbFy0PcfK19dwLr57bZREjIQSeHdg5XzJ_5X-FY5W8ZIK-oDadjkQfVlE4JYtm_Y4QKf17LHrf_SWTozA6A980cRFB5ORY3cWjyYV6RNVOeCsOVCgUK6TmBdspa96kFbtT4LRc2KD2M83lRSKpehjNiFr7RTbAbP9G5w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>تیم React اعلام کرده کامپایلر جدیدش که با Rust و بر پایه Oxc نوشته شده، قراره به…</title>
@@ -127,7 +142,7 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6967</guid>
       <pubDate>Wed, 23 Dec 2026 21:26:55 GMT</pubDate>
       <description>🔶 یلدا و کریسمس مبارک @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ILhFkKqg-hcQerhHvQHUnTBUmBtjl3lNT6ui-i82iptbhB_yiN5L_E1Hvnt4pRatq_w3gnP9PPzf1H9ctCyiazRxaGKLV8ab19ChdM6IagSeES9O5vaqTg-O4h6PzDEiF2cZ6enmxSDT7_tI6L8jxH_VoZQd4BHLcS-rBsbbZouccWKVoAkdJg_3aRHigQF463MaI9hBgB0l0UtSZNgeP1s2eQVmfnw_swFv1YHIKj8JjcWBW87uwZFftk2mR1qhIfn5AcymXBD2vMkYH966IbIXqJMmq4EF2N-mKRKjpzaTuQeNBcKE5ktf5DSWegtSJheb6boR5lnTuazcjZd6AQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/CbHXpL597BZ-3C3anvtSwKbdkigf042hhfInDQ6pklX7ewK7cT1nJr4D1imaRNLTxzaD6TNjstFzc8Pj-OlDnj1SpiorIW8IQaHgcLqb2Absx0fIDE-nWBG1raHoHh50zNTSsVfnRn5_WXdxUsCqZz-T_gFZRC3dLVaEQPSITbGjtQxWmjslswgqOV0uEydykg6uXobglHb78paWTXworKaB2npG_8yDOE1FvBG-U9hy7dvi2kIqnX8h4tlN8dzWwmrYtoA22_Z3l5taQrICser_lwRp4Ki1NNOaquvlxkIWHt8sL6ut5tZ4PN5Er3Z94IH-Ie7nMFwqjVvp1d_0xQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>🔶 جایگزین خوب برای فونت آیکون که شامل 14,263 آیکون از 4 مجموعه رو به صورت متن ‌…</title>
@@ -142,20 +157,6 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6965</guid>
       <pubDate>Wed, 23 Dec 2026 19:25:09 GMT</pubDate>
       <description>🔶 پروژه ‌هایی که با هوش مصنوعی نوشته می ‌شوند و در گیت ‌هاب منتشر می ‌شوند، حدود ۹۰ درصد آن کاربرد عملی چندانی ندارند. به نظر می ‌رسد بسیاری از این پروژه ‌ها صرفاً برای استفاده شخصی ساخته می ‌شوند یا حاصل وقت ‌گذرانی و تلاش برای جمع ‌آوری ستاره در گیت ‌هاب هستند تا سازندگانشان بتوانند به آنها افتخار کنند و پُز بدهند. پس انتظار زیادی از پروژه ‌هایی که با هوش مصنوعی توسعه داده می ‌شوند، نداشته باشید. #هوش_مصنوعی @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 بازسازی کامل محیط ویندوز با زبان Rust! - جستجوی فایل ۱۸۵ برابر سریع‌تر - مصرف…</title>
-      <link>https://t.me/theraymonddev/6964</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6964</guid>
-      <pubDate>Wed, 23 Dec 2026 16:12:09 GMT</pubDate>
-      <description>🔶 بازسازی کامل محیط ویندوز با زبان Rust! - جستجوی فایل ۱۸۵ برابر سریع‌تر - مصرف رم ۸ برابر کمتر - شامل فایل اکسپلورر، تسکبار، تسک منیجر، نوت‌پد، ماشین‌حساب، مدیا پلیر و ... - ساخت فایل ZIP تا ۶۴ برابر سریع‌تر - ۹ تم مختلف و چندزبانه - و ... https://github.com/HuhDept/WinRust #rust #متن_باز @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>سندروم دانین-کروگر رو جدی بگیرید؛ اینکه هوش مصنوعی باعث میشه شما بتونید ایده‌هات…</title>
-      <link>https://t.me/theraymonddev/6963</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6963</guid>
-      <pubDate>Wed, 23 Dec 2026 15:43:22 GMT</pubDate>
-      <description>سندروم دانین-کروگر رو جدی بگیرید؛ اینکه هوش مصنوعی باعث میشه شما بتونید ایده‌هاتون رو تبدیل به کد و اجرا کنید شمارو عیسی مسیح نمی‌کنه که بیاید و درمورد همه چیز نظر بدید. @SohrabContents</description>
     </item>
   </channel>
 </rss>
