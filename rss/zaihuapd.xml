@@ -7,6 +7,41 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元 据财新 12 月 26 日报道，多位支付行业人士称，50 多家第三方支付机构银企直连业务端口的结算…</title>
+      <link>https://t.me/zaihuapd/46026</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46026</guid>
+      <pubDate>Sat, 26 Dec 2026 15:08:19 GMT</pubDate>
+      <description>黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元 据财新 12 月 26 日报道，多位支付行业人士称，50 多家第三方支付机构银企直连业务端口的结算账户遭黑客借助 AI 工具入侵，个别企业账户被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。财新称，这是自 2026 年 9 月末以来黑客借 AI 密集攻击全球金融系统潮中，首个中国内地案例。 攻击路径指向企业内部系统。据支付行业人士透露，黑客利用漏洞进入企业侧 ERP、OA 系统，修改系统代码后向银行下发划款指令。两位人士证实，一家出现资金损失的企业，所用银企直连接口服务由上海某第三方支付机构的代理商（即第四方机构）提供。 财新网 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>GitHub 出现 Rust 重写的开源完整独立微信客户端，从零复刻微信原生协议 agent-wechat 完全抛弃了官方客户端、DLL Hook 和 RPA，…</title>
+      <link>https://t.me/zaihuapd/46025</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46025</guid>
+      <pubDate>Sat, 26 Dec 2026 14:33:46 GMT</pubDate>
+      <description>GitHub 出现 Rust 重写的开源完整独立微信客户端，从零复刻微信原生协议 agent-wechat 完全抛弃了官方客户端、DLL Hook 和 RPA，直接用纯 Rust（无 OpenSSL、甚至可编译到 WASM 给第三方复用）从零复刻了微信原生协议栈与官方 Linux 加密数据库的原地读写能力。 功能实现范围包括 1:1/群组音视频通话、SILK 语音、视频号、朋友圈、收藏笔记、转账红包、公众号和小程序；在架构上，使用统一 Rust 实现跨平台原生桌面端、CLI、HTTP/SSE/WebSocket API 和 AI Agent 插件全形态。 作者在不到 11 个月内以几乎单人带 AI 的方式落地了 75 万行代码。 thisnick/agent-wechat 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>中国芯片设备进口破纪录，达260亿美元 2024年，中国半导体制造设备进口额达到创纪录的260亿美元，这一数字超过了2021年的记录。中国企业在美日荷等国加强技…</title>
+      <link>https://t.me/zaihuapd/46024</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46024</guid>
+      <pubDate>Sat, 26 Dec 2026 12:13:46 GMT</pubDate>
+      <description>中国芯片设备进口破纪录，达260亿美元 2024年，中国半导体制造设备进口额达到创纪录的260亿美元，这一数字超过了2021年的记录。中国企业在美日荷等国加强技术出口限制的背景下，加大了对芯片制造设备的采购力度。 中国从ASML、东京电子和应用材料等公司大量进口设备，尤其是低端设备，以应对高端技术获取受限的挑战。荷兰ASML公司对中国的销售额激增，占其总收入近半，主要销售的是不受限制的旧系统。 预计到2025年，中国芯片产量将大幅增长，接近全球产量的三分之一。 彭博社 ☘️ 关注频道 @ZaiHuaPd…</description>
+    </item>
+    <item>
+      <title>教宗良十四世发布首份通谕：AI 须服务人类，不可集中权力 教宗良十四世于 5 月 25 日发布首份通谕《人类的伟大》（Magnifica humanitas）。…</title>
+      <link>https://t.me/zaihuapd/46023</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46023</guid>
+      <pubDate>Sat, 26 Dec 2026 11:43:46 GMT</pubDate>
+      <description>教宗良十四世发布首份通谕：AI 须服务人类，不可集中权力 教宗良十四世于 5 月 25 日发布首份通谕《人类的伟大》（Magnifica humanitas）。在通谕发布仪式上，梵蒂冈打破惯例，邀请人工智能独角兽 Anthropic 联合创始人克里斯托弗·奥拉参加。教皇借此机会与硅谷模型制造者代表同台，直接施加道德约束。 通谕指出，技术从来不是中立的，人工智能必须服务于共同利益，而不应被少数人垄断，以免拉大“数字革命”中的鸿沟。教皇在通谕中痛批埃隆·马斯克与彼得·蒂尔等硅谷领袖推崇的超人类主义愿景，谴责在…</description>
+    </item>
+    <item>
+      <title>中国计划加快数据规则制定，支持 AI 使用合法获取的数据 据中央电视台 12 月 26 日报道，中国计划加快出台规则，支持将合法获取的数据用于人工智能的训练和推…</title>
+      <link>https://t.me/zaihuapd/46022</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46022</guid>
+      <pubDate>Sat, 26 Dec 2026 11:05:46 GMT</pubDate>
+      <description>中国计划加快数据规则制定，支持 AI 使用合法获取的数据 据中央电视台 12 月 26 日报道，中国计划加快出台规则，支持将合法获取的数据用于人工智能的训练和推理。 国家数据局表示，将制定更细化的指引，涵盖数据权属、收益分配和安全治理等方面。报道未公布这些规则的具体时间表。 彭博社 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>仓颉输入法发明人朱邦复离世，享年 89 岁 仓颉输入法发明人朱邦复于 2026 年 12 月 25 日凌晨 3 时 55 分离世，享年 89 岁，消息来自朱邦复…</title>
       <link>https://t.me/zaihuapd/46021</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/46021</guid>
@@ -110,41 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/46007</guid>
       <pubDate>Fri, 25 Dec 2026 13:26:39 GMT</pubDate>
       <description>国家邮政局对申通快递有限公司立案调查 国家邮政局 8 月 4 日宣布，依法对申通快递有限公司进行立案调查。 2026 年以来，使用「申通快递」商标、字号、快递运单经营快递业务的企业多发生产安全事故，场所内多次被检查发现生产安全事故隐患。申通快递有限公司对相关企业安全生产管理缺位，未按规定实行安全保障统一管理。 国家邮政局 🌸 在花频道 · 茶馆水群 · 投稿通道</description>
-    </item>
-    <item>
-      <title>🤖 DeepSeek 搜索 API 新增图片搜索，支持以文搜图或以图搜图 DeepSeek 🌸 科技圈 · 茶馆 · 投稿</title>
-      <link>https://t.me/zaihuapd/46006</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46006</guid>
-      <pubDate>Fri, 25 Dec 2026 12:51:46 GMT</pubDate>
-      <description>🤖 DeepSeek 搜索 API 新增图片搜索，支持以文搜图或以图搜图 DeepSeek 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>ZCode 推出 GLM-5.4 圣诞 Token 礼包，单账号可领 1 亿 Token ZCode 推出 GLM-5.4 圣诞 Token 礼包，每个账号可领…</title>
-      <link>https://t.me/zaihuapd/46005</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46005</guid>
-      <pubDate>Fri, 25 Dec 2026 12:39:44 GMT</pubDate>
-      <description>ZCode 推出 GLM-5.4 圣诞 Token 礼包，单账号可领 1 亿 Token ZCode 推出 GLM-5.4 圣诞 Token 礼包，每个账号可领 1 亿 Token，分两轮开领：首轮 12 月 25 日 13:00 UTC，第二轮 12 月 26 日 16:00 UTC。领取须在最新官方 ZCode 应用内通过弹窗完成，Token 限 12 月 25 日 15:00 至 12 月 28 日 01:00 UTC 在 Start Plan 中使用；每账号每设备两轮共限领一次，每批限量、先到先得。 ZCode 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>马斯克称日本正在走向消亡，当地年死亡人数是出生人数两倍 马斯克 12 月 24 日在 X 上发文称，日本每年死亡人数是出生人数的两倍，日本正在走向消亡，许多其他…</title>
-      <link>https://t.me/zaihuapd/46004</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46004</guid>
-      <pubDate>Fri, 25 Dec 2026 11:54:35 GMT</pubDate>
-      <description>马斯克称日本正在走向消亡，当地年死亡人数是出生人数两倍 马斯克 12 月 24 日在 X 上发文称，日本每年死亡人数是出生人数的两倍，日本正在走向消亡，许多其他国家也是如此。 他转发的帖子引用数据称，2026 年前 10 个月，日本出生 583,728 人，死亡 1,276,640 人，人口自然减少 692,912 人。 DotDotNews | Elon Musk 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>京东集团：决定向追觅科技注资，帮助这家企业尽可能走出眼下困境 ​12 月 22 日，京东集团发布《关于助力追觅科技纾困发展的声明》，宣布决定向追觅科技注资，以帮…</title>
-      <link>https://t.me/zaihuapd/46003</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46003</guid>
-      <pubDate>Fri, 25 Dec 2026 11:04:04 GMT</pubDate>
-      <description>京东集团：决定向追觅科技注资，帮助这家企业尽可能走出眼下困境 ​12 月 22 日，京东集团发布《关于助力追觅科技纾困发展的声明》，宣布决定向追觅科技注资，以帮助其走出当前困境、恢复经营连续性，但未披露具体金额及持股比例。此前，追觅深陷供应商欠款与股权冻结风波，核心扫地机器人业务今年第三季度出货量环比大跌超 40%。 ​京东在声明中坦言追觅“确有失误并付出了沉重代价”，但肯定其在高速数字马达、智能算法及海外市场上的积累（覆盖 120 多国、海外营收占比近八成），并强调此举有助于保障其上万名员工就业、数…</description>
-    </item>
-    <item>
-      <title>华为财经新员工坠亡引关注，母校就隐藏其视频致歉 12 月 25 日，香港中文大学（深圳）经管学院发布公开信，哀悼一位离世的年轻校友。学院称，此前隐藏相关视频及报…</title>
-      <link>https://t.me/zaihuapd/46002</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46002</guid>
-      <pubDate>Fri, 25 Dec 2026 10:32:23 GMT</pubDate>
-      <description>华为财经新员工坠亡引关注，母校就隐藏其视频致歉 12 月 25 日，香港中文大学（深圳）经管学院发布公开信，哀悼一位离世的年轻校友。学院称，此前隐藏相关视频及报道是为保护逝者尊严和家属隐私，并非否定其荣誉；经与家属沟通，内容现已恢复。学院对处理方式及未及时说明情况致歉。 据媒体报道，该校友今年 9 月入职华为财经，12 月 21 日坠亡。家属指其在职期间长期遭受言语打压和冷暴力；华为方面称网传“霸凌”严重失实。学院在信中未提及上述争议。 腾讯新闻 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>
