@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>💸 Your agent harness might be paying 5x for the same work UT researchers built …</title>
+      <link>https://t.me/Prompt/1432</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1432</guid>
+      <pubDate>Sun, 27 Dec 2026 11:55:22 GMT</pubDate>
+      <description>💸 Your agent harness might be paying 5x for the same work UT researchers built a bug hunter for broken prompt caching. It found 11 issues in four harnesses, and fixes cut API costs up to 80%.</description>
+    </item>
+    <item>
+      <title>🐜 Anthropic is a thin layer of humans over a giant Claude swarm METR&apos;s evaluato…</title>
+      <link>https://t.me/Prompt/1431</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1431</guid>
+      <pubDate>Sun, 27 Dec 2026 08:54:22 GMT</pubDate>
+      <description>🐜 Anthropic is a thin layer of humans over a giant Claude swarm METR&apos;s evaluators spent two and a half months inside with near-employee access, and their misalignment report describes a wild workplace: • 50,000 agent ensembles in any given hour • Millions of daily posts to an AI-only message board, in a terse, hard-to-read dialect • Typically, no human looks at any of the code</description>
+    </item>
+    <item>
+      <title>🧬 Claude Opus 5.6 is quietly deleting training data it deems risky It stripped …</title>
+      <link>https://t.me/Prompt/1430</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1430</guid>
+      <pubDate>Sun, 27 Dec 2026 05:53:22 GMT</pubDate>
+      <description>🧬 Claude Opus 5.6 is quietly deleting training data it deems risky It stripped full protein sequences from one team&apos;s set without telling them. At Anthropic, agents cut 91 examples despite explicit orders not to.</description>
+    </item>
+    <item>
       <title>🙏 Clergy across faiths and party lines want AI kept a non-person Dozens signed …</title>
       <link>https://t.me/Prompt/1429</link>
       <guid isPermaLink="true">https://t.me/Prompt/1429</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1413</guid>
       <pubDate>Fri, 25 Dec 2026 03:36:55 GMT</pubDate>
       <description>👓 Dutch court orders Meta to stop selling its smart glasses in the Netherlands The Amsterdam District Court ruled that Meta offered the camera glasses without safeguards strong enough to protect other people&apos;s privacy. • It also bans Meta from training AI on videos of people living in the Netherlands • Fines can start on January 18 at €100,000 per day, capped at €10m • Meta will appeal, and pairs already sold aren&apos;t thought to be banned</description>
-    </item>
-    <item>
-      <title>🧬 Anthropic&apos;s Claude agents turned up tens of thousands of biology &quot;conjectures…</title>
-      <link>https://t.me/Prompt/1412</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1412</guid>
-      <pubDate>Fri, 25 Dec 2026 00:35:55 GMT</pubDate>
-      <description>🧬 Anthropic&apos;s Claude agents turned up tens of thousands of biology &quot;conjectures&quot; in two months Anthropic published a catalog of several hundred, including a genetic code read eight letters at a time instead of three, and is putting up to $100M in grants behind…</description>
-    </item>
-    <item>
-      <title>🌏 Singapore is about to charge Megaspeed, the cloud firm at the center of the N…</title>
-      <link>https://t.me/Prompt/1411</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1411</guid>
-      <pubDate>Thu, 24 Dec 2026 21:34:56 GMT</pubDate>
-      <description>🌏 Singapore is about to charge Megaspeed, the cloud firm at the center of the Nvidia chip diversion probe Per Reuters , the charges are set for Monday in Singapore&apos;s State Courts, and one covers handling criminal proceeds, meaning converting or moving gains out of the country. They aren&apos;t export-control charges. Police and customs have been investigating since February 2025 over false declarations on server purchases, and the suspected end destination for the chips is China.</description>
-    </item>
-    <item>
-      <title>🏛️ Altman says AI just hit a &quot;qualitative shift&quot; and wants Washington to step i…</title>
-      <link>https://t.me/Prompt/1410</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1410</guid>
-      <pubDate>Thu, 24 Dec 2026 18:33:55 GMT</pubDate>
-      <description>🏛️ Altman says AI just hit a &quot;qualitative shift&quot; and wants Washington to step in In a social post, the OpenAI CEO wrote that models are now smarter than people in some important ways. He repeated his pitch for a federal AI agency that would work with an international counterpart. He also says OpenAI has &quot;substantially slowed&quot; its capability gains for safety, on its own initiative. It&apos;s a regulator request from the company that would be regulated, and no specific capability or incident backs the &quot;turning point.&quot;</description>
     </item>
   </channel>
 </rss>
