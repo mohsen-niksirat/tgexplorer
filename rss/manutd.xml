@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/manutd.xml" rel="self" type="application/rss+xml"/>
     <description>Manchester United news</description>
     <language>en</language>
-
+    <item>
+      <title>‍ Match day: Premier League TODAY - - Manchester United vs Nottingham Forest</title>
+      <link>https://t.me/manutd/4853</link>
+      <guid isPermaLink="true">https://t.me/manutd/4853</guid>
+      <pubDate>Sun, 27 Dec 2026 02:00:08 GMT</pubDate>
+      <description>‍ Match day: Premier League TODAY - - Manchester United vs Nottingham Forest</description>
+      <enclosure url="https://cdn4.telesco.pe/file/J_0xjn2ZJE7m_0WNWBdUdUmunbAxnr_78Fnqo4ahb7rc0M8UWPcqtxDY9zD9Q01KRCADHRLFFI0GkJVnqUhDIb2CnmZZIc31zTSgYzMjgzGcn4uNvRe46gm-n_B7KEurdmVOFOZQF-4a63lqdUqDY_VL9VZu4UgZesW9G80lOn396p7-4Msk3Epf_PD03RhPL0WsZCOpxGE7j671Jq3vc0HiuPkoWG5shBZnmGbWJqdPFn_SPMuD9O0GLJGZ3tvqV6z0OlvYUMuQ5gQKhjZKLwQdqw0NA7_FCYvqiXirNT4fyFVwTf1pCOSwBveKfeU5vR8LzyBJrV8QGuv-BQvD5Q.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

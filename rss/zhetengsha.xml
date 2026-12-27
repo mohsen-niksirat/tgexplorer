@@ -7,6 +7,22 @@
     <description>Power Users/Automators 折腾/讨论/分享各种开源工具/脚本/自动化工作流 👥 @zhetengsha_group 🎁 恰饭 https://t.me/zhetengsha/957 📌 合集 https://t.me/zhetengsha/2 📢 推广 @xream_bot Buy ads: https://telega.io/c/zhetengsha feedId:55438372655431680+userId:62307599601855488</description>
     <language>zh</language>
     <item>
+      <title>Weir — 基于 Rust + GPUI 的轻量级 Windows 原生代理客户端（Mihomo 内核） 修复了这些 Electron / WebView 代…</title>
+      <link>https://t.me/zhetengsha/7860</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7860</guid>
+      <pubDate>Sun, 27 Dec 2026 02:00:30 GMT</pubDate>
+      <description>Weir — 基于 Rust + GPUI 的轻量级 Windows 原生代理客户端（Mihomo 内核） 修复了这些 Electron / WebView 代理客户端动辄几百 MB 的内存占用和花哨杂乱的界面的问题，可以试试这个开源新项目 Weir 。它基于 Zed 团队开源的 GPUI 原生渲染，主打极简 Paper/Ink 视觉、低占用与本地安全边界。 核心特点： • 原生轻量 ：纯 Rust + GPUI 构建，无浏览器内核开销，冷启动快、后台待机占用极低。 • 克制交互 ：纸白 / 墨黑双主题，内置一体化 CLI 控制台与网络体检（ weir audit ），支持节点按延迟排序、订阅备注/编辑与 12/24/72h 定时自动更新。 • 安全与本地优先 ：零遥测、无云账号；内置野生脏订阅 YAML 规则清洗，安装版严格隔离只读 Program Files 零写入；所有更新包与安装器均提供 Minisign 签名校验 ，并支持弱网断点续传与一键回退。 • 完全开源 ：GPL-3.0 协议，提供便携版（Portable）与安装包（Setup），全流程由 GitHub Actions 自动构建。 当前状态说明： 目前仅支持 Windows x64（最新 v0.3.3-dev.6 ）。开源代码签名（SignPath）正在申请中，首次运行安装器可能触发 SmartScreen 提示，可按 Release 说明通过 Minisign 验签或直接使用便携版。 🔗 项目地址： https://github.com/weir9943/weir-clash 📦 下载与更新日志： https://github.com/weir9943/weir-clash/releases/latest 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #开源 #Windows #Rust #GPUI #代理工具 #Mihomo 😊 折腾啥｜海外云服务器</description>
+      <enclosure url="https://cdn5.telesco.pe/file/Kh0a5RoXyVu6bNnjYivDIy0SY4Ku470HVy_CR_kzBHI3633sEDpFVeZ0rb0ZIn0gqBBY-32CqFqf4EVWjfDmZhrcjX4Sfq9WIAUIFf0-V-G-xOxduquhYBlL-ndpeY7CBcArzoRVOHF5eEvlIaawDN5fu4qE3PZb_NhmDLYCWBtnCemKSs8BiiCRy1qXjBBjIScE8Dmq_rcAF8LmMeK3I2z1-sDIiYlPGpWB7B_LzDK3Vp4j38ZHsRWWErMWB6ERv3uHVOCkoPdtHABS9fAWaOwWCDJGIw-xJ36kMn6evxbTNk_J8zIHeVBvnWOSmCMwKAvFl56kvx_kc7O7BeniFg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>🍁 枫叶机场 🍁 1元100G 🍁 真正的一元机场，性价比机场，你的首选机场 ⚡️ 移动联通电信三网优化 ✅ 晚高峰8K视频秒开不卡顿 ▶️ 常规流媒体丶…</title>
+      <link>https://t.me/zhetengsha/7859</link>
+      <guid isPermaLink="true">https://t.me/zhetengsha/7859</guid>
+      <pubDate>Sun, 27 Dec 2026 01:58:28 GMT</pubDate>
+      <description>🍁 枫叶机场 🍁 1元100G 🍁 真正的一元机场，性价比机场，你的首选机场 ⚡️ 移动联通电信三网优化 ✅ 晚高峰8K视频秒开不卡顿 ▶️ 常规流媒体丶AI全解锁 ❌ 无倍率，不限速，不限留 💰 循环返佣40%，满100即可提现 💵 诚招分站代理，价格可自由设定 ➡️ 2027年度最佳机场，强烈推荐购买 👈 ➡️ 立即点击注册 ⬅️ ✈️ 加入TG频道 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #机场 #推广 😊 折腾啥｜海外云服务器</description>
+      <enclosure url="https://cdn4.telesco.pe/file/qGX1HgyXHvOuT00IxkAq2vzVyf11tKqA2TTAvAQ0EbuNzQXNNe6I_iveN6UPatp7ABt-c2NvbaJ_ArBY4u-TgRl0IeBbsGcESm4qn6-4WDNPNuyxnQemfmQBAf7rvrM0ia7UhmiSj8OvwC4Zv3iCjTRKgHIvPGfeym_foqmfc8up98yts5ylA0nHj0UFbaY9sIVzFktOlY5yX4B0PMDzveoZzup6VRjYHo33Ti64WGtFP86OtmwkGnkZc5Ngri--VoMSx0MxPyc_Fp13PnNxMyZoFxLwHxxMmAvy2utecjT3wJVhRVkTl2yXOcBcF-vOzwgLJt9WGJZNAiRL3Ptclg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>营养快线旗舰店 Emby 注册码 纯涩涩服 机器人自动发奖 不是口令抽奖 没有口令 👉 点击参与抽奖 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰…</title>
       <link>https://t.me/zhetengsha/7858</link>
       <guid isPermaLink="true">https://t.me/zhetengsha/7858</guid>
@@ -36,15 +52,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7855</guid>
       <pubDate>Sat, 26 Dec 2026 02:03:59 GMT</pubDate>
       <description>翰墨 Hanmo: 一款让 iPad 变身数字宣纸与毛笔的书法创作工具 • 支持 Apple Pencil 压感书写，模拟毛笔粗细变化、侧锋和飞白效果 • 还原真实水墨效果，模拟墨水洇染、风干过程及不同纸张质感 • 支持书写过程回放，完整记录笔顺与书写节奏，并可导出视频 https://fixupx.com/cats_juice/status/2136359358569325033 https://hanmo.oooo.so 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #数字书法 #iPad #ApplePencil #书法创作 #水墨模拟 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn4.telesco.pe/file/M7-Nf4bUf0AWsz_RPQtPagouKzpHG6DjEib5seKaYiNp2RVCZQSR2YQcCU4hHpvF5mhSaK4VRE2awbqRLYpAb9u8M_zJZzA-PA3qHOTsJ4_oY0YDN2j8ChzN0Y1RM8iElPsaWNEQO1hIHumRy16nJ3rOJu5_2GufzMVeWA09F7cH7ELXL6OYfCYyXqq_ZpE26eNtRCTKucwmLfCnubd95yiSi_myfQE6nlEMH9Lh4VSvzUIRlHL8IaAzhsAMKAvt9KkdYvZr9XFhjL_BSjconJUYzB4c0jcmJhasMj-TVmJBsF0XhERkiO1c_D6g_iDYqCU112KjxkVrgqR9_2JYGw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🍁 枫叶机场 🍁 1元100G 🍁 真正的一元机场，性价比机场，你的首选机场 ⚡️ 移动联通电信三网优化 ✅ 晚高峰8K视频秒开不卡顿 ▶️ 常规流媒体丶…</title>
-      <link>https://t.me/zhetengsha/7854</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7854</guid>
-      <pubDate>Sat, 26 Dec 2026 01:58:29 GMT</pubDate>
-      <description>🍁 枫叶机场 🍁 1元100G 🍁 真正的一元机场，性价比机场，你的首选机场 ⚡️ 移动联通电信三网优化 ✅ 晚高峰8K视频秒开不卡顿 ▶️ 常规流媒体丶AI全解锁 ❌ 无倍率，不限速，不限留 💰 循环返佣40%，满100即可提现 💵 诚招分站代理，价格可自由设定 ➡️ 2027年度最佳机场，强烈推荐购买 👈 ➡️ 立即点击注册 ⬅️ ✈️ 加入TG频道 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #机场 #推广 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qvNWd_ZRyLZ6uZTAK3fBMJGqgqp2Tff4wpmcQDt1zc_yNGghm4WodVHk0Pbw9H98yCGDLMAv-x1Nr2GDuaFhzZGJQ__ax2hjP66949ZScmqlSF8bQdJ1DxCK5kyd-RNrWpXDH5quml4ASacf488Ou7E1R7b3OVw1hiQfjBtHZs9MOiXPn0kAbUFl073BHYtcXwo4MAFae9NWznaLFQojvJqaS_fKBmZnn0ZlGyy0ahuNMEEjeR6j1auFKiR2MIQn-Ze0aX628-okIYMmQ6utElwTAKuIcrFKogB8nejqCVYXGqljrWjyIBdt2SydvjrRiJn3EoF9ssBuON80-t_ELA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/QF_2pjfyguP0ul_qUDCSKMXoa8X9YGBwuI7reErzIzIHxxPlptL0KzBT63SvEnsxo6bbN9afUM1g7Mjs9syCcKcayZnxSVdRI26wuF3Z7B6RH5hXZ6xNF3IZt9AEXx920qD3kqw_YtP_KAzWAY-LZcjHaOkRsY6uRoBvfmGV1SlRltTwZ6-N0tew_J1taUIBfQd9nwUXXvet9PdwZLiDwe9DRLAsopD7u60O4j6fxCgeqee4cEyKNl5RidaBXC64Jth6NJctqtBjrJDgI4UDxSSVf8n8u8N0bgWwQ6WujF-90GCHKy_7XEotXf45I8DwmiXtRHiZ8PT8Pof0zPY2Cw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>祝大家平安夜/圣诞节快乐 标题: #万恶之源 #圣诞节 #cardib #lastchristmas 0:17 🧐 合集 💬 群组 😄 恰饭 🥰 联系推…</title>
@@ -91,7 +99,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7848</guid>
       <pubDate>Fri, 25 Dec 2026 05:01:01 GMT</pubDate>
       <description>🔗 Sub-Store 更新 ⚙️ 后端: 2.46.0 🌐 前端: 2.35.0 ▎增加标签集中管理与全局排序能力 改动较大 若遇到问题 麻烦及时反馈 🙏 谢谢大家 感谢 issue 反馈 , 原始 pr 1 , 原始 pr 2 承接频道/群广告 有需要的老板可以私聊联系 🙏 🤭 Sub-Store 合集 🧐 合集 😄 恰饭推荐 💬 群组 🥰 联系推广 🥰 #SubStore #更新记录 #changlog #updates 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/byTgnadXp8oMelkxbyAvrU_w4zNfQte8e_6CVD30eOMBrhfbEp2wgtGhtW67sIk9H2Ah26pqli46FerGnF5ww0yr9W2A8xj4YpNdwyTLL0RmsTt71jaj8In6rMd53WnHBEHQYpxg5Ga0T4dLTsJiyf7BJgObuB34GVsyz10Y9UKNUJRGBF5VBQfze9CAIj5U1iL0B9UQKBAVg-FveE8gkhujltJKZmkRtSQQbdU8MvR1laR_xQZXQdsn8Xa8WqWSiIOdjXlQ6p7sMJH2kueipB9EGthwx6WN7f5iHv6ZMSIeHn67_jFbditFPqmSot3RDKRyMto1s5ZhY9SaCM6r1A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/XeWl565cgut-k9r4iDSRzYFmLJnVvs4Pjc0FCJ_iLGlWF9LEIvkn63T6ruB2cTiBy9aLe_glevck6c2zpoD5SMWCAxTD_ixUz6kIk4EqAMPVHJJ2_q3A6awP8Y44JovzfeARtRJzP8e6bUKPsry0Ai44p5ToDWA42IeNXFvMkVzYrupqLriDq0fFK8rt7lR4-bZWjoKLUjElwXvbf9G_aq_NV8WRBYt1ILqk5hRzqnvXARdaFAC7D5l01qEaFPjRBqw_0-JNJgP0jiHnYho3vAwkR4YK-DsWv2gZRKyJhZ3HbE8LAPdSNV5xEC4cI8H5nj0GJ5olfjhSNwsFcIhH1A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MitmCat: 轻量级 iOS 网络抓包与 HTTP/HTTPS 流量分析工具 • 基于 iOS Network Extension 和 Go 构建，支持实时…</title>
@@ -99,7 +107,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7845</guid>
       <pubDate>Fri, 25 Dec 2026 03:37:55 GMT</pubDate>
       <description>MitmCat: 轻量级 iOS 网络抓包与 HTTP/HTTPS 流量分析工具 • 基于 iOS Network Extension 和 Go 构建，支持实时捕获 HTTP/HTTPS 请求与响应，提供请求头、响应头及 Body 内容查看 • 内置流量搜索、筛选、JSON 高亮、cURL 导出、会话历史与收藏功能，方便开发者进行网络调试 • 采用原生 UIKit 界面，支持 iOS 16+，提供 TrollStore 和侧载 IPA 构建方式 https://github.com/missuo/MitmCat 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #iOS #网络抓包 #流量分析 #开发者工具 #HTTP #HTTPS #Go #UIKit #GitHub 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/rF9o3nEpz7GV2KE2hQ-fPCGbaJUfUR6scdrjlar0HLYY5of0WjoDhcwFP_8RIwHdEaxdANlcRASfrIVsKlDEkzSkuL5IMjFsQLjEoD9f68l2nik7shBvL_kKYFoN3J_dfMGM_onpNtnJF7wsDDorMJmLHrWjjHujB0gJY32PW-i2WyDhkLxuMXoPMOUKPWT3EWOl6tmSahuDCF3-6gOUzvlvVaGSAhz6kC1TEy4Gh7G9KGqZmKOxiXxpfwVSzX1hGzubsjJfNTJAwGssgwNBauMHBnq6Ekbi80WJOyhf_bwLqUzyGYDdQfGzJd34qBnFqfbMk3MzUTtTxo4pELOeuA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/MqARvcBPm6Ll5dD4iFkYlFZ1fslarkM_Dav4r4m-yDfEhnYu5lediGmdyT3jIPBXrMHsn8a5VA0Wb-WB1XKsozI70pbIp8msemRRejpTa87hAJA40WXwP1Lfb_AOACKQWezdd4yoS5wrt0DHODtfq3A7N4U2NsQln9ZnzL4BnkCj4L6uMn5pkm14AVtQBgDJ3V9tOQWljySPRpCGcNS0AwgJPsNHZ2qSCtR9CJKzUcLED-22xAGvxvWmwImxDyio_XtyFKM6nrf4pXeSO54nOSZcFw9qhL8JETyPU6dihXVNuDyX3ZFqcCUkk3P2OVmaA3-Gf-G1O0jxjCnJ6rtUHw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>ScriptBoard: 基于 Go 的跨平台桌面与菜单栏脚本仪表盘 • 支持通过 JavaScript 或声明式 XML 创建数据卡片、菜单栏面板与桌面悬浮条…</title>
@@ -107,7 +115,7 @@
       <guid isPermaLink="true">https://t.me/zhetengsha/7844</guid>
       <pubDate>Fri, 25 Dec 2026 02:02:28 GMT</pubDate>
       <description>ScriptBoard: 基于 Go 的跨平台桌面与菜单栏脚本仪表盘 • 支持通过 JavaScript 或声明式 XML 创建数据卡片、菜单栏面板与桌面悬浮条 • 内置 18 种以上图表和交互组件，支持可视化编辑、实时预览与社区组件市场 • 集成 MCP 服务器，可连接 Claude Code、Cursor 等 AI 工具开发和预览组件 https://github.com/mcxen/ScriptBoard 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #桌面工具 #数据看板 #脚本 #Go #MCP 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/IfN3d9SrwEX0fytlhsKmMtjek_anzJxd3PZNKEFjR9Pdg0SZt6UCB8nAj-eC44hqe5ZShLH7NA_BCiQhdwJ-mQ_n29x_N1vkvaG4PKlrxMnxX-RFumLrkkt_dTBwVIM7MapvDuSiCN3mb-IBvQ8U3zG1dDsrQS1xE9wE53rdn7tAiAq843GNG489LzkiHVk2jzsPNkvQmTuqB9vkIxa5VmGwi4w0l_OXPLLxpvIrqqy168voRAHLVPZAesmswMy8f01RlNIkO7rgNkNavOqU7vyutm0khGVBGw-J1YxuCwlmqICGWFzRRKJjak_aqNatjKqwAjVkAkAeKxvBY52scg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn5.telesco.pe/file/RiXYid4XSX-yu5Ic_wYJio92cUdwxJhWMGWmcGjBngX05YV0i6vAvgkrSfFIuAjruopjro84nsphSiJQ49ggugJcN2THqCAYj4PDTgtIXMGlRKlCO8rTmgJsXX7bRw6MxgYgMaC1U8MQqrsnUxo6lLG8M3K3QknCaYB8nYjhwQw6GsHfqJ421UEU2CSjq3IgoEEC-hrHPX3OU9qS1d54nv8UUkAcMeyT-TMJtLxX0E0zR-4WrVOn57SgFAqDLDZLcLUJd6jOZb_YZF2NgIn-DLFjuaTeSisKDfk_ypOIsrY9oVTEf06ReUt14aSC9FSItFUWQ61PluN_LMYRUf3-FA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>VocaLume: 免费开源的实时双语字幕与多语言交流工具 • 实时语音识别与双语字幕，支持直播、视频及 OBS 字幕显示 • 集成浏览器扩展，可翻译 YouT…</title>
@@ -147,14 +155,6 @@
       <pubDate>Thu, 24 Dec 2026 06:50:06 GMT</pubDate>
       <description>ScriptBoard: 基于 Go + MyGo 的原生跨平台脚本仪表盘 感谢群友 @mntoline 的分享 • 支持 JavaScript 和 XML 组件，可将数据、图表与交互面板展示在桌面、菜单栏及悬浮窗口 • 内置 18+ 图表与交互组件，支持多协议数据采集、可视化编辑及本地 AI 用量监控 • 集成 MCP 服务器，可连接 Claude Code、Cursor、Codex 等 AI 工具，辅助组件开发与实时预览 https://github.com/mcxen/ScriptBoard 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #开源项目 #桌面工具 #数据可视化 #脚本自动化 #Go #MCP #AI工具 #跨平台 😊 折腾啥｜海外云服务器</description>
       <enclosure url="https://cdn5.telesco.pe/file/YWl8DcPskfLmZJsKtZ_QDaE7vVxLSXFiSgR5dJuCZID5gHh2jM0NMVitSlVoYQD8RKCCH42SLt_CSvM1TSMhEIe6mHlDujcSd0o0oj1yx0gIwvXYBNMory3Fu1OFsxGFleV0aIJMAmW8sib0hyUI9sHeoC2D5Plf-qfzX2ozcEpsNe_qNfIBG_Ua6ueBxA4bTrQbHI7qcwiB5tePDGamVrYnpU-B5NvEjEpxNox9IWNlLWAIzXSkFKF6tzShMhmaUbwB8dgRspv6dxYKNCGs569qSAe4Tt1Dr2AK6bIl1GTHvzfAYHsCZ6qVMjl9qUjJi_lrojuWxvx7TzawseYgSQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Velvane: 开源的 Mac 桌面美化工具 • 内置 12 款动态壁纸，支持自定义视频和图片，并可按窗口覆盖及电源状态暂停播放 • 为 MacBook 刘海…</title>
-      <link>https://t.me/zhetengsha/7835</link>
-      <guid isPermaLink="true">https://t.me/zhetengsha/7835</guid>
-      <pubDate>Thu, 24 Dec 2026 02:03:20 GMT</pubDate>
-      <description>Velvane: 开源的 Mac 桌面美化工具 • 内置 12 款动态壁纸，支持自定义视频和图片，并可按窗口覆盖及电源状态暂停播放 • 为 MacBook 刘海区域添加灵动岛，支持音乐控制、文件暂存、日历和计时器 • 通过桌面缩略图拖拽布局，自由添加时钟、文字、图片和视频等组件 https://github.com/aonetimeusername/velvane 🧐 合集 💬 群组 😄 恰饭 🥰 联系推广 🥰 #Mac #macOS #桌面美化 #动态壁纸 #开源工具 😊 折腾啥｜海外云服务器</description>
-      <enclosure url="https://cdn5.telesco.pe/file/iBcV-2YkKAaLvmHkxvnYEuJI9GdWUBFUznxtldFISLnrprQXiwmtiaUbAz52mxxCniYWUH4Ooix5JtOgmA28iLP1_dW1e3Q2Raae6Py-QEmILwvrvU255eqN9qrsBcTG8qmhBB1p3C1Hlvv66-Q1bgHOuwwx8jCdDbmBDDzNi_ZlSvxtuS6wuiIAAwD8Cz7jm0q-uZdyDy6mbuMBKyAG5F3rPCpvOPHCV2zuwo6_5jcgytL4uio_E7vdz7JjbKSpMhB1MaLYWJdK02FQEW_ToiIfzXKpr4XN35w67YqtF-0K6u0TkiYYB2yDkGNMrvtFs_N3l9pnsJT3_25omvNUVw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
