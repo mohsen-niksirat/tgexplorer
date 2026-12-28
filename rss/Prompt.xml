@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔒 Geoffrey Hinton wants powerful open-weight models banned He likens the weight…</title>
+      <link>https://t.me/Prompt/1444</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1444</guid>
+      <pubDate>Mon, 28 Dec 2026 20:35:22 GMT</pubDate>
+      <description>🔒 Geoffrey Hinton wants powerful open-weight models banned He likens the weights to bomb-grade nuclear material, and told ABC News that 2027 might bring AI&apos;s Chernobyl. Amazon cloud boss Matt Garman had already called the nuclear analogy &quot;really dangerous&quot; on December 9. Amazon released its own open-weight model, Ergo, this month.</description>
+    </item>
+    <item>
+      <title>🚨 Ansible Galaxy got hacked, and version pins may not save you Security firm La…</title>
+      <link>https://t.me/Prompt/1443</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1443</guid>
+      <pubDate>Mon, 28 Dec 2026 17:34:51 GMT</pubDate>
+      <description>🚨 Ansible Galaxy got hacked, and version pins may not save you Security firm Lava says an attacker used a zero-day to compromise the official registry. Galaxy&apos;s offline during the investigation. Check anything pulled since December 7, including from mirrors and caches. Compare saved archives with the SHA-256 you recorded at approval.</description>
+    </item>
+    <item>
+      <title>🧠 DeepSeek&apos;s attention design rules the biggest open models Sebastian Raschka&apos;s…</title>
+      <link>https://t.me/Prompt/1442</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1442</guid>
+      <pubDate>Mon, 28 Dec 2026 15:45:05 GMT</pubDate>
+      <description>🧠 DeepSeek&apos;s attention design rules the biggest open models Sebastian Raschka&apos;s 2026 count puts MLA in 68% of those at 500B+ params. Below 100B, 88% stick with GQA.</description>
+    </item>
+    <item>
       <title>🛠️ Pi, the minimalist coding harness, goes multiplayer Earendil released Pi Roa…</title>
       <link>https://t.me/Prompt/1441</link>
       <guid isPermaLink="true">https://t.me/Prompt/1441</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1425</guid>
       <pubDate>Sat, 26 Dec 2026 14:48:22 GMT</pubDate>
       <description>🚨 South Korea&apos;s president says AI appears to have been used to hack the country&apos;s banks. Shinhan, KB Kookmin, Hana and Woori all reported breaches. Police are investigating. No word yet on which AI tools, or how much got out. &quot;Appears&quot; is doing real work…</description>
-    </item>
-    <item>
-      <title>🚫 A model on Ant Group&apos;s Hugging Face page ships with a &quot;NO CLAUDE&quot; license Ref…</title>
-      <link>https://t.me/Prompt/1424</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1424</guid>
-      <pubDate>Sat, 26 Dec 2026 11:47:22 GMT</pubDate>
-      <description>🚫 A model on Ant Group&apos;s Hugging Face page ships with a &quot;NO CLAUDE&quot; license RefineICL-2 uses MIT terms with a carve-out that bars Anthropic, its affiliates and Claude from using, training on or even benchmarking it. Everyone else can use, modify and sell it, but they can&apos;t knowingly pass it to Anthropic.</description>
-    </item>
-    <item>
-      <title>🧮 Mathematicians want a boycott over an Anthropic researcher&apos;s &quot;Leanslop&quot; The s…</title>
-      <link>https://t.me/Prompt/1423</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1423</guid>
-      <pubDate>Sat, 26 Dec 2026 08:46:22 GMT</pubDate>
-      <description>🧮 Mathematicians want a boycott over an Anthropic researcher&apos;s &quot;Leanslop&quot; The statements in Levent Alpöge&apos;s AI-written proofs pass Lean&apos;s checker, but the names are random strings. An open letter has 547 signatures.</description>
-    </item>
-    <item>
-      <title>🛰️ Commerce is drafting a rule that puts location trackers inside AI chips Lutn…</title>
-      <link>https://t.me/Prompt/1422</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1422</guid>
-      <pubDate>Sat, 26 Dec 2026 05:45:22 GMT</pubDate>
-      <description>🛰️ Commerce is drafting a rule that puts location trackers inside AI chips Lutnick said the rule would make chipmakers build the trackers in. Companies would also have to &quot;shut down&quot; their products if they show up in China. It&apos;s still a draft, and one analyst…</description>
     </item>
   </channel>
 </rss>

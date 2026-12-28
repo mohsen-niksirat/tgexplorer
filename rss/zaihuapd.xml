@@ -7,6 +7,34 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>🤖 DeepSeek Harness 放出 Linux 安装包 2026 年 12 月 28 日，Tianyi Cui 在 X 上公开了 DeepSeek H…</title>
+      <link>https://t.me/zaihuapd/46062</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46062</guid>
+      <pubDate>Mon, 28 Dec 2026 14:28:26 GMT</pubDate>
+      <description>🤖 DeepSeek Harness 放出 Linux 安装包 2026 年 12 月 28 日，Tianyi Cui 在 X 上公开了 DeepSeek Harness 官方 Linux AppImage 安装包，并向用户征集反馈。 该包为 AppImage 格式 下载直链 Tianyi Cui 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>Cacti 存在严重漏洞 特定 nginx 配置下可免登录创建管理员账户 Cacti 网络监控工具被曝严重漏洞：在 nginx 未先检查文件是否存在就将请求交给…</title>
+      <link>https://t.me/zaihuapd/46061</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46061</guid>
+      <pubDate>Mon, 28 Dec 2026 13:57:05 GMT</pubDate>
+      <description>Cacti 存在严重漏洞 特定 nginx 配置下可免登录创建管理员账户 Cacti 网络监控工具被曝严重漏洞：在 nginx 未先检查文件是否存在就将请求交给 PHP-FPM 的配置下，攻击者无需登录即可创建永久管理员账户。公告列出 1.2.0 至 1.2.31 受影响，评分 9.8，尚无修复版本，概念验证代码已公开。 研究人员在实验室复现，三种配置可阻止攻击；目前无确认攻击，也无 CVE 编号，以 GHSA-qpc4-4j9q-wc9g 跟踪。建议限制访问、为 PHP 位置添加文件存在检查或设置 cgi.fix_pathinfo=0，并审查账户与 SNMP 字符串。 TheHackerNews 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>宇树开源 Dex5-S 灵巧手转笔和视觉遥操作技能 12 月 28 日，宇树在 X 宣布，已完全开源 Dex5-S 灵巧手的转笔和视觉遥操作两项技能，相应代码分…</title>
+      <link>https://t.me/zaihuapd/46060</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46060</guid>
+      <pubDate>Mon, 28 Dec 2026 13:37:30 GMT</pubDate>
+      <description>宇树开源 Dex5-S 灵巧手转笔和视觉遥操作技能 12 月 28 日，宇树在 X 宣布，已完全开源 Dex5-S 灵巧手的转笔和视觉遥操作两项技能，相应代码分别托管在 GitHub 的两个仓库中。宇树称，这些技能上手简单、效果不错。 根据演示画面，视觉遥操作可通过摄像头捕捉手部骨架，实时映射到 22 自由度的机器手，设备反馈延迟 2 至 3 毫秒，并支持校准、暂停、录制和切换摄像头等操作。 Unitree 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>工行、农行、建行计划 2027 年网络安全预算增长约 10% 至 15% 路透社 12 月 28 日援引三名知情人士称，为防范 AI 辅助的黑客攻击并改造加密系…</title>
+      <link>https://t.me/zaihuapd/46059</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46059</guid>
+      <pubDate>Mon, 28 Dec 2026 12:09:55 GMT</pubDate>
+      <description>工行、农行、建行计划 2027 年网络安全预算增长约 10% 至 15% 路透社 12 月 28 日援引三名知情人士称，为防范 AI 辅助的黑客攻击并改造加密系统，工商银行、农业银行和建设银行计划把 2027 年网络安全预算提高约 10% 至 15%，投向系统升级、安全管控和抗量子加密试点。其中一家银行计划增加约 15%，今年增幅不到 5%。 抗量子密码改造成本不低：一家国有大行改用抗量子密码每年可能花费逾 5000 万元；自 10 月以来，至少四家银行发布相关采购信息，包括民生银行、苏州银行。 路透社 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>国办发文：2030 年公民具备科学素质比例达 22%，中小学加强 AI 教育 12 月 28 日，国务院办公厅印发《全民科学素质行动规划纲要实施方案》，提出到 …</title>
       <link>https://t.me/zaihuapd/46058</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/46058</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/46040</guid>
       <pubDate>Sun, 27 Dec 2026 13:53:41 GMT</pubDate>
       <description>🤖 OpenAI 公开 12 篇模型生成的数学文稿，称已证明 abc 猜想和扩展黎曼假设等 12 月 12 日，OpenAI 在公开数学仓库中新增 12 篇由内部模型生成的文稿，称已证明 abc 猜想、沙纽尔猜想和涵盖经典黎曼假设的扩展黎曼假设。简单来说，abc 猜想研究整数加法与质数乘法之间的关系，沙纽尔猜想涉及圆周率 π 和自然常数 e 等数之间的代数关系，扩展黎曼假设则有助于揭示质数的分布规律。 OpenAI 称，已用 Lean 给出这三项命题的形式化证明。目前，麻省理工学院和滑铁卢大学的数学研…</description>
-    </item>
-    <item>
-      <title>韩国“全民 AI” 12 月 15 日上线，三大财团承建 韩国科技部宣布，国家级人工智能普惠项目“全民 AI”（모두의 AI）将于 12 月 15 日上线，称面…</title>
-      <link>https://t.me/zaihuapd/46039</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46039</guid>
-      <pubDate>Sun, 27 Dec 2026 12:55:13 GMT</pubDate>
-      <description>韩国“全民 AI” 12 月 15 日上线，三大财团承建 韩国科技部宣布，国家级人工智能普惠项目“全民 AI”（모두의 AI）将于 12 月 15 日上线，称面向全体国民免费、无限量开放。该项目基于韩国本土大模型，科技部称综合性能达到海外主流付费 AI 的 90%。 服务由 SK 电讯、KT 和 Kakao 三大财团承建，覆盖 46 项课题：SK 电讯支持免 App 的语音和短信接入，方便老年人；Kakao 接入 KakaoTalk；KT 联动 Daum 门户搜索、比价、电商和房产服务。政府还计划引入“AI…</description>
-    </item>
-    <item>
-      <title>稚晖君旗下智元公司将发布全球首个具身智能偶像 智元预告超拟人高阶智能机器人 NORA，将于 12 月 29 日全球首发。官方定位为全球首个具身偶像。发布会将于 …</title>
-      <link>https://t.me/zaihuapd/46038</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46038</guid>
-      <pubDate>Sun, 27 Dec 2026 12:18:10 GMT</pubDate>
-      <description>稚晖君旗下智元公司将发布全球首个具身智能偶像 智元预告超拟人高阶智能机器人 NORA，将于 12 月 29 日全球首发。官方定位为全球首个具身偶像。发布会将于 12 月 29 日 14:30 在智元 AGIBOT 视频号、B站、小红书同步直播。 Bilibili ｜ 北京商报 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 Anthropic 为 Claude 推出可添加到主屏的自定义小组件 Anthropic 12 月早些时候为 Claude 推出基于 Artifacts …</title>
-      <link>https://t.me/zaihuapd/46037</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46037</guid>
-      <pubDate>Sun, 27 Dec 2026 11:42:01 GMT</pubDate>
-      <description>🤖 Anthropic 为 Claude 推出可添加到主屏的自定义小组件 Anthropic 12 月早些时候为 Claude 推出基于 Artifacts 的自定义小组件功能，用户可请求生成可添加到手机主屏的组件。该功能在 iOS 和 Android 上处于测试阶段，仅向月费 20 美元起的付费用户开放。 WIRED 作者试用一周后称，曾让 Claude 汇集四个 YouTube 频道的最新视频并生成组件；但移动端生成一个组件需 30 分钟，每个组件只能连接一款应用，会消耗使用额度，部分敏感应用被屏蔽。 Wired 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>川崎重工社长称人形机器人难胜任工厂量产工作 川崎重工社长桥本康彦表示，人形机器人改变制造业的能力被高估，前景远未确定。他把美中企业推动人形机器人承担工厂量产任务…</title>
-      <link>https://t.me/zaihuapd/46036</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46036</guid>
-      <pubDate>Sun, 27 Dec 2026 09:06:23 GMT</pubDate>
-      <description>川崎重工社长称人形机器人难胜任工厂量产工作 川崎重工社长桥本康彦表示，人形机器人改变制造业的能力被高估，前景远未确定。他把美中企业推动人形机器人承担工厂量产任务的竞赛称为“几乎毫无意义”，并说迄今没有一个在量产中实际工作的例子。 桥本认为，人形机器人开发商误以为通用机器人能在量产线上胜过专用硬件；川崎计划把 58 年机器人制造经验用于自家生产飞机、直升机和船舶的工厂，测试智能机器并提升效率，再向其他企业出售这项技术。 金融时报 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>

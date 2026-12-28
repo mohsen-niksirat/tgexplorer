@@ -7,6 +7,85 @@
     <description>توییت های برنامه نویسی و طراحی وب :) Admin: @dvtwi Hashtags: devtwitter.t.me/5 DevBooks Channel: https://t.me/+AYbOl75CLNYxY2U0 Github: https://github.com/DevTwitter X: https://x.com/devtwittir</description>
     <language>fa</language>
     <item>
+      <title>ماه نو با لینگانو! توی روزهای ابتدایی هر ماه، می‌تونین دوره‌های آموزشی لینگانو ر…</title>
+      <link>https://t.me/devtwitter/14596</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14596</guid>
+      <pubDate>Mon, 28 Dec 2026 19:33:00 GMT</pubDate>
+      <description>ماه نو با لینگانو! توی روزهای ابتدایی هر ماه، می‌تونین دوره‌های آموزشی لینگانو رو با ۹۰ درصد تخفیف تهیه کنین. 🤩 😍️ فرقی نمی‌کنه بخواین زبان رو از پایه یاد بگیرین یا برای آزمون آیلتس آماده بشین؛ دوره‌های مختلف لینگانو برای هدف‌های آموزشی متفاوت طراحی شدن. 😎 فقط حواستون باشه که این پیشنهادهای ویژه از روز اول تا حداکثر هفته دوم هر ماه اعتبار دارن و بعد از اون فرصت استفاده از این تخفیف‌ها تموم می‌شه. ⏳ برای اطلاعات بیشتر و تخفیف‌های این ماه ، کافیه کلمه‌ی «دی» رو به آیدی زیر بفرستین: 👇🏼 🔵 @Lingano_support 🔵 @Lingano_support</description>
+      <enclosure url="https://cdn4.telesco.pe/file/YBxgNneGQB1EeYPcOR06JM1yQZ_-Smqa-AlouE3HoTImMHwxsTva_F_lp1WRmuGhqbIgYDpdzORguE8ikJqgAb7KyXdQjy5E8a8F4TaUF4CP1mOCZumu5o25FCp2seRab-NywhyQN7mi39WZc9cSbWWlI4IqQ3vZQsUlwGEFp7Os-sbLY8YU9kNA1pst-4aKBLlohSOkpWV6jmppbxYN8UmemIqu1U3uU7-bUJk9ZdhEObdNV_0mPNdt9ujFdkW0MazL1JjKhpsnBjoB3lCfnylHawgiaKJ1visXbVG_8QZXVJRiUabRhbSE38aXYvI0Ki7uVQoat2BI7hc5qrhELA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ایمیج داکری که روز اول ۱۲۰ مگ بود، بعد از چند ماه شده ۱.۲ گیگ و هیچ‌کس دقیق نمی‌…</title>
+      <link>https://t.me/devtwitter/14595</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14595</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:38 GMT</pubDate>
+      <description>ایمیج داکری که روز اول ۱۲۰ مگ بود، بعد از چند ماه شده ۱.۲ گیگ و هیچ‌کس دقیق نمی‌دونه این حجم از کجا اومده؟ مشکل اینه که هر دستور RUN/COPY توی Dockerfile یه لایه‌ی جدا می‌سازه. اگه یه فایل رو توی یه لایه اضافه کنی و توی لایه‌ی بعدی پاکش کنی، عملاً از ایمیج حذف نمی‌شه و فقط مخفی می‌شه. نتیجه: pull کندتر توی CI، دیپلوی کندتر، هزینه‌ی رجیستری بیشتر و سطح حمله‌ی بزرگ‌تر. با docker history هم فقط سایز لایه‌ها رو می‌بینی، نه اینکه دقیقاً چه فایلی داخلشونه. ابزار اوپن‌سورس dive دقیقاً برای همین ساخته شده. یه ابزار ترمینالی (TUI) با زبان Go که ایمیج رو لایه‌به‌لایه باز می‌کنه: سمت چپ لایه‌ها رو انتخاب می‌کنی و سمت راست درخت فایل همون لایه (به‌اضافه‌ی لایه‌های قبلی) رو می‌بینی، با مشخص شدن فایل‌های اضافه‌شده، تغییرکرده و حذف‌شده. تریک اصلیش اینه که فایل‌های تکراری بین لایه‌ها و فایل‌هایی که «پاک شدن ولی هنوز جا می‌گیرن» رو پیدا می‌کنه و یه امتیاز Image Efficiency و حجم دقیق فضای هدررفته بهت می‌ده. چند قابلیت کاربردی (همه از README خود پروژه): - آنالیز مستقیم یه ایمیج: dive nginx:latest - جایگزین docker build؛ بیلد کن و بلافاصله آنالیز کن: dive build -t my-app . - حالت CI بدون رابط گرافیکی با خروجی pass/fail: CI=true dive my-app با یه فایل .dive-ci در ریشه‌ی ریپو می‌تونی قانون بذاری، مثلاً lowestEfficiency: 0.95 یا highestWastedBytes: 20MB تا اگه کسی ایمیج رو چاق کرد، پایپ‌لاین fail بشه. پشتیبانی از چند منبع با --source (docker، podman، containerd، registry، oci-archive و...) و خروجی JSON با --json برای اتوماسیون. نصب: brew install dive روی مک، pacman -S dive روی Arch، winget install --id wagoodman.dive روی ویندوز، یا اجرا مستقیم با ایمیج داکری خودش. اگه DevOps کار می‌کنی، Dockerfile می‌نویسی یا تو تیمت هزینه‌ی رجیستری و زمان دیپلوی مهمه، این ابزار رو حتماً یه بار روی ایمیج‌های پروداکشنت اجرا کن؛ معمولاً همون بار اول چیزای جالبی پیدا می‌کنی https://github.com/wagoodman/dive @DevTwitter | &lt; Ehsan /&gt;</description>
+    </item>
+    <item>
+      <title>تلگرام به‌تازگی یه مدل تبدیل گفتار به متن (Speech-to-Text) با حجم فقط ۳۴ مگابایت…</title>
+      <link>https://t.me/devtwitter/14594</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14594</guid>
+      <pubDate>Mon, 28 Dec 2026 18:00:37 GMT</pubDate>
+      <description>تلگرام به‌تازگی یه مدل تبدیل گفتار به متن (Speech-to-Text) با حجم فقط ۳۴ مگابایت رو متن‌باز کرده که روی خود گوشی اجرا می‌شه و از ۷۵ زبان پشتیبانی می‌کنه. این مدل می‌تونه ویس‌ها، تماس‌ها و جلساتتون رو مستقیماً روی گوشی خودتون به متن تبدیل کنه؛ بدون نیاز به فضای ابری و بدون پرداخت هیچ هزینه‌ای بابت API. حجم دانلودش فقط ۳۴ مگابایته؛ در حالی که Whisper Large v3 حدود ۳.۱ گیگابایت حجم داره! یعنی این مدل تقریباً ۹۰ برابر کوچیک‌تره و فقط ۴۶ مگابایت از حافظه رو مصرف می‌کنه. روی مک‌بوک M5 Pro با سرعتی ۱۲۰ برابر بیشتر از زمان واقعی اجرا می‌شه؛ یعنی پردازش یک ساعت فایل صوتی فقط ۳۰ ثانیه طول می‌کشه! توی ۲۰۹ تست روی ۷۳ زبان مختلف، میانگین خطای کلماتش فقط ۱۲.۳ درصد بوده؛ عملکردی بهتر از مدل تبدیل گفتار به متن اپل روی خود دستگاه با خطای ۲۹.۵ درصد و Google ML Kit با خطای ۱۶.۵ درصد. علائم نگارشی، حروف بزرگ، زمان‌بندی دقیق کلمات و تشخیص خودکار زبان هم به‌صورت پیش‌فرض داخلش وجود داره. البته اگه بخوایم صادقانه بگیم، Whisper Large v3 هنوز هم در تشخیص گفتار انگلیسی دقیق‌تر عمل می‌کنه. اما برای تبدیل فایل‌های صوتی به متن، اون هم به‌صورت کاملاً لوکال و مستقیماً روی گوشی خودتون، تا حالا هیچ مدلی با این حجم کم نتونسته به پاش برسه! https://huggingface.co/TelegramMessenger/TinyASR @DevTwitter | &lt; Reza Jafari /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/CNU-mWHZtO-ES_k7eGl36Vj8X5-7aAzoB84BMDlfZNnoxlp7ixYyvYHOnXS03SaGDKDGqzLl9AaWwckijeHn2-pSYqDo6TuHbpoxGs2XMGG3cP9yJvtgA9cKnbEaE0jIKRHeej-CHFxCmVOGUKw-hGYg0jEaKztD2mW-redXGjhulIEVQRmsMWuTzKH6iPORvB1vQvjMUZL3JUtruQjkhMLbaS2Qy0VzZXzKz7qjmx8PjC7iZaBQkvMIfmry03dShnPq5NNz1M6fGC4oJLL0RyXv_S2pHFJ7gz8xInSTRVX51kdd2arPunNr3OkNWpONsZKaAaNpG1I_R10jIq8l1g.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>احتمالا بازی Ninja Fruit رو یادتونه این نسخه رو آسترا درست کرده که با کاتانا میو…</title>
+      <link>https://t.me/devtwitter/14593</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14593</guid>
+      <pubDate>Mon, 28 Dec 2026 17:30:35 GMT</pubDate>
+      <description>احتمالا بازی Ninja Fruit رو یادتونه این نسخه رو آسترا درست کرده که با کاتانا میوفتید به جون میوه‌ها کاملا واقع گرایانه https://playpulp.vercel.app/ @DevTwitter</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ZAIRw5zwJZw1NKmMnKWSB81Yjhcad1DCEO9hmNXmZz2641Odw8ysElGD95miOO6_svOtqdlz5FFw01ASLxgNoxhaeiwzNwnrohDNBPcIb7rSiO_65-PvejvCUm_VHY9knO4gdW7GgnL3Ki5x8JdPvo8OP2iwM2H36McvtMC4W-T8OQ5DKCPYJR0t0O62N4_G3Hzr6_b2X8xzJUghQy0II1cA-iT4bVJzBtw4bpcsI-IkutTgPdnBrBduzqLy_RUQgdE3ftazwmmbMVZvgocbFH-wqUusrhM6dH0ohZETzjOQkEtPXR6WZ4_Sw_h9bGip9y1vaeQa67Pio7PkN62gSQ" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روز…</title>
+      <link>https://t.me/devtwitter/14592</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14592</guid>
+      <pubDate>Mon, 28 Dec 2026 15:35:02 GMT</pubDate>
+      <description>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ 🚨 اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ فقط ۱.۹۹۹.۰۰۰ تومان⁩ 🆙 ‌‌⁧ ✔️ «گارانتی سی روزه» در برابر مسدودی! ⏳ تحویل در حداکثر پنج دقیقه! 🔥 راستی مدل GPT-6.3 Astra هم داره:) 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ZEEJ_YE_mUtdLdwXoe5BEZYn9-931uGTiutyWZtv7CQSSBMT0zXLPThUdYXolrTH26S6M97DkknukbyxNRUhhcET0nXKdzFrCSGx-xQ4_MAMw5117DN8zdu3QTJv0YBcG_eBuFo293sMjCzQkKH08VRx0DjhV5x11TBdEWt6KZdVeJrW1mvjYJq0O8PRqFhOzhSx26alFOyc3zwRZ8kSl9B-bL0NLoruncmDI2EX8FOwnvDSXBZ-MBHeZy7fVEZVqPXQdUiKoeSrGY4qvfaXhxrPAPkLPLFQ8hEDwbO0Fx8YoOxvaze50-G7g-aBup0AAd-26WZ4S4VRaiToS4VlMw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>آخرالزمان خونی همچنان ادامه داره! موتور جاوا اسکریپت V8 گوگل با زبان Blood بازنو…</title>
+      <link>https://t.me/devtwitter/14591</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14591</guid>
+      <pubDate>Mon, 28 Dec 2026 14:48:01 GMT</pubDate>
+      <description>آخرالزمان خونی همچنان ادامه داره! موتور جاوا اسکریپت V8 گوگل با زبان Blood بازنویسی شد! پروژۀ اپن سورس V8 in Blood: - شامل مفسر اختصاصی و کامپایلر بهینه‌ساز، موتور Regex بومی و Garbage Collector - پشتیبانی از JS مدرن - مدیریت حافظه - حدود ۱۵۷ هزار خط کد https://github.com/yvescomputer/v8-blood @DevTwitter | &lt; Elsiom /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/uu_l15SwK5IOAuK3efALrwT3qumX8zpwbwunMnrovtzZYZD8jiv4Ut3yqGGMDh3HmNBC8TDSRGcmZqeuEhnHTrZt4IXN0d--yySySQmedRtGNxT8QYe7weg9xt0VyZvEKKhYqq8rgWEzWvhho8mF3kM8BusWgab9ldGb5-ZeKQDfsFIf3gEHqibWPl_wGZ9ZIBRNQgQVaBtnoj2kmmrZGzPNICPlBH4oKr1UJJW5-MTLekUaiQ2yHdoB98NzJcJDGiH-DhyW9ujy_-8pnc2Uv96zAuX_dh9OqXI4VXzkAAtCPsLvNBF_meWPLRP-2RACNCoUISz8q5l3Q4Xij0Vgfw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>مایکروسافت با هدف قدردانی از اعضای ویندوز اینسایدر و ادای احترام به چارلز اوریر،…</title>
+      <link>https://t.me/devtwitter/14589</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14589</guid>
+      <pubDate>Mon, 28 Dec 2026 14:03:01 GMT</pubDate>
+      <description>مایکروسافت با هدف قدردانی از اعضای ویندوز اینسایدر و ادای احترام به چارلز اوریر، نسخه جدید والپیپر نمادین ویندوز XP موسوم به Bliss را متناسب با زبان طراحی ویندوز ۱۱ بازآفرینی کرده است. هردو نسخه Light و Dark رو با کیفیت اصلی اینجا آپلود کردم: https://drive.google.com/drive/folders/1NYkWKxOUw-gqoM5lZo8PduHEJNX-0m7D?usp=sharing @DevTwitter | &lt; Alireza Naji /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/K7lNAjguYhtPXhBGcAQley3B18iYar_OimDLjRR0kkPFxvScLfNlDbfCTIt7-3jk1IcX33CdmDgfHqwCPkGmWJ0giHWyfdW40q0hx6Fof1MF7mVfu4ElPFtKtOPIl3ibt92GCjX-syXsd-C0INw_Xspz-F-Qs--JylFFCx2tkJnhk36Y1K2OdwaDZ5rwswsy9xiMRrhWw3aSi63XESGdsuLup13VnPqy6Mr8FsUIM9lnWd2K0KNklMWqm4fHOXdJ1TeNPJnlEhKHc0P2YMYaBWPnMOmSSAQJsz1mxqPBS0adlmzii5bFgH42BV91GmfCcjJ0M08qTjV7qygtHCSeQA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>🚀 پل‌گاه | اشتراک ماهانه‌ی API جمنای بدون VPN روی ۵ مدل Gemini کد بزن؛ نه خرید …</title>
+      <link>https://t.me/devtwitter/14588</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14588</guid>
+      <pubDate>Mon, 28 Dec 2026 13:32:01 GMT</pubDate>
+      <description>🚀 پل‌گاه | اشتراک ماهانه‌ی API جمنای بدون VPN روی ۵ مدل Gemini کد بزن؛ نه خرید توکن! 🔥 ⚡️ پلتفرم‌های تخفیف API وایرال‌شده هنوز توکنی حساب می‌کنن و جلوی اشتراک‌های Gemini و ChatGPT و Claude به‌صرفه نیستن؛ اما پل‌گاه با پرداخت تومانی هر میلیون توکن رو در مصرف کامل فقط حدود ۲٬۲۵۰ تا ۲٬۳۰۰ تومان درمیاره! 💰 🔹 لایت: ۶۹۰ هزار تومان/ماه · روزی ۶۰ درخواست + ۱۰ میلیون توکن (۳۰۰ میلیون/ماه) 🔹 پرو: ۱٫۳۵ میلیون تومان/ماه · روزی ۱۲۰ درخواست + ۲۰ میلیون توکن (۶۰۰ میلیون/ماه) 💎 و پلن‌های بالاتر تا Ultra ✅ سهمیه‌ی ۵ مدل جدا، ریست روزانه ۱۱:۳۰ تهران ✅ هارنس‌های Claude Code و Codex و OpenCode و Antigravity CLI با یک دستور تنظیم می‌شن ✅ فلش‌لایت‌ها ناظر Auto Mode در Claude Code 🎁 کد ۱۲٪ تخفیف ماه اول همه‌ی پلن‌ها: POLGAH12 ⏳ تا پنجشنبه ۱۰ دی، ۱۲:۰۰ 🛒 ثبت‌نام باز شده: polgah.ir | @Polgah</description>
+      <enclosure url="https://cdn4.telesco.pe/file/iGjhb8NnVRuiQatvL-P3-P_IBAeew40dFnYF25H4TkykNKN3bR6YT4xLQLNL5soTkE1xaWc_SNsHm7M1KxBPbDpysrpF3Nx1bQHVMcleU94YBu_mWJKBLwqh1uWUk1ohGrvy5ja8TmQX2b_3x9qzln4VqaNOw2Jqrdali2qnzWeSIKvgcfI88U0A66qK1Xp_hYqLRCA6mHYhAWixlPmcNiwWvKAnCrjbNtsjXISHFd_2qWWr25rtJiTtbXbE5BNzfN7KMkjoJ09WRfkuTWyWRAkV1x_vBuswhk0_Bgbb48u4CXkkF_TT8GHFCti0K82DIHE7ombmJchUT3dLYW9tuQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>هنوزم پرامت نویسی مهمه بچه ها ی کاربر برای بار اول به opus 5.6 درخواست داده و نت…</title>
+      <link>https://t.me/devtwitter/14587</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14587</guid>
+      <pubDate>Mon, 28 Dec 2026 12:46:01 GMT</pubDate>
+      <description>هنوزم پرامت نویسی مهمه بچه ها ی کاربر برای بار اول به opus 5.6 درخواست داده و نتیجه پایینو گرفته بعد که یکم پرامتشو دستکاری کرده و دقیق‌تر توصیفش کرده همچین شاهکاری رو گرفته هوش مصنوعی میتونه، فقط باید بدونه چی میخوای ازش build a 16 second skateboarding shot in Three.js that looks like real footage, not a low poly demo. the street: a steep hill in Bo-Kaap, Cape Town, running straight down to the harbor. two-storey houses on both sides painted in bright pink, yellow, mint and lilac, flat roofs, small balconies, wooden doors, potted plants on the steps. power lines crossing above the road, wooden poles, a few parked old cars and a white minibus. Table Mountain rises behind the houses, the ocean and the city sit at the bottom of the hill. the ground: wet asphalt after rain with puddles that reflect the houses and the sky, cracks, loose gravel near the curb. use PBR materials with real roughness and normal maps on every surface. the skater: a rider in a red hoodie, black backpack, dark jeans and a white helmet, crouched low on a longboard. animate a real riding pose, small balance shifts, one foot push at the start, slight carve left and right on the way down. life in the scene: a flock of pigeons on the road that bursts into the air as he passes, laundry hanging on a balcony, a few people sitting on the steps. the camera: follow cam behind and slightly above him, moving at his speed, light shake on the rough parts, the horizon tilting a little in the carves. the light: late afternoon sun low on the right, long warm shadows, soft haze over the harbor. use an HDRI sky, real-time shadows, screen-space reflections on the wet road, bloom on the sun glints, filmic tone mapping and subtle motion blur. before adding anything new, check every frame at full resolution and fix anything that looks flat, plastic or like a toy. @DevTwitter | &lt; Hossein Trexu /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/j4F4PQeWwy9_N3HLFM9ZEg3o_UF8SF3LYi0saakzu6s8VxLNgGeoSRtsVYfiRuxDbQPEVwyuDlkuAU495rWQkk3TTicaYlIDkYcxXqNoGi1E-PYIF-E6XWyMNO_39FJMgF5xgQTo1MtZqbZYKKqtHzKSSdJwY8sdzOC3moMJOQEa7Hnl6I2Lct80q2wPiEAPUtpCrL4ub-PasshoGFWg_7bvXcWzKGnbdFCwOWia12Cm4bifUlr4v1pWi8Dj4bPv95WNAPwo3XRjaD4gX6avl_8DkbWORcOu7OXi1v6zrd3Y3tEg2Vf_tLBtk3IsV4brnHUZhdsbJfg_V8a7crIWtA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پروژۀ اپن‌سورس LiberNT؛ جایگزینی مستقل برای ویندوز 11 یک سیستم‌عامل مبتنی بر Win…</title>
+      <link>https://t.me/devtwitter/14586</link>
+      <guid isPermaLink="true">https://t.me/devtwitter/14586</guid>
+      <pubDate>Mon, 28 Dec 2026 11:45:21 GMT</pubDate>
+      <description>پروژۀ اپن‌سورس LiberNT؛ جایگزینی مستقل برای ویندوز 11 یک سیستم‌عامل مبتنی بر Windows NT و منشعب‌شده از ReactOS با هدف سازگاری کامل با اکوسیستم ویندوز! - کرنل و درایورهای اختصاصی - اجرای برنامه‌ها و درایورهای ویندوز - پشتیبانی از AMD64، ARM64 و RISC-V https://github.com/LiberNT/LiberNT @DevTwitter | &lt; Elsiom /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ph0SMX5Uz9_Uk5lrWpNAfjxk_Ayg4fQ92HBsv-s-O8I9ipcci4EFnonpXOhBy_FFS_7QBMBCfxIS2nXBuHq6y9OOZV6QqVmnikMWVgLqiB5nDXhg2Ba4HVwXh_p5TliFNljpGPbjkhR7cksVEDmmLJPJKA47rH3HHK0GHov2Yl8OI9VN0Eqgw3syGO5Vd81dzn95y8gs9w1SAoc73AdZV8TTsnKzDOiXAUFEaOj3XEMSURTnz6jERCEndNdmvVb8qjlb2Q3vRJGoNyj4yn-XkTKg6apcko6WNQ6ljITFx5q-rmflwfe_NrorsPlda--YjwZJWTjYtpQK_-VWW3znnw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>سورس کد Windows 3.1 که در یک CD قدیمی برای IBM OS2 بوده لو رفته. اون زمان مایکرو…</title>
       <link>https://t.me/devtwitter/14584</link>
       <guid isPermaLink="true">https://t.me/devtwitter/14584</guid>
@@ -60,7 +139,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14577</guid>
       <pubDate>Sun, 27 Dec 2026 18:30:22 GMT</pubDate>
       <description>🔥 توسعه حرفه‌ای وب با Next.js و AI Agentها! 🧑‍💻 توی مینی‌کمپ Next.js کوئرا ، از معماری فرانت‌اند و استراتژی‌های رندرینگ مثل SSR و ISR تا مدیریت State، بهینه‌سازی عملکرد و استقرار در Production رو یاد می‌گیری. 🤖 در کنار توسعه پروژه با Next.js، یاد می‌گیری چطور AI Agentها رو با ساختار پروژه‌ت آشنا کنی، براشون Skill تعریف کنی و بخشی از فرایند توسعه رو بهشون بسپاری. 🤝 با همراهی منتورها و انجام پروژه تیمی، تجربه عملی به دست میاری و رزومه‌ت رو برای موقعیت‌های شغلی بهتر تقویت می‌کنی. 🎁 ٪۱۰ تخفیف ویژه ثبت‌نام زودهنگام 💳 امکان پرداخت قسطی ✅ مشاهده سرفصل‌ها و ثبت‌نام اولیه: 🔗 https://quera.org/r/sppxx</description>
-      <enclosure url="https://cdn4.telesco.pe/file/DFcZOPMeMMtIxo5KEaaazGkUdtIaOeYszmJE4aXMFCU_ogD0Cj5DCpbrK4ZbNa141lAdTqz8El2ANdNpLV3upyruFZlZOcM6Q0tzoBfT4f12exaRIrSYm3THUwUqUC1ktJg7Bg08feghnrEymai0Jc31z-GTDzKhh9KdaR4PTRI6g49dLO7x6GSMlbFBjtPzzuzsT-toaysGS74KISDV9cGM7movwlgjH97YI8JH05Og1gv-TYIGii6gYOop5XTECZZzHdaJuc--gEUVnesCcqFFA4dcI1oGfV_BcHqnFMbQGe7EIsjsSdL0R1RqMyyqfsX03tkfN9smfrZd2JnI9w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/WOuOgZcf9hASw1SLtFXSI1VD2aBjSWwZPH-a9Ph-HsUke0UlcvXuhxW2JbEFpCTbGIazgveYeb3VqUv3pmA7Pu-Xk4qB9wIjhyxBGtmuCEC0-x6gG81TjiDqkhqUIgAuHJDKX9LFtElvLtCQCkWBt2uC1uuCmTcnxyJqHeWpaYXpP8U-Kat74jrpe3yAdQuUxXVF0gIiJYvo_vmi2iHi1TolYsM0BNg_R9gqpLRQ2CsAqpCvva9jUGsipQvsHJEUBRPJWkfDzmm-zdZrZMowdMN564YH2IxqRl4vRBg22UA77UzISO8gkoizBHNzQSuv9yeHFfYE40F9h3fVI0K-eQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>این پروژه قشنگی که میبینید همش کار یه روز عه. (Sung) یه rewrite کامل از sung هست…</title>
@@ -68,7 +147,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14576</guid>
       <pubDate>Sun, 27 Dec 2026 17:34:00 GMT</pubDate>
       <description>این پروژه قشنگی که میبینید همش کار یه روز عه. (Sung) یه rewrite کامل از sung هست که قبلا با سی پلاس پلاس نوشته شده بود. فعلا فقط برای لینوکس هست (ویندوزشم میزارم بعدا نگران نباشید) اگر هنوز دارید خودتونو با کلاینت اسپاتیفای عذاب میدید به نظرم این پروژه رو یه امتحان بکنید. این کار حاصل orchestration عه صدها ایجنت Opus 5.6 عه. ولی همه چیز از صفر تا صد با Rust و Rune نوشته شده. (در بازه زمانی حدودا دو روز) این هم تیری باشه بر corporate ها که هم من هم شما میدونیم براشون profit اولویت اول رو داره. حتی اگر تغییری در هم ببینید باز هم فقط و فقط بخاطر سوددهی بیشتره. این تیری در تاریکی هست و یادگاری از من که شما لیاقتتون بیشتر از آشغالی مثل اسپاتیفای و سایت درب و داغون ساندکلاود هست. و تیر دومم هم به تمام کسایی هست که در این مدت نتونستن دست جمعی تو کامیونیتی فارسی یه UI تر و تمیز بزنن. همش slop factory بود و به خودشون هم میبالیدن. این رو هم از من داشته باشید که هم یوتیوب موزیک و اسپاتیفای شما رو به عنوان کیسه پول میبینن نه من نوعی :) خلاصه که خدمت شما: https://github.com/yappologistic/sung @DevTwitter | &lt; E Gurl /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/D1PGG4qFuhqjb3z68CUkYUb9BZNCrG8hq0mM3a5W5e8FktP-J89S5rIgARsFsKmRSgxaEhL9O65RWhBAGQRRtVPMcNftinluX8_8xNY0sGKPuidKmX_BfBEUS34ZZ0jVeru7aBTCqBdGVflYSh7vHFz6EcgAnKcRAKXgVeQXFgjTuVdjYb0dU1CuMvoOut9vKcCsHeLO2D8wYQplcyNLU3QysQUfmq8sdw86cwmYKApo0Ti4WnoKzDzQ5PPUGr9CRnZOhC8WFef0tgLy4r_YlUWuKkBh6OtNPM3xKaK23SYo5um8ViWOeELkJj4ZGsg36ejK6MINTA-SxvcaeTsw1Q.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/KiCIxjyQJe3U_y2mRMNWImBHX4yohjD3PmDx5cwyo5sJIHbYrajNQgauvIBmJESKyEQOnK9NzORPIRhYwU9TuMhOpLJwx6Bg3Nm4HYREvB4SH_73ANSww34Vtsu-lephroGYwTqAr1wyRl9l0kOJdmC03-v9kqSb18pynmcYav8o9mMZ6y8cD9MYBgmrDs6o3EQ7ps3ojwMJIU850VG5OEoLkYpvdya41b7qmqv3LOCJG87W8tvE_lSu1fpkRa-YYroX4HGwwbjEhcDd_N0STZ23n68FMFdh6MYUvBMgHuUjvb_Vre3Q_A28Npfrc6i6fEWMp3Yzu5sxFhEJQSyM5A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روز…</title>
@@ -76,7 +155,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14575</guid>
       <pubDate>Sun, 27 Dec 2026 15:32:26 GMT</pubDate>
       <description>😺 اشتراک قانونی ChatGPT Plus + Codex 🚀 ⁧ اکانت آماده و کاملاً اختصاصی · ۳۰ روزه⁩ 🚨 اکانت اشتراکی نیست! ❌ کاملا اختصاصیه ✅ فقط ۱.۹۹۹.۰۰۰ تومان⁩ 🆙 ‌‌⁧ ✔️ «گارانتی سی روزه» در برابر مسدودی! ⏳ تحویل در حداکثر پنج دقیقه! 🔥 راستی مدل GPT-6.3 Astra هم داره:) 🛒 5 تا اشتراک برامون شارژ شده! ⬇️ 👜 برای ثبت سفارش خرید روم بزن 🛒</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BlrzqgwLdVf9QE80QXSwA17XlITMBcFvQyDBfJNXPyVWpge7mhbQYcpvwt6vkYK-ZCbBS9pTQAsWIN-63-uupR5QBxWOHeZpu7-FQ72jiDT3rjUaM_69lGzeoU0dyaPZZGGvjv5NmX3yrb6JBtbJf3yREgiloJOcujrfvIwNU6gGr9rPeAXBM3AijTXz2HU24a0QNdbohjrou44hzlJNvdaBuPEasBAlXld0cHtXbQWNHVHz1Tl28dyBeJPBzfRjjyBnPg5IpAWUVwzCTCLiiDB5qoYpyAJaDmyq3LWX3FQ3dRcf550cttF1EfVwbU40rKv-RNfA5AtQWxnsAW_6ZQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/bRxBzMRSd8zqp_TOq7l3oecmVlBQfKXTin0A3vKgjKcrq_KDfJ4eDMgkhPHwcbKOUVZQohJ4OP22GLFWJGX-GGpW2_ViQ3x-ltk8PTobbtQkQuZ8qCObIchJa2fbd1HA08RfX72LRMvcGUUhjWeiLXeBjrk9iSQtcegzHgE9WSxK0kmEsDsbseJUH0-uNdncgItiUJgCTijccKapM6EGXd2pc0N6lY4bx1fgDXQM-esc2D6KIezxq-b6TAnidGzzHFrIXYPieTAS2WL6_eWLhqvpG7yj-aUoPs6FRUXUn_PbtbRTrxP_xOm-NFNyghV6YlkX0HccdCfzN2BGS0t0vA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>62 هزار استار برای ابزار ریویوی کد علی‌بابا ابزار OpenCodeReview دو سال داخل علی…</title>
@@ -84,84 +163,7 @@
       <guid isPermaLink="true">https://t.me/devtwitter/14574</guid>
       <pubDate>Sun, 27 Dec 2026 14:48:01 GMT</pubDate>
       <description>62 هزار استار برای ابزار ریویوی کد علی‌بابا ابزار OpenCodeReview دو سال داخل علی‌بابا بوده، حالا متن‌باز و رایگانه: • کامنت دقیق روی هر خط diff • قانون XSS و SQL injection • روی Claude Code و Codex گیرش: delegation بدون کلید جدا، با اشتراک ایجنت خودته. نصب و اجرا https://github.com/alibaba/open-code-review npm i -g @Alibaba-group/open-code-review npx skills add alibaba/open-code-review ocr review --from main @DevTwitter | &lt; Yusef Sensei /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eM_cS75g8-UEPn_VwgJrz1ZIOs5bwQniRqJPLNXYQx59IERTe_Dr_ffOZN5odfG1fAHvhLV32K96jBlPAlw2w5oFvOGuixmoW6FuUhMcLicZqpU3aGKTmhCgY8tr8HNf-paGbUjn6_tbSjc8nPkVj7GnmGtTMs06c2KxHYoyvmTE21o9DK0cePy95GhBlrEyHjZOcnycByiM0WTod-hJjd8VHXFjQ1wfroq8Rs8Lx9txnXKsDoHGTzuw35EIXs2G3X5HIalR60xtQMmXLbI-dNZhLd9X9ZTlKMHE1J3-U8ambH70luhZnkXF4PboIN531MmlKYOX3_IhaNgQpxplvA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>ریوا (REVA) یک محیط قابل میزبانی شخصی برای مهندسی معکوسه که با ترکیب تحلیلگر هوش…</title>
-      <link>https://t.me/devtwitter/14573</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14573</guid>
-      <pubDate>Sun, 27 Dec 2026 13:47:01 GMT</pubDate>
-      <description>ریوا (REVA) یک محیط قابل میزبانی شخصی برای مهندسی معکوسه که با ترکیب تحلیلگر هوش مصنوعی، سندباکس ایزوله Docker برای هر فایل و ابزارهای REA MCP، فرایند تحلیل و بررسی فایل‌ها رو ساده‌تر و سریع‌تر می‌کنه. ساختن میزکار اوپن‌سورس برای مهندسی معکوس کار ساده‌ای نیست؛ یه استار ساده بهترین حمایته که ریپو بیشتر دیده شه. https://github.com/EynaExp/reva ‌ @DevTwitter | &lt;Qasemi/&gt;</description>
-    </item>
-    <item>
-      <title>یه نفر بدون هیچ تجربه‌ی بازی‌سازی، با کمک Grok Bot و Claude Opus 5.6 این بازی Du…</title>
-      <link>https://t.me/devtwitter/14572</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14572</guid>
-      <pubDate>Sun, 27 Dec 2026 13:05:08 GMT</pubDate>
-      <description>یه نفر بدون هیچ تجربه‌ی بازی‌سازی، با کمک Grok Bot و Claude Opus 5.6 این بازی Dune رو ساخت! فقط دو روز موقع کارای روزمره‌ش با صدا از گوشی و لپ‌تاپ باهاشون حرف زده. نتیجه شده یه بازی چندنفره که توش ۸ کرم غول‌پیکر و ۸ اورنیتاپتر هم‌زمان می‌چرخن، با سرورهای منطقه‌ای، لیدربورد جهانی، چت صوتی و ۵ تا شمشیر اختصاصی با کمک ایجنت‌ها حدود ۱۰۰ تغییر کد توی ۴۸ ساعت زده، ۴ کاراکتر ساخته‌شده با AI رو روی یه اسکلت مشترک سوار کرده و بازی رو برای آیفون هم بهینه کرده https://sandwake.apps.grok.bot/ @DevTwitter | &lt; MaHdI YP /&gt;f</description>
-      <enclosure url="https://cdn4.telesco.pe/file/UpXsCdcyRJ2yF-XFic6XecV1-9bIQuILWSvsLT969SLY41kqAU4tvHKbX0-UXxnj0T9MKveWRhGNfFkqGESHgk-2wYe2pfXz5yYrRbe6FWe8jSVDqh9u6bfEpbwVyiJBY_PbL2pyZJ1wT-c6ORyw2Zr1ZKUIUiB649ekDxqFnr-4UzBSAXqhVokosJpG-4UiI2r_LRZrGOiEhD9uJKHRkhigxbsyst536fN3UDUfhYEML2PHhj1-Q4l-6hV0KbfKlOSw-YU6ROyfgKhRhkY48Z1tH3QtvvaTIpqqmgiyF63vVQggcgYQSlwV_R4Nrx80zV7BMa1f7aakIANle9UhxA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>با JS ویدیو ۱۶ ثانیه‌ای تولید کردن کدش رو می‌تونید اینجا ببینید و خودتون رندر بگ…</title>
-      <link>https://t.me/devtwitter/14571</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14571</guid>
-      <pubDate>Sun, 27 Dec 2026 12:33:56 GMT</pubDate>
-      <description>با JS ویدیو ۱۶ ثانیه‌ای تولید کردن کدش رو می‌تونید اینجا ببینید و خودتون رندر بگیرید https://github.com/M7mdt7/jet-threejs-video @DevTwitter</description>
-      <enclosure url="https://cdn4.telesco.pe/file/h56JWxqJ-Qgt8yHiocRtpydFyQeAl8HQqms9YTgVramVo7sbLTYS-koXuA0kdBtEQVv7DIHKfHSwrIVyDPOhxju542q3uH7R6EHDNsYyvN1bdhsg1TR9lszFVY0mmAfgWjzlrN2Tog2Rrd5jHtdjQqQE21xBDjLNLV2ACYuahryiAKFwYImfr8LuMVu_H6TrlHRWoGINTXH23PLryY8ypw59g-xN3P_w5djchQ3Qk662yuXV3UEuj3dTj033wcH8NX5DiprepuuPAJA9oy6bK4IhHRJAWdYJsd2CR_Wi4oe5Mm2wHMb__N9lwzX6-rnGk36Jt9b6tYOyIzxm0XAY-g" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔥 طرح‌های ویژه | دسترسی به پیشرفته‌ترین مدل‌های هوش مصنوعی 🔥 🔹 پلن ۱ | Gemini…</title>
-      <link>https://t.me/devtwitter/14570</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14570</guid>
-      <pubDate>Sun, 27 Dec 2026 11:30:51 GMT</pubDate>
-      <description>🔥 طرح‌های ویژه | دسترسی به پیشرفته‌ترین مدل‌های هوش مصنوعی 🔥 🔹 پلن ۱ | Gemini Pro اینوایت فمیلی (۱۲ ماهه): ▫️ دارای NotebookLM، نئون و هلیوم (جمنای) و هلیوم و هیدروژن (آنتی‌گرویتی) + ۵ ماه گارانتی 💰 ۳,۲۰۰,۰۰۰ تومان 💎 پلن ۲ | Gemini Ultra 5X Family (پرداخت قانونی): ▫️ سقف مصرف ۵ برابر Pro | فول مدل در Antigravity | ۱۰,۰۰۰ کردیت Google Flow | یوتیوب پرمیوم و موزیک | فول گارانتی 💰 ماهیانه ۸,۰۰۰,۰۰۰ تومان 🟢 پلن ۳ | اشتراک‌های ChatGPT (گارانتی کامل): ▫️ Business: اختصاصی ۳,۵۵۰ ت | ۲ نفره ۲,۴۵۰ ت | ۵ نفره ۱,۷۸۰ ت ▫️ Plus: اختصاصی ۳,۹۰۰ ت | ۲ نفره ۲,۶۵۰ ت | ۵ نفره ۱,۸۲۰ ت ▫️ Plus (پرداخت قانونی ۳۰ روزه): اختصاصی ۶,۲۰۰ ت | ۲ نفره ۳,۸۰۰ ت | ۵ نفره ۱,۷۰۰ ت 🔥 طرح ویژه CHATGPT GO (۳ ماهه - Codex + ۱۵ روز گارانتی): ۳,۵۰۰,۰۰۰ تومان 🟠 پلن ۴ | Claude API (فول گارانتی ۳۰ روزه): ▫️ اکانت ۱۰۰ دلاری: ۴,۰۰۰,۰۰۰ تومان | اکانت ۵۰۰ دلاری: ۵,۰۰۰,۰۰۰ تومان ⚠️ موجودی محدود! 📩 جهت مشاوره و خرید فوری: @Gonlineeee</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WeEMySAaAA3gFPRE3LKEkg61aGlxtDl5o0bjwElq2ykHJfejq59xDA_Yub-oCJScgFCc_sJcRxYr_9UjeKUm1Pnag8Q_i7dcS6uTcamV3Re4zkSUzMMmLN2BLzJxGt2JWS474jiNDMHIEVzLAk_fUHZ-Ob3x30C68NOCyeLs7ZWlChAjdsB6OBymJZzRRxoSmJAavSHcMnkNRp-hb7cZ0hMXYlig3zr5i-QfmKTxEDdON6pLmaKzo-BxFT-ZW_6A--FI5tA75DtDtmKUkaLL9CezHQAJac_Ooarzp_YkQn142qh4_123NW_xaWCEqcBZowxZ90MSlDywZmagBssmpQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>لینوکس فقط در یک عکس ۴.۱ مگابایتی! یک پروژه جالب، لینوکس رو داخل یک فایل PNG جاس…</title>
-      <link>https://t.me/devtwitter/14568</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14568</guid>
-      <pubDate>Sun, 27 Dec 2026 09:43:01 GMT</pubDate>
-      <description>لینوکس فقط در یک عکس ۴.۱ مگابایتی! یک پروژه جالب، لینوکس رو داخل یک فایل PNG جاسازی کرده که با تغییر پسوند به HTML، توی مرورگر اجرا می‌شه! حتی بازی DOOM هم روی این سیستم تست و اجرا شده! https://os.allar.lol @DevTwitter | &lt; Erfan /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Io2ZjPopwz35imOv4-3QFxF5JSyZ905onIRzlicy4R98o8enWxQr-uih3n11vczxpeMpqqn2_GHFZ33yohdQy4RWOv2vkQO47_T2vj5RI6qndhDoXVepclUxzF1cWhd-EeKaSWteT1uEZh8eMUAWmX6WwrfKGF7DFSEZNHDhrrF_NlG6O7v0ZY575zYr9tBlzE7v9GcHBTJ_TDRFfFooxhwwq-6wkG01vuzCi_Y21GbjgNM50uaIcmmQrmVGe6HKpkdZXeZ1_6Ub8pvimaLq9CzjSSkEbmT77jyVaG2nn63mFymtUcc2npznAhtkT5QaOtPs8Jc_VEOscL9bDOo2Fw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>طراحی قطعات سه‌بعدی با کمک هوش مصنوعی! SolidCraft یک نرم‌افزار CAD رایگان و متن‌…</title>
-      <link>https://t.me/devtwitter/14567</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14567</guid>
-      <pubDate>Sun, 27 Dec 2026 07:41:01 GMT</pubDate>
-      <description>طراحی قطعات سه‌بعدی با کمک هوش مصنوعی! SolidCraft یک نرم‌افزار CAD رایگان و متن‌بازه که می‌تونی با Claude Code یا Codex قطعه طراحی کنی، ابعادش رو تغییر بدی و دوباره کار رو به AI بسپری! مخصوص Windows، macOS، Linux و وب https://solidcraft.io/ @DevTwitter | &lt; abbastafakory /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/KPbvTjunuqCNmWPfdfq6zeVqcRWttchwgHa7s59s5EQdCnyZB447shuy5Xrismyv8dWMzaNp9zaGTpbbgBQNFuI57FNRvkzLpqeNqpuHACJQV-j1ct-oy3GaeHSFFx63nZj8UmUf8s1yD6v-0fMgpUCQ5D6PP0j7EqcpVS5VXutDD_FJVF6JV_-W892EQkyXGPTXfEsVBC3iDNhQ1-hfRRbMrH0SPYtYX7oh8rBUbIACKYsqBDEVe2aU2M9xLy9G6qwzg5w1v2QrK7BYFO_Ro-Zx_95luJPIK10e1kWqBhGycLy27dDGSD_GHR41wwz-3f3KZUWPmHkLEBwEH0JQTA" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>جایگزین رایگان Adobe Acrobat ساخته شده با Rust رسما ترکونده! پروژۀ اپن سورس Pape…</title>
-      <link>https://t.me/devtwitter/14566</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14566</guid>
-      <pubDate>Sun, 27 Dec 2026 05:57:37 GMT</pubDate>
-      <description>جایگزین رایگان Adobe Acrobat ساخته شده با Rust رسما ترکونده! پروژۀ اپن سورس Paperbat: - فقط 6-7 مگابایته! - شامل 36 ابزار آفلاین؛ از ویرایشگر PDF و تبدیل به Word بگیر تا امضا، رمزنگاری و فشرده‌سازی! - حتی سرور MCP هم داره واسه ایجنت‌های هوش مصنوعی! https://github.com/TargetZero1/paperbat @DevTwitter | &lt; Elsiom /&gt;</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fAFMENmuJypja09p4mZmGLz9lNjjZzDXMfG1dIzYDsIgWD9CaQI8y0HyDP1YhLWTfgIoN-YHbXG1IMSsq0HY8bBc_Qh0RYX-7dV69BBs20N5dLFv2EnEmpVyTsdYAy1X2RX8sWjHArjkNOiQOpadvc6y1RCGoAiBcIDgPTCeaG1GlO1dpFO-ifHxyVjCCYymHcMpoXQ1RjZou1jppkZbLGdyft1PG0KMOfu3berkROHd8ajoHGMAamNd7hcdNYMEB22XfZUclSI9mDGG8RPR8KB1-OWzZSVLONNQ6ymhGa-AipIhp3Bmqn14Ht7TD4FvEbA2yG_5YC9c22-5srnEbA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>پشت یه تجربهٔ ساده برای ایجنت‌ها، کلی پیچیدگی فنی خوابیده. ⚙️ ⚡️ هندل کردن پیچید…</title>
-      <link>https://t.me/devtwitter/14565</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14565</guid>
-      <pubDate>Sat, 26 Dec 2026 19:32:50 GMT</pubDate>
-      <description>پشت یه تجربهٔ ساده برای ایجنت‌ها، کلی پیچیدگی فنی خوابیده. ⚙️ ⚡️ هندل کردن پیچیدگی‌های فنی‌ش کار آسونی نیست، ولی ما در تارس با توسعهٔ یک ز یرساخت اختصاصی و روش متفاوتی برای تأمین و مدیریت ظرفیت مدل‌ها ممکنش کردیم تا دسترسی‌ت تا ۹۰٪ ارزان‌تر از تعرفهٔ رسمی API باشه. 🔑 نتیجه‌ش برای تو ساده‌ست: با یه کلید API، هم ایجنت‌های Claude مثل Claude Code رو داری و هم ایجنت‌های OpenAI ( ChatGPT ) مثل Codex؛ بدون VPN و بدون محدودیت ۵ ساعته و هفتگی. تو تسک رو به ایجنت بده. حساب‌وکتاب توکن‌ها و زیرساخت با تارس. همین الان ثبت‌نام کن و اولین تسکت رو استارت بزن 👇 🌐 https://tars.chat/s/ayhjdc</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pl5FdsEtxo579uKEfrB-hdOzPrul3houmsYTJLGVSyuBDoV2uTZCkLTqqdlCASIRILOr7WyzoZsgGb3vuDOQeMuY4OtZt8dOMlx46FNfflVkFWR1f8JUZpuOvobAZVQL_pcObchcPvGoM0bBD0ZSq9B11m4k2SBmcuZigzDVyzs1w2Mg1JKHE36jZKf2F2aN3NTUf_B1djmDrm0ap_T530PC3ZU1R1yM9LfcZNJMZ6ACyQ17apmUQ1_61PwT3MvFd8S9xZmPRzL3aKbDGIMD2IcNkMeGSqZu2Z6wT6H_AwahZHQN3tDpQHfQhvyPv3COnHAZJXmNn0GGMdoiZro4lA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>پلن Ultra کلاد ۲۰۰ دلاره؛ برای یه متخصص آمریکایی پول ۳ ساعت کاره و معمولاً شرکتش…</title>
-      <link>https://t.me/devtwitter/14564</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14564</guid>
-      <pubDate>Sat, 26 Dec 2026 17:50:17 GMT</pubDate>
-      <description>پلن Ultra کلاد ۲۰۰ دلاره؛ برای یه متخصص آمریکایی پول ۳ ساعت کاره و معمولاً شرکتش براش می‌خره. با دلار ۲۹۰ تومنی امروز می‌شه ۵۸ میلیون؛ کل حقوق یک ماه یه متخصص ایرانی! اون‌وقت مدیران عزیز هنوز شعار «قطب هوش مصنوعی منطقه» میدن و از نیرو خروجی سیلیکون‌ولی می‌خوان. @DevTwitter | &lt; Nariman Namjo /&gt;</description>
-    </item>
-    <item>
-      <title>«مگه من چی دارم؟»؛ وقتی دستگاه شما به سربازی در ارتش سایبری دیگران تبدیل می‌شود!…</title>
-      <link>https://t.me/devtwitter/14563</link>
-      <guid isPermaLink="true">https://t.me/devtwitter/14563</guid>
-      <pubDate>Sat, 26 Dec 2026 17:34:27 GMT</pubDate>
-      <description>«مگه من چی دارم؟»؛ وقتی دستگاه شما به سربازی در ارتش سایبری دیگران تبدیل می‌شود! «من که آدم مهمی نیستم! نه اطلاعات محرمانه‌ای دارم، نه صاحب شرکت بزرگی هستم و نه حتی کسی من را می‌شناسد. پس چرا باید کسی بخواهد سیستم من را هک کند؟» این طرز فکر، یکی از تصورات اشتباه و رایج درباره امنیت سایبری است. واقعیت این است که همیشه قرار نیست شما هدف اصلی یک حمله سایبری باشید. گاهی مهاجم نه به اطلاعات شخصی شما علاقه‌ای دارد و نه حتی می‌داند چه کسی هستید؛ چیزی که برای او اهمیت دارد، منابع و توان پردازشی دستگاه شماست! زامبی سایبری چیست؟ در دنیای امنیت سایبری، به دستگاهی که بدون اطلاع صاحبش آلوده شده و تحت کنترل مهاجم قرار گرفته است، اصطلاحاً Zombie یا Bot گفته می‌شود. این دستگاه می‌تواند یک کامپیوتر شخصی، لپ‌تاپ، مودم، دوربین مداربسته، تلویزیون هوشمند یا حتی یکی از تجهیزات متصل به اینترنت (IoT) باشد. حالا تصور کن تعداد زیادی از این دستگاه‌ها در نقاط مختلف دنیا آلوده شده و تحت کنترل یک مهاجم قرار گرفته باشند. وقتی این دستگاه‌ها به‌صورت هماهنگ فعالیت کنند، شبکه‌ای به نام Botnet شکل می‌گیرد. در واقع، مهاجم به‌جای استفاده از یک سیستم شخصی، شبکه‌ای گسترده از دستگاه‌های متعلق به افراد مختلف را در اختیار دارد؛ دستگاه‌هایی که صاحبانشان ممکن است حتی از این موضوع خبر نداشته باشند. چرا دستگاه من برای یک مهاجم ارزشمند است؟ اینجا دقیقاً همان جایی است که باید دیدگاه خودمان را نسبت به امنیت سایبری تغییر دهیم. یک مهاجم می‌تواند از دستگاه‌های آلوده برای اهداف مختلفی استفاده کند: DDoS Attacks استفاده هماهنگ از تعداد زیادی دستگاه برای ارسال حجم عظیمی از درخواست‌ها به یک سرویس و مختل‌کردن دسترسی کاربران به آن. Residential Proxy استفاده از اتصال اینترنت و آدرس IP دستگاه‌های قربانی برای عبور ترافیک دیگران و پنهان‌کردن مبدأ واقعی فعالیت‌های مخرب. Spam Campaigns ارسال گسترده پیام‌های ناخواسته، تبلیغاتی یا مخرب از طریق دستگاه‌های آلوده. Malware Distribution استفاده از دستگاه‌های آلوده برای انتشار بدافزار و کمک به آلوده‌شدن سیستم‌های بیشتر. یعنی ممکن است دستگاه شما در حال انجام فعالیت‌هایی باشد که نه از آن‌ها خبر داری و نه هیچ‌وقت اجازه انجامشان را داده‌ای! یک نمونه واقعی؛ BADBOX 2.0 این موضوع فقط یک سناریوی فرضی نیست. در ژوئن 2025، FBI درباره بات‌نت BADBOX 2.0 هشدار داد؛ شبکه‌ای متشکل از میلیون‌ها دستگاه هوشمند آلوده که در اختیار زیرساخت‌های مجرمان سایبری قرار گرفته بودند. بخشی از این دستگاه‌ها شامل تجهیزات پخش تلویزیونی، پروژکتورهای دیجیتال و سایر محصولات هوشمند خانگی بودند. نکته قابل‌توجه این ماجرا این بود که بسیاری از صاحبان این تجهیزات حتی تصور نمی‌کردند دستگاهی که در خانه از آن استفاده می‌کنند، ممکن است در فعالیت‌های یک شبکه مجرمانه نقش داشته باشد. این مثال به‌خوبی نشان می‌دهد که برای تبدیل‌شدن به بخشی از یک بات‌نت، لزوماً نیازی نیست اطلاعات ارزشمند یا محرمانه‌ای در اختیار داشته باشید. پس چرا امنیت دستگاه‌های معمولی اهمیت دارد؟ چون امنیت سایبری فقط به محافظت از اطلاعات محرمانه شرکت‌ها، سازمان‌ها و افراد مهم محدود نمی‌شود. مودم خانه، دوربین مداربسته، لپ‌تاپ شخصی و حتی تلویزیون هوشمند تو می‌توانند بخشی از زنجیره امنیت یا ناامنی اینترنت باشند. برای کاهش احتمال آلوده‌شدن دستگاه‌ها: 1) سیستم‌عامل و Firmware تجهیزات خود را به‌روز نگه دارید. 2) رمزهای عبور پیش‌فرض را تغییر دهید و از رمزهای قوی استفاده کنید. 3) نرم‌افزارها را فقط از منابع معتبر دریافت کنید. 4) تجهیزات قدیمی و فاقد پشتیبانی امنیتی را جدی بگیرید. 5) وضعیت امنیت شبکه خانگی خود را به‌صورت دوره‌ای بررسی کنید. پس دفعه بعد که کسی گفت: «مگه من چی دارم که بخوان هکم کنن؟» شاید بهتر باشد از او بپرسیم: مطمئنی مهاجم دنبال اطلاعات شماست، نه منابع دستگاهتان؟ گاهی شما هدف اصلی حمله نیستید؛ اما ممکن است بدون اینکه بدانید، دستگاهتان به یکی از ابزارهای اجرای آن حمله تبدیل شده باشد. «شاید اطلاعات تو برای مهاجم ارزشی نداشته باشد؛ اما دستگاهت چرا!» @DevTwitter | &lt; Arian Dolatpour /&gt;</description>
+      <enclosure url="https://cdn4.telesco.pe/file/WzILfoAY_WVEhr1b2lq4nqZ8c2EMnnJiTC-xbmCs0BgerRR9xC9Glf1X6I1ixXvDBy5zSp8wHZWX6L6NJzag_ESz0NLaCarcTnjDLy1R4F_QY1tuh4oPWsaWxv7Kgf9G6VLWpc_P7zNtksaY8LCEvjiusRbfuB5HKFu9sMTbJZ8Qepg5CKorqqtgtiWbc0oUD1cKINpdlhjaQKnqf7waHQs1i5kPNih5MYU37tdObBoSn0sc9xH-OWB4nmUhcMPY0PzgW54Ojl_DSUBCmp3GOMvxLtLWNFDVFO1eFFiA-dq6YKYorEEpsanbzKg7bN91yltkavsA-Yz5-KEF_cR4dw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
