@@ -7,19 +7,33 @@
     <description>AI API platform providing developers access to multiple AI models through one API with monthly subscription plans.</description>
     <language>en</language>
     <item>
+      <title>Peak pricing is back on the DeepSeek API this Monday. On weekdays, DeepSeek char…</title>
+      <link>https://t.me/apmix_ai/140</link>
+      <guid isPermaLink="true">https://t.me/apmix_ai/140</guid>
+      <pubDate>Mon, 28 Dec 2026 09:13:34 GMT</pubDate>
+      <description>Peak pricing is back on the DeepSeek API this Monday. On weekdays, DeepSeek charges double from 01:00 to 04:00 and 06:00 to 10:00 UTC. V4.1 Flash output goes from 0.60 USD to 1.20 USD per 1M tokens. 🕐 Those hours cover the European morning and the Asian afternoon. On apmix, DeepSeek V4.1 Flash 1214 has one fixed rate at any hour: 0.3× weighted tokens, 200M tokens a month on the $4.99 Starter plan, with 1M context. https://apmix.ai/models/deepseek-v4.1-flash-1214</description>
+    </item>
+    <item>
+      <title>Cline credits and ClinePass stop working on January 15, 2027. Cline is joining R…</title>
+      <link>https://t.me/apmix_ai/139</link>
+      <guid isPermaLink="true">https://t.me/apmix_ai/139</guid>
+      <pubDate>Sun, 27 Dec 2026 18:21:38 GMT</pubDate>
+      <description>Cline credits and ClinePass stop working on January 15, 2027. Cline is joining Replit, and new Cline sign-ups are already closed ⏳ The Cline app is open source and keeps working. You just need to connect another model provider before that date. Your tasks, history and settings stay as they are. On apmix, one API key gives you an OpenAI-compatible base URL you can use with Cline. Plans start at $4.99/mo. https://apmix.ai/docs</description>
+    </item>
+    <item>
+      <title>Quick heads-up if you run Gemini 3.8 or 3.6 Flash on Google&apos;s API: prices double…</title>
+      <link>https://t.me/apmix_ai/138</link>
+      <guid isPermaLink="true">https://t.me/apmix_ai/138</guid>
+      <pubDate>Sun, 27 Dec 2026 09:42:36 GMT</pubDate>
+      <description>Quick heads-up if you run Gemini 3.8 or 3.6 Flash on Google&apos;s API: prices double on Jan 1, from 0.75/3.75 USD to 1.50/7.50 USD per 1M tokens (caching doubles too) 💸 Both are on apmix Pro ($14.99/mo, 100M tokens) and Max (250M), at 2× right now, on the same key as everything else. https://apmix.ai/models/gemini-3.8-flash</description>
+    </item>
+    <item>
       <title>Alipay 😋 and WeChat Pay 😋 are now live on apmix. You can now pay for your plan…</title>
       <link>https://t.me/apmix_ai/137</link>
       <guid isPermaLink="true">https://t.me/apmix_ai/137</guid>
       <pubDate>Sat, 26 Dec 2026 07:35:54 GMT</pubDate>
       <description>Alipay 😋 and WeChat Pay 😋 are now live on apmix. You can now pay for your plan with either one at checkout. https://apmix.ai/pricing</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZrtkUcSB5vpepVXvRfA_B_TlMKBoOT__W85mKgg2YotwWK38FURMYmPQSqryfOOcDrm4Suzend6RVa0XzmlDCGT6Bz6dY3M2n1f-jAR__x4cSAbDKrsAwuP1Og0ztNe85r7Wh0ujA1HG9BblyWLj6IAY9_NedlkeQdj3KOLNZaVUHBduGff1P_hInfco-QzecNc_dsulooFbmdnC2FwC6wphan5jSh4zOLqHB9kFeChNESmnRci8LkyLwPrXI0z9GaUhx2k_7AuQMoiFPewERH11F7yVnvLWc8PUBUf2DeA0DmRBecjQxBVTfOlX1EfODBTFOohQsBec8tlZajB4yw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Heads-up if your code pins dated OpenAI model IDs: on Jan 14, 2027, dated gpt-4o…</title>
-      <link>https://t.me/apmix_ai/136</link>
-      <guid isPermaLink="true">https://t.me/apmix_ai/136</guid>
-      <pubDate>Fri, 25 Dec 2026 09:46:27 GMT</pubDate>
-      <description>Heads-up if your code pins dated OpenAI model IDs: on Jan 14, 2027, dated gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini versions retire from the API and calls will fail ⏰ OpenAI points to gpt-6-luna as the replacement. It&apos;s already live on apmix from Starter at $4.99/mo (0.3×, 200M tokens/mo, 1.1M context) on an OpenAI-compatible key. https://apmix.ai/models/gpt-6-luna</description>
+      <enclosure url="https://cdn4.telesco.pe/file/QHvrKfqaZ8DmiuxAZZWNKrwNc2ExzRmYRZs_KzV7L7vYXuQtgsCU3zIUsZu-5oUr6ewmz1c8RsP1h2a7iJIrDlb4z27s9ejs0JeuR7x-vtttHQS7XnYjWUHNHNQOXyY9GT4N5WHXMRq4uDZIAShZ6A1lehjQBOKODY3KSfMe3AlVYSCo0tdfAzV9YHzXQaoo6QTCA49Ir4uDe55Hbw8S8SCaYLQEp_hcxDiHxWL5jd4fgWU2SQHILmACxGBLXo7QJkdoL8P8dIEhpLNZzT1OpDMAsEkciL2NSOMwIh76zhzGp14FNQalgamtfZAtSY-v8tK2Lyuf2SwsNUwV7MGUQQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

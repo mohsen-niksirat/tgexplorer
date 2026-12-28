@@ -7,6 +7,20 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>Have you ever heard a raccoon snore?</title>
+      <link>https://t.me/nature/21038</link>
+      <guid isPermaLink="true">https://t.me/nature/21038</guid>
+      <pubDate>Mon, 28 Dec 2026 08:34:01 GMT</pubDate>
+      <description>Have you ever heard a raccoon snore?</description>
+    </item>
+    <item>
+      <title>The best job in the world.</title>
+      <link>https://t.me/nature/21037</link>
+      <guid isPermaLink="true">https://t.me/nature/21037</guid>
+      <pubDate>Mon, 28 Dec 2026 05:35:03 GMT</pubDate>
+      <description>The best job in the world.</description>
+    </item>
+    <item>
       <title>This member of the cat family grew up with a family of meerkats, so it learned t…</title>
       <link>https://t.me/nature/21036</link>
       <guid isPermaLink="true">https://t.me/nature/21036</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/21019</guid>
       <pubDate>Fri, 25 Dec 2026 15:33:08 GMT</pubDate>
       <description>Insurance.</description>
-    </item>
-    <item>
-      <title>Elephants love to swim.</title>
-      <link>https://t.me/nature/21018</link>
-      <guid isPermaLink="true">https://t.me/nature/21018</guid>
-      <pubDate>Fri, 25 Dec 2026 13:38:05 GMT</pubDate>
-      <description>Elephants love to swim.</description>
-    </item>
-    <item>
-      <title>Piglet-pangolin.</title>
-      <link>https://t.me/nature/21017</link>
-      <guid isPermaLink="true">https://t.me/nature/21017</guid>
-      <pubDate>Fri, 25 Dec 2026 11:34:01 GMT</pubDate>
-      <description>Piglet-pangolin.</description>
     </item>
   </channel>
 </rss>
