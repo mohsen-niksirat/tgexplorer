@@ -7,6 +7,37 @@
     <description>کانال یک برنامه نویس تنبل 🔥لینوکس 🔥برنامه نویسی فرانت‌اند 🔥برنامه نویسی بک‌اند 🔥اخبار تکنولوژی و... برای سفارش تبلیغات کانال و اینستاگرام, ارتباط با مدیریت : @CoderNap اسپانسر هاست سایت راییوم توسط پوینا https://rayium.ir @poinair</description>
     <language>fa</language>
     <item>
+      <title>🔶 نسخه v2.3.0 ویرایشگر و تبدیل ویدئو کاتلت (Cutlet) منتشر شد. ویژگی هایی که اضا…</title>
+      <link>https://t.me/theraymonddev/7012</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/7012</guid>
+      <pubDate>Tue, 29 Dec 2026 17:01:30 GMT</pubDate>
+      <description>🔶 نسخه v2.3.0 ویرایشگر و تبدیل ویدئو کاتلت (Cutlet) منتشر شد. ویژگی هایی که اضافه شده است: - حل مشکب نصاب deb لینوکس - افزودن فرمت های MKV - Webem - Avi و حل مشکلات آن - حل مشکل به روزرسانی نرم افزار - تعریف مجبور های FFmpeg برای سه سیستم عامل لینوکس - ویندوز - مک در دسترس است. https://github.com/Rayiumir/cutlet/releases/tag/v0.3.2 گیت هاب : https://github.com/Rayiumir/cutlet #rust #معرفی @TheRaymondDev</description>
+      <enclosure url="https://cdn4.telesco.pe/file/hEtrTicrXR8c110eVhWvDyeTcYmg63ASTkBfT0tRGgHKy61IKdg-dfXhts8yfZZs85szRFQFQXcsmzbnak8Kkmcq9S8hEMwWXdt9B6TSbM8NdTLx8Fo2VaDARgMHvGLCJvN_w_RpMQ678ngeLlafwvNTy3VVRGu6KZxGA8QuXvWmFUV2nLWP6hMUEisUAG4IAl-GEd8w3UJmDdZzf1ogd6FcADLmHujBHBnraZdXQUoMV4rqx8gG-ItV2EPLtuZU2jeHq5YIeKGjcfjm91wxOrlN9BaaUphxuRPt19j20jDY4TxLZTWqYFdmbh67qXGlLl4o2ovKkWqu_NQBXDr2JQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>🔶 مدل TinyASR متعلق به تلگرام، اکنون در صدر مدل‌های Hugging Face در تمام دسته‌ب…</title>
+      <link>https://t.me/theraymonddev/7011</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/7011</guid>
+      <pubDate>Tue, 29 Dec 2026 15:57:58 GMT</pubDate>
+      <description>🔶 مدل TinyASR متعلق به تلگرام، اکنون در صدر مدل‌های Hugging Face در تمام دسته‌بندی‌ها قرار دارد. این بهترین مدل تبدیل گفتار به متن است که روی دستگاه اجرا می‌شود و از آن در 75 زبان مختلف پشتیبانی می‌کند. ما این مدل را برای برنامه‌های خود آموزش دادیم، اما هر کسی می‌تواند به صورت رایگان از آن در پروژه‌های خود استفاده کند. #خبر @TheRaymondDev</description>
+    </item>
+    <item>
+      <title>یه پروژهٔ رایگان و متن‌باز به اسم Orbit توسعه دادیم که داینامیک آیلند رو به ویند…</title>
+      <link>https://t.me/theraymonddev/7010</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/7010</guid>
+      <pubDate>Tue, 29 Dec 2026 11:33:24 GMT</pubDate>
+      <description>یه پروژهٔ رایگان و متن‌باز به اسم Orbit توسعه دادیم که داینامیک آیلند رو به ویندوز میاره. پروژه فورکی از BrimDeck هست و توی گیت‌هاب در دسترسه کاملا ایرانیزه‌ شده و امکاناتی مثل تقویم شمسی، موزیک پلیر، to do list، یوزیج کلاد و کدکس و... ارائه میده. ویدئوی معرفی هم پیوست شده میتونید ببینید. اگه به نظرتون برا بچه‌های کانال کاربردیه، خوشحال میشیم معرفیش کنید :) لینک ریپازیتوری: https://github.com/hamedsh82/Orbit</description>
+      <enclosure url="https://cdn4.telesco.pe/file/jl4WNT_TPws0JkpYvvSa7qEu8lPzA6S3yXPTngfZ6uLGj98kGaASJk-q15iPlrd2tur0VtI5qs08nR4HhzN3hvWF7aMZ_3KHoojEFL-aTzKETAaGTSDKORY44rAoB0Xe-sjtglYP4zkXxsLyWHj6Ru2TXMNza12S5UnVlbiHwKcVmBRzl_k5VLnzEu0K_1xX7-W5y-cXRn2YzwQiKu01ZtMtFSw5WblHysHH04q5LXenSo94qyQ8htWR7CDBzxZIVKRRTF246LUYV0k0gjPQcmZZCiSqF7BNB4kJDJJ6KO0M_IC_27RPpNEl4WzK1kkXj7EAOVqPdpyd7VSvJcYBHg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>🎙️ دیگه تایپ نکن، حرف بزن! با AvaType صحبت کن و ببین چطور حرف‌هات به متن تبدیل …</title>
+      <link>https://t.me/theraymonddev/7008</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/7008</guid>
+      <pubDate>Tue, 29 Dec 2026 09:32:35 GMT</pubDate>
+      <description>🎙️ دیگه تایپ نکن، حرف بزن! با AvaType صحبت کن و ببین چطور حرف‌هات به متن تبدیل می‌شن! 😍 یک نرم‌افزار رایگان برای تایپ صوتی فارسی و انگلیسی در ویندوز. ✨ امکانات آواتایپ: 🔹 تبدیل گفتار به متن فارسی و انگلیسی 🔹 تایپ مستقیم در تلگرام، Word و سایر برنامه‌ها 🔹 کاملاً آفلاین و بدون نیاز به اینترنت 🔹 اصلاح نیم‌فاصله و علائم نگارشی فارسی 🔹 تبدیل ویس و فایل صوتی به متن 🔹 ساخت زیرنویس فایل‌های ویدئویی 🔹 امکان افزودن واژه‌های اختصاصی ⚡ فقط کلیدهای &quot;Ctrl + Shift + Space&quot; رو بزن، صحبت کن و متن تحویل بگیر! 🎁 رایگان، متن‌باز و بدون نیاز به ثبت‌نام. 📥 دانلود آواتایپ: https://github.com/rezaahmadiza/avatype/releases/latest 💻 مخصوص ویندوز #AvaType #تایپ_صوتی #نرم_افزار</description>
+      <enclosure url="https://cdn4.telesco.pe/file/BJkm8k9ni7fJoEe1YW_s4Wvdy5Ncc-tt1-B93ht4smgb0HPx8VE29dUd5GuLt2HunNZ2sxl9lAozOuNU-j_zjc6GnAUoVbei5KIULn-pxFB63SrdKdFLGDcR7K60oi-AsZZnFTlOTU6C6KNmkE8Z-Li9wo8Lo18j-H1h8zGF9Xn4UhPw2NYGCou95B1xYiGLVdpSATD0gwMn32Us6BaYeAgg1OZHAE4_o8TGOWXRECk0OhvD18Onc1MB6t1u-Rak5MMKF5z4YmhNApelIsrKfxC3cRvFDGMi2z2a9fFhTDYkFk2XVEALs6mh6e_EUiOBWQV0_x4DhQ-Y9UWpTyGdWw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>🔶 بالاخره نرم افزار ویرایشگر و تبدیل ویدئو Cutlet نسخه v0.3.1 منتشر شد. ویژگی ه…</title>
       <link>https://t.me/theraymonddev/7007</link>
       <guid isPermaLink="true">https://t.me/theraymonddev/7007</guid>
@@ -123,34 +154,6 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6992</guid>
       <pubDate>Sun, 27 Dec 2026 13:27:28 GMT</pubDate>
       <description>🔶 برای کتابخانه FFmpeg/FFprobe راهی وجود دارد که فقط درون آن کتابخانه ای واقعا بهش نیاز داریم رو استفاده کنیم و همشون نصب نکنیم؟ چون حجم کل کتابخانه FFmpeg/FFprobe به بالای ۳۰۰ مگ میرسد. می خوام نصب FFmpeg/FFprobe آفلاین در Cutlet پیاده کنم. #سوال @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 به نظر میاد سرورهای استیم CS2 در ایران مسدود شده است! موقع اجرای بازی و مچ شد…</title>
-      <link>https://t.me/theraymonddev/6991</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6991</guid>
-      <pubDate>Sat, 26 Dec 2026 22:19:13 GMT</pubDate>
-      <description>🔶 به نظر میاد سرورهای استیم CS2 در ایران مسدود شده است! موقع اجرای بازی و مچ شدن آن پیغام No connection می دهد. اینترنت مخابرات 🚬 #بازی #game @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 به نظر میاد سرورهای استیم CS2 در ایران مسدود شده است! موقع اجرای بازی و مچ شد…</title>
-      <link>https://t.me/theraymonddev/6990</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6990</guid>
-      <pubDate>Sat, 26 Dec 2026 17:28:06 GMT</pubDate>
-      <description>🔶 به نظر میاد سرورهای استیم CS2 در ایران مسدود شده است! موقع اجرای بازی و مچ شدن آن پیغام No connection می دهد. اینترنت مخابرات 🚬 #بازی #game @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 تیم Anomaly سازنده فریم ورک Rune برنامه جدید استودیوی فیلم ‌سازی به نام blood…</title>
-      <link>https://t.me/theraymonddev/6989</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6989</guid>
-      <pubDate>Sat, 26 Dec 2026 16:50:35 GMT</pubDate>
-      <description>🔶 تیم Anomaly سازنده فریم ورک Rune برنامه جدید استودیوی فیلم ‌سازی به نام bloodshot با زبان blood منتشر کرد. https://github.com/anomalyco/bloodshot #blood @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 آنتروپیک در روز کریسمس محدودیت استفاده از کلود کمتر کرده است و به ۳۰ دقیقه اف…</title>
-      <link>https://t.me/theraymonddev/6988</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6988</guid>
-      <pubDate>Sat, 26 Dec 2026 16:34:18 GMT</pubDate>
-      <description>🔶 آنتروپیک در روز کریسمس محدودیت استفاده از کلود کمتر کرده است و به ۳۰ دقیقه افزایش داد. #هوش_مصنوعی @TheRaymondDev</description>
     </item>
   </channel>
 </rss>

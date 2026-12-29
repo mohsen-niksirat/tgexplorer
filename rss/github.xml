@@ -7,6 +7,46 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>⚡️ У тебя iPhone, а нужных приложений нет? Вернем Сбер, Т‑Банк, ВКонтакте и друг…</title>
+      <link>https://t.me/github/12141</link>
+      <guid isPermaLink="true">https://t.me/github/12141</guid>
+      <pubDate>Tue, 29 Dec 2026 17:12:43 GMT</pubDate>
+      <description>⚡️ У тебя iPhone, а нужных приложений нет? Вернем Сбер, Т‑Банк, ВКонтакте и другие! 790₽ за приложение — только один платёж, без подписки, оплата российской картой. Сервис под личную рекомендацию админа. Выбирай, какого приложения не хватает 👇</description>
+      <enclosure url="https://cdn4.telesco.pe/file/vdXNmQxc_24nZbvFRp-ryD0C16QFTEXvHxfxzk_1MQG5b8ndpTUFara-Wa1ST7X7zV7ckTa3pIfRrZYOBV2fRu2eU_A9E5w2O19BkxpT8WVKEkOcfsyLPmxNkK-C5lTlB4VwLNzjrC1BEm8tmIlDagSsIxXglaI8vxfxSSOy2xDRN5ast_-K-yPm38kR5nCBluTyvRuNEZjQQSewJ8mmW-oPaLlsJFra1Y2wTK8lckw933miEfSvTVouw3Xv7op5cAr23fXRlC9qhwkAKFBOIrh6aSiWEXqS0-n7LmPHFItKFcJewuHcAmpGBkKwKCUPkLYJZt7Zbq5Ix3_0W80ZaA" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Telegram перешёл на вайбкодинг: новую нейронку для мессенджера написал Claude Te…</title>
+      <link>https://t.me/github/12140</link>
+      <guid isPermaLink="true">https://t.me/github/12140</guid>
+      <pubDate>Tue, 29 Dec 2026 16:46:50 GMT</pubDate>
+      <description>Telegram перешёл на вайбкодинг: новую нейронку для мессенджера написал Claude Telegram выпустил TinyASR — модель для расшифровки речи весом всего 32 МБ. Она работает прямо в браузере, знает 75 языков, сама расставляет знаки препинания и на русском языке ошибается вдвое реже Apple и Google (5,1% против ~11%). В GitHub-репозитории Android-версии Telegram (13.3.0 – 13.4.0) нашли коммиты с авторством Claude: интеграцию этой диктовки и настройку сборки разработчики полностью поручили ИИ. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/JmyWeqxXTz9Rp70wS-pdruggahzqg0UYecB8Cm1KDdVT91GdQEoxI2KO4MAS6Q8qGS8aEjfTwV1ljjb--eguYyFS2kIrShsYGJfD2GBI2lFmctiS4ciyXoyPuVrSvTLO6kyX1G6GrU5uMj4X0DRkx8VGqaTm7as6WXYKO-AKZnHx2oKoc8E8qCeUlQHSOZ_EqSzRWx8SIqjvEOI_8Sct1FWaFVTSdDIiCaxapQd1xqIHRtIVuoZnfFtf3D8Jg_HyIcZDOqVCDHsH3WDs-aqkmBqqn71azkN-9CXZP1M_pCeeHwokHZuH0p0ZzUBUpd_OQAMThagFHMPknFOUCpGAoQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>React-bits — крупнейшая библиотека с открытым исходным кодом, содержащая анимиро…</title>
+      <link>https://t.me/github/12139</link>
+      <guid isPermaLink="true">https://t.me/github/12139</guid>
+      <pubDate>Tue, 29 Dec 2026 14:33:32 GMT</pubDate>
+      <description>React-bits — крупнейшая библиотека с открытым исходным кодом, содержащая анимированные, интерактивные и настраиваемые компоненты React и Next. js для создания уникальных веб-продуктов и сервисов. Создано для людей и ИИ-агентов. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/BNYLTgvRAElKIk9nubYS5d2GRJZhmkEaQjNpZdZFgVMDe5Qxqsj7EwDJzDHLxE0u1Rl7GcSAk9OO-uTdzGOFIWlQN6ODSstCsFUch62ctIavuyerf87BeOGghuRbfUGn4UMAankILsDv0Zptf8lBi1T0ikzib7A7AELCngg2M2dvHQWUtdV1hVKQdorUnIj4kguWDNR9DSMUFO0ohAK7Qvsn_Td78jJDUauxsxhxBQPzTckgry7bvINVTTEpbjddoR2Y1knVXLCky0CHmK9fQu2SPP9CJNA21jIS6JnunBo4H9KK-ZuUSB3PScszYwvoRpSvIpTqVVc-nLrN5nL8Yg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Koharu представляет локальный рабочий процесс для перевода манги, используя возм…</title>
+      <link>https://t.me/github/12138</link>
+      <guid isPermaLink="true">https://t.me/github/12138</guid>
+      <pubDate>Tue, 29 Dec 2026 11:33:10 GMT</pubDate>
+      <description>Koharu представляет локальный рабочий процесс для перевода манги, используя возможности машинного обучения для автоматизации процесса. Он сочетает в себе функции обнаружения объектов, оптического распознавания символов, восстановления текста и больших языковых моделей для обеспечения бесперебойного перевода. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/VDLXBDp_CSwUamKt7kQ5m7tpDid1oBrvZXXWfFjmHjeigjZYYZ_c0g2riNhFBFm9mDVDPDEoDOpKLWVW85xsNJBVyli6s7eI88ENZUKAPkAKi2NIjxa2dHGPxMgHvxYtCrFUXbQoIBtde2eNNaswAdTJQSMY173h_1GkkcgyFmdnlBRJmviDBPENvkxOr3w7V794JqvvLSKzV7tJ9moNekw8jBXVEUFLSFpyMSGrYUf0c6tefYbbZfXwBXYusC4RlG0rslVQzuAifk-k26NzaI-fkgJngCHyzu6ruxj3DF2uXg8hQg6YDZNkKYgGQo2SgUVmxn_1HQDelBTuRlbDUg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>CozyPixels — коллекция эстетичных обоев, собранная за год! Темы Catppuccin, Nord…</title>
+      <link>https://t.me/github/12137</link>
+      <guid isPermaLink="true">https://t.me/github/12137</guid>
+      <pubDate>Tue, 29 Dec 2026 08:34:10 GMT</pubDate>
+      <description>CozyPixels — коллекция эстетичных обоев, собранная за год! Темы Catppuccin, Nord, One Dark и уютная атмосфера. Бесплатно для всех @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/uAb65CG7JqoE2trromRJ1odabLECzo0OyK_G8xXrMnWvzcDsqs8H9f6lBJp01fIMeXOojV2DtvtBtuu096o8YIbMlU1tH1YevM2c15J7P0SBFT2sfSMwmWyRdV1Tt4-WScnne_5ZFomsG5_tQFROP0j5JYTX6oZtZm814BLyVF9oIehRAeVLw31eFUaDkiEHbdOhXyyoOfubingi4I6VbstWmZB97a5AWhEPyIhMSXahodFIiNWNEGktu_usD0U71h1DxfBLx2Te5YR1Dpnp7N_DxNXh63fco_Q-b7vS7NijTa41hUmxHa55SAQWQt99aHMo32Nahe0c6nikLmArEA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>System Informer — бесплатный мощный многоцелевой инструмент, который помогает от…</title>
       <link>https://t.me/github/12136</link>
       <guid isPermaLink="true">https://t.me/github/12136</guid>
@@ -36,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12133</guid>
       <pubDate>Mon, 28 Dec 2026 15:38:01 GMT</pubDate>
       <description>FreeDomain — бесплатная регистрация доменов и практические ресурсы для изучения DNS для всех. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XEcTHZ8ick-vE2oS52PLNl-P7MJ1RgVA79IvBRKZdePudIXSXi7_Bo43E-FYOwBdc9lz5ZRRajkH97jlllAafSpYs8wMsV_mRXRMj0w0TTx89oZp93e-NkEXPwmZqKr2NN7yWYGdlXmmdL9upNL5R-PJppStfYw-NV8xeT-ug0onYL5GLwuRXw3ogqElmma-pAEsT-wNwDTD29csL5QM-WNK-Z909e5leCM4U9HfiZy-H5ZnZVtpK-05SmnTnH5l1cxB1lghkNnFst1K-r0FeXmOwVQscyRN8750OYabikAGdMn_Nvu-pNyoTC8vIjm74SXgbHHihae1eGAxn40cwQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GF1ZbviUaVwsZX0DHcL_Esk0GItRZtNbxq6oAm7EqmqI75sna-z7KL1LO5UBFGtPFqAYwlxLTiP4g19II9UJ_Miw4zWNKwbezoSa3yk1qH2m7DTeU-efnr01tOUB_f_p-LNiAwFGIRm_6OQ1jQRfiVvyRMy5aAYurmTvo-EUa5nADTwpqVCt9Wa61OTx27_oMT-SmEz9qhuwYOiZwt-aGY6q4ktcFu70ItwoinJLDfH2Zub__ZozLaf94QtQGzU0fuQYpj3G_yLAQB-2dRDvphB105zgsguX0x0CRCA4SAC33PMtLwEaMuTAzaqu-FtAbJWDKBx6StVCarFVgY2n_Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Сбер представил GreenVLA 2.0 — новое поколение физического ИИ Что общего у челов…</title>
@@ -44,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/12132</guid>
       <pubDate>Mon, 28 Dec 2026 14:37:00 GMT</pubDate>
       <description>Сбер представил GreenVLA 2.0 — новое поколение физического ИИ Что общего у человекоподобного робота, четвероногого курьера и беспилотного автомобиля? Всеми ими может управлять искусственный интеллект, разработанный в Центре робототехники Сбера. В линейку входят модели разного размера: флагманская GreenVLA 2.0 (5B параметров) и компактная GreenVLA 2.0 Lite (1.5B), рассчитанная на работу прямо на борту и быстрые эксперименты. Для обучения собрали около 60 тысяч часов записей. Более четверти из них — видео повседневных действий людей от первого лица. Благодаря этому искусственный интеллект перенимает человеческий опыт взаимодействия с физическим миром и использует его для решения самых разных задач. Что умеет GreenVLA 2.0? • Управлять всем телом человекоподобного робота, координируя движения рук, ног и корпуса. • Планировать действия, разбивать сложные задачи на этапы и запоминать расположение предметов, даже если они исчезают из поля зрения. Благодаря механизмам планирования и памяти компактная версия модели стала почти вдвое чаще успешно выполнять задачи. • Учиться на собственных ошибках. Специальная модель-оценщик помогает отличать успешные действия от промахов и учит робота исправлять их. На международном бенчмарке RoboColiseum Season II от AgiBot GreenVLA 2.0 заняла первое место среди моделей управления роботами во всех четырёх категориях, опередив разработки Xiaomi, Physical Intelligence и NVIDIA. Отрыв от ближайшего конкурента, модели Xiaomi-Robotics-1, составил 18,3% — 23,29 балла против 19,69. А как это работает за пределами лаборатории? На AI Journey робот Грин самостоятельно обслуживал покупателей в магазине и заработал первые деньги. С переходом на GreenVLA 2.0 доля успешно выполненных заказов выросла с 65% до 80%, при этом для дообучения потребовалось почти в семь раз меньше примеров. А компактная GreenVLA 2.0 Lite уже управляет четвероногим Роботом-курьером на городских улицах. Он самостоятельно следует по маршруту, останавливается перед пешеходами, проезжает узкие участки и объезжает неожиданные препятствия. Подробности доступны тут и тут .</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XC0nzko3xddyTxCSSS1VYHogv4jLcIE7wFn_i0bVaq2Gl5Wj81PROIulh9PN8GXqz70S15_kwnvdA0H6FMonW_Q6fiIezFschu3YGUDuy8LGNt3oRp0oLfJcmc6tqUWirWcUAo5-JVioSoWbhyiA97yGl3nVGOgvZVbzvIzyJvC7wKNthQ_jwaQzT88F5M5p0CoJ8KZTqVCS6_o_32X1PLQABENt9EKUpZOTes8E0qe1Gdd8Na_lByWnDvZbl8Z8llTIeSeKZXlAS5ebhQyX38XzNeV4vUC688eCQOo0f_58vdhH_mFRQEbauWDAdpZKrivUX9ZINHI3P2kA42j-Lg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/h0Q_RDWkmXOESP_RlaKcIzPF_zh7tcVQmOcOKfOhJiCaC2PQBcfyFQNABmgKOwfOJEujdTGOHGEgit_xpvsS6JnwuWPWCjf3XYdDSKI5y2N6TRRO3A2-SlcUzKOstLzmaop3Oqi_Q0WS78sm6hRj4TVhZTKO4PpuXVpT8YShQexlIoIQMQ70ERO4gWINWd6S8ZxYHPHwrwgV3TzVNVYqBor5jdtmK4WrLB3PdLW3KixlUrK6d-UTD7Ml_Z3k0693ROxGH5TV9BF-npYZeomOxEJRvng7Sn-lMSzbMmPf8Z4gyN35YaxrmNwKh1xpX8GauKKp6xrKAzd7Ama_aEAOuA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Awesome-osint-arsenal — более 100 инструментов, установщик одной командой, SOCMI…</title>
@@ -52,7 +92,7 @@
       <guid isPermaLink="true">https://t.me/github/12131</guid>
       <pubDate>Mon, 28 Dec 2026 14:35:04 GMT</pubDate>
       <description>Awesome-osint-arsenal — более 100 инструментов, установщик одной командой, SOCMINT, GEOINT, сетевая разведка, темный веб, криминалистика и многое другое. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/L_N3vk4yzVuALTBC4Yrm4rqiqK13Z8QEfMSJN3dYzDY1uK_iU6QcGhyVm7rRgf4MOb4HQdOJhA9HqJH9NhlN0vRWA95ZhDCLy6JvDuI89Isd7kHqRScwKZYUl8P4fKHhSvBM8Lv2ir_IX2evbBiqS4S65yipOxzGPR7xCIRNP5d5-gbaYAHl1E27wla6tn_Dm9UBE4yC478m8qRk45rDFM-GEVaSEvHefQhiG5PKf9_eYy85YwDSWQcwQiIloKistp9pQ9JV9JO1gdka3Y5v2LCWOF2Te0zsSjS_CHTXgY47Ds-e9eUpjH5XfYIHsxR3QlIywCfhiReyjxCuckgJVA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/eyFmAYhyfndkYynyy8JuZ1M_z8xMdxCB6IYjNebgmYZEKARk3b_FMVDOz_ZV3Tr-XTOTaCJTg7Ikb9B67alZuLUFpFp8wb4Mt3fzMhIa6kvVXpVlWNQpVUNrTxTPUHjZq09WiX7HtqWYCi9j2iVJ426bbgesq8qFdiZ36AIo4DjsNixiFg98DO6JmMs9ExA9bmavhmQxihZXW6ZQ9VAAV5rnnG-LoH-pBHla64diAYoaW-2pi52fT5uI2E9nY67sdnUL_uoKJT2nxjSIpjX-bOl1IhOSbn-Ryhy4O15WdjDA-svPb-i7QnHgb-j-55AueVpWSjuG4bVDuVmQi5GNeA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Awesome-osint-chrome-extensions — зачастую большая часть работы OSINT-аналитика …</title>
@@ -60,7 +100,7 @@
       <guid isPermaLink="true">https://t.me/github/12130</guid>
       <pubDate>Mon, 28 Dec 2026 13:32:01 GMT</pubDate>
       <description>Awesome-osint-chrome-extensions — зачастую большая часть работы OSINT-аналитика выполняется в браузере. А иногда она состоит только из бесконечного поиска данных на разных сайтах. В этом репозитории собраны расширения для Chrome/Brave, которые помогут сделать этот процесс более комфортным и эффективным. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/pXKLOaK7K6q3MP6-brtXuoPpiRMeBdu3URPFZxfQ54AI2FLY9F1-Orad0L_jYpEtMIvXdo0gkOsPUsXnb7LLden_AfuOoN6SWzAebLuHkANyyhGErk99UtnxHcATZH_WccQU_6rvsffNBjJqZdlVOpuJV9l7zUBTy-88XpdCfh6pwSzRasu70iMAojKcShvLqe4PK9prVMWttPbiA19zTxEBhUq97nKAXbYTAxO5gsFq3ai0-4JvF-aksM_KNyM7MYpfzuYXhJvR8zwv9ud-Hs7NxKJsH5hpcU7dr2mztSWEEKgo97V5VhEBj26iIdK0QKgOeonmTPboMdjb6xP1VA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/UjNMHZ1VrFMhtrazJ5PimLhNXj9C0lbjDuKQYOf5U_L212BoFZu9wVpsL033GmZ8owGVnf0jK8Lk7v-l7BQXFkIut37ySYVOqXoDIT4DffJFvCjkqIs5qycbhMThl4FfJHWFRJjKDrohYzXvfuOWid0ds72Rek_la0Uei3N_u4OFs5oJDDdqCsEMpeY87aSldulSyQ8b2-MJmCYa3_TJgEuj35EfG6h6GzSqXKx8Tu-AkDJzjke479evlOw2b5-U6CC8WHUWZogC96faJ70J838FRIVC3MOHdnLPi-Eo1ystYIXVKFfy-OBImzuLuQmKC-qeuRGqFdoTbGmaJGSgVQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>В GigaCode появилась модель для 1С: Предприятие В on-premise версии ИИ-ассистент…</title>
@@ -68,7 +108,7 @@
       <guid isPermaLink="true">https://t.me/github/12129</guid>
       <pubDate>Mon, 28 Dec 2026 12:32:00 GMT</pubDate>
       <description>В GigaCode появилась модель для 1С: Предприятие В on-premise версии ИИ-ассистента для разработчика GigaCode теперь есть модель, разработанная специально для работы в 1С. Она разворачивается непосредственно в контуре клиента. Это актуально для тех компаний, которые работают с чувствительными данными не хотят их выводить за пределы корпоративного периметра. Модель изучает метаданные живой информационной базы, выполняет запросы и код, пишет и исправляет модули на встроенном языке 1С. По внутренним замерам, она успешно решает почти вдвое больше задач (до 58%), чем открытая модель на той же архитектуре, и может работать на одной видеокарте, имея 3 млрд активных параметров, опережая при этом более ресурсоемкие модели, такие как Qwen 3.8 27B и DeepSeek v4 Flash. Получить доступ к GigaCode on-premise с моделью для 1С в составе</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mMnI-tsFFOHk4pP8SBgt2-wm5vN8m6spfBJ9iymOW7W-HWPwpttDkB5hkwINUDXzWalm8i1i8B4jGchTrTuPEKCyUaJaNj17AwVrFixcBFWAt2jZ8zBf1Y6sq9j4hf8VIs886cP94tSBLrUSkERvmvrIqNSYwMK9qfdMqcwN5NlOa212r3XvqckISDvQ-Wx9k5_399MdtD-qpbbzINM_xbCJ2fUIKBJirdSijWybipTX4uv9kOG1cfnLNtAQ8bOfZQ1fTnjPzti9t8cxWniOpRSRxgStPk_ZF8UQaigXCi1QFNjnNvlZ6KEfn5lMKczhgrEJ27-PLQ2zK0AoIU_PZg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/YuwyI86ubEjUYinNdt0yfgmB6OgNIU8VoeG9TTzRu1xjG18qB9CfT_bxOH7ddA-Hdoy6bfSfQjeO5kIIccbwuN206yks8Fav3C5QQb8R5nJ1etjAwB3g2BIWu1NYEEEwqzcbFxeQHN1HG88yqzX4ct23pSuMuP-lmVgqoel7Ox4N3qK1UT8D2WN6wAwrF9aZiZ60NrISbNQEB8wOVClcmUv_hM9suR73TGt6jA1zMqoZa0W6w5W2rXbTyU6q6Xl9CGVTyO8udwR5kxQlU1I2CdCJhkhTRGU7mtyVnKK6rRa1EhJF9_ZBNNyi5lh_LHxDDJvx8pxCptksE6w3k0SJhw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Yutu — CLI, сервер MCP и ИИ-агент для автоматизации рабочих процессов на YouTube…</title>
@@ -76,7 +116,7 @@
       <guid isPermaLink="true">https://t.me/github/12127</guid>
       <pubDate>Mon, 28 Dec 2026 11:33:58 GMT</pubDate>
       <description>Yutu — CLI, сервер MCP и ИИ-агент для автоматизации рабочих процессов на YouTube @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/VKSjj77HS0_RIB_qoHA_YWFxWFFwOIdYMLQV2qXLHbhvzuKksjJe-ZkzZA0fIEH2uVK1JO7uH0ptvSYAZgTU59_L9uTf7g0NIFj3aslw-_sALkAPy9mu9cXn9knrMMW2qsEbUbvNHVbDSZ5gXd4M5mSl9FQ8kmcj5AIDi6UHRNYxKS--Fxdj5p7uVSLvmrlUdnuovNJX8AkBRNYV6lLV8kliqVb7lZwAN3OeeFTkzd85QfX5CObnfMI8ufGtUrSOuhVweZbNUaM108qLeaQ2VFYf-BGCQfP6gNlwSw3dT2a_D68Hk8TYOvlBepuydYc9QeF0aawCDGDoqnAXCkY1gw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qdIXnMOOhxDXcDSEkk6UI4SAShOfTvFD0ntB9WsZvtUlZsAKu7OKgLYNwuZJED1LQ0gvR4lEaAUyZ8Vx4Gv9qUIvl1QgveT33Sy2v_WDcrrvDrrEcDDVZyL9Os1lqom69Xh9Onk88T1I_JVABjExkpvI2RLi-Av4Q2fYtAY3euuDrXhm_KZ-3TOea-cODkDzn97IwnjS8edoWY5Tp8yU84SWW1qKTOt9zZ06hPQ-BxtXeuQOJselXuzeKhnhsmq9zS6_Md9I51ab0m2nXSTYLWI7iywjv-s2yQKmk-BbnHHw-t99Mcv6_q-nWqKggybPF1l6DbHMNRZqxQQNrw19eg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Docker-android — это минимальный и настраиваемый Docker-образ, запускающий эмуля…</title>
@@ -84,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/12126</guid>
       <pubDate>Mon, 28 Dec 2026 08:34:49 GMT</pubDate>
       <description>Docker-android — это минимальный и настраиваемый Docker-образ, запускающий эмулятор Android в качестве сервиса. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jDipIgfhdGFxfDrCfHA87vCAedHPdn_VcONmMouYQbbIrc6bqnih5rDrrMP5BzOPbdCHBjYK6YI69_g942GOw2sFe3fntGJEKGgzzvVWLC1opWUbB1ihzK9JsRlQZfYIyXxW1MgIWGKzHRAuythVCjdFnredXE1xuUfLMnApz9xD7s8a9kF6m0i7Ixo0V5viBocBbZltbjxp0HfLX_sLhh0-HrFAvMmLxSBE9Dlec8bupSfrmK1_7B5YZ3fWMP47jQ-DaPlxzz5LgczWLMecoTMsGRMazRj0oWOWFjSU_5wKkwqAkAh_1sv6AoLGKZOaDQGg5sYTZiVChEnEpiMyKQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/LAHDLnrHVrgYdGUSEqibyaELCDaCBBy2aNyTHjhf-8wPTUsbQDGNXcdScZ9eiS5036LpFXQ-cxbQrs71qTN_AZ_DE3PQtd32u6T9VVF2rwxHBV-Mvsdg3A1e2NTigbTT9uSo7cFdk8IXHcZUf8eqOLn1C4uMANO8zOAiKcwjYrF3f9_XWg8kpcop2Kk0K25AN4qwmKhcT-a5RaoHQbfOBmiiWogh1_6spQ6qH69xGp741OVHSDaYELbr5Z5D7kVeKlC4YVZY7wPxFQ80RhRbOhV0HScPXLp0AvBI8McyG7cIHtLZUNutayDvA_2MaRLGYu9T-prl4SjWUg8W_KoBYg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>MiroShark — смоделируйте что угодно за 1 доллар и менее чем за 10 минут - Univer…</title>
@@ -108,7 +148,7 @@
       <guid isPermaLink="true">https://t.me/github/12123</guid>
       <pubDate>Sun, 27 Dec 2026 19:33:54 GMT</pubDate>
       <description>Mgrep — спокойный, нативный для командной строки способ семантического поиска по всему, включая код, изображения, PDF-файлы и многое другое. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/udFtu_IbWk71ZxhTXMG9fhffKZVnMJCqBN9o3GBJ7InUTE9A0JeEH06wXr1u7-j_2Wdnm8EGMikS0sc6VSK3F7SRIJ430NS1JD6FE8aKcnkgFRqDh_XJI20W9leXIlpIM_VnLF1iSi0dteZUtCQ61SusfGKQTG84zelealGsP2Tf0h4pdGmS_8FyQMgJeHpS1Hn991OuIR8epWGAbmN6RmTPFGvdGuN4ZAT2HKGwgn-dJq7SSJwaQgRx6PEfgVaj6Cw_D4NfA7znIbx7LaMLIHg4TN1Oy6btsgi4DP7zEnlKmLQ23yHBHKuyutFxFoTlhLADVZp4K86WPgBegEMWLQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/IUKW-xrmrneyYdW5V3LWF6k9lP62wzggHuHq8Hcvy3HBgOlMatxk53j1jGeLxS1PyfjXv3vdqMYkM7sCVN-6-sJglZzGBaPI7PFuLmqfmkpVzJuRXC-dJoZe2sywhUGVehDEZe-NmcifqbSHWMMNL31TnJWQsjplVwS2xtNBzfBCL6EDQUwtyEN7C8GgwB7UX0UuTuhRKN30SeJhTYmwpDLiSyp_gGFbw8WKt9z16rW8pV5uLHrAsTTOxHNQIu_Diq7U0IQYNgby4ebI0NWQbCIKBtAplb93b6Rwvhiueer87eg34rfexhQLS6qwXdDhye_4lvATL2Oee7QBKFPMQA" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>CloudPaste — инструмент для бессерверного управления файлами и обмена markdown, …</title>
@@ -116,7 +156,7 @@
       <guid isPermaLink="true">https://t.me/github/12122</guid>
       <pubDate>Sun, 27 Dec 2026 17:34:13 GMT</pubDate>
       <description>CloudPaste — инструмент для бессерверного управления файлами и обмена markdown, поддерживает агрегирование нескольких хранилищ, онлайн-просмотр более 30 форматов файлов и подключение WebDAV @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PXckgo5bwUbG1MIg_SI9FM6L9XjfJ5UH8D078N5r4DZ-T8LTCrrO6qwF9TgurQqQ15tWGMwn7vRm_kQkWGuyLDGKGH1nzO5awzud467Y6xw5CIIEKYvKJbqAIWNZivpL-z_4lghtnVDgwp2te8CgQUuT_Ro5Ouib0LDlNX_k85zOUEgsGzWOllj-LAwLKeZ_k8s3NUodWG2GLrGT2AKPW4v0RG6o8rhQ-Ig3dr49hVgGrLG8ieOMAXimyWB_tL5VBPdzgDP9-748X0IVq8OwM3WwXRvZ6-VFMpK2FO5EeyIomi3p1Y-rGn7ZTjO6s5Lv8FXGG-g2cfz0GvF9ugLzbA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/HFbQgrXloVeayxIYwwxwOb6z-5phZ9UkkWud7kB0_xBZg0cb2Dbc6bF24vS9-O1V0ipWSM6yl4whiPnYf07OyPYJ6lEOhAYhQMzpqkf9CoPvOHIZmE9rlydLdF0A-HsMocQmDRXCgRrufZk2MH746q2bIZbQ8nkUugpp9gKmd7dPG8zox4B9gatIbhZbbpLjvLOAth2e7utBHboDyJJIyJ9wlfNQagdZKxOKLqbM-OTr6fVSBNUiwO3Llq1fH1g_3Xwio1I1czRqWUaCI8SCZUyfRUh4NWzqNIdoMDhlbVb80BiTeTZ25vPW5KVpArz7FP3VubkF6TR-dO78H37Bww.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Logo-generator-skill — профессиональный генератор логотипов в формате SVG с высо…</title>
@@ -124,47 +164,7 @@
       <guid isPermaLink="true">https://t.me/github/12121</guid>
       <pubDate>Sun, 27 Dec 2026 14:31:14 GMT</pubDate>
       <description>Logo-generator-skill — профессиональный генератор логотипов в формате SVG с высококачественными презентациями. Сгенерируйте 6+ вариантов дизайна на основе характеристик продукта, а затем создайте потрясающие демонстрационные изображения с 12 профессиональными стилями фона. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eSFOndaAFO7J3Rq_JBbvUgMd7NF_HvdHMYgqojTRDf2EqTYNleKpZu72PZbp3RS6SE8qAse4j9hO0JbPIph6vjzLmTxWWq7CEQud-W1ULuMGLO5RJVYiSg09pqRJNyskLHwhflbOSeqOq_FSnFth6KChq62WWM5NIWbZQhr7HDpW8YiZxfOBn1PGMv293zaIX_SgPx20Cke4b3OsN5pZiCmAhDHG8HH4ptVIg0nhLJ_BMncmKdJQe-za8Q5tKWIUL12UUMysJjlTAjo5lfJCmgiQNwRPwvel001Mdyozp0eRU_csta8kGW5LcxV-5ni7xGFBE3mfxK91QInCN2jZjQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Claude-usage — локальная панель управления для отслеживания использования токено…</title>
-      <link>https://t.me/github/12120</link>
-      <guid isPermaLink="true">https://t.me/github/12120</guid>
-      <pubDate>Sun, 27 Dec 2026 11:33:54 GMT</pubDate>
-      <description>Claude-usage — локальная панель управления для отслеживания использования токенов Claude Code, расходов и истории сеансов. Подписчики Pro и Max получают индикатор выполнения. Это позволяет получить полную картину. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Jj4lJPTJdV52bdI2r0HHZHXcCs76-hMg__3bSVlrEfMN5JKQmryCy0fCVceE62EwfWSjZ__nPEHESw_HX1ehEJVyxv-7OrQT2mmmZiG-Ksi560nMynHkz8oV3HdSh5TvAMeSht-HD986hsEL0SyoLyrvoD2ZH9lwzGyHha8YoWXP4215LkzAflsLLGwYJuwFjGAqqIPsPaN7fCzooadbermaM7vmZFpZGenoHF0gsGtV9Li3UL3Rh2pDQcdIc5mZw0xTzakwn4hraHKblGT-JMAeIevW7uV1nXlZ6RqnkxVoxW7iKHkTSGW3oue-8c8w-FtycGLQcs_JJdk9kmBDHQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Open Wearables — автономная платформа для объединения носимых медицинских данных…</title>
-      <link>https://t.me/github/12119</link>
-      <guid isPermaLink="true">https://t.me/github/12119</guid>
-      <pubDate>Sun, 27 Dec 2026 08:33:01 GMT</pubDate>
-      <description>Open Wearables — автономная платформа для объединения носимых медицинских данных с помощью единого API, готового к использованию искусственного интеллекта. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CsQO-1m1VkxZHrxBb-DIw_9YSWD1JhwaKcqreBab7nb2ezx7KjewlhkXv4O1Om2KLmFbFLuJb8rHbtqkFWRZ9AC9y19iei67UV-Ro33UZJ9pN6DDaUsXQ0IjG-eXq_1gGzvzdeawMrCI5RPTK1KM8bple5ShsLE4rTl-MmNiu9Jj0A5cZQp1v-If_gYbE5LlWcW1YycN0Qtiq9Eoes06cp-lquPqFnD-DFrHP3Gj8sC2gKnq7eqWZiOmMhDWujKMdPfUA1ogJe3xWLJwrUK3PWE6ybGT_FeSmXl9tMzoS_JZIg_F5QYMm4TN9C4am6N5YgMOM9sysG7sEQ8tZjueuw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Dashbeam — бесплатный инструмент для передачи файлов с открытым исходным кодом, …</title>
-      <link>https://t.me/github/12118</link>
-      <guid isPermaLink="true">https://t.me/github/12118</guid>
-      <pubDate>Sun, 27 Dec 2026 05:30:19 GMT</pubDate>
-      <description>Dashbeam — бесплатный инструмент для передачи файлов с открытым исходным кодом, использующий возможности передовой одноранговой сети, позволяет передавать файлы напрямую, без хранения на облачных серверах. Зачем использовать WeTransfer, Dropbox или Google Drive, если можно надежно и легко передавать файлы напрямую, со сквозным шифрованием и без раскрытия личной информации? @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cRDZGuQpamRl4M2OkUq2MR3fTV13lnKu_p_LsQq_H3ar4zLzG4W97lxDu0dkkmTgBSV34oFdw2l9wtFGJ46YkObL941hxzKAHqXofEQbf4GsYxE0Zilfkx4o0cB2MzzjuGmTb7jtGmIZtF6wHS387MFRAgvHxzzBbXpJJgZPOa5RQcO4i9olSa-xTc-0gCXoNhHBVH9NDbwziBeGVodcKHQPfKsKwAKigG3xJ_ukDFFff17Y-aYO1ljSIFbyzx7lQWYFAYQRUaSW-upmOUnDl-YqHG7u05I3ULJeNEzvp0AMNTwa-zDfFMvEeUhPSdmMzZaZ7uBdnVd9M1IlCS5vcA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Free-claude-code — используйте Claude Code, Codex, Antigravity, VSCode, Pi и Ope…</title>
-      <link>https://t.me/github/12117</link>
-      <guid isPermaLink="true">https://t.me/github/12117</guid>
-      <pubDate>Sat, 26 Dec 2026 21:45:13 GMT</pubDate>
-      <description>Free-claude-code — используйте Claude Code, Codex, Antigravity, VSCode, Pi и OpenCode (и 6 других фреймворков) бесплатно (более 1,3 млрд бесплатных токенов) в своем терминале, приложении, IDE или на телефоне, а теперь и в браузере с помощью нативных браузерных сессий (мультифреймворки + мультимодели), таких как OpenClaw (с поддержкой голосового управления + в соответствии с пользовательским соглашением) @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/vAcaNhylQ6gfaysf12Yek9cVESDWRGAR_UtdYRqkfrMMbHB3wGn6HWCDVt9rwz1B8BIz-NkAC26j04yIBmLXua_hdgEwlL8WPMoqOdPY8kSsoMolDe2n7QchzRvVM5bKnM2-H2fbGvanygLAhQZ66RbLRUxPRmDMpkMxqkyehHpEPLUwUbapCE0Isx2vBW1Nx9byTIyIQZOOoKe4IinYW860wtdN_OqhTPsZiWBNraIIspA6-kT9Wpo8ej_R56650xjkPONZCe3XhAaPkiA4yJRjY-Cp9XGNe29PRg0PLuPWTDF3mqUlfLo65lR47nTpcYtpl0nvgayzNloJTYuyNQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Claude-code-video-toolkit — создавайте видео с помощью вашего агента по программ…</title>
-      <link>https://t.me/github/12116</link>
-      <guid isPermaLink="true">https://t.me/github/12116</guid>
-      <pubDate>Sat, 26 Dec 2026 19:30:28 GMT</pubDate>
-      <description>Claude-code-video-toolkit — создавайте видео с помощью вашего агента по программированию: сценарий, озвучка с помощью искусственного интеллекта, музыка, видеоклипы и рендеринг на моделях с открытым исходным кодом, стоимость которых составляет несколько центов. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qURY2Cgeh9HP7IQXORla86G1R0w_oy1x8hc-XYLwdyQ-5v36J8MCQK7Dc5oym2UqZRJOu6rVqzrVPS2FJSwLqgN2hh-zjeSn1SQVimwWg7rPbUbpyT-_XSUH50fUZziCCjI_KBlVePL5ngHQ9CSIDI-DgsZDjjNyw7LxZN_JTnr93h5x6uEjq_Tzz5yWy-rsMHWAZodcng8AO8RjLt74G1gHaAhLPI6gJn1d2AwP7GJ1Oc3S_72mJhQeSuZMybjo9d4QNNE1lBiltuej5_3-O-YzymWjYtHjTn7ihywP_GB5q1j3F1LoWEHimpijsGDH4kLUEsdZFMEOkigVxYL5hQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/heGPTC__fWRGXtkTft1BNB3wfStR6STA4UNuZVYgr-KbAVaqUqM0Pkka4cn74xighe7SlE3tpK-PIXv86-jVM6XbJWskwCth1aRreVwzrREM-C9DZdHY1H8KNE9a8N4j5mFyayVqdJvgYDV82wKITv9xA8ius-XTLC7QD80K4AZIKJ7kHQHah1KliLzcZLwcFY5g68O40Gb4zPU0fuOlb6XFdXEDcE9t-ZPTkvhgbXxCozkPQhm_FuBqTy7uqNrdKbuzkqOWuCxBGSNcSITsU2vzFLKWrZQugD19EalJ6QYZN1-BLb_qZCJA5HdEZ4pTq1pkH-HQ3o-bOwhJBXLg6Q.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

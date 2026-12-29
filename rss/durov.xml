@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/durov.xml" rel="self" type="application/rss+xml"/>
     <description>Founder of Telegram — official channel</description>
     <language>en</language>
-
+    <item>
+      <title>Telegram’s TinyASR is now the #1 model on Hugging Face across all categories. It…</title>
+      <link>https://t.me/durov/585</link>
+      <guid isPermaLink="true">https://t.me/durov/585</guid>
+      <pubDate>Tue, 29 Dec 2026 14:21:09 GMT</pubDate>
+      <description>Telegram’s TinyASR is now the #1 model on Hugging Face across all categories. It’s the best on-device speech-to-text model in 75 languages. We trained it for our apps, but anyone can use it for free in their own projects 🤝</description>
+    </item>
   </channel>
 </rss>

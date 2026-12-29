@@ -7,6 +7,38 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>موقع ضبط آموزش برنامه‌نویسی یا طراحی، خیلی وقت‌ها مخاطب نمی‌فهمه دقیقاً چه کلیده…</title>
+      <link>https://t.me/repofa/1536</link>
+      <guid isPermaLink="true">https://t.me/repofa/1536</guid>
+      <pubDate>Tue, 29 Dec 2026 15:11:56 GMT</pubDate>
+      <description>موقع ضبط آموزش برنامه‌نویسی یا طراحی، خیلی وقت‌ها مخاطب نمی‌فهمه دقیقاً چه کلیدهایی رو زدید. ابزار متن‌باز Keyviz کلیدهای فشرده‌شده و حرکت‌هایی مثل کلیک ماوس رو هم‌زمان روی صفحه نمایش می‌ده. توی تنظیماتش حتی می‌تونید تعداد دفعات فشردن یه کلید و رنگ کلیدهای ترکیبی مثل Ctrl رو مشخص کنید یا نمایش رو فقط به میانبرها محدود کنید. موقع وارد کردن رمز عبور یا اطلاعات خصوصی، نمایش کلیدها رو موقتاً غیرفعال کنید. github.com/mulaRahul/keyviz 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/B1P2lHrOyASqYTomQQlpinc1bzBiulr7KbNZZtllCuOLEw2WfuLTF1Ia-mpVvBjB950AYGXq4PAtbyuKStkKT2RaTAgPpt23oHliZBm621t45VNg3PIh0AXQgPCPC0JvUl3GVfV8s1CZMWKI55uQSdLp7RFEI8ih_683C2DogSZOo3kql0YXBQb1Wg_KOq2woDpzAvR44hLKodNXlhljGfG17TIl6QtLd6PSgqOt3nAhur3kMZZgwke7vrpNMboesQ3Jo1JUaEGphAmJt_ZpEBhIjQRmDswTHs4xEjjhTjuu73ccfTkAQZEdtOJV75DvEdwsJ60Wmc36l2ZdStnLOg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پروژه Pulse یک دانلود منیجر متن‌باز و چندسکویی ایرانیه که با ترکیب موتور دانلود …</title>
+      <link>https://t.me/repofa/1535</link>
+      <guid isPermaLink="true">https://t.me/repofa/1535</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:02 GMT</pubDate>
+      <description>پروژه Pulse یک دانلود منیجر متن‌باز و چندسکویی ایرانیه که با ترکیب موتور دانلود چنداتصالی، تورنت، دانلود ویدئو و ابزارهای متنوع، امکاناتی فراتر از دانلود فایل‌های معمولی رو در دسکتاپ و اندروید ارائه می‌ده. https://thegreatazizi.github.io/Pulse-Download-Manager https://github.com/TheGreatAzizi/Pulse-Download-Manager @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/hgkREgPjdk424762Mh4RKbQQN_Nlg_9s3djMKoljFwkInPNXQJigFJS8VKlRwqL2DcNOggeyu-Dqaef7Lcy_7quUVkyRxLWJr4YMY6XCO3-csqfRKLjYjDfHQVlmtX8Yoa9obEyGh9LVDjzApZiu0dokPCmkVkXUURV3ck4Vln9LwlqU62boP0jWvxxFxLsq9dyT5NG_lCE1rJS2OtZcLpMdfbOUeY3_aSDzckFQbKIUyjcmKRk_yi9UtwrTzoKOyXZML4w0DWRje7mcYQPeFKMTLI_qF6Y8csoCXfIcNgEDCPDR37sSF_F_shvNuIr1gdJtTadhMMTjOLen039sRA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>سرعتی که روی جعبهٔ SSD نوشته شده، معمولاً مربوط به خواندن و نوشتن ترتیبی (Sequen…</title>
+      <link>https://t.me/repofa/1534</link>
+      <guid isPermaLink="true">https://t.me/repofa/1534</guid>
+      <pubDate>Tue, 29 Dec 2026 11:57:46 GMT</pubDate>
+      <description>سرعتی که روی جعبهٔ SSD نوشته شده، معمولاً مربوط به خواندن و نوشتن ترتیبی (Sequential) داده‌هاست و لزوماً عملکرد اون در استفادهٔ روزمره رو نشون نمی‌ده. ابزار متن‌باز KDiskMark برای سنجش سرعت حافظه‌های ذخیره‌سازی در لینوکسه. مثلاً توی تصویر، سرعت خواندن ترتیبی ۵۰۹ مگابایت بر ثانیه‌ست، اما در تست خواندن تصادفی بلوک‌های کوچک به حدود ۴۴ مگابایت می‌رسه. پس برای مقایسهٔ دو SSD، بهتره نتایج هر دو نوع تست رو بررسی کنی، نه فقط بالاترین عدد رو. github.com/JonMagon/KDiskMark 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/vkaU_6Ehu4MqfEqmXTRdokZEpMqY6E1GSow_DFkyrmF5cBHfr-upDIfkteY0GhD3onB5zyu2pKWoIWunB8tE7FWJD121cQ2FDUONElrXi5bjYCktCChEqT2ue3d6ST0r0-zetzPdH5A4n8ym_aen0o0zdFBIOoaxumisLDdswcD-U1EVu-mTuNKrPgaQsy4X62fmKrFUIYQs3Abn4tddU4GKtvSviOa82tQEwdNYNOHj5BF0oU0iXhapfdGlQ56PZZFVrRUamrV_am8ibZwMh1eDmfeEuO3gJaw7Fvs5WxHEwXU0XFaq6fO6EkUojv30N-LECpgtZUmbMAnXfky3HQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>بهتره قبل از اینکه کاربرها خبر بدن سایت از دسترس خارج شده، خودتون متوجه قطعی بشی…</title>
+      <link>https://t.me/repofa/1533</link>
+      <guid isPermaLink="true">https://t.me/repofa/1533</guid>
+      <pubDate>Tue, 29 Dec 2026 08:40:33 GMT</pubDate>
+      <description>بهتره قبل از اینکه کاربرها خبر بدن سایت از دسترس خارج شده، خودتون متوجه قطعی بشید. ابزار متن‌باز Uptime Kuma رو می‌تونید روی سرور خودتون اجرا کنید تا هر چند وقت یک‌بار سایت‌ها، سرویس‌ها و APIهاتون رو بررسی کنه و در صورت قطعی، مثلاً از طریق تلگرام یا ایمیل خبر بده. توی داشبورد نمونه، نوارهای سبز و قرمز وضعیت سرویس‌ها رو نشون می‌دن و نمودار پایین تغییر زمان پاسخ‌گویی سایت رو نمایش می‌ده؛ حتی وقتی سایت هنوز در دسترسه، می‌تونید کند شدنش رو ببینید. github.com/louislam/uptime-kuma 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Gzi1MEvRc_FrY0C8_bBdRNkx8fThijPfoIqUG67jyNTuH5p0xwQAYEh_i-j3ttRDeA-9N7krnSuRM742uAMHQEHvBL9JYZN6s8B5oJq6VEvHFq0u00kBMfnebtfLhoVnkArdpu9Io1eCJd3lPBWotpT984BxZH6NJEBV5iWhvw_RB54HfZC8y8EV751b0jmijlKTGg6l5SSp2MCNezsog8x5xmMMuCqbeC8BnBr1kDOXOzMngwzRRTyNSKSoqUVqcMkhzQLIglxop51XmKqezaTd8I6xj7cjdK3gCqV6oa3UFWDSxN1ZqojVnMaVnChmcmUXZT6FMTfvHpfbtd9EiQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>ابزار دسکتاپ ZentraDeck مدیریت کامل سرورهای لینوکسی را تنها از طریق SSH و بدون ن…</title>
       <link>https://t.me/repofa/1532</link>
       <guid isPermaLink="true">https://t.me/repofa/1532</guid>
@@ -27,7 +59,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1530</guid>
       <pubDate>Mon, 28 Dec 2026 15:26:06 GMT</pubDate>
       <description>یک اپلیکیشن اندرویدی رایگان و متن‌باز برای تماشای فیلم و سریال بدون تبلیغات و بدون نیاز به ثبت‌نام است. این برنامه با Kotlin و Jetpack Compose ساخته شده و تجربه‌ای روان برای مرور آرشیو فیلم‌ها و سریال‌ها، مشاهده جزئیات و پخش آنلاین محتوا روی اندروید ۷ به بالا ارائه می‌دهد. پخش‌کننده اختصاصی مبتنی بر ExoPlayer، انتخاب کیفیت‌های مختلف برای پخش یا دانلود، مدیریت لیست علاقه‌مندی‌ها و رابط کاربری مدرن از ویژگی‌های برجسته آن است. https://github.com/DarkNamaTv/DarkNamaApp 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fqbnxyw1buwbQ4yIO-mkkPAXcuV9ZGE758k2lgmyX2C4hZn4AGHqyKpTbsc3R3Nb9SjaJBhsm2IJoMeCzKgNlasTwu_qiLMq2s1Gcipu_8w0Mhf6E7ZlCcju6rqxPcrVkJnzqDhF7574DmbbPatbNmn3NQvmo_9SSg4fjMINr-M8nc5HNAcgD4XQ8AzwPjm3UMDPTMD2GHtlRvANWsImYFe7BWakNR-MeFd37Qu9TZeZ6maRyJK8EUI2SrlWXMIWHI965EU4O9TLNs131hqNfyvegH5glINfb-Q7ytp0fXLWCez9XiTWbSJDGdVcvdkj_DZ0RaFuvWXhaXrEpvmIJQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Hkbw8bs7349qOnp2Er1JrMi1D1CstfknS0odbiQrt0p8UiLKjvxgk3oUXBQL7Yv10pvRHfHP5CxBy7eMCetDropepNhgXzYwZkTzYR0BqbY5vmnrbeciiRZExrWMtDXMh9w6CdFEzrocuZfU8Sg0mriNhYoWg4Ayw1JbBLpDiG9cTF2FcjKjLnfkwTumNqy2_R2GyCwzIQ4ES4XQg_LeK6LudmqfCvSoaOQCJeC5yRzr2p7Bn4QFY1kCdIdTP20HC-Bf4vZ4rXCZDjPEhUiRymD-witHK888ILCWqQ6bKCOly5aRkoXcQuQeLs939388cYx4D0rbjWia29wUrsHpiw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>مدیریت دانلود متن‌باز Mister Download Manager جایگزینی سریع و رایگان برای IDM اس…</title>
@@ -35,7 +67,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1529</guid>
       <pubDate>Mon, 28 Dec 2026 13:59:35 GMT</pubDate>
       <description>مدیریت دانلود متن‌باز Mister Download Manager جایگزینی سریع و رایگان برای IDM است که با زبان Rust ساخته شده. این نرم‌افزار با تکیه بر معماری چندنخی و هسته بهینه Rust فایل‌ها را با حداکثر سرعت ممکن دریافت می‌کند. کاربران ویندوز، مک و لینوکس می‌توانند بدون پرداخت هزینه یا نیاز به کرک، تمام دانلودهای وب و رسانه‌ای خود را متمرکز کنند. پشتیبانی از دانلود ویدئو و پلی‌لیست از یوتیوب و سایت‌های مختلف، دریافت فایل‌های تورنت و مگنت و پشتیبانی از استریم‌های M3U8 از قابلیت‌های برجسته آن است. رابط کاربری روان، سرعت بالا و آزاد بودن کامل پروژه سبب استقبال چشمگیر توسعه‌دهندگان از آن شده است. https://github.com/anefzaoui/misterdownloadmanager 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/d4zpwP-46-sKj_IPU1tQoWm-zxPNbwbkmumWBjWxAjk6wNceoxsBIbau5594QVuxR01ZLGeGhvfPNP3Eabk1daaSU_imZLNlnHx4Y_3f9xj8gdRhnagJJuJ_QNeAjUSBQ3FeXW0anKWudn05h0lkyA0KYT1GrTtnyOecgoaU5lAANpD90dq2YguUL14OWhg6YrLqjikQlIGL9mipTAecADkCNnIXzTC96op2lAcYURjyqPeBMHV4Y2A-eiYDPIVAANryjXgv-kKCN6aGip9MmnnN3oPE5LBx635XONThmbIYzkayDWDOICNt9kodBaUDRYL0YKRVn-xMvjtcmoTJdA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/b1HSShVf4P7dklXJoWiNvANMksoQK6VCx5vusfPHdTCBcFma_2d_37KpcfbAgIeEOqgcKeaD3qLC_BOebuOV-oYpff6yQGrpGvVOpkaNGrJ4TvlQsRKk4DYxIL-cHK-8TD6tNesSBowBodeH3TwT-r8SAL8NvlWigAISLa-HVZDSlbeoIXG5S0ddmIwP0czBAfFemnfSGQEFT7a84Ard-q7n6JIQpukYmvmT0jPX6GfCjFqIbsKGWMPDVUli4-017DbEWJHHKhKibgPDeA-_NNbjgZtmVtTgL6r954iDHmQfmNmMrcDWVINY4b0LKc8KrUA9TZZmjpTYuRJ4iU5XKA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>لینتر ایستا برای زبان Go جهت شناسایی خطاهای کوئری‌های SQL پیش از زمان اجرا! ابزا…</title>
@@ -43,7 +75,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1528</guid>
       <pubDate>Mon, 28 Dec 2026 11:14:46 GMT</pubDate>
       <description>لینتر ایستا برای زبان Go جهت شناسایی خطاهای کوئری‌های SQL پیش از زمان اجرا! ابزار sqlcheck هنگام کامپایل کدهای Go، کوئری‌های ثابت را مستقیماً در برابر دیتابیس واقعی PostgreSQL بررسی کرده و باگ‌های دستوری و ساختاری را پیش از رسیدن به محیط تولید شکار می‌کند. https://github.com/adel-hadadi/sqlcheck 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/vliFpNRHPOBnWeKnN3bWUISW2Wa05gi6fMvrrx0vNuPj2Nq7AC33PkI1QO-gq79eTySoyg1OVrwT30pUfDkM4pz402HGrrfzNLzv704AnlwMSSh3-btqrLDv-686JZs5tfucwmO70MfG38lzTPYrc5eovQU7ySZ6IowaVjFxFG4P2-iof3scUwmeVV-qNoKMbNF9zDKanVB5u3CWU9XaSKohqfRMhwuKrcjzIXJtrZ1nJiJfRIIqPbKLrigTk_UHi1n_102fD6sp8alcsL1FLJZSpALUS-zBptKrHDMZ_-UwRaKBIOBPsiD4--cXptYVYctF8qgZB1K-fCIZn4aUYA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/sNf-KziZf2LoPHskQqPPXrJWY61tFQjje4VgDZLzYRM5PJKbelu69kupdAe1us4wn6wH12OWSq4W4TbwJPJX9weaaBFoFVUZa3glWny-9Wy1NH3N8H6aNF92ZQfthWf4zdxT3W2LxtYwOVFjntX-Py7mFsSwppLsF2whVOcbajBMw1hosVUJJNojO47_uBUPaFTydkGbokhnd2ESEil_WXmEHBQIXv9-ACHhbkkPUWD5jgkuNtWJQbv7V4m-WtcYFJiyZvDXjMgQwj5Nj1nO-Kr5Qswm7t8ujH-Ph3325HOF-P_kywdPHdiuoQCsUGDjSp3MuSeQcRdtbDTS01gaQw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>آینه (ayeneh) یک ابزار سریع به زبان Rust است که با انتخاب بهترین آینه (Mirror)، …</title>
@@ -51,7 +83,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1527</guid>
       <pubDate>Mon, 28 Dec 2026 10:33:31 GMT</pubDate>
       <description>آینه (ayeneh) یک ابزار سریع به زبان Rust است که با انتخاب بهترین آینه (Mirror)، نصب پکیج‌ها را بدون قطعی و خطا انجام می‌دهد. این ابزار سرعت میرورهای مختلف را بنچمارک و رتبه‌بندی می‌کند و در صورت بروز اختلال یا نبود بسته در یک میرور، به‌صورت خودکار سراغ میرور بعدی می‌رود تا فرایند نصب متوقف نشود. پشتیبانی از مدیربسته‌های pip، uv، npm، Gradle و Maven و ارائه هم‌زمان رابط خط فرمان (CLI) و محیط ترمینالی تعاملی (TUI) برای سرورها، داکر و پایپلاین‌های CI آن را ایده‌آل می‌کند. https://github.com/pasta-engineers/ayeneh 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/seCQ7trNLx8F_NYin7XYcHsN3c6rZeglbtvYksnPVXuglq3VL5bl4UgOJfm-McjeEPwjRfiQXrmwEz9e3BJ6AilM8UGHj2-om69LVi8cN1riJjIUvouRAUphj8jGtyzUSrK7hn0NAvsHq1A1tFtYyeTu60XXbHVACP-lvqlJmnSLkAeDB-qx-FpKA4nPQPOdpQeyc-vbyXtB4lm6z2l1pIdC2SJFthKAU1kdUxemJr28m-GBDr4T0LgOE-aazFUCe_csPWdw7A43WEwc_eYKonsfX0aMte41miqW-adgsxehIjVpiJNYZdqJA9nkD4KyDPqCL8UVIZjFK6PQX-EfQg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/bqel3Rh8DRERHRlOlg5BIMvMGHnjINPcGsY49kzTcI4ueRlvKLwPnxTKOPjPXwG8ehgRGqKOQVtx6qrWPagy5MCPR3civ2DPDHhIpsoQrr0b-szSoI_DNiXCoX1ShZeTF2_yBX1dbIEfkQjONWpYZhumsu8Mot202l0EaO_GsBW6NnfTKX5RntQKgw1afGRqr0u4t0Ey_mFhCS7UemAXC4ky9BwdfU9mSdUav4bne-13Q_UcuTtQQTMOnq-HT6Ok4xVbmxHUZoYQ_3C_pJzx0JGsCaD8vcQHmhvhIGctRCxc1LXNtBP8UnhvhflpOiv12yJG2EDri3D_AnVSTwah2g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>کتابخانه سریع و کاملاً آفلاین تبدیل دقیق متن فارسی به فینگلیش استاندارد و اسلاگ …</title>
@@ -59,7 +91,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1526</guid>
       <pubDate>Mon, 28 Dec 2026 09:50:48 GMT</pubDate>
       <description>کتابخانه سریع و کاملاً آفلاین تبدیل دقیق متن فارسی به فینگلیش استاندارد و اسلاگ آماده URL. این ابزار بدون استفاده از هوش مصنوعی، فرهنگ لغت یا وابستگی خارجی، متن فارسی را مطابق تلفظ واقعی و با حدس خودکار مصوت‌های کوتاه به حروف لاتین برمی‌گرداند تا در تولید نام کاربری، نام فایل و جست‌وجوی فینگلیش خطا رخ ندهد. https://github.com/amiryxe/farsit 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/kBe6OJMm19Pr0dzY5HKLJ8L5UzCxae8-aLAD3lbAaJjRZcIyNIIGao6SJZZCMFLUqRx-Ima78OcTeUT4rH1pYCuRfNDw2S56pWsnkz_lSn6PS6h0WoRcq2QF7n5ghMVErRy9-tWXSV6LY7LCASgFGh3fiVNLYhlAV4UJHR-ySccWUr-7NqFtv7fZYoIyNoKyqp7fcG3y3tdYsly5hIjp3x3amCagqXk5TKVmYP9nT_crIiHEY2uidHeu7teixu_uxkIeZDELUhjtmgJQ5tvdyXuK2pmy_GBI6NbwdQzEpuWKQjivASEvf27OpKin10uwjECqapvZmw6b9ZTUq-87Xw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qP5CrbFvCk9LK0b_2J0HgmU1Wf44VxNHekbY1mHZBMNYZkKyM-I792w7eWqyb_p6Tic75sPAZ5NHM64u0ohb3SZ1vOZ796ApADlun050fSDLxTqwssSFQu-euNUCQxc7aSi7_enbY0ZvygqQY_oPDdLcu0vTJeeIWOMbizmbfaBMQavyy1YOupJSuxXOL-PKneQLykzVQ3GdyqOKfjyY_Vduc2u9y-JER-ajQ6IeHbfn0eRL1VUne1kPHpLLIiBE6wwSNrdqVdTRgAccWZQI-1a2Uqc-bxsmhJRXVkrhgzYhyCVAjX3hJgN-93cWtUwdlMlzCdxWl74a5AtAd44Fkg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>اپلیکیشن دسکتاپ Plexo با ترکیب هم‌زمان چند اتصال اینترنتی، سرعت دانلود فایل‌ها و…</title>
@@ -67,7 +99,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1525</guid>
       <pubDate>Mon, 28 Dec 2026 09:08:20 GMT</pubDate>
       <description>اپلیکیشن دسکتاپ Plexo با ترکیب هم‌زمان چند اتصال اینترنتی، سرعت دانلود فایل‌ها و تورنت را به‌طور چشمگیری بالا می‌برد. این ابزار متن‌باز اتصال‌های موجود مانند وای‌فای، اترنت و اینترنت موبایل را به‌صورت موازی به کار می‌گیرد تا محدودیت سرعت یک لینک تکی را برطرف کند. Plexo بخش‌های مختلف یک فایل را هم‌زمان از مسیرهای متفاوت دریافت کرده و در نهایت ترکیب می‌کند. پشتیبانی از پلتفرم‌های ویندوز، مک و لینوکس و رابط کاربری مدرن مبتنی بر TypeScript از مزایای آن است. ادغام ساده اتصال‌هایی مثل وای‌فای و هات‌اسپات موبایل، آن را به یک دانلود منیجر سریع تبدیل کرده است. https://github.com/anmolkapil/plexo 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/WNFVZ08115EgQad9vC2uD7gsEmJmWmb-sw9ogDx8CUZvokeM5xXA8g-kyuDRSrKBucEpFSI6Bb20Q_Ud5ODhiDG_5ynWQbN2Jw4sJr8tHFZHnScZDw1tmSqX_hNJuqFI4K67kaVbnqUDdqbwaOpe8NoQzwNJ5VZ8zK-7O5fLbpzdPPtCPBxb6u7IAt1GRP1SK-V6VgkHIDdpDXaNzJ1SQEa8emrdK7fj43Si2Ry3GytLN42ppt6gs6nmH18N-qfMUdSoIEGnlULZZ2amrUOMevCfoNP674xwVYCO6ZY0yH05D5q07wY8YLryH3L4rP3aTzyZVD9RfgSUBHl2BrCbkg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/TQMaUAvKvuFe06gFU6VmZoxGW20pXxH4j3vHI3h-uBJS-ij8KZyly6O3aMLEVJwulE4OROAQKy5OdFYyJ0rAVZOm_8qVHsWdIaDzm7FcnfaVSzmfX3fwonXcyG9Ynrv1kl9sZkAppCozLelaAu4AU-_dPFgnvtwdXn2JT9qF83nvTfPKUcbPasgLXbsLKVzmqoj70WZQ9tFyHLWRRryLHqEI1ua07NqsxfNSJvXBTmWj6QulRjY4_XokIa9BxhrM5QSv67VNQiwyV6RpYO0cGWRckV12quBvI3Jil787xfs_fnpkGuK7uTNIpFyTcNxLaoOow1bN_pVG430MxH_bsg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>نرم‌افزار Network Checker مجموعه‌ای از ابزارهای تخصصی عیب‌یابی شبکه و دور زدن مح…</title>
@@ -75,7 +107,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1524</guid>
       <pubDate>Mon, 28 Dec 2026 08:07:10 GMT</pubDate>
       <description>نرم‌افزار Network Checker مجموعه‌ای از ابزارهای تخصصی عیب‌یابی شبکه و دور زدن محدودیت‌های DPI را یک‌جا گردآوری کرده است. این برنامه با تمرکز بر شرایط اینترنت ایران طراحی شده است تا کاربران و مدیران شبکه بتوانند وضعیت دامنه‌ها، تأخیر DNS و آی‌پی‌های تمیز CDN را به‌سرعت بررسی و بهینه‌سازی کنند. امکاناتی مانند DNS Hunter، ویرایشگر کانفیگ Vless، اسکنر Xray و Akamai، بررسی SNI Spoof و انتشار نسخه برای اندروید، ویندوز و لینوکس از قابلیت‌های کلیدی آن است. https://github.com/mirarr-app/network-checker 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/kqh4jGnsc1mhkr8r3U2vIiermPcreiZevdDGdpi3bVUKKDsI84u10GoYTFK-3ye5ZX79jRb9LR4jIoPiAblLUOdGPecTMTbohclxZMBRn4RaaeAAd4cD5-1-CJQarUYbkNIrYGzu6hPMxB_hFNiJJbdHy6BxAXFBVdu6i0qwM-LbMjvZh6G4PDBUd6Er-bUdM06CHFuO4CNZfI7JaAsS4YZqiUHMo9b1b3NvQZkYN_HjnyQMEtEANiqpyIFpwPWfO_li11fjgJ9AYOf7uK7xERC_NuVH948Grok76xRh4ELos97ryUk9sCsMwhupb7rAxJbnUOiIEwNnyJSNqXbBSw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/NBhRoaYSNkV5KEz7AVX9l780saikr6OigVhyaK39w9zmz8TICN4HtiYyID8_mOUo2gkIvYTafsDjcpbhv90_iK74LvFO6ONlFRraHbI9O47jdcnc1uhoWm9m4r_Y6M96sljVnLS7gDx5D844Q01YBbWtbhuoaZB-s8mydj22mqg_7TBKP-bsz2H-XQwxxp7pMdCd_sPlwmGs_PpxR3Qj3u5i7dyJ81KPhPRzRMzZ47f1mqRxnwyzwbOFlTZ85_BPV2LQ9WMziVbOYCiC8rD_u0LSkpy8i_1c5ZOmQVldHVlGH89WD5HAEb2mo2e2HK8E2xHo6rE1GU83o_LEh4dsaQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>DNSveil یک کلاینت امن و پیشرفته DNS برای عبور از محدودیت‌های شبکه و رفع اختلالات…</title>
@@ -91,7 +123,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1522</guid>
       <pubDate>Sun, 27 Dec 2026 13:49:02 GMT</pubDate>
       <description>پروژه روان (Ravan) یک اسکیل متن‌باز برای AI Agentهاست که متن‌های فارسی نوشته‌شده برای مطالعه رو به متنی روان و طبیعی برای گویندگی، پادکست، ویدئو و ابزارهای تبدیل متن به گفتار (TTS) تبدیل می‌کنه؛ تا خروجی صوتی کمتر حالت ماشینی داشته باشه. https://github.com/Lockedindev0/ravan @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/g7voLgNht6hQ1BQ5mowPalsrHg7nzggaKdTKJoU7ZfVszacwzDgTt5VSNVthDJswEPE6Judqo6vYMLN5uOEglC57tP9669iea-VNeERMm8cz84zMiNgxChNZxlcbkZI_4U0PbG4pF4B17eXT9mT_TjcxZRdgVGtGxnrzCToIi3sYtKt3U8jzaqZEoZtdMTDd6WzS0HET_UveVIYNdRDehEQPxRH1eiYJ2bZRRkzy7AEFND0SJ4mCX8WktO4bC6gDBFaDYSu6UExIQy0WFKSX8vtV_BAOxFa-RSCSCg-hhRnx39lcV_qUSIxa4OKQMq4VNGeJCjMdqKDLMRPgBXK9FQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/AZAOST6f4ZVWS0ijZjd6kE9I-GQSx4coljtjJ95zyVWG-AKzAMQ-wKr2W9lpQYrCQLvC7LXKo_ijx8iahysY0LcNRNRjPzthGAVx_TNco0y9mAnd4mc9XpNcRmegA04MkIui9bhnLD2Gf4j_ri0TIZDB1ahqqckOpbG6_EcnIeri_fx1GGSsPkURvMew35XnNZ2teGzMotp-n-hEc4xXNXfa5DLxbCxYwmZyYzu9JVzU2AFbZXhk-oSxb1f_kDcVhQQDVsoNXzgfmGIT54ru4wwJVZDAuu5Yz-_jo5JUqZy3daqTDUdeB4G44HkSuXCGNJVWDLZteOliIwszlyLYgw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>ابزار Persian Writing یک پروژه متن‌باز و مجموعه‌ای از دستورالعمل‌ها و ابزارهاست …</title>
@@ -99,7 +131,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1521</guid>
       <pubDate>Sun, 27 Dec 2026 13:11:02 GMT</pubDate>
       <description>ابزار Persian Writing یک پروژه متن‌باز و مجموعه‌ای از دستورالعمل‌ها و ابزارهاست که به هوش مصنوعی کمک می‌کنه متن‌های فارسی طبیعی‌تر، دقیق‌تر و حرفه‌ای‌تری تولید کنه و اسناد فارسی رو با رعایت اصول نگارشی و راست‌چین (RTL) آماده کنه. https://github.com/ali2000hos/persian-writing @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qdFJRkhJh4nWFaF-RPaCq1WbhY5SvCVkp0tnOfAO8OZMd7-Hp3cTPkHVB7dGaMZcCnaGzDYl7_J1QhFUy7UkszbwFOQl_uST6zvbFFEUSFWR7gaYgSs_j81pD0-x9HVlLyiRNpQ8FvZQ5t_1apyOzRA5W13Vnr-tsraI_iW2xhMPesRY9baQnK1h5aS7u0Ht3ojWE_giJqE6p6k9DCwNM5sdtFkVymoYYlIciU8BM3v23uTcNTjWFsSo70Pd-CYpmpDdOkawxK4NXaIvl6RyPtcSUnJDovxy0lNs1c6vQkuY8mHYQ7w2kTnwf6XBLGKDfSMSr-J4PRMl7z5wvsN_JA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/EvsBakpKXDNRsciHghsB1-T5diPS929w3Nc1Ai5LjQ287nvPyGEUoA0xvSWWV_l1d23NdV0FQtek1HxenGweSJcPVsQCR5LmLLvpz7lEcwkr9v1lSP5QTNpBhl__l5Yog0YBWLT7GWUkQ-t54_3uvUlAoYqnXUf1yA44pPVXMHE4pn0j0q9WfyUw00QFmQknB5eMcOE-Jsz5RejHRJqUQhrPXl2gP80PssGOuGyKn9Q_d3lZLPmjOOI3eU8s48lwAENyi6DnKqtrK4qZ-t66hU5wJo6unpD9rJHK8ajhEi1r8bXGH04Oh3oBL6_qg-jO9XRJPa3cGltWb3HRikuFpg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>پروژه Dorost (درست) پروژه‌ای الهام‌گرفته از فونت Slop Sans هست که قابلیت تشخیص خ…</title>
@@ -107,7 +139,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1520</guid>
       <pubDate>Sun, 27 Dec 2026 12:40:46 GMT</pubDate>
       <description>پروژه Dorost (درست) پروژه‌ای الهام‌گرفته از فونت Slop Sans هست که قابلیت تشخیص خطاهای نگارشی رو به تایپ فارسی اضافه می‌کنه. این فونت نسخه‌ی تغییریافته‌ای از فونت «استعداد» اثر امین عابدیه که علاوه بر ظاهر نوشتاری، به شناسایی اشتباهات رایج فارسی هم کمک می‌کنه. https://artlesshand.github.io/dorost-font https://github.com/artlesshand/dorost-font @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/SGiX82yH67uX9PANuSBtGWixv-xSuvy5RIUHgGqGRKqO4PoPjkiM4C6_jPiqHO33eUMRJgVMofnApYIltBI3jQMAaJ4HVb410AkWzTVNO-n66WMGunalI5tHBLq8TcC-dheG_QVKeBPnaCoA7bSCq0tSFI3kL05xVvwEv93UvVpKywr78U0MZszWxkv6w37U_ZCMP2gQnXYmQLTLQ_MIzW6V2qK2VMNlXnFY1MV91xDNpkV2J7z9UUGYIwlswBGSOCi_4FVTSiblL1q5u9ajQa2V2Hdi6AsKmgGE4KOiVKTWHyg7OIPK7UVILoOx4fY5lPdIq9F6aJx8E2Fl1b0-3A" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/KRhnnKfWQJSoNLk1XQRukou-KNEN2U4uohq2hNxLIcA2YXkB3YbNnlS9xVtoKJmldFjUiu8uQEdHGAIW6aOaRl3ta3Pny53DVPQx257aPXI06pfJEuBqsZ18xXd2pFNtQG5_HCfa_w40s31MfU57DMcFlEF7isIJebHMn-ebYhShWGjG9XzIQ9AQpKOi3cNvpOs191-8LnqST8A1ir7pnJDotx_4PkI6Lg7pb7PmWkwwwNfCDmGeP21xapuAWC9VcTdlVr1LQDf1I7Efp5_STW3pnf9gJGF2M8pKCIaX1GsCx5-8iAIg8Q_FuA-BtVdleMf5XLby9YGq4G0LBjCU0g" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>استودیوی بومی و سبک تبدیل متن به گفتار فارسی با کیفیت طبیعی و اجرای کاملاً محلی!…</title>
@@ -115,7 +147,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1519</guid>
       <pubDate>Sun, 27 Dec 2026 08:54:47 GMT</pubDate>
       <description>استودیوی بومی و سبک تبدیل متن به گفتار فارسی با کیفیت طبیعی و اجرای کاملاً محلی! Cilla TTS Studio با تکیه بر دو مدل بهینه ۱۸ و ۱۰۰ میلیون پارامتری، گفتار فارسی را بدون نیاز به کارت گرافیک قدرتمند یا سرورهای ابری و با حجم کل حدود ۴۰۰ مگابایت تولید می‌کند. پشتیبانی از شبیه‌سازی صدا (Voice Cloning)، ارائه API آماده برای اتصال به ربات‌ها و دستیارهای هوش مصنوعی و راه‌اندازی تک‌کلیک از ویژگی‌های مهم این پروژه است. https://github.com/mYb-studio/cilla-persian-tts 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tINSXdHeBV1wCcRYCHt8u3n-OzYELK66Am82EhZdsdVj4702TMS2IyBX10wFJNz55VqiTrseglKjuWcEGZFdU4coG7lxjKS7c6GOutWsBdZ47KiDjGiCMHsU27qZAGTzofU9H45Uizj75YssTHa7dkKezqnLDbuIXQf7le2XbXTc4fKi8KQ_BBG4NeGX_kRJdeRPQ22DPSGMDvJ-aX5kwXDwnLpVU3J5KBVJmTGP6TmBpnrYHyU0tVrxCLZhnc74k5FiKyM2nsslXIB--HIduUIttQTHrh0qpT_xWd5ZP3vMIMcwLLGBEzLwnvkEwVa6Iuva4Tb5tn-4fu55GR3D4A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/pMI8yZV69ElfT9G2JoyHD8Z1nebvyy0AxSFO9iwVu_Hj0hP603tpAirOc7zsb7qXsq8wD3ntl7TowFSK9Oyo5fGvtI5zmbDp827xvxo9SmOIEVmGvdYdQjXxXuYl3G7hLd6RnO8N63e_06WKWiTJBxPJc9_wcQL7d92YT8SbB_DqgfhhXOgtvRyjgtE0Nkv0Yae95nKp0ED3poFNWALeYNRAZhOZXdL_rJ4wftx1vk1gdXT75YVUhqjjxGNGbNMH_RiPkbccJ6yL7ccm0zQcxr6AtcYAxto90_Yyqx5RQ3z3sNQ7Y7H8hfmn-MsRZzA78O8E2Q7ebgGu0JdC1PJwTg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>پلتفرم صرفه (Sarfeh) یک ابزار متن‌باز برای مقایسه شفاف قیمت و مدیریت هزینه سروره…</title>
@@ -123,7 +155,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1518</guid>
       <pubDate>Sun, 27 Dec 2026 07:55:50 GMT</pubDate>
       <description>پلتفرم صرفه (Sarfeh) یک ابزار متن‌باز برای مقایسه شفاف قیمت و مدیریت هزینه سرورهای ابری ایران است. از آنجا که ارائه‌دهندگان ابری تعرفه‌ها را با مدل‌های متفاوتی اعلام می‌کنند، صرفه قیمت رسمی شرکت‌هایی مثل ابر آروان، لیارا، پارس‌پک و ایران‌سرور را جمع‌آوری کرده و کنار هم نمایش می‌دهد. پایش مصرف واقعی سرورها از طریق SSH فقط‌خواندنی، پیشنهاد پلن ارزان‌تر، مدیریت بودجه تیمی، هشدار تغییر قیمت یا تمدید و ارائه داشبورد فارسی با نصب آسان از ویژگی‌های برجسته آن است. https://github.com/pendarsolutions/Sarfeh 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CzKFzt24h0zdCB6PTbFG7o9O9FBIhlKO6tPl5Vihk47yGCjM9SRSxbObDEjzVMz4DY1Sj158VAUWnKgHCeEi7wxuKORorwxwK82J3xtwFAJMMBAKlPgDHKeeCFNGG7pCM69a5F1ntngX1lw01ISDOwOsppkiY_zWel_AzOO4Ua6pbuGTpGGQNa0BCes6z6FEMvmgs2_j-raJlUDN-X9v9nGZkVymjlzbhxft6HR2rNSE_h5XutoYht60IKtIlfoLrCH4G5tAN4wutySertGt5-dQ_laFL09G0CsXzhNbjV5wxqp2YV3Zyzow16YH9D_aOk0Zjw56jYbp6ejDTOClPA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ackNh3ZJz4sg4RKwgJu2mEzENEtNjP6jQybQO1L6H2DPYTY08Qu76U-HQOpp4cEcl7zmC8rQwFHLbZmUzmCMh0u8pi6ue5ZWUDc4Y8bFSHQvwQOanRivfLf4ARQnHatmUzH56mjPrpVdHlrlKM9WiR7zvBpzH9dVJQqB6IV7em_Rc_VmcmkMqFnXGagLj2kKoc5NiloB0-Aql8J4PAP_RWukaYS5i0k2J2u8-zyijNwZYET1TCUnOMjuPwa1I0_E4RV4l1M6Umpr4vg_9rTRyBFvWRt_-gSjdV2t2C6otDvdDT_-bE6SlWp7Ygi3eQvRGgW4d1beZQzy9PyTKrBrzg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>کیت‌های توسعه رسمی و متن‌باز تقویم.dev برای کار برنامه‌نویسی با تقویم‌های شمسی، …</title>
@@ -132,22 +164,6 @@
       <pubDate>Sun, 27 Dec 2026 06:20:50 GMT</pubDate>
       <description>کیت‌های توسعه رسمی و متن‌باز تقویم.dev برای کار برنامه‌نویسی با تقویم‌های شمسی، میلادی و هجری قمری. این مخزن برای توسعه‌دهندگانی طراحی شده است که به تبدیل دقیق تاریخ، تطبیق تقویم‌ها و مدیریت رویدادهای رسمی در نرم‌افزارهای خود نیاز دارند و می‌خواهند از طریق API امن به این قابلیت‌ها متصل شوند. https://github.com/Taghvim-dev/SDK 🐙 @RepoFA</description>
       <enclosure url="https://cdn4.telesco.pe/file/lSKPCjGr3KZpDvHWRz_6vNIIbeNttiOlGWuU7ScTsj2utU18VrkRBUSliXwuPaN8SNF6C8di_PgogApnZv5Z-CIOSwG5wleqkSRcxKVAj7z4qUBVtaIO4eqvlbkzyV0VBrKnS-qHqjAk25pmANVmAO5_UAr-JFFozPyhQdL0ZrrL7Edrp0f3P9HigiFP1tZ_QU5z-xtqQWRKIvHi1DGxtqg1lIMmtkyfI8UOSb2xvZnEnTsFbF_ZsDhFRAPXWYCJUBCM11UxIUHUCd0mbYWrZ1yDq6KuBudSZPWeNzjWYh75hT7J5mpG-cR-jzN5CIEKsoxWKpEYsNC_43Aj2XhejA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>پروژه Orbit یک ابزار رایگان و متن‌باز برای ویندوزه که با الهام از Dynamic Island…</title>
-      <link>https://t.me/repofa/1516</link>
-      <guid isPermaLink="true">https://t.me/repofa/1516</guid>
-      <pubDate>Sat, 26 Dec 2026 18:18:02 GMT</pubDate>
-      <description>پروژه Orbit یک ابزار رایگان و متن‌باز برای ویندوزه که با الهام از Dynamic Island اپل، یک نوار شناور و تعاملی روی دسکتاپ ایجاد می‌کنه. این نوار با کوچک‌شدن به یک کپسول یا خط باریک در لبه نمایشگر تبدیل می‌شه و با حرکت ماوس، امکاناتی مثل موسیقی، تقویم، یادداشت‌ها و اعلان‌ها رو در دسترس قرار می‌ده. https://github.com/hamedsh82/Orbit @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/IhhmsPj165m8_I_4dggAWfb-4WkHGbDZrFAWZgzdOuYftr-Xkjp6Ho1fTqcZ7CHuCZKWK_McAU63NDvwYLYADSafnHQ2CcklBfk4nnPawSBWnMMe_uDW84HJYyszFcWywGR-AX7V3jCLKoEMlSpI0Riylb73iTyDbGtJoilBI9ivDlOsaTqXgBw4az8l9UBNzswpHqLw0EJm1LSwwgltH1ogyfJBKiaX0naa6d1c93me2GLYvrxb8JnvdpuQzLAQD2uGQIZSjeVCTp_MvUdNqLP04HmejQgOeTPPyIDzwwAYmzhnZpIOMcVEPQl92YNIxw7K5EympGr5zGKcT5vfxw" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>سرور متن‌باز cpanel-mcp پل ارتباطی مستقیم بین هاست اشتراکی سی‌پنل و دستیارهای کد…</title>
-      <link>https://t.me/repofa/1515</link>
-      <guid isPermaLink="true">https://t.me/repofa/1515</guid>
-      <pubDate>Sat, 26 Dec 2026 11:14:36 GMT</pubDate>
-      <description>سرور متن‌باز cpanel-mcp پل ارتباطی مستقیم بین هاست اشتراکی سی‌پنل و دستیارهای کدنویسی هوش مصنوعی است. این ابزار بدون نیاز به نصب هیچ پکیج جانبی یا دسترسی SSH، به مدل‌هایی مانند Claude، ChatGPT، Gemini CLI و Cursor اجازه می‌دهد فایل‌های روی هاست را مستقیماً بخوانند، ویرایش کنند و مدیریت نمایند. ساخت و استخراج فایل‌های ZIP، تغییر سطح دسترسی، بکاپ‌گیری خودکار پیش از هر تغییر، قفل امنیتی مسیرها و ارائه خروجی آماده OpenAPI از ویژگی‌های مهم آن است. https://github.com/mobinbiback/cpanel-mcp 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FIVHDIe_Ru4_OnTFxi00w_WCIMjbPzF3uAa69K_EwtBqlFFoYNwCAknW_TvdQKbWsGinG1VloB5DclfcLFbyhbgmB6pzUblRH8K3GAu-DiSquZstef989HXS4sjzqMG66eJi6xEvD9jjU_VjAnlOOk7JAyw5siq3PgJFSnnUicImXCHnW5bjL7nwHgjhhvL3icmpAEojbXHximjpp8A3SdYWc22M9ZT9GPMXeTaaquyYwGtCzjUsi06BXyXZzDSML7XSGSQxxmoFlwgXB-HgbXTLkcLjQoY0hPGPLBvldnA8VRxmJa2VO2ERW2kWJRe_3i9pn0QdJVmHoxvBz1jSLg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
