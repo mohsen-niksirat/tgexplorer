@@ -7,6 +7,29 @@
     <description>کانال یک برنامه نویس تنبل 🔥لینوکس 🔥برنامه نویسی فرانت‌اند 🔥برنامه نویسی بک‌اند 🔥اخبار تکنولوژی و... برای سفارش تبلیغات کانال و اینستاگرام, ارتباط با مدیریت : @CoderNap اسپانسر هاست سایت راییوم توسط پوینا https://rayium.ir @poinair</description>
     <language>fa</language>
     <item>
+      <title>🔶 بالاخره نرم افزار ویرایشگر و تبدیل ویدئو Cutlet نسخه v0.3.1 منتشر شد. ویژگی ه…</title>
+      <link>https://t.me/theraymonddev/7007</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/7007</guid>
+      <pubDate>Tue, 29 Dec 2026 00:23:12 GMT</pubDate>
+      <description>🔶 بالاخره نرم افزار ویرایشگر و تبدیل ویدئو Cutlet نسخه v0.3.1 منتشر شد. ویژگی هایی که اضافه شده است: - هشدار در صورت نبود FFmpeg و نصب خودکار آن در تمام پلتفرم‌ها - افزودن تبدیل ویدئو و خروجی ‌گرفتن دسته‌ای (batch export) با استفاده از تنظیمات از پیش ذخیره ‌شده و چک ‌لیست پیش از خروجی ‌گرفتن - حل مشکلات video rotation, start frame, progress ETA, appearance sync, offline FFmpeg, Watermark - افزودن دارک مد سیستمی - حل مشکل نمایش لوگو در مک او اس - به روزرسانی اطلاعیه ها در مک او اس - و .... برای سه سیستم عامل لینوکس - ویندوز - مک در دسترس است. https://github.com/Rayiumir/cutlet/releases/tag/v0.3.1 گیت هاب : https://github.com/Rayiumir/cutlet #rust #معرفی @TheRaymondDev</description>
+      <enclosure url="https://cdn4.telesco.pe/file/gZYEUQACvF6nXUud1B7bvSrmYZPEn-qn772cj5yeJ4m7MIa005Ay81cayM3o3-gHR_rvJ9KtD154Ndh2TkCABBXKNOpFk3EXe4HUWWAYwpRGoKBdF2U4K4LicKZYOd-slK8pblLJanbDBlD5EZ4LfcIi-kM1B3aIQFaO5X19zUKouWiXwp8ZIRVdgnEPi2hz83_xPB9wFtXI5nOI0Ugsr-RAHnAy9lVdMooXljtHpmFXOibKOGGgey0csbpk5Nw6uGpJyrQ_eIwLcRxGie3skZ1JuXYP12968xlSsAlvR_XQf3gNOeFwm9J3SYQRB1L0_FOwPoObIP8dWOHjUtiLYg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>🔶 مرورگر متن ‌باز Blood Browser نوشته شده با زبان Blood بدون استفاده از کرومیوم…</title>
+      <link>https://t.me/theraymonddev/7006</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/7006</guid>
+      <pubDate>Mon, 28 Dec 2026 23:31:54 GMT</pubDate>
+      <description>🔶 مرورگر متن ‌باز Blood Browser نوشته شده با زبان Blood بدون استفاده از کرومیوم (Chromium) https://github.com/context-dot-dev/blood-browser #blood @TheRaymondDev</description>
+    </item>
+    <item>
+      <title>🔶 مدیریت دانلود BloodLust نوشته شده با زبان Blood فقط خلاقیت رابط کاربری رو htt…</title>
+      <link>https://t.me/theraymonddev/7005</link>
+      <guid isPermaLink="true">https://t.me/theraymonddev/7005</guid>
+      <pubDate>Mon, 28 Dec 2026 22:58:25 GMT</pubDate>
+      <description>🔶 مدیریت دانلود BloodLust نوشته شده با زبان Blood فقط خلاقیت رابط کاربری رو https://github.com/yappologistic/BloodLust #blood @TheRaymondDev</description>
+      <enclosure url="https://cdn4.telesco.pe/file/quOOdDAWgbg0isSYXpGH6FORA6TddcqS0pEitLjAh9gP5tTmuKwH9xy-B4K3ml-HJO56lDbENVpZJV7b_bmegXLgoCXMWfHk_oXE4ZtIRqwNgj9MjbGKZHrCnEV_yjRVBJzZpw8q1aJ53i0bj89oGtxkudtNp6L29h04WBNB8BsJeOTHuyimf-xKZ40w6-yQVjGnZ8xxTYFkqCCcI7N3ddMGhs7cA4XuuNVF0laJ5NMm7SaPHr1qBROEnI1I5A2hzQEj28G0ws4BRxgYAEzmJyVgdUQahFx5jKgzKg-RXs5o-N65gk5F9rBAxSu5xVRzsAvTENFtFgQ4Jvtt9XNQ1g.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>🔶 به نظر میاد سرورهای استیم CS2 در ایران مسدود شده است! موقع اجرای بازی و مچ شد…</title>
       <link>https://t.me/theraymonddev/7004</link>
       <guid isPermaLink="true">https://t.me/theraymonddev/7004</guid>
@@ -128,28 +151,6 @@
       <guid isPermaLink="true">https://t.me/theraymonddev/6988</guid>
       <pubDate>Sat, 26 Dec 2026 16:34:18 GMT</pubDate>
       <description>🔶 آنتروپیک در روز کریسمس محدودیت استفاده از کلود کمتر کرده است و به ۳۰ دقیقه افزایش داد. #هوش_مصنوعی @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 شوخی می فرمایید؟ 😐 @TheRaymondDev</title>
-      <link>https://t.me/theraymonddev/6987</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6987</guid>
-      <pubDate>Sat, 26 Dec 2026 14:45:34 GMT</pubDate>
-      <description>🔶 شوخی می فرمایید؟ 😐 @TheRaymondDev</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Z7FLYX7YR7dIzNOvyFWFdTzNmgoBdu0dw3f95eXHfla1jGMYDmNAWV2e5MBkH8XmgTsmCIfdwc7ms2ogtZ7hdtPhlEDUWnvPfThxXoPdMgbhEHaHGqjS4jmzPsjPgNixAyC27pPNh8OH4_MEao4KQqSd74ijxwJnj_Quv979zm4-eIYAeIJ6xmwW_ChjQofDvcITGfzIf2uhWntrZMc3-g39gqrAuQYCKfRSJNVrLy5Ao4BAkHyRFk13gUSfpoQ9_xMsyWfPMbU-uGSGWSu_8C3sZr4NORiLn_Gx4n-EdKLAlqNEGO2mt3V7xV2IvPQs1NwbwAlakGnvtGfqJy_83A.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>🔶 برای کتابخانه FFmpeg/FFprobe راهی وجود دارد که فقط درون آن کتابخانه ای واقعا …</title>
-      <link>https://t.me/theraymonddev/6986</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6986</guid>
-      <pubDate>Sat, 26 Dec 2026 14:06:27 GMT</pubDate>
-      <description>🔶 برای کتابخانه FFmpeg/FFprobe راهی وجود دارد که فقط درون آن کتابخانه ای واقعا بهش نیاز داریم رو استفاده کنیم و همشون نصب نکنیم؟ چون حجم کل کتابخانه FFmpeg/FFprobe به بالای ۳۰۰ مگ میرسد. می خوام نصب FFmpeg/FFprobe آفلاین در Cutlet پیاده کنم. #سوال @TheRaymondDev</description>
-    </item>
-    <item>
-      <title>🔶 لینوکس مینت نسخه ۲۷ منتشر شد. اگر لینوکس مینت نسخه ۲۲ نصب دارید, می توانید به…</title>
-      <link>https://t.me/theraymonddev/6985</link>
-      <guid isPermaLink="true">https://t.me/theraymonddev/6985</guid>
-      <pubDate>Fri, 25 Dec 2026 22:56:03 GMT</pubDate>
-      <description>🔶 لینوکس مینت نسخه ۲۷ منتشر شد. اگر لینوکس مینت نسخه ۲۲ نصب دارید, می توانید به روش زیر مینت رو به نسخه ۲۷ ارتقا دهید. https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade-to-mint-27.html دانلود لینوکس مینت نسخه ۲۷ : https://linuxmint.com/download.php #لینوکس #linux @TheRaymondDev</description>
     </item>
   </channel>
 </rss>

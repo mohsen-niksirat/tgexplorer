@@ -7,12 +7,36 @@
     <description>Track GitHub repos gaining stars in real time. Discover trending projects in AI, Python, JavaScript, React, and DevOps before they go viral. Updated hourly.</description>
     <language>en</language>
     <item>
+      <title>dkaraush/tinyasr Lightweight speech recognition library and collection of quanti…</title>
+      <link>https://t.me/code_stars/16873</link>
+      <guid isPermaLink="true">https://t.me/code_stars/16873</guid>
+      <pubDate>Tue, 29 Dec 2026 06:17:15 GMT</pubDate>
+      <description>dkaraush/tinyasr Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly). Language: HTML Total stars: 3688 #html #english , #farsi , #italian , #khmer , #model , #persian , #portuguese , #rust , #spanish , #speech , #speechrecognition , #speechtotext , #ukrainian , #uzbek , #zipformer</description>
+      <enclosure url="https://cdn4.telesco.pe/file/FX3VQjYL2mi1YvqZe7nya7t7AFiiBgWszAi5Ckgg8x-aI_UdTSYQ6xNPOIrbfn0WKrnkQEMXFYq8bVOhz_mg63Eo6FUe7Ixt5j2ZfGnFm9jGEV2ebp403xiDJHrYJPruQBni4QGkKOZ2YpsbgelyFdcUFeQjOvZRubXtXT8Jc7akmeTeWVj5consvTCFhC2Fh3bKbp5k6I-iQv9YagKGDL-POKm-wQUwBeRwr0PNXeG-qFRE6sA4VyC0C71ETwtvKWoBLPw1f2B4xXbohPi7PnzQRi0moNyiboAJ7VdMrSUpdQIqlWM2NWUX47wnrmN8qcJAjH5ZDLqjk9gBUUn2NQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>everettjf/PocketNT Run Windows programs on Android without a virtual machine: AR…</title>
+      <link>https://t.me/code_stars/16872</link>
+      <guid isPermaLink="true">https://t.me/code_stars/16872</guid>
+      <pubDate>Mon, 28 Dec 2026 21:17:38 GMT</pubDate>
+      <description>everettjf/PocketNT Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows&apos; own translator. A user-mode NT kernel. Language: C++ Total stars: 1701 #cplusplus #android , #arm64 , #compatibilitylayer , #direct3d , #emulation , #kernel , #ntkernel , #vulkan , #windows , #windows11 , #windowsonarm , #x64 , #x86</description>
+      <enclosure url="https://cdn4.telesco.pe/file/kR0Sl5Y1bI7CongxDvDHyulMYknsQ1kUOCZ2RG4z6Td2uu78VTaJ7kzPIkNE9GsiV6tefUgjEs-iqIX3WbjwzdOvXhVrvhKmkLgVJXRYt4NXDM9ERvpsNz0NxnZXw1B7CRJimaGPvyvbO0YovPU_v3I--uoiHmJtQjqVOawZkJdZDv-nUGD_PHg9GiuKOetTnPWJEmASHytPZukMMqsgMapC29Z62L1W-el1yZmwn2FyPMVjSN1FQb-RLW0zYJm6h82lOl7uaq_7uf_2FKCD37P9sR6j_L_ysfpi2MKlX1HHtqXTx6e_7aP9V6GP3CIjrInZxnctShhkBJLPQcfavA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>brocketdesign/cat-cursor Your Mac&apos;s pointer, replaced by an animated cat (or fox…</title>
+      <link>https://t.me/code_stars/16871</link>
+      <guid isPermaLink="true">https://t.me/code_stars/16871</guid>
+      <pubDate>Mon, 28 Dec 2026 16:17:26 GMT</pubDate>
+      <description>brocketdesign/cat-cursor Your Mac&apos;s pointer, replaced by an animated cat (or fox, or bunny). Make your own style. Language: Swift Total stars: 1435 #swift #cat , #cursor , #macos , #menubarapp , #swift</description>
+      <enclosure url="https://cdn4.telesco.pe/file/OHImULpNh8goZDv7GB4icJxqrUI-KVj68NmFAfc45L1o-1W2r1OcV6LeYR6fuz25fCqXBw0u3wJ6IMs6-_dhfhpUcoS3RUpai_T6sWjTaCeUsQmx1iXl_LfWBeEmmatb9P_2GjSRPuzH9AjXfjrOiHB92vf4F-UIh62OR4TFr_fY7fXHu10sRZbPP08XF02cXnv0tMFUJ2OrDjhnMvg22eL-XXpJcK9d2_VoqAVFg7VYaA3iccSAPDrMnqcz7Uw_y-t1c27HyPqJlAyh3zA9EbfxQ2pZr4KA1JMFmfIaJLuH62x8WFjO9Rp8KVkzB7zNTZ3QlCd5Q--VmF9veaEaGQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>uumit-ai/dsh-uumit-remote 在手机上连接你的DeepSeek Harness！ Language: JavaScript Total s…</title>
       <link>https://t.me/code_stars/16870</link>
       <guid isPermaLink="true">https://t.me/code_stars/16870</guid>
       <pubDate>Mon, 28 Dec 2026 02:17:13 GMT</pubDate>
       <description>uumit-ai/dsh-uumit-remote 在手机上连接你的DeepSeek Harness！ Language: JavaScript Total stars: 3231 #javascript #deepseekharness , #dshplugin , #remoteaccess</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dsmpOe1xEr363lNA8jI_FzGyh5ct0Ytvm8tSTA1ciDFGkcSuzxGBhDEAl5K9rWpQDEta0BgOWk4lCeVgL_HbM1jZxMB7Np_8RzMGpxllTXOABXXPuH-mPwQjZq_tNTmuAG3AaAcH0RDYvgiwiE71fbtrPs9p8SaLaqKbXLfTI7dU2mPpuMXi6giE-_PCLMdA87z5F6gMAjUl2FF89RF1uwp92fpgjKOICpI9I_PHOhrTapCcxQaBySH8oYfRVXYVvigWgRc1pFiFoLJ5g1RQSVHRijsMdeXOBb3-kxI-Z5BG_uX0e0jXjB7DmpjjejN6J_vjsghU1z3SiZ06fja9PA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/RG6VE2Z0Qn0X8V6q3_ONSKLgseqZmUKftoPhvwbbhhO8IxsD0fwEvqXwvPlN8hMd08riWDGZVrT2VMtEssv6T-zmWGA-MuwFVD_y6OtiECcUwGF_Yl-GDu7gf5Lh_inwqUDf5vAtYFaXQ3GFFfT_yWvnlo2o08fhk9fspLsXYIITUTKXJfRQc0isCegZAbGYC_VSh_dHLOHWdBuUGCzqDYYO8EU2Ms5Y8KepMXxsjNz65DQPAfRMWhCOGe2hzKpDRhcBz_VwHEj8BXZZQakGUmDeeLMN2sJz62HPp4-sdRf-8o5qSvsmG5v9WAWysmf3Na8tBkpeXuWvI-0oX6jV5g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>NVlabs/nanolize Start nano. Stay nano. Nano code2video. https://discord.com/invi…</title>
@@ -20,7 +44,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16869</guid>
       <pubDate>Sun, 27 Dec 2026 19:17:22 GMT</pubDate>
       <description>NVlabs/nanolize Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD Language: Python Total stars: 4022 #python #aiagents , #claudecode , #code2video , #codex , #codingagents , #harnessengineering , #llm , #mcp , #tokenefficiency</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eJk8O3Z5b3knvpEE7U98zyCjjX_QhiK3p9o90uLB7J0Bep3uOyyDCpnLzFh1lDotezlmHZ267NEsHwg6aPNyJ1mcmMlu1_DCeLdllItbFHIklstaz4iEa7kh7SK7DrI5gbMFY172S0AyhUA80-qrJBrf6IU7VQfJ6Et7OItuww9qL7QrlK3Pq4dX6Fx6httbobS5nBV7onx6b1gasWth4W_IeQd5x9igoqnUtn_tt4VifChrYHKWUE_0kH1edDAvMezJMocTfglHEMvHtkq746fDtWeU-ioIS71joKy70ipSVPQdDjfITbStgG6_K26Zk11gHCJOXwAFIBO4NvylXA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/EDMfDjaQ4dLz1xb5C83jPGUs05ItxTqDLLB6pgorB_sRamxZ4w1mA9AbO4wdYiVdsUsZnWPAft20b3eN1iGPKCIzJjg_6neV4UZVwznMQNn4bM5QUX5JAZScebhz8UT2P7eNrO1UuBnXiWMu6qG3fTD2WLBqN9w7a-iN0ezjLEn3Wu2aBaRMIDT3yLvK1UvCfnHnlpiXDBpL6YyvhuKvRjp96DU2PSrrqMVJyQnNPsGmYf94ExQBSy1Te_amGlQcr9cxrk58hqcegeYefyQYI_5y-c5x6NFx3I1Q__I4Ulxdse3UZ4wYjaD-iuhTodIOBq-Q434pNiF_dESV0uIwQw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>thisnick/agent-wechat Open source WeChat client alternative for desktop, CLI, AP…</title>
@@ -28,7 +52,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16868</guid>
       <pubDate>Sun, 27 Dec 2026 17:17:20 GMT</pubDate>
       <description>thisnick/agent-wechat Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端 Language: Rust Total stars: 2330 #rust</description>
-      <enclosure url="https://cdn4.telesco.pe/file/p_KdrmIMYAThLQ_bxrGc9jAkHtmBwg6dF_JaYXz52HFIkGtknFVA1gYWKDRJd49apuqy9MgXrdfKIim4PSXAFK7NhRBv--cY-NqgTEEt-28zjwvmKRFqhrjD87Ltt2wyVlQ8jCzAmxELBMnBuECH034nVWqCO174PyVimf8xroXkvdX7FvDfzFMtvfsBOBrDzWcQ8IaL3t9mAUNndWKyEixVzdVjNRanWCMQfAZp6EhU09r3hTwdLTckwsn7LgwhbLETlcSMSlwgNaQlo0NpplERKi3L3xFwDk51PtH_GzILpA6nGATkAZcyMEWngVid701e_qlzyhV9OcAdMGy4qw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/MvGjvM64p1V4o1fo_0p_UM13p6rVaexTvjJrUqabsR4rYOmlBts9axEixkdSqSjUqgxAnbVy85D3D1apk9yfO84QezdgSnxBwT4ZJZjRYFk9W9Yhw72ZjK5mJJq7ht3UNOuQ64fK8N21wu16FjBlBQ0sXzgfTLXTlFBewDyX3EfYUmpptpIcTPISjfdDD8DhGgnpnjl5r7_9jPzUhcpaLwCrAm8JnDYRqFHriPTu2pg84RuVcDwkeUhQTKKoE7ObWlPP-2TPD4c2FxvRy4Q-TSVSFq-B3i8byLrW0JyGGZMxi66Y5O4CwfVrWJ78eh5_peVGT1VpU2wKnLinln1suA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>context-dot-dev/blood-browser A headless browser written from scratch in Blood: …</title>
@@ -36,7 +60,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16867</guid>
       <pubDate>Sun, 27 Dec 2026 12:17:30 GMT</pubDate>
       <description>context-dot-dev/blood-browser A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file Language: JavaScript Total stars: 2690 #javascript #automation , #blood , #browser , #cdp , #headlessbrowser , #mcp , #playwright , #puppeteer , #selenium , #webscraping</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lQmtbY8WqjM5l_CjBWJne0HbwJstl98S4SmIZT2u3pRvKjNDE9N3G_IiOY3JuXJ7tOYh35-PkQs3aZn0LaRpZsV3hXJuhEXZLiWdpx5T6113JWFMoJotSKCZtgpFEG09fRXnRt5fbg3Rxqwo8T6YifGYTQecL_79D2IAvkvvpe5qxqkgDC7XoVBQ7f2GO-KvkwC3NGLyqP6vmtepnZcZYHcqd97KjjUL-2I5hUM4mlCVa6hoblFRqYcLPq0WI_jQ17g-Zj0tigyU8VfsGyruKg8IYGImhOxFdiwomFI38w806ZQ6v_l_nMKwMnXzXb7dWtVmZA8kwoEdOi2gM7J69w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/nEJVbwa-_YgdiTpcN_95GCubiaVI0-yO1-uvqhpJNw73CnwvpLFb0TAQArRtKdPvzg-EV2LPa12vvB2wknplpsPhWz68OY86VN0uNEuNI53WjX5tG8HSxNBq__8cA4XE6wT3bSqPRvDcKjq8qIDxFm4SYLE6lKceLxiOSXW-Xdvr84yx-BLOKY_ZnSWkfB_UO-6HaTITN7Lr-w3wGqTKS8KqMfUn44y0T03tedQxfBFTnDSQP51Ms2EABYcm1GW7Ps-R5jdxM13OJtFdK9HVP54cL6fmI55IOhRBtrVdunR8GYd2SxT5l8XvpEjVkYnGAFVxCrelzFTGepBIDzxFlg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>arezoumarita2-spec/ai-image-video-generators-no-filter Compare AI image and vide…</title>
@@ -52,15 +76,7 @@
       <guid isPermaLink="true">https://t.me/code_stars/16865</guid>
       <pubDate>Sat, 26 Dec 2026 21:17:27 GMT</pubDate>
       <description>pingdotgg/t3os An OS for your agents. Pretty sloppy. Early alpha. Be careful. Language: Python Total stars: 1288 #python #aiagents , #autoinstall , #claudecode , #codex , #computeruse , #homelab , #minipc , #selfhosted , #t3code , #ubuntu</description>
-      <enclosure url="https://cdn4.telesco.pe/file/oV012F8E-76cjpYBhJoYfF-xGYTS-ynd-yKK2JvKQ1u5oHQsRElxq2O_37JYn14OZ1aceP5IzYQ00c56rz0UCAZlEC4wEFNfzeyWUyI3uOLNBw9qdPs8eb1UPRA_1V-9Hx--0dKdCQfEZ8psXqIv8uifW_78ksuvpfRDO41d1yEY1IGvMhZ7ZFwrz-fdMahosyL2EoAeffKNb2NY3RfsmAZZZv6axrTtJVkgozphpMbazlrZ-wQvOwisuG0v4pXg5BCVyc3TjHXftP5gbUyyvvxyymzT7eH0Jb0tZbhDlFqIXAG-0_IloM5YxsWTBq7g8tAvlp4QWqtjSJPpkV8sOg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>fursonek/smooth A bar, home panel, Start and window switcher for Windows 11, wri…</title>
-      <link>https://t.me/code_stars/16864</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16864</guid>
-      <pubDate>Sat, 26 Dec 2026 06:17:16 GMT</pubDate>
-      <description>fursonek/smooth A bar, home panel, Start and window switcher for Windows 11, written in Rust Language: Rust Total stars: 3495 #rust</description>
-      <enclosure url="https://cdn4.telesco.pe/file/RcLGFDOd2oD9N5ZP9aplzlZgFYC0WLz8bvYcVfYsObz5o05ckWZa6mS1SFOwXoexmtLiRXEtsIrz86Y6v8_KbSGScRYZSRpKpqeWQdFS5tF_q_7JPmqIrIRzBEJW3LGhXYNF5t5rD8ooZtWPuFwqkh206k17kyHPTdYo6GngVf-mtyja1ABfb3YbyUZPUjlrGdZRskXAjOcgyYZlOl7V37qbKt0BAlZoIRSCMwPFOzaVJ42PJwqlhRWXf-NxMAP-izEmB_bRAT3D5nK-NrGGHWhBE3t8PYioZA6658VV47g2QA9Au3UB7B8aMcWb0Pxxb6pLZ9Fm014LDsglgnpEsg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/B7WimwmrOfgg4qRV84W8TBlZzBMI6PNLkSYbTItZWcbbfmxJgk0WKiDnjjPTV3iTOsG50GLPK4EsEGLAcD1vlMUGgAOBvmxf-mvHbEOsqeyCg0DrttcPJcoNYUcInB3iYZPJfogsyeOrmP_fw5F30oQOW6F9Id5Ph7Xw5Gp6XmXz7lxvDaCSxViFKkFJAVqfO3x_LG5xbyo5zfKAfPRCTC9f6D8wR6O6KCWjLx6DUhiz85uvyIRwz0ZELnZsaKKu5SL0Zup9Wt0ridwvoakXZmpQBpPusx8su5RYLHn9soEXTjmZQmq_rZsvlvL5ZQ9dzXD3r5Kpgkw38pijk1G9Pw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>⚖️ Ex-employees say Anthropic loosened its security bar eight days before Opus 4…</title>
+      <link>https://t.me/Prompt/1447</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1447</guid>
+      <pubDate>Tue, 29 Dec 2026 05:38:22 GMT</pubDate>
+      <description>⚖️ Ex-employees say Anthropic loosened its security bar eight days before Opus 4 shipped Per lawsuit filings reported by NPR, Amodei wrote that security was &quot;held together with bobby pins and duct tape.&quot;</description>
+    </item>
+    <item>
+      <title>📜 Open-weight AI&apos;s next big threat could be compliance paperwork The TRACE Act …</title>
+      <link>https://t.me/Prompt/1446</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1446</guid>
+      <pubDate>Tue, 29 Dec 2026 02:37:22 GMT</pubDate>
+      <description>📜 Open-weight AI&apos;s next big threat could be compliance paperwork The TRACE Act would make US hosting sites track users and downloads of open-weight models linked to foreign adversaries. Fines run $50,000 per violation. The SAFE AI Act, still a draft, piles liability onto fine-tunes. Both land in a Yale professor&apos;s op-ed as a ready-made moat for Anthropic and OpenAI.</description>
+    </item>
+    <item>
+      <title>🎤 Meta&apos;s new stem splitter pulls vocals that listeners rate as highly as the or…</title>
+      <link>https://t.me/Prompt/1445</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1445</guid>
+      <pubDate>Mon, 28 Dec 2026 23:36:22 GMT</pubDate>
+      <description>🎤 Meta&apos;s new stem splitter pulls vocals that listeners rate as highly as the originals Stem Fission, now on GitHub , breaks a song into vocals, drums, bass and other instruments. • Weights and inference code are MIT-licensed • Meta&apos;s team reports a new state of the art on MUSDB18-HQ • The vocal result comes from hundreds of blind human ratings • Those listeners scored it well above earlier models</description>
+    </item>
+    <item>
       <title>🔒 Geoffrey Hinton wants powerful open-weight models banned He likens the weight…</title>
       <link>https://t.me/Prompt/1444</link>
       <guid isPermaLink="true">https://t.me/Prompt/1444</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1428</guid>
       <pubDate>Sat, 26 Dec 2026 23:51:22 GMT</pubDate>
       <description>🪪 A House bill wants your phone number before you grab AI models from US adversaries Reps. Gottheimer and Moolenaar&apos;s Trace Act would make platforms log your name, country, affiliation, verified email and phone. Think Chinese open weights. Lying can cost you up to $10,000 per violation. It&apos;s only been introduced and sent to committee.</description>
-    </item>
-    <item>
-      <title>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion paramet…</title>
-      <link>https://t.me/Prompt/1427</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1427</guid>
-      <pubDate>Sat, 26 Dec 2026 20:50:22 GMT</pubDate>
-      <description>🤖 Amazon drops Ergo, its first open-weight model, and it&apos;s 1.1 trillion parameters Amazon announced Ergo, built for long-horizon agent work. You can run it yourself or serve it with SGLang and vLLM, but it&apos;s tuned for Amazon&apos;s own chips. On Trainium3 through…</description>
-    </item>
-    <item>
-      <title>🎮 xQc clones an unreleased indie game with Claude in 20 minutes Chat spammed &quot;D…</title>
-      <link>https://t.me/Prompt/1426</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1426</guid>
-      <pubDate>Sat, 26 Dec 2026 17:49:22 GMT</pubDate>
-      <description>🎮 xQc clones an unreleased indie game with Claude in 20 minutes Chat spammed &quot;DO IT,&quot; and he rebuilt Basement to the Sky from its demo, live. The original already had 80,000 wishlists.</description>
-    </item>
-    <item>
-      <title>🚨 South Korea&apos;s president says AI appears to have been used to hack the country…</title>
-      <link>https://t.me/Prompt/1425</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1425</guid>
-      <pubDate>Sat, 26 Dec 2026 14:48:22 GMT</pubDate>
-      <description>🚨 South Korea&apos;s president says AI appears to have been used to hack the country&apos;s banks. Shinhan, KB Kookmin, Hana and Woori all reported breaches. Police are investigating. No word yet on which AI tools, or how much got out. &quot;Appears&quot; is doing real work…</description>
     </item>
   </channel>
 </rss>
