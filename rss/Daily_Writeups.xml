@@ -7,158 +7,159 @@
     <description>Daily Bug Bounty / Cybersecurity Writeups Source Code : https://github.com/Spix0r/writeup-miner</description>
     <language>en</language>
     <item>
+      <title>⤷ Title: I Spent Weeks Reverse Engineering an Android Financial App. I Found Zer…</title>
+      <link>https://t.me/Daily_Writeups/145763</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145763</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:53 GMT</pubDate>
+      <description>⤷ Title: I Spent Weeks Reverse Engineering an Android Financial App. I Found Zero Vulnerabilities. ════════════════════════ 𐀪 Author: Devanshjain ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 18:41:42 GMT ════════════════════════ ⌗ Tags: #android_security #reverse_engineering #cybersecurity #bug_bounty #mobile_security</description>
+      <enclosure url="https://cdn4.telesco.pe/file/C32CtNNLI2RyXdPlXqGen_oXY-3qDoEWt2hhBe9y_p-6oZFiw60cITw_s1sJxsSNnlW664DLR3l4IiMMdLmU2PW5hyi444fbRlMYj1DAJjZcfcWCdwzWwmMDdd1d23nIWghOy4qbarTR1m4MXOzy0R3CB6LfRtKMhzGvhSllYqE61P9SpQuNy-rQAe2vhV2O64NJJe5T3IGL7FddZLGwmif0HcrLTEcDGZnhls_Z5uKgBkw9oo-Nuow5PSrAh9RhIO-Jc0dlahaupUXD9MLNRFuSRISrIKD6BZ707N4CMumh3vItO0vTlaS_l5Hd-QaKE2E1dUPT7S7rza_okpdBuA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>⤷ Title: How to Run a Vulnerability Disclosure Programme for a Small Company wit…</title>
+      <link>https://t.me/Daily_Writeups/145762</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145762</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:50 GMT</pubDate>
+      <description>⤷ Title: How to Run a Vulnerability Disclosure Programme for a Small Company with security.txt ════════════════════════ 𐀪 Author: Muhammad Shaheer Bin Junaid ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 18:42:04 GMT ════════════════════════ ⌗ Tags: #technology #web_security #information_security #cybersecurity #bug_bounty</description>
+      <enclosure url="https://cdn4.telesco.pe/file/YSBKAs0wPziLgh4VYDDzReicO7fLnamKx43GdmWsAGaL94iaumkk6lMXy4w3MkiPORUlbo4vFIqphA3SuAnggVYrWkUpkHAy73rRXFQ8YH9VtaIsUyhyNaQIB4DCPfC5-MeG3TEWHluzoEJf0Gx5ntPX2EaE0Y5rE_v6MZnAxvj633rBQhfxZzAP6THtW9GOcIklR10cRtcPk8OICk1YS1T9NFWOtFjl8RiIZ98-8pMn_IXnqYWxXvizd-lO7kJO0q7ik-v70AZ7nD1WrrVkNRYgQ2h-cBq5vvnYqnptLi0BCzYQ3UOZN_0xRyF1y2HcjUTEkmiaZ_oOr_gGpchAJQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>⤷ Title: Bug Bounty Basics: Scope and Reports, the Two Things Beginners Skip ═══…</title>
+      <link>https://t.me/Daily_Writeups/145761</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145761</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:47 GMT</pubDate>
+      <description>⤷ Title: Bug Bounty Basics: Scope and Reports, the Two Things Beginners Skip ════════════════════════ 𐀪 Author: PV Srinivas ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 18:49:28 GMT ════════════════════════ ⌗ Tags: #career_advice #cybersecurity #bug_bounty #ethical_hacking #bugcrowd</description>
+      <enclosure url="https://cdn4.telesco.pe/file/f_wU4hgAvC0QjHmV_PgBHcdYhC05gO16yy_LZerNawtMtHd2dgMibUetK5lztmuUKpFZo723vSxikLSV_pzgYZDlusVp8Cu7hnnQ6vZrNnRwezx883S6hunnEVTyAzfio-ItZH5Rcx93erBdALkn_3C-7aho5toJrJ-TJtZfNykFNSBJH8ZZCRHwXaSmOmQiWM2l2ikx9pDj6mpzdgzbQYas4-qeR0v074pik6K977l5YzlQF0hJx8FkpW8coS7D71zgQNMFWbqz6PxXxMxI8zvEbQIh7GkxmpZ7184s2CbiTDp5cbx1jcrLKXovAa6n08AGKgQ5bexUHnmD9SGu8Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>⤷ Title: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things …</title>
+      <link>https://t.me/Daily_Writeups/145760</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145760</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:43 GMT</pubDate>
+      <description>⤷ Title: Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong ════════════════════════ 𐀪 Author: Pamela Fox ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 16:00:00 +0000 ════════════════════════ ⌗ Tags: #Security</description>
+      <enclosure url="https://cdn4.telesco.pe/file/GCqyyCctgWMDv7SMU7SXgjbtuDEBT0o8MPuLPsOgnAWpKSNtjA6YjiMBegcjm6K8DCKmATrOtzDsI63uZjBwysJ6fFgP18ZCgQ6mvExIvreNux4ikjsjGVdcD7w4ND2Gahpfnw52Acm4YaIb3dF9wJu31bJXe1hU0kTMp458u3AwlSe6QXaJoDKbHsroFcbe1K-WBRA6U3ipOun8pR4hUSFpZFa68gmolT2ewT0Amw16EI0aEvXJ1XKoWDszjGRocPte1w8zjCcYngUSQXRIoQDabR8_E-dndvvq2QoOob7lB067WLQLkM4LzjcPL9SQJoEBsFh5oCz3TdU1shlmNQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>⤷ Title: Windows 11 Will Require UEFI CA 2023 to Install ═══════════════════════…</title>
-      <link>https://t.me/Daily_Writeups/145672</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145672</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:36 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145759</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145759</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:40 GMT</pubDate>
       <description>⤷ Title: Windows 11 Will Require UEFI CA 2023 to Install ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 12:17:27 +0000 ════════════════════════ ⌗ Tags: #Windows #CA 2011 #KB5132953 #Microsoft #Secure Boot #UEFI CA 2023 #Windows 11</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iizvbd9Tv-222Pb8tG81E8c8MC7URfqkvkvE5dZ1VwFPJ9IlEPaYlHb316NHSDGteYja-Mm_2TIBsdSekbumasT3WJs-TO4hywrPY5DQHz4_2lPtcj25sDXpoERBVQTb2W--ue1rJNyDotOuptV5av3wZ05LU5efQ8IFUXcsRVcX8WIa-IZRYYpY3DKVbxYtWEwBhk3B4H73R-1yRHa4i-9fPrmmQLYpmamdu530ubCJ5nMm3_VZd0dkxHS2YUMW52LAnSSivdGGBS6OYEz7cWLwXZHzlhjqzFCYTxEiX0CUbXf6LQzUAF7pZrVJszQ5rv8naB1bsGyKoIyteSmjsw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/W_p-URWLscu4lZGDApqvuyeVGiG21Gn8cEoaWl_5SuYuDITc9P5ga0uT8xcBSXmR9qCfcUCD2aMvUHzA1pKyLMfdnTSoQA4YdoOF0_A_BTiBObUcv2hOvOUuzpzvX64Q_iPVjgNQ46xAFsyQkJMfJPuGfXm4SJJ9cB7skKBFWJwAW80nbF9Liw1VfWYwSuNagtVkj-Nma2zFNZ8ACHylCKHsKt0NbF-_Jh3ySX579vBUOvQ2zLWz1zIpfvfXmtBaawdpKZFFK8FUGcpy9iiWQSvDT6R4CYz5Dv2xW9PAzFGYVX_kjluaA1sJdlpVsrWK1W7JJR1vwamSiH1ohjySDg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⤷ Title: IRIAM Data Leak Affects 34,008 VTuber App Users ═══════════════════════…</title>
-      <link>https://t.me/Daily_Writeups/145671</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145671</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:32 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145758</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145758</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:37 GMT</pubDate>
       <description>⤷ Title: IRIAM Data Leak Affects 34,008 VTuber App Users ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 14:00:11 +0000 ════════════════════════ ⌗ Tags: #Data Leak #data leak #data scraping #Impersonation #IRIAM #Japan #Live Streaming #Live2D #VTuber</description>
     </item>
     <item>
       <title>⤷ Title: Google Gemini Breach Exposes Code From Two AI Models ══════════════════…</title>
-      <link>https://t.me/Daily_Writeups/145670</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145670</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:29 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145757</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145757</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:34 GMT</pubDate>
       <description>⤷ Title: Google Gemini Breach Exposes Code From Two AI Models ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 15:32:12 +0000 ════════════════════════ ⌗ Tags: #Data Leak #AI security #Alphabet #Data Breach #Gemini #Gemini 4 Carbon #Gemini 4 Hydrogen #google #Source Code Theft</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lpoGP83qhuJInjcKT584-IvrA4bXPNfUIHqqCe2ni2oQikcZs2_nVy8sg1xcsgAWwYWuGUjAzcO4J_0m1Y6WOFgsleTnldcAw4kZ-NYO76koz2aWXHPi5okdWlORk4b2WqzXsBZV2pPNgys_qbcR3_2D-4rVEQildejKxl7NgIhJriBVD9KyU3fWDQlarMxzSxJWcWNLIAnaROlJzkFc0i7FR9JqE3_LB08LpQ5KenjlSw7J97geCr2aaLcRmdq2QD6ahrrNXAU6pp5KW-hkzqFeXg8gQER5kBHAXDVVRR-CJoFmhtXttCs4vbXQaqaj6S_M1XP8SEBEkThrOnhrww.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GsuunZh0N4vghewFdoXLyiavP-IWIeV4Vt_BG8XQdANlnwp7hUD0zmwq_jgMheEAJL9qLmL_zndK4iZ6agQ_UXn7x2QTW5pvfa1aaiWqAvd9Nz8vvXVHZ4zIzaSvNOaV3OVFihoEDcY-NmOuFibybFs3rGzo5D9uvY7MJW2pVljW-SsRH67zGe8NnA0P3hl4BptSfCo5aXskf7Wy3Rmsdj_Yt4xv75GeBUcqq84wPUgBn8zxUdQwosCdT9p-o53jO9Wfs1RIF9y1G8J46D2yUJGKUniawkboL3gcVF80UVEP2Z2nZPlgd7XNM_QabDz-iF6PxYXJ_9qwXvnUTZH8GQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⤷ Title: SimpleHelp Phishing Campaign Poses as Israel Tax Authority ════════════…</title>
-      <link>https://t.me/Daily_Writeups/145669</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145669</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:26 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145756</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145756</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:30 GMT</pubDate>
       <description>⤷ Title: SimpleHelp Phishing Campaign Poses as Israel Tax Authority ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Sat, 26 Dec 2026 08:18:43 +0000 ════════════════════════ ⌗ Tags: #Malware #Cato CTRL #Israel Tax Authority #MuddyWater #Operation Fake Badge #phishing #RMM Abuse #SimpleHelp #Threat Hunting #Unit 42</description>
-      <enclosure url="https://cdn4.telesco.pe/file/I7OP0pbqG2yKJ8ro25f0vXzw_MhP1NNjzSx0jAfozefvf9V8e3bC-heesKJYnMJ5pteH4OKfJWFABuJ-yPbum830OJaWki1GSu8OT-okqQjlGp_B_373YxOl3u5gLqTECVEjlKY5o9Bs7cGXJHtszowKb7fIi-xu29qdTJH5i4rhZS2HyKXjoi2nXmfRArgjfzA53BGz8gqaYOM6a1deaPb58RXFKpqbOjXpYER5YSfFTgtBOdzKn8O-0ykR9s-4LPZHWghW8kwIwAf-XNpXVhVAUo4AuUzv6bgz9cfLv9lBFnh8wCb-iuhcdoQs_ROEJEh1ypgkx5UXwKVw96SFSA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/YYE2fY8KjQRx0BIuOgPaMvcF2Rg1-nSS8UW5gb7DUGpNn_QUXRigJHmKtkSotg23wrvndD1Cx3qIGXY5NZKEGXtUlCSCqPDGFPQjdYd14BxMAm-yq_L3lYmv215MqsWTakaqxWHRtW_ns8Kk4G_SD8e_wu6V6qocfyLfBnZPUI1Z7sU7-p5CCuGfORF-Nv-zbxXfou_amD7Yzs4avbzE_PSiV6_lrdh-PIQPRrtShWSIKyaJZmrTKuEv6wdQ3s__gjaPuh1lKnC5BSZlF-lzT3xJFFMK98y1XIXGXQiCmdRgfUQaNigSK5b1GfP7cC6wgERlP0WSpebWFBQZ324OSQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⤷ Title: UAC-0184 Drops Remcos for ZR Agent, a New Rust RAT That Scans Wi-Fi and…</title>
-      <link>https://t.me/Daily_Writeups/145668</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145668</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:22 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145755</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145755</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:27 GMT</pubDate>
       <description>⤷ Title: UAC-0184 Drops Remcos for ZR Agent, a New Rust RAT That Scans Wi-Fi and Logs Window Titles ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Mon, 28 Dec 2026 07:19:26 +0000 ════════════════════════ ⌗ Tags: #Cybercriminals #DLL Sideloading #HijackLoader #LNK Malware #Remcos #Rust Malware #Starlink #UAC_0184 #Ukraine #ZR Agent</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GagwmtRIWLs3yZwdUSyjha8e2FZpleVKbUInW668eWz8pQ-rqSZmP0byDaabdzSY5zVrHTNN4HyT8wEy9bYyO7j8XFAxJsmkClFURVo7sD13ux9b_5DU4VRAgaN0k_2mELoVp6xo2jnpEqeubnFizGHbinjdxSjR5SwqBvYUOY2I629zx0NzzCisRD2RUIlcf93JEjzDK6A_AosEbHbA5n0WrYzk9gLMmoqriDFouBqNu9jVE34NdD0Mz5F6EG5vV6Hh46JrA7ycNUxaRzSx39LIijj-2y6ADx5Cwy2LmP0lSVWoLevkdXka8-e5bpnHn-W29laMAVfnLuxRRgczTA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/bvT9035GXcHfm7eW2I_4UDaeNrth-YpqkZ1eLi_O80z9W8rAoQcMYqpIX4Hz43Rqnu5StIGWvLTclFhU6jZNkvUimMlXD2pz-AxozNXGxwJ3ITOwRZTbFVXT9rcBOkLnfcMDC0AaDl3BbUUU015pOl_wyVlHC8WfhpXwVNbvs-Ga13_5XtASnQ2L8sLwVNFAVxLsIbkkaFDeaORGLLP8P76QvvXvsINCogl2z4hgN9-WLzibuMxfYdZiEq4ah48pPyd8uKgFUNosLqFVXRcDkK8VesFXXdAw7TDmQpfYBFN75vjV6MjRFbP6_8ZlNHi6R387Xbn0CX_khdIHu-pGag.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⤷ Title: Apache Vulnerabilities: 40 Flaws Fixed in Karaf, Airflow, Answer, Avati…</title>
-      <link>https://t.me/Daily_Writeups/145667</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145667</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:19 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145754</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145754</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:24 GMT</pubDate>
       <description>⤷ Title: Apache Vulnerabilities: 40 Flaws Fixed in Karaf, Airflow, Answer, Avatica, mod_perl and HttpClient ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 02:32:47 +0000 ════════════════════════ ⌗ Tags: #Vulnerability #apache #Apache Airflow #Apache Answer #Apache Calcite Avatica #Apache HttpClient #Apache Karaf #mod_perl #privilege escalation</description>
-      <enclosure url="https://cdn4.telesco.pe/file/MTSo_bSqPB-N1-ftM22IlLkTk6kdWw9ITengj5SzXyEE0o3i0gTpKAUzGOmnLwfu1aC7csIBoQb4U8TLEVCRuk2fmWCp1LcjAqU0Nj_kAx2Y0rPsrW-4gIsHED9e-WkQVG8jSWnPdAYMq6K-KkxgrYxHbziPTAFrkrVUZWcWQqmXpaXVgbLBN-wzyYIGCYmBYSItKHfJxaBjfEwY_EcPTeNSJHth67lM6QvZ4oyBObcUFBg2XMPhqP2VTd26zXOUxfNu6jmLscVMdM581Bre4gtX8SvLNVv3csJXKz-WR_LigvTtUqykebbljtxwf9GREmuet6vBJanJdUr6wqpZsg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/jHC45kw38V8XdSUH96Xz86XqLSWgOcNCUpmBQfG9obxQnXxNlLjY0yFoClxhIQCSyp8xQepDr4qnpTD8c19DbAMHmkw8qSxnmZn0CBCuFdBjodbnMddJCoPY6v_jcohvrKn0CFKexqj_kfEgm876tn2Nv1fbT2uaDpzfNnLdNSFyr91HMRgRbSVv3INubcH3i5mdIlZkFqg7rzNXw_OUXDNhbJKK48GIyzhsfrko4MRIP4TsO_lIsXUrMD97cZZr6q64ZNT86YMlDt7rKYRpNsRPx8nc98ZRfW3aZggWtOP2HgXHtk_2BYnQw_b4RHQbCScns_nheZUASb53Q4utHQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⤷ Title: Fake AML Checker Sites and Crypto Games Share One Hidden TRON Wallet Lu…</title>
-      <link>https://t.me/Daily_Writeups/145666</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145666</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:16 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145753</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145753</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:20 GMT</pubDate>
       <description>⤷ Title: Fake AML Checker Sites and Crypto Games Share One Hidden TRON Wallet Lure Backend ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 03:19:36 +0000 ════════════════════════ ⌗ Tags: #Cybercriminals #Crypto Scam #Fake AML Checker #KQL #Threat Hunting #Tron #TronFerno #Unit 42 #USDT #Wallet Security</description>
-      <enclosure url="https://cdn4.telesco.pe/file/CUcEIvRIWq8JToTx-BfDr-WnnL8xZb1x_vol18wLf-sRl0N2w90_n7liPxPcrvvQCfG87-9YHCK8M-Fe0DWGSMYlYRqsMN6REJDd9Mbf48N4FB9fDVCOIRBCuykF8-8mH5Ir55AfWfctPVVmy0wShjjVsxhN1W5XtOZimak7lVPH-yHIt-W-0G7BRkMFiFzWnwPK4wGNWKulAJ3PFcZGKxHbexrNJBr35Tcnsx2mUN1HLdXd9cQv-TkYq5gQdRwz0lOSMbE71CR0p-J-ijY65WaTmTm3vvjOWQUoVnj1w2finFGiJUcv5IF-eoQEHQ8Vr73RryopSycxeIRghesh7g.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Z3cCThCARRAixW4F29BOxd8ZGWm1vshv-dNRQEB_O3-J-EBNTTWwrmUEi_PXy2w3a1dvOdGVFsgq-dUtJxMju_Q1fX2G-xzPIg2NYzhFL5kXtDUC4ZvxtghvbsLEzV3wOgzfi-t4aurtttiaDljx_YPMq2b1CrDuLaWB47gJons3WGDKhAfSgXoCbtAyv7u97K5T-tRqO9_dlU5tMwpzQkyILI5tfnBLL4dTduUh1Mek753VUqjENjAji2riOJukSHUFC7oITGu0JTCrhIKeqb_nsGMPtE_7_M1ICN8DnxD3PDtImG0DycxIVGOBjxiP7hJvE80d5oevOwLTVP8uIQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>⤷ Title: The Best Cloud Container Runtime Protection Tools (and How Each Respond…</title>
+      <link>https://t.me/Daily_Writeups/145752</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145752</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:17 GMT</pubDate>
+      <description>⤷ Title: The Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats) ════════════════════════ 𐀪 Author: Owais Sultan ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 17:22:11 +0000 ════════════════════════ ⌗ Tags: #Security</description>
+      <enclosure url="https://cdn4.telesco.pe/file/v6p4k1bJZd8ZDlQi32etK45-oLzZ3PDy8XpHwUw5So9hVwzlkmqTQW91fIfeyRxW1B_PZlF8tEmyFl_z6Bvs84KKn9vqCtiLXg7E_CViQcvWLxGQZJn5scCMFi8X18MrxeLBRq75SqqbDDsnTndc4gzIp81m57D7vV82bfX-Mt-5QwN9lCXckc9kNO6FTH8jhNcrjJO0NLmjWUAkz380Yw8AsHdZ8Z3fl_ZsVrnCZXdv63l4FHKaddnDoxWgN_0lige9mpWefp1zOuAeJR5ydoAhiHPuiala9mTora5i7tvIzauIiKKqpRGpFHt1mN59Z1B6Qz04SZx0N9Xsn9Pwsw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⤷ Title: CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Ro…</title>
-      <link>https://t.me/Daily_Writeups/145665</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145665</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:12 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145751</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145751</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:14 GMT</pubDate>
       <description>⤷ Title: CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws ════════════════════════ 𐀪 Author: Unknown ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 17:33:05 +0530 ════════════════════════ ⌗ Tags: No_Tags</description>
     </item>
     <item>
       <title>⤷ Title: QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns R…</title>
-      <link>https://t.me/Daily_Writeups/145664</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145664</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:09 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145750</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145750</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:10 GMT</pubDate>
       <description>⤷ Title: QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&apos;t Enough ════════════════════════ 𐀪 Author: Unknown ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 21:37:53 +0530 ════════════════════════ ⌗ Tags: No_Tags</description>
     </item>
     <item>
       <title>⤷ Title: Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables…</title>
-      <link>https://t.me/Daily_Writeups/145663</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145663</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:06 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145749</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145749</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:07 GMT</pubDate>
       <description>⤷ Title: Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code ════════════════════════ 𐀪 Author: Unknown ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 21:41:45 +0530 ════════════════════════ ⌗ Tags: No_Tags</description>
     </item>
     <item>
       <title>⤷ Title: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyber…</title>
-      <link>https://t.me/Daily_Writeups/145662</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145662</guid>
-      <pubDate>Tue, 29 Dec 2026 17:04:02 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145748</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145748</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:04 GMT</pubDate>
       <description>⤷ Title: Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack ════════════════════════ 𐀪 Author: Unknown ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 21:41:48 +0530 ════════════════════════ ⌗ Tags: No_Tags</description>
     </item>
     <item>
       <title>⤷ Title: Red Hat Investigating Ansible Galaxy Hack ════════════════════════ 𐀪 A…</title>
-      <link>https://t.me/Daily_Writeups/145661</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145661</guid>
-      <pubDate>Tue, 29 Dec 2026 17:03:59 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145747</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145747</guid>
+      <pubDate>Tue, 29 Dec 2026 23:04:00 GMT</pubDate>
       <description>⤷ Title: Red Hat Investigating Ansible Galaxy Hack ════════════════════════ 𐀪 Author: Eduard Kovacs ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 13:00:19 +0000 ════════════════════════ ⌗ Tags: #Data Breaches #Ansible #exploited #red hat #vulnerability</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lGM-ozEQZDpMJrMbTUtco9hTpJPkUQX91FsxLGTbG1Y2phUMZ109-SDn9aEiNU0mexRo2nbFBPwb1A6usaPQoGWYSr1o7eMf-SM4z-AB00lIGtknDO2J4vQ16SOj2HbGkZ52CszydUtF1XVbq2pfZCsvW5BQuwDhrO8jLi0n-rJTT9DEGkvIWEvihgGwlSxl1k_DDaiukmS9kFpfWij2fY60oaNOC7WEEp6jDVnAtuQ9HGwFqZhPB92g7ubyJYUu1fpJC1f661bUjrl_d4Xm5d4pQrpgj_vUOSDj4Z1n9bDhEKOis2gBVg7WpI_naaI4QlH34jbs-pGKrEoYu7jPXw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/krwy7ohZHjFrPaCKpdmTN-d6Qxoy7zxjX5TSJNumcZ8ZiOJ6sapOtKPzjc3iwrgzUE3d1HMRcAPLIvt1D15q-JBOADzMB4XUTNzTdBGys1A720kyGxiQKlxC_n3WdxmXyzqww7_MzRU5hkn1rxfhwEAT-NC7MIevQ8MU6oPU8BN4_vmoDgqzCEw-3c5CJmbKsInMZUSrtWE6miGjCuBNIYO4bHkNwH5zLgqMmHKGF095SgpsFAQgqWgvuHzwf8dWJTZlkUXGeNq3xP-hNVyqSPxtmlo4q4e5vv89efnkhq3mY1sdCe1ZezEhxkG7IacO2Y6cFm6Ixd-BR90VsIqnJQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⤷ Title: CISO Conversations: James Blake, CISO of CISOs ════════════════════════…</title>
-      <link>https://t.me/Daily_Writeups/145660</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145660</guid>
-      <pubDate>Tue, 29 Dec 2026 17:03:56 GMT</pubDate>
+      <link>https://t.me/Daily_Writeups/145746</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145746</guid>
+      <pubDate>Tue, 29 Dec 2026 23:03:57 GMT</pubDate>
       <description>⤷ Title: CISO Conversations: James Blake, CISO of CISOs ════════════════════════ 𐀪 Author: Kevin Townsend ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 13:02:30 +0000 ════════════════════════ ⌗ Tags: #CISO Conversations #CISO Strategy #CISO</description>
-      <enclosure url="https://cdn4.telesco.pe/file/seKdWl9t_A8ipEJ9vPwSJ-98PpS5UnYZs5Pd-_FKf2k6stJbacqm72Tr5gW6BKnj-m8GpMB9US053cxYn-2H-3Zv8XpOyvSw0Ou61vjJpGSPCOdYIoXS68r__j73olWcgmQGZGuGDA-piGp9dQcjVIQ6dE5kqfyxo-8ZXBvUDasas5HxsdETyiG3u56UbUHmbGyjGo4W7r3bVSbyyi9qhuI0XOvGGwqS2t3zD4-rJ2c9hnchvJptg3CvXjWvBkqnr3THp_m-VlZSoX7-_I-_mQtu9PY3FsO749T_GI0kZCm3-jieO7_yq49nWv40sV18slFPGwvMoj3htl9L1WV3Vw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/TIzJIh71XmtfQSzHi-JQdTBCWJ-I5BbXtw4xA_LvBVOltwvObTayDUV2EXDyqcCay685yrznpAEBGmZA042LMYHV0j7Y11N2R9twGZpCZnOMozwGezKlBivMfVkpN9MOr_4Q3gg-dPq1dr5uArQKv35xW65GkHAnyqtNf-ZRqQD597jtBw_5KZ_PZL6YC2uIWHxPkOUgaUFSqhz5EPFw77sNsK_pinJ3RMxx5pfwhQJT_E7d0AvF4_vPP2NPucY6OG3WNc_1jcsxht6Ih60ZQC8QzdX1gF1Fy-mIsiSolyQGobcRF0iJxWVhy1EhTZc2ux_Cb6D0AVGiBOjIqXO1Hg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: IRIAM Data Leak Affects 34,008 VTuber App Users ═══════════════════════…</title>
-      <link>https://t.me/Daily_Writeups/145659</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145659</guid>
-      <pubDate>Tue, 29 Dec 2026 15:04:19 GMT</pubDate>
-      <description>⤷ Title: IRIAM Data Leak Affects 34,008 VTuber App Users ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 14:00:11 +0000 ════════════════════════ ⌗ Tags: #Data Leak #data leak #data scraping #Impersonation #IRIAM #Japan #Live Streaming #Live2D #VTuber</description>
+      <title>⤷ Title: Google Working to Identify Hacker Who Stole Gemini AI Code ════════════…</title>
+      <link>https://t.me/Daily_Writeups/145745</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145745</guid>
+      <pubDate>Tue, 29 Dec 2026 23:03:54 GMT</pubDate>
+      <description>⤷ Title: Google Working to Identify Hacker Who Stole Gemini AI Code ════════════════════════ 𐀪 Author: Eduard Kovacs ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 17:58:28 +0000 ════════════════════════ ⌗ Tags: #Artificial Intelligence #Data Breaches #AI #data breach #Featured #Gemini #google</description>
+      <enclosure url="https://cdn4.telesco.pe/file/a1ExLlHxqIZRQ0NnuieebtSPIBKkleUqxt6Ikq70v-r5k5n7irHYDW7MgVNcQVuSe9n9MalYb5WweL_ztChY_7SlmIUNLdpPU2Md4ys-77EPNTVs2Rv-8YnE5LXe6Upy6KL7kgdaD08vESkA47WmtDeJLGwh9j6Zz9yiGNeQ3GhIBMBQhbyoUj2S7tAo4cdpIuqF82c2gu9EnGDgQroNLDNXx6Sh9sP1GYflASwKWr3n9Yzht9dJEuOU5rUDAlj5d09YzTXr3CK1Cwf73XdNL9DPWD2o9iGnRBryaiEPMG20uIKk_tVfMga04WzFJdoaX1BPRVrFh_EE8FISgfO4kQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>⤷ Title: SimpleHelp Phishing Campaign Poses as Israel Tax Authority ════════════…</title>
-      <link>https://t.me/Daily_Writeups/145658</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145658</guid>
-      <pubDate>Tue, 29 Dec 2026 15:04:16 GMT</pubDate>
-      <description>⤷ Title: SimpleHelp Phishing Campaign Poses as Israel Tax Authority ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Sat, 26 Dec 2026 08:18:43 +0000 ════════════════════════ ⌗ Tags: #Malware #Cato CTRL #Israel Tax Authority #MuddyWater #Operation Fake Badge #phishing #RMM Abuse #SimpleHelp #Threat Hunting #Unit 42</description>
-      <enclosure url="https://cdn4.telesco.pe/file/VPWFeKW-MMZoxdcF8OkW2MBmL36Qk5xdWmjH7scEgQ4inp-zgvMHdh-PDeExMAZHhwR-QxMEETI5ghyjIX8Zzi9JxfoGb1JX1KGKrPfWawemYIbOsa2S1LaFpENSp19m4Q1vNavneFC5uj2gnO5sbyjv0U4wAuUGsl5RnZsSzy3mh7H6E5k4W2AcOykBkgcHkxGwhSz8t70yy0Si2eCgxbHBytLPMXsw89m8TLso2GG0keJvSOwhWkIvohXRT_LQpyJEHvZczQWGkpD7HfJ-1Ebc9mLoVJcj--4zp4ttOg7kWUbG3uAKmZZO6FqQeQhxrmobU8-GEd-LJCXwlUxoDg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>⤷ Title: UAC-0184 Drops Remcos for ZR Agent, a New Rust RAT That Scans Wi-Fi and…</title>
-      <link>https://t.me/Daily_Writeups/145657</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145657</guid>
-      <pubDate>Tue, 29 Dec 2026 15:04:13 GMT</pubDate>
-      <description>⤷ Title: UAC-0184 Drops Remcos for ZR Agent, a New Rust RAT That Scans Wi-Fi and Logs Window Titles ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Mon, 28 Dec 2026 07:19:26 +0000 ════════════════════════ ⌗ Tags: #Cybercriminals #DLL Sideloading #HijackLoader #LNK Malware #Remcos #Rust Malware #Starlink #UAC_0184 #Ukraine #ZR Agent</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BfaafsSrbV21KopHyu8hVaOcCgVw0oSYTWCTjszbBvkr0AYgPETRsu_LGba35sjmlMY6KNEVGrfPlPTrronwi1mNam0yOHLB_wV4TGv9ynnbbb3WOmsK2M0-7cJntVy_iGkLyaqCBmDk_mG4hVJUZe6NeJspDz8aNRdyyrTXD0AX_EW3dfT3mHko05tX7HAHIAiLTSq5ra92nBj1l3PpdivytkDJQq7a5u2ETTa7Ma9vlq4tc_7Pk3BjePCPRFUIMsbhtn6eotGrESyscOf43itUD7cHSonZfjPwOmaHP_obiCjKyliJmtHLTUKToh40cSZk9iv4SABFdgqhUBoZgg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>⤷ Title: Apache Vulnerabilities: 40 Flaws Fixed in Karaf, Airflow, Answer, Avati…</title>
-      <link>https://t.me/Daily_Writeups/145656</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145656</guid>
-      <pubDate>Tue, 29 Dec 2026 15:04:09 GMT</pubDate>
-      <description>⤷ Title: Apache Vulnerabilities: 40 Flaws Fixed in Karaf, Airflow, Answer, Avatica, mod_perl and HttpClient ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 02:32:47 +0000 ════════════════════════ ⌗ Tags: #Vulnerability #apache #Apache Airflow #Apache Answer #Apache Calcite Avatica #Apache HttpClient #Apache Karaf #mod_perl #privilege escalation</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qdXg-uaHwyzgBJ5lCIapncVDVOZb3Wg4yiU-Fol5WyWPe3q0Rj43Q0kurwYMnG7hC3QiLHAinZ5ymSHdeJmCjNsF5Jphr_mXDrhKKKWWx8QZNFzk6kOJglxvkdkYYqML295Q2TRdzi1HVxz3vliwZIxjJlApnT8iTnbMrpAVWQrIGCJtf5bZ-2Cs2I6EUR2Avpc1K8lqDqL-_nKY8SQFTY1CCvDQe62jBdbDb9G3ijdFnkQFBEXSDdvL-F2PGrhzTHn05fJk8wjss6L5X2ltNgcpzIEEbCKPpBxBBGWZ43z7hHVPYjjta_4lXyUbAI4Wnr0vAWAXBzTsoPIjCHapbA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>⤷ Title: Fake AML Checker Sites and Crypto Games Share One Hidden TRON Wallet Lu…</title>
-      <link>https://t.me/Daily_Writeups/145655</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145655</guid>
-      <pubDate>Tue, 29 Dec 2026 15:04:06 GMT</pubDate>
-      <description>⤷ Title: Fake AML Checker Sites and Crypto Games Share One Hidden TRON Wallet Lure Backend ════════════════════════ 𐀪 Author: Nam Phong ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 03:19:36 +0000 ════════════════════════ ⌗ Tags: #Cybercriminals #Crypto Scam #Fake AML Checker #KQL #Threat Hunting #Tron #TronFerno #Unit 42 #USDT #Wallet Security</description>
-      <enclosure url="https://cdn4.telesco.pe/file/oIRiH3HQYfOxPiYRziNZtIjmhj8h_07dPn2Idz7veWLt17o6upBERaVd2m3MPQc_Rpc7p5d86L7K_mukjB6h4vs4brDntx5V35RTNhIPsvrxIX85EwYwH0gDN-OwxpKelGVexneQhs4lfVnbyPuJfblXKfHLZI2N_BIbxiUaZV4FCSjl8ZrVGeY2hdIYn5X4VsIEw6R9T_LUsiRNb033b_uMh2BHfi9QqULsSx_Ox89XkSx3_EtY3bOEecH_oTL2kDacPXNXSsDPlJlQHHPHV_6TklnH_QS5brWhkdgx67QHcYcD-o0DDGv0PYS46wAfNTtM3BUcDGE-h374OayoUw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>⤷ Title: Red Hat Investigating Ansible Galaxy Hack ════════════════════════ 𐀪 A…</title>
-      <link>https://t.me/Daily_Writeups/145654</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145654</guid>
-      <pubDate>Tue, 29 Dec 2026 15:04:03 GMT</pubDate>
-      <description>⤷ Title: Red Hat Investigating Ansible Galaxy Hack ════════════════════════ 𐀪 Author: Eduard Kovacs ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 13:00:19 +0000 ════════════════════════ ⌗ Tags: #Data Breaches #Ansible #exploited #red hat #vulnerability</description>
-      <enclosure url="https://cdn4.telesco.pe/file/NafVadlNf5FFjhkDlLT_lJEr5iXrR0n4Mf-GxSZY0U8y12qEPOjPJ-X6r3WacCCMMV60E2LkQzc9AKqRwvxJUW0ejhRUbekNEsdNX8LqoXtbUiDz1AcGXCgV-T8JmYMsm7I2xb5SiwC_Ya7q575EU0FRYn3uaPJL_CgI9T_raLqa26pslvV5Frj-TSTSj1hfJ-2drToKdYzZ4n8mcMoV_2yVFRI7tg77zUb5Ut44RWknxD71bnsXEmpl5esMP36nniwGm-uPxVTlbMyfhbEpm4lQw7RBZgwMWUNCwhNFt6aC8_3hQNYTJY0pAfXzdzJ20FCUiC1ahzqgwVnkQb2Duw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>⤷ Title: CISO Conversations: James Blake, CISO of CISOs ════════════════════════…</title>
-      <link>https://t.me/Daily_Writeups/145653</link>
-      <guid isPermaLink="true">https://t.me/Daily_Writeups/145653</guid>
-      <pubDate>Tue, 29 Dec 2026 15:03:59 GMT</pubDate>
-      <description>⤷ Title: CISO Conversations: James Blake, CISO of CISOs ════════════════════════ 𐀪 Author: Kevin Townsend ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 13:02:30 +0000 ════════════════════════ ⌗ Tags: #CISO Conversations #CISO Strategy #CISO</description>
-      <enclosure url="https://cdn4.telesco.pe/file/TTAU4Q5DkwawYLuk01WZUpqcQh8WwjaZrJLcDdPEikm1YCt4HhDBL6TUBeKcG9EOIt8gjnNfKwzClACao3_vNezn6bzlOP9frPgjsVBj0rQ_y_-2AlIUzFft2kHoBMG7OELquMkdKvB9VoJhPAGtwP2Ys0Ezu5tCcWM-vXxqpG-ioFOOc1gW5OqOKhMZTXz9azO1y6Qbn9NLQQYq6cRR7FDIlWh59TaG1UUOgLrVqIeMazUqZ5yAxCFT3ERcCk0bej1dUbT02C98cnAvqMSH6ULWvSUS6VuC00VsWKeE8vc6kUJtcWioHADyr8yvO5TM5NLrhY9KAa1T6ktFHwEUyQ.jpg" type="image/jpeg" length="0"/>
+      <title>⤷ Title: Google Gemini Breach Exposes Code From Two AI Models ══════════════════…</title>
+      <link>https://t.me/Daily_Writeups/145744</link>
+      <guid isPermaLink="true">https://t.me/Daily_Writeups/145744</guid>
+      <pubDate>Tue, 29 Dec 2026 21:04:36 GMT</pubDate>
+      <description>⤷ Title: Google Gemini Breach Exposes Code From Two AI Models ════════════════════════ 𐀪 Author: Do Son ════════════════════════ ⴵ Time: Tue, 29 Dec 2026 15:32:12 +0000 ════════════════════════ ⌗ Tags: #Data Leak #AI security #Alphabet #Data Breach #Gemini #Gemini 4 Carbon #Gemini 4 Hydrogen #google #Source Code Theft</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ZDqHeNjTv2wWKvqHN7h8lfveIiLJOI6Uo2WGWR91Yox1y6uiCqTvUdC5smEcSQTSClnuWAtiS_TXpnQIsGKpz8-VbS0GBPPA6LxuHxudYhaB2z43J3sL6scRr_-o4urf2z8TzlpsL9neSwZkCmLCPG5XKXM2UKB0v77IX0G5gjXpx42bQ-PivX8EmojYzch7TeD01tSghJzaXB0NKcd93zWlATG3iQj3Ev99cYZViDf9877c2uaHU1WahmZxQnHlJN40qXLAZWka9b8tArtLuh0UH83eRHbS0LvfXLkQMo_q5qB6NGoh5DAHtQ04ieOAsS7wnlxMhzRlmNvoaF__tg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

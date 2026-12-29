@@ -7,6 +7,13 @@
     <description>AI API platform providing developers access to multiple AI models through one API with monthly subscription plans.</description>
     <language>en</language>
     <item>
+      <title>Codex CLI is not only for GPT models. Add one provider block in ~/.codex/config.…</title>
+      <link>https://t.me/apmix_ai/143</link>
+      <guid isPermaLink="true">https://t.me/apmix_ai/143</guid>
+      <pubDate>Tue, 29 Dec 2026 18:31:07 GMT</pubDate>
+      <description>Codex CLI is not only for GPT models. Add one provider block in ~/.codex/config.toml and it can run Claude, Gemini, Grok or DeepSeek with the same commands. 🔧 With apmix, setup takes about 3 minutes: add the apmix base URL, your API key and a model included in your plan. Codex uses the Responses API, which apmix supports. The same key also works in Claude Code, OpenCode and Kilo Code. https://apmix.ai/docs/codex-cli</description>
+    </item>
+    <item>
       <title>StepFun released Step Code Desktop today, a desktop app for long coding tasks th…</title>
       <link>https://t.me/apmix_ai/141</link>
       <guid isPermaLink="true">https://t.me/apmix_ai/141</guid>
