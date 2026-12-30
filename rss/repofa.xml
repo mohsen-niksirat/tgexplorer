@@ -7,11 +7,26 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>پابلیک بودن یه ریپو توی گیت‌هاب لزوماً به این معنی نیست که اون پروژه Open Source…</title>
+      <link>https://t.me/repofa/1544</link>
+      <guid isPermaLink="true">https://t.me/repofa/1544</guid>
+      <pubDate>Wed, 30 Dec 2026 06:03:01 GMT</pubDate>
+      <description>پابلیک بودن یه ریپو توی گیت‌هاب لزوماً به این معنی نیست که اون پروژه Open Source محسوب می‌شه! اگه می‌خواید دیگران بتونن از کدتون استفاده کنن، تغییرش بدن یا بازنشرش کنن، لازمه مجوز مناسبی برای پروژه انتخاب کنید و فایل LICENSE رو داخل ریپو قرار بدید. مجوزهایی مثل MIT، Apache 2.0 و GPL شرایط متفاوتی دارن و بهتره قبل از انتخابشون با این تفاوت‌ها آشنا بشید. برای آشنایی با انواع لایسنس‌ها: https://choosealicense.com 🐙 @RepoFA | #GitHub@RepoFA</description>
+    </item>
+    <item>
+      <title>برای پیدا کردن APIهای ایرانی لازم نیست از صفر توی وب بگردی. این مخزن یه فهرست دس…</title>
+      <link>https://t.me/repofa/1543</link>
+      <guid isPermaLink="true">https://t.me/repofa/1543</guid>
+      <pubDate>Wed, 30 Dec 2026 05:17:41 GMT</pubDate>
+      <description>برای پیدا کردن APIهای ایرانی لازم نیست از صفر توی وب بگردی. این مخزن یه فهرست دسته‌بندی‌شده از سرویس‌هایی مثل پرداخت، پردازش متن و گفتار، حمل‌ونقل، پیام‌رسان و ابزارهای توسعه رو گردآوری کرده. کنار بعضی سرویس‌ها وضعیت هزینه یا دسترسی هم مشخص شده. این لیست برای پیدا کردن گزینه‌های اولیه مفیده؛ قبل از انتخاب هر API شرایط استفاده، قیمت و مستندات به‌روز خود سرویس رو بررسی کن. github.com/Hameds/APIs-made-in-Iran 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/rgWJhnFmH6xyzUQuNlwr_0wI_cz87qwfz_DG3vKxw8qqXwQEgW3REjnQDmRvACUGrL-FTN4i6QYMYbvFoo79REI5m3y-L0D_IPtum0PlUpzZhzgC_dBP2VPehs9YtbjI1mEDyb4n_A16lcqdith1lBl-D4WP5gp-60bp7MZMveVKVS625t70ZPwsvKukJ0WF_30RhUZSqh6Nx9ql3ofQgCRgDBYc_8KOEC3LJMd5MUgWGb94aIBu-23sirjLEFMCm-_dtD0gP7l_Qj-lzX42vN9ba0iuuF1DXDP30MXizmwbSNyirsh3hNf7yQSrN7Og9XqL-YdWD18DkjrdnFsl8w.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>یه قابلیت ساده توی گیت‌هاب هست که خیلی از توسعه‌دهنده‌ها ازش استفاده نمی‌کنن: So…</title>
       <link>https://t.me/repofa/1542</link>
       <guid isPermaLink="true">https://t.me/repofa/1542</guid>
       <pubDate>Tue, 29 Dec 2026 21:18:23 GMT</pubDate>
-      <description>یه قابلیت ساده توی گیت‌هاب هست که خیلی از توسعه‌دهنده‌ها ازش استفاده نمی‌کنن: Social Preview با تنظیم این قابلیت، وقتی لینک ریپوتون رو توی تلگرام، توییتر یا سایر پلتفرم‌های پشتیبانی‌شده به اشتراک می‌ذارید، یه تصویر اختصاصی از پروژه‌تون نمایش داده می‌شه. برای تنظیمش وارد ریپو بشید و این مسیر رو طی کنید: Settings → Social preview → Edit → Upload an image ابعاد پیشنهادی تصویر هم 1280×640 پیکسله. هم پروژه‌تون ظاهر بهتری پیدا می‌کنه، هم معرفی و اشتراک‌گذاریش برای بقیه راحت‌تر می‌شه. :) 🐙 @RepoFA</description>
+      <description>یه قابلیت ساده توی گیت‌هاب هست که خیلی از توسعه‌دهنده‌ها ازش استفاده نمی‌کنن: Social Preview با تنظیم این قابلیت، وقتی لینک ریپوتون رو توی تلگرام، توییتر یا سایر پلتفرم‌های پشتیبانی‌شده به اشتراک می‌ذارید، یه تصویر اختصاصی از پروژه‌تون نمایش داده می‌شه. برای تنظیمش وارد ریپو بشید و این مسیر رو طی کنید: Settings → Social preview → Edit → Upload an image ابعاد پیشنهادی تصویر هم 1280×640 پیکسله. هم پروژه‌تون ظاهر بهتری پیدا می‌کنه، هم معرفی و اشتراک‌گذاریش برای بقیه راحت‌تر می‌شه. :) 🐙 @RepoFA | #GitHub@RepoFA</description>
     </item>
     <item>
       <title>از یه ویدیوی فارسی ۳۰ تا ۶۰ دقیقه‌ای، تا ۱۰ ریلز آماده انتشار بساز! این Reel Fac…</title>
@@ -26,7 +41,7 @@
       <link>https://t.me/repofa/1539</link>
       <guid isPermaLink="true">https://t.me/repofa/1539</guid>
       <pubDate>Tue, 29 Dec 2026 19:45:33 GMT</pubDate>
-      <description>قبل از اینکه یه پروژه جدید رو شروع کنید، کمی توی گیت‌هاب بگردید! ممکنه چندین پروژه متن‌باز وجود داشته باشن که دقیقاً همون مشکلی رو حل می‌کنن که شما قصد حل کردنش رو دارید. اگه پروژه مشابهی پیدا کردید، ببینید می‌تونید به توسعه اون کمک کنید یا قابلیتی بهش اضافه کنید. اگه هم تصمیم گرفتید از اول بسازید، سعی کنید مشکل جدیدی رو حل کنید یا نسبت به نمونه‌های موجود مزیت مشخصی داشته باشید. البته ساخت پروژه‌های تکراری برای یادگیری هیچ ایرادی نداره؛ بحث ما درباره ساخت محصولیه که قراره دیگران هم ازش استفاده کنن. :) 🐙 @RepoFA</description>
+      <description>قبل از اینکه یه پروژه جدید رو شروع کنید، کمی توی گیت‌هاب بگردید! ممکنه چندین پروژه متن‌باز وجود داشته باشن که دقیقاً همون مشکلی رو حل می‌کنن که شما قصد حل کردنش رو دارید. اگه پروژه مشابهی پیدا کردید، ببینید می‌تونید به توسعه اون کمک کنید یا قابلیتی بهش اضافه کنید. اگه هم تصمیم گرفتید از اول بسازید، سعی کنید مشکل جدیدی رو حل کنید یا نسبت به نمونه‌های موجود مزیت مشخصی داشته باشید. البته ساخت پروژه‌های تکراری برای یادگیری هیچ ایرادی نداره؛ بحث ما درباره ساخت محصولیه که قراره دیگران هم ازش استفاده کنن. :) 🐙 @RepoFA | #GitHub@RepoFA</description>
     </item>
     <item>
       <title>درود رفقا، امیدوارم حالتون خوب باشه ❤️ برای اینکه ریپوهایی که از طریق ربات گیت‌ه…</title>
@@ -80,7 +95,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1532</guid>
       <pubDate>Mon, 28 Dec 2026 23:52:55 GMT</pubDate>
       <description>ابزار دسکتاپ ZentraDeck مدیریت کامل سرورهای لینوکسی را تنها از طریق SSH و بدون نصب هیچ ایجنتی ممکن می‌کند. این اپلیکیشن فوق‌سبک با ترکیب Go، Wails و React ساخته شده تا به‌صورت زنده منابع سرور، ترمینال تعاملی، داکر و فایل‌ها را در یک پنجره نمایش دهد. هسته کم‌مصرف آن با استفاده از تنظیمات SSH موجود روی سیستم، جایگزینی رایگان و سریع برای ابزارهای سنگین ارائه می‌دهد. فایل‌منیجر SFTP با ویرایش مستقیم و امن فایل‌ها، کنترل کانتینرهای داکر و سرویس‌های Systemd و هشدارهای بومی در پس‌زمینه از امکانات کلیدی آن است. رمزنگاری محلی با کلیددان سیستم‌عامل، پشتیبانی از پروکسی SOCKS5 و رابط فارسی راست‌چین بر ارزش این پروژه افزوده است. https://github.com/CyberRhythm/ZentraDeck 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/XEMjWGqBc2koVkGzah_9-oG71WSsk6dwmIbVnOn-TvQaPMrHEAWqw3LjzBHeQ4v5ued50mAlG70kxWuIMhFKIRLPcrAsjGAMkayXSb9WzNSIWCB3UP-GQfPPoi5uwG50UZY4oVCvPxa4M4PF0TLN9bn7Xj3gyIcqV5P4wuVScmPvI2UH_laymLGRMx-4UmLl5MaQ_ThHAuyJ5BgPmN7XXXsGjBaEIiL9ECv6_UiISVfcNDAf6eiGg6FsiZnJfbsPV4ybmcVf2PcyhqhyEhF4zlYUGN9Em7204QANOAM6wWqBRRKXZoWITpho-jHP8Kuvk_yif_-9wlQ94rbiVcJSfA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/K6_DxoD_lHfVKViPLOUQ67SaQmkwHb5zYlfchuOUC68ongv53CRNf_6c2vVs0JcLHHACg047rWzH44186GIlsMnuw7nB2AW3VTlvRgCjckl-v00fF3MaKoiPaZavYt9XarylcGt0egwvB_tcHCq240s2qbmoFOfwYB4VNHDNMO5LJRfpm9p2uGhPvZrklXCfJHVwI-gLXRzs3C8tCcioT__qwud_79Makrrrud3aZKFck1Fa_XPwcHSfSJZcVmhN17tqRqzyZ1ihkLzkh4rTY9awWELovrWi65NrZxbmoJ8ya008VDlIHf-WYpyYXgXtFKVst8MJn35VdfJl_f4_YA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>صفحه پرشین گیت‌هاب در 𝕏 (توییتر سابق) هم ۶ هزار نفره شد. ممنونم از همراهی و حما…</title>
@@ -144,22 +159,6 @@
       <pubDate>Mon, 28 Dec 2026 08:07:10 GMT</pubDate>
       <description>نرم‌افزار Network Checker مجموعه‌ای از ابزارهای تخصصی عیب‌یابی شبکه و دور زدن محدودیت‌های DPI را یک‌جا گردآوری کرده است. این برنامه با تمرکز بر شرایط اینترنت ایران طراحی شده است تا کاربران و مدیران شبکه بتوانند وضعیت دامنه‌ها، تأخیر DNS و آی‌پی‌های تمیز CDN را به‌سرعت بررسی و بهینه‌سازی کنند. امکاناتی مانند DNS Hunter، ویرایشگر کانفیگ Vless، اسکنر Xray و Akamai، بررسی SNI Spoof و انتشار نسخه برای اندروید، ویندوز و لینوکس از قابلیت‌های کلیدی آن است. https://github.com/mirarr-app/network-checker 🐙 @RepoFA</description>
       <enclosure url="https://cdn4.telesco.pe/file/NBhRoaYSNkV5KEz7AVX9l780saikr6OigVhyaK39w9zmz8TICN4HtiYyID8_mOUo2gkIvYTafsDjcpbhv90_iK74LvFO6ONlFRraHbI9O47jdcnc1uhoWm9m4r_Y6M96sljVnLS7gDx5D844Q01YBbWtbhuoaZB-s8mydj22mqg_7TBKP-bsz2H-XQwxxp7pMdCd_sPlwmGs_PpxR3Qj3u5i7dyJ81KPhPRzRMzZ47f1mqRxnwyzwbOFlTZ85_BPV2LQ9WMziVbOYCiC8rD_u0LSkpy8i_1c5ZOmQVldHVlGH89WD5HAEb2mo2e2HK8E2xHo6rE1GU83o_LEh4dsaQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>DNSveil یک کلاینت امن و پیشرفته DNS برای عبور از محدودیت‌های شبکه و رفع اختلالات…</title>
-      <link>https://t.me/repofa/1523</link>
-      <guid isPermaLink="true">https://t.me/repofa/1523</guid>
-      <pubDate>Mon, 28 Dec 2026 03:13:50 GMT</pubDate>
-      <description>DNSveil یک کلاینت امن و پیشرفته DNS برای عبور از محدودیت‌های شبکه و رفع اختلالات اینترنتی است. این نرم‌افزار با اسکن خودکار سرورهای سالم DoH و پشتیبانی از پروتکل‌های امن DNS، به کاربر کمک می‌کند تنظیمات مقاوم در برابر فیلترینگ را روی اینترنت شخصی خود پیدا و اعمال کند. پشتیبانی از DNSCrypt، DoH، DoT، تزریق SNI، تکنیک‌های Fragment، پروفایل‌های آماده و ادغام با ابزارهای ضدسانسور برای دسترسی به پلتفرم‌هایی چون یوتیوب و ایکس از قابلیت‌های آن است. https://github.com/msasanmh/DNSveil 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GQkjR0XhyUBTTV3V4QEx8vC0BYqB-1vNKBT2eno-suveWYrkzNv0sAnlYyBF_pmVgoQdEhIJM0xvkO_waWHUHg9_qLk1oBszhh-d-TvsN15jnT85HFPMzt5GVE76WbxnvvjiHfdiS-MUoCp5JJo_G_lt9PViqiq60czJIXDkNDJk2eRV6C0xevfZ2Dzf7kMWSTLheiKFKzoFk663OK_KFG3-dn_mErb_aPkFGHUYWbItFW3H1Jy0LUc9zPCSPIpsTArjicSae_KJFIYUrU0u8TW7bvc4QaIK18wa4-WaNhVKAF8uX0Gjb5CdZrnk0Z2NH4B3e39lquaQuMO2X_b97w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>پروژه روان (Ravan) یک اسکیل متن‌باز برای AI Agentهاست که متن‌های فارسی نوشته‌شده…</title>
-      <link>https://t.me/repofa/1522</link>
-      <guid isPermaLink="true">https://t.me/repofa/1522</guid>
-      <pubDate>Sun, 27 Dec 2026 13:49:02 GMT</pubDate>
-      <description>پروژه روان (Ravan) یک اسکیل متن‌باز برای AI Agentهاست که متن‌های فارسی نوشته‌شده برای مطالعه رو به متنی روان و طبیعی برای گویندگی، پادکست، ویدئو و ابزارهای تبدیل متن به گفتار (TTS) تبدیل می‌کنه؛ تا خروجی صوتی کمتر حالت ماشینی داشته باشه. https://github.com/Lockedindev0/ravan @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/AZAOST6f4ZVWS0ijZjd6kE9I-GQSx4coljtjJ95zyVWG-AKzAMQ-wKr2W9lpQYrCQLvC7LXKo_ijx8iahysY0LcNRNRjPzthGAVx_TNco0y9mAnd4mc9XpNcRmegA04MkIui9bhnLD2Gf4j_ri0TIZDB1ahqqckOpbG6_EcnIeri_fx1GGSsPkURvMew35XnNZ2teGzMotp-n-hEc4xXNXfa5DLxbCxYwmZyYzu9JVzU2AFbZXhk-oSxb1f_kDcVhQQDVsoNXzgfmGIT54ru4wwJVZDAuu5Yz-_jo5JUqZy3daqTDUdeB4G44HkSuXCGNJVWDLZteOliIwszlyLYgw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

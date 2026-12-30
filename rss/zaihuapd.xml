@@ -7,6 +7,76 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>“鸿茅药酒事件”当事人谭秦东去世，终年 47 岁 12 月 29 日，妻子刘璇在“谭秦东医生”微博发布讣告：12 月上旬，谭秦东因心衰引发全身多器官衰竭，在 I…</title>
+      <link>https://t.me/zaihuapd/46097</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46097</guid>
+      <pubDate>Wed, 30 Dec 2026 06:17:46 GMT</pubDate>
+      <description>“鸿茅药酒事件”当事人谭秦东去世，终年 47 岁 12 月 29 日，妻子刘璇在“谭秦东医生”微博发布讣告：12 月上旬，谭秦东因心衰引发全身多器官衰竭，在 ICU 治疗半个多月；12 月 28 日凌晨 1 点 30 分突发心脏骤停，抢救八小时后于当天上午 9 点离世，终年 47 岁。他与尿毒症、冠心病抗争近三年。 2018 年，谭秦东因发文质疑鸿茅药酒，被内蒙古凉城警方以“损害商品声誉罪”跨省抓捕，关押 97 天后取保候审，事件引发全国关注，最终以他公开道歉、企业撤回报案收场。家属决定不举行追悼会、丧事从简，遗体于…</description>
+    </item>
+    <item>
+      <title>Linux 曝出存在 26 年的 glibc 漏洞，改语言设置即可获 root 权限 sysxplore 称，Linux 核心库 glibc 有一个潜伏 26 …</title>
+      <link>https://t.me/zaihuapd/46096</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46096</guid>
+      <pubDate>Wed, 30 Dec 2026 05:37:54 GMT</pubDate>
+      <description>Linux 曝出存在 26 年的 glibc 漏洞，改语言设置即可获 root 权限 sysxplore 称，Linux 核心库 glibc 有一个潜伏 26 年的漏洞，普通用户只改语言设置、无需密码就能取得 root 权限。Wakefield 的 AI 智能体测试德语报错信息时发现了它。 问题源于 UTF-7 字符集：报错信息可被用来以 root 权限写内存。该智能体在 Ubuntu、Debian、Fedora 等发行版上均拿到 root，写出利用程序只花“几分钱”。漏洞已于 12 月 8 日修复，未更新者应立即更新。 sysxplore 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Claude 桌面版被曝内置检查模块，离线测试执行 153 次系统查询，收集一切的硬件身份识别信息 Anthropic 的 Claude Desktop …</title>
+      <link>https://t.me/zaihuapd/46095</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46095</guid>
+      <pubDate>Wed, 30 Dec 2026 05:06:50 GMT</pubDate>
+      <description>🤖 Claude 桌面版被曝内置检查模块，离线测试执行 153 次系统查询，收集一切的硬件身份识别信息 Anthropic 的 Claude Desktop 内置 Umber Finch 设备检查模块，在 Windows 版离线测试中执行 153 次系统查询，生成含 136 个字段的报告。收集一切的设备硬件身份识别信息。 包括列出系统语言与时区、设备唯一标识、硬件、代理与监听端口、键鼠操作、安全启动与 TPM 状态、虚拟机特征等。还会检测 7890 端口即是否使用 Clash 等代理内核。Claude…</description>
+    </item>
+    <item>
+      <title>韩国明年推青年 AI 就业补助 企业每人每月最高获 235 万韩元 韩国雇佣劳动部和韩国产业人力公团 12 月 29 日发布招募公告，明年起试点“青年 AI 首…</title>
+      <link>https://t.me/zaihuapd/46094</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46094</guid>
+      <pubDate>Wed, 30 Dec 2026 04:21:50 GMT</pubDate>
+      <description>韩国明年推青年 AI 就业补助 企业每人每月最高获 235 万韩元 韩国雇佣劳动部和韩国产业人力公团 12 月 29 日发布招募公告，明年起试点“青年 AI 首份工作经历支持项目”，对雇用完成政府 AI 培训的未就业青年、安排 AI 转型（AX）项目与岗位的企业，每名青年每月最高补助 235 万韩元。 补助含每名青年每月最高 225 万韩元人工费和 10 万韩元导师费。申请企业须为 5 人以上 AI 开发或供应企业，或正在、计划推进 AI 转型的 10 人以上、不足 1000 人企业；申请期为明年 1 月 6 日至 21 日。 대한민국 정책브리핑 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>苹果调整美国加州地区 Apple 账户注册机制：需确认年龄才能下载 18 + 应用 苹果为配合美国加利福尼亚州年龄核验新规，于本月早些时候调整针对该地区的 Ap…</title>
+      <link>https://t.me/zaihuapd/46093</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46093</guid>
+      <pubDate>Wed, 30 Dec 2026 03:39:50 GMT</pubDate>
+      <description>苹果调整美国加州地区 Apple 账户注册机制：需确认年龄才能下载 18 + 应用 苹果为配合美国加利福尼亚州年龄核验新规，于本月早些时候调整针对该地区的 Apple 账户注册机制，相关调整即日起生效。苹果表示，新生效的年龄验证规则适用于 2026 年 12 月 29 日起在加州创建的新 Apple 账户。用户需确认自己年满 18 周岁，才能下载年龄分级为 18+ 的应用程序。 36kr 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>📱 字节跳动发布 SeedWorld 世界模型，称五项公开基准成绩均居首 字节跳动 Seed 团队 12 月 29 日发布世界模型 SeedWorld，可用提…</title>
+      <link>https://t.me/zaihuapd/46092</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46092</guid>
+      <pubDate>Wed, 30 Dec 2026 03:04:58 GMT</pubDate>
+      <description>📱 字节跳动发布 SeedWorld 世界模型，称五项公开基准成绩均居首 字节跳动 Seed 团队 12 月 29 日发布世界模型 SeedWorld，可用提示词或图片生成能实时交互的虚拟世界。团队称，1.0 Preview 版在五项公开基准上超过此前最佳结果，物理预测得分 61.00，第二名为 55.10。 用户可分别控制视角、物体运动和事件，用键鼠或文字指挥角色，也能拖动物体指定轨迹，声音同步生成。团队称它还能训练机器人，提高真机任务成功率。预览版只向受邀企业开放，其他用户可申请候补。 字节跳动 Seed 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>👁️ 英伟达客户开始考虑替代芯片，谷歌预计明年产量追平英伟达 路透社 12 月 29 日援引知情人士报道，英伟达客户越来越愿意讨论改用谷歌和 AMD 芯片，谷…</title>
+      <link>https://t.me/zaihuapd/46091</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46091</guid>
+      <pubDate>Wed, 30 Dec 2026 02:09:07 GMT</pubDate>
+      <description>👁️ 英伟达客户开始考虑替代芯片，谷歌预计明年产量追平英伟达 路透社 12 月 29 日援引知情人士报道，英伟达客户越来越愿意讨论改用谷歌和 AMD 芯片，谷歌预计 2027 年芯片产量追平英伟达。Meta 已同意向谷歌与黑石的合资公司租用 2027 年大部分 TPU（谷歌自研 AI 芯片）产能。 财务影响短期可能有限，英伟达称芯片供不应求，预计下一财年营收增长 75%。微软商业业务 CEO 称不想受制于任何一家供应商，将继续自研芯片。黄仁勋上月辞职后复职，公司仍面临美国议员审查。 路透社 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 ChatGPT 已重置 OpenAI 核心产品与平台负责人 Tibo 宣布，Codex 新一轮用量额度重置已经启动，将在美西时间 12 月 29 日 18…</title>
+      <link>https://t.me/zaihuapd/46090</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46090</guid>
+      <pubDate>Wed, 30 Dec 2026 01:42:01 GMT</pubDate>
+      <description>🤖 ChatGPT 已重置 OpenAI 核心产品与平台负责人 Tibo 宣布，Codex 新一轮用量额度重置已经启动，将在美西时间 12 月 29 日 18:00、即北京时间 12 月 30 日 10:00 前推送完成。 Tibo 称这是近期最后一次重置，提醒用户把握机会，并祝大家节日快乐。 Tibo(@thsottiaux) 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>📱 索尼通知 PlayStation 玩家：个人数据或用于 AI 训练 索尼已向 PlayStation 用户发送邮件，通知其隐私政策更新，个人数据可能被用于…</title>
+      <link>https://t.me/zaihuapd/46089</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46089</guid>
+      <pubDate>Wed, 30 Dec 2026 01:24:07 GMT</pubDate>
+      <description>📱 索尼通知 PlayStation 玩家：个人数据或用于 AI 训练 索尼已向 PlayStation 用户发送邮件，通知其隐私政策更新，个人数据可能被用于开发和训练人工智能及机器学习模型。该政策修订于 9 月 29 日生效，但相关变更直至圣诞节后才通过邮件告知用户。 新政策未提供拒绝将数据用于模型训练的选项，用户仅可限制数据收集范围、关闭定向广告及语音转录收集。索尼称此次调整旨在使政策“更一致、更易理解”，但未说明具体哪些数据会被用于训练，也未回应是否已实际部署。 The Record 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🚘 美国监管机构将特斯拉门把手调查扩至约 370 万辆，29 起投诉称乘员被困 美国国家公路交通安全管理局 12 月 28 日开启工程分析，将 2025 年 …</title>
+      <link>https://t.me/zaihuapd/46088</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46088</guid>
+      <pubDate>Wed, 30 Dec 2026 00:05:00 GMT</pubDate>
+      <description>🚘 美国监管机构将特斯拉门把手调查扩至约 370 万辆，29 起投诉称乘员被困 美国国家公路交通安全管理局 12 月 28 日开启工程分析，将 2025 年 9 月启动的初步评估扩大至约 370 万辆特斯拉车辆，涵盖 Model S、X、3、Y 和 Cybertruck。该机构已收到 34 起电子门把手失效投诉，其中 29 起称乘员被困，另有 1 起受伤。 该机构说，高压系统断电后，车门把手和门锁只靠 12V 电池供电，电池没电时车主只能用跨接启动线外接供电才能进入；车内虽有机械释放杆，找不到或不会用的人仍有风险。 美国国家公路交通安全管理局 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>💬 微信似乎通过应用热更新，支持云备份聊天记录了 Via 群友 🥶 大家都灰度到了吗？ 🌸 科技圈 · 茶馆 · 投稿</title>
       <link>https://t.me/zaihuapd/46087</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/46087</guid>
@@ -14,18 +84,18 @@
       <description>💬 微信似乎通过应用热更新，支持云备份聊天记录了 Via 群友 🥶 大家都灰度到了吗？ 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>SpaceX 申请部署 605 颗“月链”卫星，打通地月通信与星舰中继 SpaceX 向美国联邦通信委员会（FCC）提交“Lunarlink”月球卫星通信系统申…</title>
+      <title>🚀 SpaceX 申请部署 605 颗“月链”卫星，打通地月通信与星舰中继 SpaceX 向美国联邦通信委员会（FCC）提交“Lunarlink”月球卫星通信…</title>
       <link>https://t.me/zaihuapd/46085</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/46085</guid>
       <pubDate>Tue, 29 Dec 2026 16:39:00 GMT</pubDate>
-      <description>SpaceX 申请部署 605 颗“月链”卫星，打通地月通信与星舰中继 SpaceX 向美国联邦通信委员会（FCC）提交“Lunarlink”月球卫星通信系统申请，拟为月表及往返地月航天器提供服务。系统共含 605 颗卫星，其中 288 颗部署在月球轨道以覆盖月面，317 颗部署在地月空间，为星舰等航天器提供通信中继。 环月部分设有最多 10 个轨道层，高度在 300 至 1800 公里之间，并将在 300 公里以下增设高分辨率月面成像专用层。卫星单颗约 2500 公斤、设计寿命 5 年，由星舰发射部署，主要通过光学链路回传并互联星链网络，依托相控阵天线支持月球车遥控、月面导航及载人航天器数据传输。 SpaceX | FCC 🌸 科技圈 · 茶馆 · 投稿</description>
+      <description>🚀 SpaceX 申请部署 605 颗“月链”卫星，打通地月通信与星舰中继 SpaceX 向美国联邦通信委员会（FCC）提交“Lunarlink”月球卫星通信系统申请，拟为月表及往返地月航天器提供服务。系统共含 605 颗卫星，其中 288 颗部署在月球轨道以覆盖月面，317 颗部署在地月空间，为星舰等航天器提供通信中继。 环月部分设有最多 10 个轨道层，高度在 300 至 1800 公里之间，并将在 300 公里以下增设高分辨率月面成像专用层。卫星单颗约 2500 公斤、设计寿命 5 年，由星舰发射部署，主要通过光学链路回传并互联星链网络，依托相控阵天线支持月球车遥控、月面导航及载人航天器数据传输。 SpaceX | FCC 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>Telegram 开源 TinyASR 语音识别模型，支持 75 种语言 Telegram 在 GitHub 与 Hugging Face 上发布开源语音识别库…</title>
+      <title>✈️ Telegram 开源 TinyASR 语音识别模型，支持 75 种语言 Telegram 在 GitHub 与 Hugging Face 上发布开源语音…</title>
       <link>https://t.me/zaihuapd/46083</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/46083</guid>
       <pubDate>Tue, 29 Dec 2026 16:11:00 GMT</pubDate>
-      <description>Telegram 开源 TinyASR 语音识别模型，支持 75 种语言 Telegram 在 GitHub 与 Hugging Face 上发布开源语音识别库 tinyasr，含 INT4 量化 Zipformer 模型，覆盖 75 种语言，单个模型约 30–38 MiB。 创始人 Pavel Durov 称，TinyASR 是 Hugging Face 全类别排名第一的模型，也是 75 种语言里最好的端侧语音转文字模型。模型可在手机、电脑和浏览器（WebAssembly）上运行，任何人都可免费用于自己的项目。 GitHub | Huggingface | Pavel Durov 🌸 科技圈 · 茶馆 · 投稿</description>
+      <description>✈️ Telegram 开源 TinyASR 语音识别模型，支持 75 种语言 Telegram 在 GitHub 与 Hugging Face 上发布开源语音识别库 tinyasr，含 INT4 量化 Zipformer 模型，覆盖 75 种语言，单个模型约 30–38 MiB。 创始人 Pavel Durov 称，TinyASR 是 Hugging Face 全类别排名第一的模型，也是 75 种语言里最好的端侧语音转文字模型。模型可在手机、电脑和浏览器（WebAssembly）上运行，任何人都可免费用于自己的项目。 GitHub | Huggingface | Pavel Durov 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
       <title>周杰伦新单曲《摇滚圣徒》12 月 30 日零时上线 12 月 29 日，周杰伦经纪公司杰威尔音乐通过官方微博宣布，周杰伦新单曲《摇滚圣徒》将于 12 月 30 …</title>
@@ -35,11 +105,11 @@
       <description>周杰伦新单曲《摇滚圣徒》12 月 30 日零时上线 12 月 29 日，周杰伦经纪公司杰威尔音乐通过官方微博宣布，周杰伦新单曲《摇滚圣徒》将于 12 月 30 日凌晨 0 点在各大数字音乐平台上线，MV 同日中午 12 点首播。 这首歌源自周杰伦在演唱会上将专辑曲《圣徒》即兴改编的摇滚版，融合摇滚与嘻哈。演出后，他应粉丝要求进录音室，赶在 2027 年新年前录制完成；这也是他与柯有伦认识多年来的首次正式合唱。 中央通訊社 Central News Agency | 壹蘋新聞網 | 新浪财经 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
-      <title>谷歌 Gemini 正测试端侧离线对话，可下载 Gemma 4 模型 谷歌正为 Gemini 测试端侧离线对话功能，用户可下载 Gemma 4 模型离线生成回复…</title>
+      <title>🤖 谷歌 Gemini 正测试端侧离线对话，可下载 Gemma 4 模型 谷歌正为 Gemini 测试端侧离线对话功能，用户可下载 Gemma 4 模型离线生…</title>
       <link>https://t.me/zaihuapd/46081</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/46081</guid>
       <pubDate>Tue, 29 Dec 2026 15:26:56 GMT</pubDate>
-      <description>谷歌 Gemini 正测试端侧离线对话，可下载 Gemma 4 模型 谷歌正为 Gemini 测试端侧离线对话功能，用户可下载 Gemma 4 模型离线生成回复，并在同一对话中切换云端与端侧模型。 安卓版 Google 应用 APK 拆解显示，测试界面将 Gemma 4 列为可下载模型，下载包约 2.6 GB，并含后台下载、校验和失败重试机制。谷歌尚未公布上线时间，现阶段也无法实际测试离线回复效果。 Android Authority 🌸 科技圈 · 茶馆 · 投稿</description>
+      <description>🤖 谷歌 Gemini 正测试端侧离线对话，可下载 Gemma 4 模型 谷歌正为 Gemini 测试端侧离线对话功能，用户可下载 Gemma 4 模型离线生成回复，并在同一对话中切换云端与端侧模型。 安卓版 Google 应用 APK 拆解显示，测试界面将 Gemma 4 列为可下载模型，下载包约 2.6 GB，并含后台下载、校验和失败重试机制。谷歌尚未公布上线时间，现阶段也无法实际测试离线回复效果。 Android Authority 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
     <item>
       <title>六部门印发城市基础设施建设“十五五”规划，2030 年基本建成现代化体系 住房城乡建设部等六部门近日联合印发《全国城市基础设施建设“十五五”规划》，提出到 20…</title>
@@ -75,76 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/46076</guid>
       <pubDate>Tue, 29 Dec 2026 11:22:34 GMT</pubDate>
       <description>国家发改委发布 2026 年&quot;两新&quot;政策，新增智能产品补贴 政策主要做了三方面优化：一是扩大支持范围，设备更新新增老旧小区加装电梯、养老机构设备更新等民生领域。消费品以旧换新将数码产品购新补贴拓展为数码和智能产品购新补贴，支持手机、平板、智能手表等产品。 二是调整补贴标准，家电以旧换新补贴 1 级能效产品售价的 15%，单件上限 1500 元，汽车补贴改为按车价比例进行。 三是优化实施机制，降低项目申报投资额门槛，加大对中小企业支持力度，在全国范围内执行统一补贴标准。 新华社 🍀 在花频道 🍵 茶馆聊天…</description>
-    </item>
-    <item>
-      <title>🤖 豆包个人助理「小豆」开启公测，邀请制、送免费额度 豆包发文宣布，旗下 AI 个人助理产品「小豆」开启公测。公测期间采用邀请制，用户凭邀请码体验，并获赠一定…</title>
-      <link>https://t.me/zaihuapd/46075</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46075</guid>
-      <pubDate>Tue, 29 Dec 2026 09:50:40 GMT</pubDate>
-      <description>🤖 豆包个人助理「小豆」开启公测，邀请制、送免费额度 豆包发文宣布，旗下 AI 个人助理产品「小豆」开启公测。公测期间采用邀请制，用户凭邀请码体验，并获赠一定量免费额度。 小豆是字节对标 Meta Muse 的个人助理（Personal Agent）独立产品，官方称其能力与体验会逐步在豆包 App 上线。 豆包 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>💬 微信 Windows 端 wcprobe.dll 被指含 113 项设备检查，多场景触发 有 X 平台用户披露，微信 Windows 端内嵌的设备检查模块…</title>
-      <link>https://t.me/zaihuapd/46074</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46074</guid>
-      <pubDate>Tue, 29 Dec 2026 09:06:11 GMT</pubDate>
-      <description>💬 微信 Windows 端 wcprobe.dll 被指含 113 项设备检查，多场景触发 有 X 平台用户披露，微信 Windows 端内嵌的设备检查模块 wcprobe.dll 被指在多项交互与后台节点生成采集记录，涉及 113 项检查维度。披露内容显示，采集范围覆盖本机进程及部分命令行参数、Wi-Fi 与邻居表等网络信息、跨进程 TCP 连接记录、硬件序列号与外设信息、键鼠输入特征及空闲时长，以及远程桌面、远控软件、界面自动化和虚拟机、调试器、内存完整性校验。 触发场景包括登录、加好友、发朋友圈、拆红包前及发消息、截图、折叠聊天等操作，另含空闲与定时完整检查机制。相关记录的隐私边界与合规性仍有待官方进一步说明与核验。 X via：群友 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 DeepSeek 网页/API 出现性能下降（DeepSeek Web/API Degraded Performance） 搜索服务(Search Ser…</title>
-      <link>https://t.me/zaihuapd/46073</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46073</guid>
-      <pubDate>Tue, 29 Dec 2026 07:40:03 GMT</pubDate>
-      <description>🤖 DeepSeek 网页/API 出现性能下降（DeepSeek Web/API Degraded Performance） 搜索服务(Search Service)性能下降 DeepSeek V4 Pro API服务(API Service)性能下降 DeepSeek V4.1 Flash API服务(API Service)性能下降 DeepSeek 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>内蒙古食药监局：据药品不良反应监测数据显示，2004年1月1日至2017年12月31日期间，鸿茅药酒不良反应病例报告共计137例，其中一般病例131例，严重病例…</title>
-      <link>https://t.me/zaihuapd/46072</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46072</guid>
-      <pubDate>Tue, 29 Dec 2026 07:08:09 GMT</pubDate>
-      <description>内蒙古食药监局：据药品不良反应监测数据显示，2004年1月1日至2017年12月31日期间，鸿茅药酒不良反应病例报告共计137例，其中一般病例131例，严重病例6例。一般病例主要表现为头晕、瘙痒、皮疹、呕吐等，严重病例表现为皮疹、潮红、心悸、失眠等，未发生致人中毒或死亡的现象。</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 首款自研芯片 Jalapeño 能效最高或达英伟达 Vera Rubin NVL72 的 17.1 倍 SemiAnalysis 称 Ope…</title>
-      <link>https://t.me/zaihuapd/46071</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46071</guid>
-      <pubDate>Tue, 29 Dec 2026 06:48:08 GMT</pubDate>
-      <description>🤖 OpenAI 首款自研芯片 Jalapeño 能效最高或达英伟达 Vera Rubin NVL72 的 17.1 倍 SemiAnalysis 称 OpenAI 将首款自研芯片 Jalapeño 提交至 AgentX 测试，其每瓦性能为英伟达 Vera Rubin NVL72 的 17 倍。测试使用 Meta 开源模型 Muse Spark Open 816B，在 P90 延迟均约 4.4 秒时，Jalapeño 每兆瓦约 2210 万 tok/s，Vera Rubin NVL72 约 129 万 tok/s，两者…</description>
-    </item>
-    <item>
-      <title>🤖 Claude 桌面版被曝内置检查模块，离线测试执行 153 次系统查询，收集一切的硬件身份识别信息 Anthropic 的 Claude Desktop …</title>
-      <link>https://t.me/zaihuapd/46070</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46070</guid>
-      <pubDate>Tue, 29 Dec 2026 05:30:48 GMT</pubDate>
-      <description>🤖 Claude 桌面版被曝内置检查模块，离线测试执行 153 次系统查询，收集一切的硬件身份识别信息 Anthropic 的 Claude Desktop 内置 Umber Finch 设备检查模块，在 Windows 版离线测试中执行 153 次系统查询，生成含 136 个字段的报告。收集一切的设备硬件身份识别信息。 包括列出系统语言与时区、设备唯一标识、硬件、代理与监听端口、键鼠操作、安全启动与 TPM 状态、虚拟机特征等。还会检测 7890 端口即是否使用 Clash 等代理内核。Claude…</description>
-    </item>
-    <item>
-      <title>蚂蚁集团领投中国具身智能公司 1 亿美元，估值 16 亿美元 彭博报道，中国具身智能公司 Simplexity Robotics 完成 1 亿美元 pre-A …</title>
-      <link>https://t.me/zaihuapd/46069</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46069</guid>
-      <pubDate>Tue, 29 Dec 2026 05:18:02 GMT</pubDate>
-      <description>蚂蚁集团领投中国具身智能公司 1 亿美元，估值 16 亿美元 彭博报道，中国具身智能公司 Simplexity Robotics 完成 1 亿美元 pre-A 轮融资，由马云关联的蚂蚁集团领投，投后估值 16 亿美元。老股东阿里巴巴、腾讯、HongShan（红杉中国）和蓝驰创投跟投，董事长兼联合创始人 Wang Kai 向彭博确认了这一消息。 公司 2025 年 7 月成立于杭州，核心团队来自理想汽车，贾鹏任 CEO、王佳佳任 COO。今年 3 月它曾披露成立半年内完成五轮融资、累计 20 亿元人民币，当时投后估值已超…</description>
-    </item>
-    <item>
-      <title>摩尔线程发布夸娥 3.0 十万卡智算集群，支持 10 万亿参数以上 AI 训练 12 月 29 日，摩尔线程在 MUSA 开发者大会·2026 上发布夸娥 3.…</title>
-      <link>https://t.me/zaihuapd/46068</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46068</guid>
-      <pubDate>Tue, 29 Dec 2026 04:22:47 GMT</pubDate>
-      <description>摩尔线程发布夸娥 3.0 十万卡智算集群，支持 10 万亿参数以上 AI 训练 12 月 29 日，摩尔线程在 MUSA 开发者大会·2026 上发布夸娥 3.0 十万卡超级智算集群，称其支持 10 万亿参数以上 AI 训练，AI 算力 240 EFLOPS，系统内存 25PB、存储 350PB。 该集群采用十万卡单体液冷超节点设计，官方称运行稳定性 95% 以上、系统功率 185MW。摩尔线程同时发布 AI 训练套件，包含训练诊断工具 KUAE Insight、性能仿真工具 SimuMax 等，支持强化学习常用框架。 凤凰科技 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 OpenAI 称可在 iPhone 上直接构建并预览 iOS 应用 OpenAI Developers 12 月 28 日称，用户现可在 iPhone 上…</title>
-      <link>https://t.me/zaihuapd/46067</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46067</guid>
-      <pubDate>Tue, 29 Dec 2026 02:35:15 GMT</pubDate>
-      <description>🤖 OpenAI 称可在 iPhone 上直接构建并预览 iOS 应用 OpenAI Developers 12 月 28 日称，用户现可在 iPhone 上通过 Codex Cloud 构建并预览 iOS 应用，无需配置 Xcode。 用户在桌面端或移动端描述想做的 iOS 应用，即可在对话旁看到实时预览并随时迭代。演示中，输入“给 iOS 游戏加上后空翻”后，模型修改了 Tricks.swift，并新增 Flip 按钮，可在半空中点按。 OpenAI Developers 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>美国国防部将长鑫存储移出“中国军事企业”名单 美国国防部副部长决定将长鑫存储（CXMT）从 1260H 条款规定的“中国军事企业”名单中移除。相关通知将于 12…</title>
-      <link>https://t.me/zaihuapd/46066</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46066</guid>
-      <pubDate>Tue, 29 Dec 2026 01:50:08 GMT</pubDate>
-      <description>美国国防部将长鑫存储移出“中国军事企业”名单 美国国防部副部长决定将长鑫存储（CXMT）从 1260H 条款规定的“中国军事企业”名单中移除。相关通知将于 12 月 29 日刊登在《联邦公报》，该名单上一次公布是在 6 月 10 日。 国防部称，此次移出是为遵循美国哥伦比亚特区联邦巡回上诉法院 8 月 18 日在禾赛科技诉国防部一案中的判决。通知表示，这不妨碍国防部以其他或补充理由将长鑫存储重新列入名单。 Federal Register 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>
