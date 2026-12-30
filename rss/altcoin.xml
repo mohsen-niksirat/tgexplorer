@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/altcoin.xml" rel="self" type="application/rss+xml"/>
     <description>Altcoin news and analysis</description>
     <language>en</language>
-
+    <item>
+      <title>Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay use…</title>
+      <link>https://t.me/altcoin/111195</link>
+      <guid isPermaLink="true">https://t.me/altcoin/111195</guid>
+      <pubDate>Wed, 30 Dec 2026 18:26:17 GMT</pubDate>
+      <description>Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/ Evidence points to a RISC Zero flaw that had a public fix from December 15. About 91,000 TAO is recovered and 159,000 left over bridges, co-founder Const said. The post Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users ( https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/ ) appeared first on Cryptonews ( https://cryptonews.com/ ).</description>
+    </item>
   </channel>
 </rss>

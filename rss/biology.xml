@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/biology.xml" rel="self" type="application/rss+xml"/>
     <description>Biology news and discoveries</description>
     <language>en</language>
-
+    <item>
+      <title>🤖 🧬 As promised — AI in Omics is here, on December 30! You asked for this topi…</title>
+      <link>https://t.me/biology/83</link>
+      <guid isPermaLink="true">https://t.me/biology/83</guid>
+      <pubDate>Wed, 30 Dec 2026 16:16:35 GMT</pubDate>
+      <description>🤖 🧬 As promised — AI in Omics is here, on December 30! You asked for this topic, and we made it for you. Here are 5 facts most people have never thought about: 1️⃣ Your DNA is almost the same in every cell — but your proteins are not. A brain cell and a liver cell read different parts of the same genome. 2️⃣ One gene can make many different proteins. Through alternative splicing, your ~20,000 genes can produce far more than 20,000 proteins. 3️⃣ Your metabolites are a live snapshot of your life. Food, sleep, stress, medicines and even your gut microbes change them — sometimes within hours. 4️⃣ Disease can whisper before it shouts. Tiny shifts across genes, RNA, proteins and metabolites may appear before symptoms become obvious. 5️⃣ AI does not “understand” your body like a doctor. It finds patterns across millions of measurements — which is powerful, but those patterns still need prospective validation before they become routine medicine. That is why omics matters: DNA is only the first layer. AI can now read genes, RNA, proteins and metabolites together to help detect difficult cancers earlier and personalize treatment, with reported scores around 0.81–0.87 for some hard early-detection tasks. 💬 Which fact surprised you most — 1, 2, 3, 4 or 5? Tell us in the comments — our team would love to chat! ▶️ Watch the Short on YouTube: https://youtube.com/shorts/N8iPT-EruBA 🧬 Subscribe to Biology: https://www.youtube.com/@Bio-Sc?sub_confirmation=1 Reference: Hsu et al., Clinical and Experimental Medicine, 2025 https://pubmed.ncbi.nlm.nih.gov/41266662/</description>
+    </item>
   </channel>
 </rss>

@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🕵️ The FBI is now investigating the Gemini code theft The Financial Times broke…</title>
+      <link>https://t.me/Prompt/1462</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1462</guid>
+      <pubDate>Wed, 30 Dec 2026 22:48:18 GMT</pubDate>
+      <description>🕵️ The FBI is now investigating the Gemini code theft The Financial Times broke the news of the federal probe, and Google is working with law enforcement to unmask the intruder.</description>
+    </item>
+    <item>
+      <title>💸 Nvidia may compete with the clouds it bankrolled It says it&apos;ll rent chips to …</title>
+      <link>https://t.me/Prompt/1461</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1461</guid>
+      <pubDate>Wed, 30 Dec 2026 19:47:18 GMT</pubDate>
+      <description>💸 Nvidia may compete with the clouds it bankrolled It says it&apos;ll rent chips to customers directly instead of selling them. That&apos;s the whole business of CoreWeave, Lambda and Nebius. And many neoclouds are heading into 2027 with heavy debt, often backed by those same GPUs.</description>
+    </item>
+    <item>
       <title>🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged too Musk&apos;s rocket engi…</title>
       <link>https://t.me/Prompt/1460</link>
       <guid isPermaLink="true">https://t.me/Prompt/1460</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1443</guid>
       <pubDate>Mon, 28 Dec 2026 17:34:51 GMT</pubDate>
       <description>🚨 Ansible Galaxy got hacked, and version pins may not save you Security firm Lava says an attacker used a zero-day to compromise the official registry. Galaxy&apos;s offline during the investigation. Check anything pulled since December 7, including from mirrors and caches. Compare saved archives with the SHA-256 you recorded at approval.</description>
-    </item>
-    <item>
-      <title>🧠 DeepSeek&apos;s attention design rules the biggest open models Sebastian Raschka&apos;s…</title>
-      <link>https://t.me/Prompt/1442</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1442</guid>
-      <pubDate>Mon, 28 Dec 2026 15:45:05 GMT</pubDate>
-      <description>🧠 DeepSeek&apos;s attention design rules the biggest open models Sebastian Raschka&apos;s 2026 count puts MLA in 68% of those at 500B+ params. Below 100B, 88% stick with GQA.</description>
-    </item>
-    <item>
-      <title>🛠️ Pi, the minimalist coding harness, goes multiplayer Earendil released Pi Roa…</title>
-      <link>https://t.me/Prompt/1441</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1441</guid>
-      <pubDate>Mon, 28 Dec 2026 10:17:22 GMT</pubDate>
-      <description>🛠️ Pi, the minimalist coding harness, goes multiplayer Earendil released Pi Roam, an open source &quot;agentic OS&quot; where teams build, share and run agents together, and announced a $25M seed.</description>
     </item>
   </channel>
 </rss>

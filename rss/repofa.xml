@@ -7,6 +7,13 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>اگه یه اپلیکیشن یا ابزار کاربردی روی گیت‌هاب منتشر می‌کنید، بهتره نسخه‌های قابل …</title>
+      <link>https://t.me/repofa/1550</link>
+      <guid isPermaLink="true">https://t.me/repofa/1550</guid>
+      <pubDate>Wed, 30 Dec 2026 21:52:14 GMT</pubDate>
+      <description>اگه یه اپلیکیشن یا ابزار کاربردی روی گیت‌هاب منتشر می‌کنید، بهتره نسخه‌های قابل استفاده اون رو توی بخش Releases قرار بدید. همه کاربرها برنامه‌نویس نیستن که بتونن سورس پروژه‌تون رو دانلود، کامپایل و اجرا کنن. انتشار نسخه‌های مشخص، فایل‌های اجرایی (در صورت نیاز) و توضیح تغییرات هر نسخه یا همون Changelog باعث می‌شه استفاده از پروژه و دنبال کردن روند توسعه‌ش راحت‌تر بشه. 🐙 @RepoFA | #GitHub@RepoFA</description>
+    </item>
+    <item>
       <title>یه README خوب لزوماً یه README طولانی با کلی Badge و ایموجی نیست! وقتی کسی وارد …</title>
       <link>https://t.me/repofa/1549</link>
       <guid isPermaLink="true">https://t.me/repofa/1549</guid>
@@ -71,7 +78,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1541</guid>
       <pubDate>Tue, 29 Dec 2026 20:58:02 GMT</pubDate>
       <description>از یه ویدیوی فارسی ۳۰ تا ۶۰ دقیقه‌ای، تا ۱۰ ریلز آماده انتشار بساز! این Reel Factory یه ابزار متن‌بازه که با کمک ۶ ایجنت هوش مصنوعی، بخش‌های جذاب ویدیو رو پیدا می‌کنه و براشون تدوین، زیرنویس فارسی، موشن‌گرافیک، کاور و کپشن آماده می‌کنه. قبل از خروجی نهایی هم می‌تونی پیش‌نمایش هر ویدیو رو ببینی و تغییرات دلخواهت رو اعمال کنی. github.com/ashkanRmk/reel-factory 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/E87aQgoaKJ9CaoTOFKOGyyzz_QbUvgAem2iqDYNGwxeLUcPfnuSw5vemlH8xTJBjVSMVmo8uYN2FUY4XFP0LlTFPYxwPmuuxkU5WRHdi_-9YR49iEX3NjkUd1oDgOagi_z252Ce6XGoA0ZJHvjESoydwhcMUj9L5Lp1q5zha_Vb0rCBGZh2gkf7wdeCSk_eSx8abwYeurY1PAQlR5MD8b8jv0wX8x4Ftr0g6YwKcMesD-4DyhlkZ0NKcwYIAudXw7jQuZ9TLataj8BQBma6H2UxUP2Au3nf_k-PBSTlrX_Rq8tJd15_afumx-ywE9ZlekoOyiE9U1tAcs8X4iWE7rw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ZwVcUUarMzFQlduMg3XqojDlrf34lTF-_5n2T8kWNj5wyPSvsbMwlw6szV6cAdPlBARvikaihGaqIm-KRQfA6lkhEJUiLNPvDAY_CZTqwp3Z2omBhpZJN1ZpPKzYt1lIYLZkF9SnvOcmtfgoj3VUdyuzMbtt_JFWnDdRmqDBkRDtEM3vi0Y3H2uLUlw7kku2TORTra4Gktuz3nw2y9fhQlzLQryc40gZ_MoNHHRncHwrsAv4tIlp1yj71Ffhuwz4mFbKkgJoA-Fg4C8tgdBBP_8vRVOzFRzkJZiFreBACmePIOkCCDiYs5eA3pimGkwjmSLoGdaELJXrLbFIuWBCBA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>قبل از اینکه یه پروژه جدید رو شروع کنید، کمی توی گیت‌هاب بگردید! ممکنه چندین پرو…</title>
@@ -132,7 +139,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1532</guid>
       <pubDate>Mon, 28 Dec 2026 23:52:55 GMT</pubDate>
       <description>ابزار دسکتاپ ZentraDeck مدیریت کامل سرورهای لینوکسی را تنها از طریق SSH و بدون نصب هیچ ایجنتی ممکن می‌کند. این اپلیکیشن فوق‌سبک با ترکیب Go، Wails و React ساخته شده تا به‌صورت زنده منابع سرور، ترمینال تعاملی، داکر و فایل‌ها را در یک پنجره نمایش دهد. هسته کم‌مصرف آن با استفاده از تنظیمات SSH موجود روی سیستم، جایگزینی رایگان و سریع برای ابزارهای سنگین ارائه می‌دهد. فایل‌منیجر SFTP با ویرایش مستقیم و امن فایل‌ها، کنترل کانتینرهای داکر و سرویس‌های Systemd و هشدارهای بومی در پس‌زمینه از امکانات کلیدی آن است. رمزنگاری محلی با کلیددان سیستم‌عامل، پشتیبانی از پروکسی SOCKS5 و رابط فارسی راست‌چین بر ارزش این پروژه افزوده است. https://github.com/CyberRhythm/ZentraDeck 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/K6_DxoD_lHfVKViPLOUQ67SaQmkwHb5zYlfchuOUC68ongv53CRNf_6c2vVs0JcLHHACg047rWzH44186GIlsMnuw7nB2AW3VTlvRgCjckl-v00fF3MaKoiPaZavYt9XarylcGt0egwvB_tcHCq240s2qbmoFOfwYB4VNHDNMO5LJRfpm9p2uGhPvZrklXCfJHVwI-gLXRzs3C8tCcioT__qwud_79Makrrrud3aZKFck1Fa_XPwcHSfSJZcVmhN17tqRqzyZ1ihkLzkh4rTY9awWELovrWi65NrZxbmoJ8ya008VDlIHf-WYpyYXgXtFKVst8MJn35VdfJl_f4_YA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qfoxBEzSZxJjPhREUp2V0OOsV26BdPlnPv72o9UgO0XukmvV8O8yZXkr5YbQWMJ7fG-VSFJGFP3YTPeNp9zFoT9ILt8Elf7b_ypjxVsI1ftHc9VozSZ11JLWW53fb97CCEWTSj1nArBjrPur4sX_9eubdPtOFMaTRuNEaYK5JiqqD2I0RvZZcH16QdBmc59sidOpnqscCWtjnR9t3f12ya3W4Otp-2esdbH4q-j9i8Xsc2S8n8FfKjkd4Vss28E9HgGlRrFAcKAOL7keaURaaOUALZiWd5sbaZG1fzBsTv0dpupmLZCEYaVhe9jMRTohsPp_9R83KWZd2bPOmPX30g.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>صفحه پرشین گیت‌هاب در 𝕏 (توییتر سابق) هم ۶ هزار نفره شد. ممنونم از همراهی و حما…</title>
@@ -148,14 +155,6 @@
       <pubDate>Mon, 28 Dec 2026 15:26:06 GMT</pubDate>
       <description>یک اپلیکیشن اندرویدی رایگان و متن‌باز برای تماشای فیلم و سریال بدون تبلیغات و بدون نیاز به ثبت‌نام است. این برنامه با Kotlin و Jetpack Compose ساخته شده و تجربه‌ای روان برای مرور آرشیو فیلم‌ها و سریال‌ها، مشاهده جزئیات و پخش آنلاین محتوا روی اندروید ۷ به بالا ارائه می‌دهد. پخش‌کننده اختصاصی مبتنی بر ExoPlayer، انتخاب کیفیت‌های مختلف برای پخش یا دانلود، مدیریت لیست علاقه‌مندی‌ها و رابط کاربری مدرن از ویژگی‌های برجسته آن است. https://github.com/DarkNamaTv/DarkNamaApp 🐙 @RepoFA</description>
       <enclosure url="https://cdn4.telesco.pe/file/YxPR-k1WbTtiOqgy89Ya76Ke6OkmNanW--gL6eChfp_5MFim-_7fDGjogNubdXei78nWigQuoETQ9BOrmuclXM8I_9mfTC4Curipo52zY4xA1n0foxmPOFHVQwNYz9fykJzTi6uIUIqSJX7HNfBD6gp05qwcc-319dUQ7b0c1EaAiqoQTWw9xy7QzIxOF7lpx5WAvmuD9k5RKCplHS8pt74bpvqka4Rll9kxiOVv0RsntCiAIi4AY2AgANR5WFmRYW6cPt0sCoirfEX7fSM7AHqDvxflVKa6cRfXQZPuHdJg2oaxrBIz7SqKHsiPWPVxTLmLwNl3IyzAtA1io9ZHOQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>مدیریت دانلود متن‌باز Mister Download Manager جایگزینی سریع و رایگان برای IDM اس…</title>
-      <link>https://t.me/repofa/1529</link>
-      <guid isPermaLink="true">https://t.me/repofa/1529</guid>
-      <pubDate>Mon, 28 Dec 2026 13:59:35 GMT</pubDate>
-      <description>مدیریت دانلود متن‌باز Mister Download Manager جایگزینی سریع و رایگان برای IDM است که با زبان Rust ساخته شده. این نرم‌افزار با تکیه بر معماری چندنخی و هسته بهینه Rust فایل‌ها را با حداکثر سرعت ممکن دریافت می‌کند. کاربران ویندوز، مک و لینوکس می‌توانند بدون پرداخت هزینه یا نیاز به کرک، تمام دانلودهای وب و رسانه‌ای خود را متمرکز کنند. پشتیبانی از دانلود ویدئو و پلی‌لیست از یوتیوب و سایت‌های مختلف، دریافت فایل‌های تورنت و مگنت و پشتیبانی از استریم‌های M3U8 از قابلیت‌های برجسته آن است. رابط کاربری روان، سرعت بالا و آزاد بودن کامل پروژه سبب استقبال چشمگیر توسعه‌دهندگان از آن شده است. https://github.com/anefzaoui/misterdownloadmanager 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eqy8BlVSjOuC9Q5MF3ZRW7pN6ah3OdacOkHm6Wj5fxMZ_4-lZTTD44g7To3mnjSrXnk9l_7xX8fR0br6ts2pLDas2f5-eEAPmC7nO45qYXE1eFwgtfSEV6G6R1PIc63oi-32VwqbXmBb87b_232MZvGjWkLWUs3stXU8cGz0UE-O7VklWuefCuTKi1bfYVNZke4xWxedKQ5S-OyL-jtXPIEAo-p2sZrkHF_Qk8deA57AoEuehxyZctd80F2lNTa7kGCXcUIV3EXJSoYfNIGkEVbcfC1pkPNke65FcGt0eidpSpMbhoDaSN6N8NRrJaz6UlMtk0ibe-nvJeuIlKvjKg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
