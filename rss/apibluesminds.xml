@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/apibluesminds.xml" rel="self" type="application/rss+xml"/>
     <description>api-bluesminds</description>
     <language>en</language>
-
+    <item>
+      <title>🚀 BluesMinds Commercial API is Live! Get unified, commercial-grade API access t…</title>
+      <link>https://t.me/apibluesminds/78</link>
+      <guid isPermaLink="true">https://t.me/apibluesminds/78</guid>
+      <pubDate>Wed, 30 Dec 2026 08:35:01 GMT</pubDate>
+      <description>🚀 BluesMinds Commercial API is Live! Get unified, commercial-grade API access to 120+ top closed-source &amp; open-source frontier models — at a fraction of official API pricing. 🔥 What’s Included: • Frontier Closed Models: OpenAI (GPT-6.3 Astra, GPT-6.2 Sol, GPT-5.x), Anthropic (Claude Opus 5.5, Sonnet 5.5, Haiku 5.5), Google (Gemini 4 Carbon/Neon, Gemini 3.8 Flash), xAI (Grok 4.x) • Top Open-Weight &amp; Asian Models: DeepSeek V4 Pro/Flash, Qwen 4 Max, GLM-5.4, Kimi K3.1 Pro, MiniMax M4, Hunyuan &amp; more • Multimodal Support: Image &amp; Video generation (GPT Image, Nano Banana, Sora 2, Veo 3.1, Seedance 2.5) • Prompt Caching Supported: Full input, output, cache read &amp; cache write billing 💰 Sample Rates (per 1M tokens — Input / Output): • GPT-6.3 Astra: $0.586 / $2.932 (Official: $8.00 / $40.00) • GPT-6.2 Sol: $0.109 / $0.545 (Official: $2.00 / $10.00) • Claude Opus 5.5: $0.570 / $2.850 (Official: $4.00 / $20.00) • Claude Sonnet 5.5: $0.270 / $1.350 (Official: $2.00 / $10.00) • Gemini 4 Neon: $1.490 / $7.450 (Official: $3.00 / $15.00) • DeepSeek V4 Pro: $0.216 / $0.648 (Official: $1.32 / $3.96) • Qwen 4 Max: $0.100 / $0.300 (Official: $1.50 / $4.50) • Kimi K3.1 Pro: $0.196 / $0.980 (Official: $2.00 / $10.00) ✅ Built for Production &amp; Scale: • Single API key for all models (drop-in OpenAI-compatible format) • Pay-as-you-go commercial billing — no subscriptions or multiple vendor accounts • High-concurrency routing ready for apps, agents, and dev teams @vaibhavg000</description>
+    </item>
   </channel>
 </rss>

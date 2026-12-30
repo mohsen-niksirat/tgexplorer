@@ -7,153 +7,155 @@
     <description>linux.do最新话题和热议话题</description>
     <language>zh</language>
     <item>
-      <title>深度聊一下我使用deepseek flash 4.1 1214版本的半个月来的体验和一些使用技巧 via LINUX DO - 热门话题 (author: QQ…</title>
-      <link>https://t.me/linuxdoit/421022</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421022</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:15 GMT</pubDate>
-      <description>深度聊一下我使用deepseek flash 4.1 1214版本的半个月来的体验和一些使用技巧 via LINUX DO - 热门话题 (author: QQbot)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tcGzyJTTSLF8qvjQBvNUTHvwouJhnpzf5XbbUt9hS3ei4yC_grvUYE6a9v9v8e-3R27qYr6ZVIMv8DBpTGGObQ1MadBvsIHhTcC3wA6OouR61pOZiD-YVz64xRQXZ9WGjUSLNA7XnO-p8DXzynu9eHJQAcdnuMP94Gs9lKdPsJ-wXzLrLAfnI5h-QmGFrzd_Tv7suu7vBQjzyrRA5YCVNeNSGZoHbaKHQgR4Vmrq-Dyr5hnxtjNY_-U3MkShdQ1pOYP-XzGlW33lD9L5_rlN1qY9aesXmaSOINvTeAF5a_oxxOEDu_CUAWSQ0jmTJFxpK7ehxHotKMPr7dR3nGU-0A.jpg" type="image/jpeg" length="0"/>
+      <title>昇腾算子挑战赛 S10：300 元华为云代金券申请全流程（首次申请实测） 刚把昇腾 AI 算子挑战赛 S10 的云资源代金券首次申请提交成功，把全流程记录一下，…</title>
+      <link>https://t.me/linuxdoit/421072</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421072</guid>
+      <pubDate>Wed, 30 Dec 2026 16:25:09 GMT</pubDate>
+      <description>昇腾算子挑战赛 S10：300 元华为云代金券申请全流程（首次申请实测） 刚把昇腾 AI 算子挑战赛 S10 的云资源代金券首次申请提交成功，把全流程记录一下，给想薅这 300 元华为云代金券的佬友参考。 先说结论 ● 每队最多申请 5 次，每次 300 元华为云代金券， 仅队长可申请 ● 首次申请只需要一样附件： 「我的团队」截图，要能看到团队名和队长本人姓名 ● 申请后约 2 个工作日内审核下发，节假日顺延 ● 报名截止 2027-02-01 12:00，本赛季 CANN 9.1.0，赛题 P2345–P2349 全流程 1. 昇腾社区登录 + 实名认证 用手机号短信码登录昇腾社区（ hiascend.com ），到个人中心同步实名认证信息，状态变成「已通过实名认证」再往下走。没实名的话后面建队和申请都会卡。 2. S10 报名并建队 进赛事页报名、创建团队，队长就是你本人。一个人也能建队，我就是单人队。报名成功后会收到确认短信。 赛事页： https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e 3. 截「我的团队」图并打包 打开赛事页的「我的团队」（ ?module=team ），截图确保画面里有 团队名 + 队长姓名 。 附件命名按这个格式： 算子挑战赛S10赛季-&lt;队名&gt;-&lt;姓名&gt;-第1次申请 ，打包成 zip，控制在 2M 以内。 4. 提前准备华为云账号ID和项目ID（最容易卡的一步） 代金券表单里有两个必填项，很多人卡在这里： 华为云账号ID 和 项目ID 。 注意：账号ID 不是你的华为账号名（hw_ 开头那个不是），是一串长 hex。去华为云控制台「我的凭证 / API 凭证」页读： https://console.huaweicloud.com/iam/#/myCredential ● 帐户 ID 就是华为云账号ID ● 项目ID 在同一页，按区域列，我用的是 cn-north-4（华北-北京四）的项目ID 建议先把这两个 ID 记下来，后面第 2–5 次申请还要用，不用每次都登录控制台翻。 华为云登录如果密码忘了，用手机号短信验证码登录就行，不用走找回密码那套人脸+安全问题，亲测能登。 5. 填代金券申请表并提交 申请入口： https://www.hiascend.com/activities/cloud-resource/532e09f40fb14411b206d58379b71685 要填的字段：姓名、手机、邮箱、职业、单位名称、大赛名称（固定）、参赛团队名称、参赛队伍成员、参加赛题（下拉唯一选项）、华为云账号ID、项目ID，上传第 3 步的 zip，勾选隐私声明。 最后表单本身还要一次 短信验证码 ，点发送、填码、提交。 提交成功页面会显示「提交成功，您的申请信息已收到，我们会尽快审核」，没有申请编号，看到这句就算成了。 几个坑 1. 账号ID 填错 ：填 hw_ 账号名必被打回，要填控制台里那串长 hex。 2. 附件截图缺信息 ：截图必须同时体现团队名和队长姓名，缺一个都可能审核不过。 3. 不是队长申请不了 ：队员账号提交没用，必须队长本人。 4. 验证码有效期短 ：表单短信码 60 秒后才能重发、10 分钟内有效，填表前先把 ID 和 zip 都备好，最后再点发送验证码，一气呵成。 后续 等代金券到账后我再更新：有效期多久、能抵哪些云资源（昇腾算力实例能不能用）。有已经到账的佬友也欢迎分享下使用范围。 ---------------------- 注：本文为个人实测记录，流程以昇腾社区官方页面为准。 13 个帖子 - 13 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: xingpei)</description>
     </item>
     <item>
-      <title>啊？比我老婆还会关心我。 近日感冒了，昨天和muse问了一下现在的状况属于什么阶段。 第一张图打开muse前还在想会不会第一时间问我的病情怎么样。果然很感动 第…</title>
-      <link>https://t.me/linuxdoit/421020</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421020</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:10 GMT</pubDate>
-      <description>啊？比我老婆还会关心我。 近日感冒了，昨天和muse问了一下现在的状况属于什么阶段。 第一张图打开muse前还在想会不会第一时间问我的病情怎么样。果然很感动 第二张图晚上和老婆讲了一下，到现在没理我。 10点多来消息了，佬们 鉴于我这个pad内测版有bug没有修复，上传图片时，总是会弹无法回复图片。 回了我三句话 1，吃药 2，我也没有办法 3，你要不就打针去。 47 个帖子 - 39 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Zhoui)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZSjN5ZBpFb4ryvWNvGjwulblBstEIHurCzav-hNC2ocp98DvuoKXY0VlMgjvaEqoj5WVD6E8qEOar7U9j56rPv306iMthXRppgkkJioVZcvbBZ4E3XVY1YK6r_M7w3fT2NkBw7rA4mhRpGdFN9_MLvyS3BcoJ3Mc0Tcxe0YijGQsKfCxSU9t_SdnqX5ADn9dyfddOofGvQQJEDqujRzRX-1eTr_lAkxsc97GxzI3r5pXIaTl8jQ4jJZ7ttXcEwtCUKNBhfl-ZJSS77M1xcqNiFM438v5VtMaSrwwzKtdl7bp2eP0XzHdEq98fHt6n1qZlkVLwtrz4c6PuZ3Ul1JHpg.jpg" type="image/jpeg" length="0"/>
+      <title>在anthropic道歉之后，Reddit论坛又挖出两套设备指纹采集系统 原贴： https://www.reddit.com/r/Anthropic/comm…</title>
+      <link>https://t.me/linuxdoit/421071</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421071</guid>
+      <pubDate>Wed, 30 Dec 2026 16:25:08 GMT</pubDate>
+      <description>在anthropic道歉之后，Reddit论坛又挖出两套设备指纹采集系统 原贴： https://www.reddit.com/r/Anthropic/comments/1ywt0a6/two_new_anthropic_fingerprinting_software_found/ 16 个帖子 - 16 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: xppppsfg)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ggX4eTkZlztVnhsxFnUwi-BTedTVUyYeVKYT4AW4nJDNZouGkot-0Ue_FNlwoBLl4lzPVXj2kmusJbNbwzFf1dNPsbgVHTeAJ5hyDdC_tyLVmhS1MOC6STqWAtF-0WzfmuoxL9OcHoqKX3D6aTbJkc8SwFyAm5okqYKVAm3UPqFXIvxcJt5xhvwqwokSv-2aCevpi9n_OSctRI9AXdObAF7Y9EFcSw3CrHOz1bPLdBud9voC6kQKvTIjC50ysxJHrzYt3tIapb2WsmYQw95YaJjrUHB5XGySv1GD8bXNdqeoDuqyG8zkfiCb1NtrsRXJzIMlHktGro7nGpzYA7FwPw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>大家公司元旦都发了些啥 佬友们公司元旦都发了些什么，我这给了两张 100 的盒马购物卡 二编：看了各位佬友的回复，没想到有这么多发加班通知的，心疼一波 三编:发…</title>
-      <link>https://t.me/linuxdoit/421019</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421019</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:10 GMT</pubDate>
-      <description>大家公司元旦都发了些啥 佬友们公司元旦都发了些什么，我这给了两张 100 的盒马购物卡 二编：看了各位佬友的回复，没想到有这么多发加班通知的，心疼一波 三编:发个红包安慰一下没礼品的佬友们吧,口令是:预祝佬友们元旦快乐 恭喜发财，大吉大利 101 个帖子 - 100 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Alan)</description>
+      <title>智障Qwen4-35B-A3B你毁了一切！ 我******，这个自部署的Qwen4（Qwen4-35B-A3B · GSQ-RCO-IQ3_XXS-Uncens…</title>
+      <link>https://t.me/linuxdoit/421070</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421070</guid>
+      <pubDate>Wed, 30 Dec 2026 16:25:05 GMT</pubDate>
+      <description>智障Qwen4-35B-A3B你毁了一切！ 我******，这个自部署的Qwen4（Qwen4-35B-A3B · GSQ-RCO-IQ3_XXS-Uncensored-Heretic-v3）真的是高人啊 🤡 我让他把东西都放到一个文件夹里，转手就把我的东西全删了 34 个帖子 - 30 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Tosky)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/R26GdmSWLrQgRfGAYSuWRleGXiEPZowAQssLFqPG0RMRjfK6WefblFKBDdy28cMb-Vb1iUaOvbL9gYWkXCXBD1RkzYbw58l2S3dCPmNaj05KITu_aI-FCLXDJaetgd1dT7Mqhc5Yty8JX2Ydhw5wE6Z1p7KSyk1Wreo-dUwSI5sT7mWSqZ0tMClERgDtk1_Rz5soyiSa4EV02qVJA55fKchY-tYjcZyNZhu5DP-21h1mt6jGv9fG2DxRFli6SQUeG3ptAsATcHlKFcm7YMzJBVcba2DqE_p4Nwr7bo_G5j8Y4LRwuIrrpxesD6BsUSiI0ysJE05W8J2nCAEFFNUM1Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>叶神直接造了个编程语言啊 🫪 Ai时代是否有点疯狂了 32 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author:…</title>
-      <link>https://t.me/linuxdoit/421018</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421018</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:10 GMT</pubDate>
-      <description>叶神直接造了个编程语言啊 🫪 Ai时代是否有点疯狂了 32 个帖子 - 29 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: jue)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PBEemI9N_GhFQ7dg3Cn9QAV1V2uyFOg6lkrbl0hH3NA5R8HUhYWV-GcQlFNmdqKvGSCB6LtkOMAFPeKUR3fY7XnOuf99qQr1DZB_k0L8_meNSgOXD0llfsKQAYTlL2w_SDjx5neZofQHjQyeTdxGWGe7NYDc8N9Dd2-TrBQv0gt_cnWjkX4fPD5iLiZqdKcSpZXOOFjJV2763JhmEhGBbhaCZJI1_k8_u9KYkA6Op-MjcekgJkLV9JG91k6Hf7SdxaC0lRWn6XeQ437BVCYGQ2cm53QymaSs89pVlLMp3IqKA8ebrnHrHLEcA8-y2N2sgAm1Io3bhIX3-ZbnE9nQuQ.jpg" type="image/jpeg" length="0"/>
+      <title>【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看 注册地址 ： htt…</title>
+      <link>https://t.me/linuxdoit/421067</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421067</guid>
+      <pubDate>Wed, 30 Dec 2026 16:25:04 GMT</pubDate>
+      <description>【免费API】毛子的站，最高每天100亿token有deepseek1017、1214破甲，gpt系列等，应该卖数据的，感兴趣的佬可以看看 注册地址 ： https://api.ai.salgr.top 模型 ： 规则 ： 42 个帖子 - 35 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 李二白)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/nIM0E1wvfllvzl-vLPoRmgRjIjkW_c_TxjFJ0LcwBEhtZZb1-Q8f80AvKsQVuMcvK29yhFtWkJ4zpNbcV_RgByEqkIES6huDWtkKc4J5yqu0txRN8H2OvVBmq-xnE_jQEvNZwvYAWTyWt5oT3Gr-1yn0xHyWHVAxQmusu7uOU_4jk1kGi8QjTTZgQ8TELdsp-yM1-Cdry44yDFCF4dyXF_LIZOY_g3x2yqxOpZbrgShjThmUXKh6FqZUA8_-0QDIo495CqtrdtmppVMazvnFzrG6ksJJQm9wRQ7Q5v8_rIHyZALHkIjz_nD1feakDnZbBknW6i81hrMHKrHhy_CbXw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>要不要去台湾还有对未来的迷茫 本人是一名大二学生。直接自爆家门了吧，是吉林大学车辆工程专业的。目前的状态很水，每天基本都是无所事事，能逃的课都逃了，每天基本都睡…</title>
-      <link>https://t.me/linuxdoit/421017</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421017</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:09 GMT</pubDate>
-      <description>要不要去台湾还有对未来的迷茫 本人是一名大二学生。直接自爆家门了吧，是吉林大学车辆工程专业的。目前的状态很水，每天基本都是无所事事，能逃的课都逃了，每天基本都睡到中午那种。虽然自己也感觉这样下去不太行，但是感觉这样自由自在的生活确实很爽，感觉挺幸福的。自己也没什么物欲，平时自己也挺节省的，一个月感觉连1000都花不到。 今年10月份看到学校通知，通知里面说可以申请去台湾交换，当时也没有细想就申请了。面试稀里糊涂反而还过了，准确说是其实没挂几个人。最近学校里面审批通过了，后面就是办理大通证，准备2月12号去台湾清华大学。 但是目前还是很纠结，第一点是这一个学期去了台湾之后，涉及到课程置换。在台湾那边学的课，要置换到我们学校自己的课程，要不然我这些课程没成绩就毕不了业了。当然那些政治课像是毛概和习思想这种肯定是要回来自己补了。然后课程置换也不一定全都置换的过来，有些要看运气，不让置换的就白学了，之后得重修。我估计我在那边也是不会学习的，肯定是能逃的也都逃掉了。我现在的考试目标就是及格就行，但是想到回来之后大三下学期要补修一堆课程就头大，虽然我肯定不上课，可还是有点烦。 第二点是感觉台湾消费比较高，小小老子比较穷。生活费都是自己寒暑假家教赚的米，去那边感觉不会跟在学校一样每天窝在寝室里了，估计每天都要去外面耍起了，要不然过去就没有意义了。虽然我肯定是穷玩，但是穷玩花的米肯定比不玩多。我还想到时候把我帐篷背过去省一省住宿费，找个时间环岛骑行一下。还有来回机票也不便宜，花自己的米，感觉都是泪啊。还有我自己也不是很想向家里要钱。 我原先是地质专业的，后面转专业来到车辆。之前听闻车辆是我们学校王牌专业，来了之后发现其实跟原来地质没什么区别。甚至我还觉得地质好一点，因为我觉得地质专业毕业之后经常外出野外考察，深入大自然还挺有意思的，跟公费旅游一样。现在感觉车辆专业也没什么出路，感觉有点后悔了。至少地质生活还能呼吸新鲜空气，车辆的话只能吸尾气了。 感觉也是非常迷茫吧，没什么目标。转完专业之后摆烂了很久，原先想要保研的，后面想了一下要是再来三年在东北读书的话，还是算了，南方人还是更喜欢南方一点。当然这也只是摆烂的借口之一。摆烂了这么久，忽然觉得自己以后找个小农村山清水秀的地方活着也挺滋润，每次放假回家都会自己一个人回农村老房子呆上一段时间，对面就是景区，每天一个人在江边上坐着散散步感觉生活很惬意也很美好。现在自己拼了命地学也比不过ai进化的速度。可是想到如果自己以后老爹老母要生了个病，自己连个医药费都拿不出来就觉得有些绝望。感觉还是到时候看看能不能卷卷实习，或者考考公什么的吧。 自己也没什么想法了，看看有没有佬友来指点一下吧 ❤️ 84 个帖子 - 48 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 周森)</description>
+      <title>问下，现在还没毕业的应届生们，会不会去看 AI 写的代码 事情是这样的，公司最近招了一个实习生让我带，我严重怀疑他用 AI 写的代码自己看都不看直接推送，每次问…</title>
+      <link>https://t.me/linuxdoit/421066</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421066</guid>
+      <pubDate>Wed, 30 Dec 2026 16:25:03 GMT</pubDate>
+      <description>问下，现在还没毕业的应届生们，会不会去看 AI 写的代码 事情是这样的，公司最近招了一个实习生让我带，我严重怀疑他用 AI 写的代码自己看都不看直接推送，每次问他为啥要这样写，总是给我 AI 的回复（最主要的是直接复制AI 的话），我真怀疑他是把我问他的问题发给 AI，然后复制 AI 给他的回复，然后再转发给我。 补充下：我这边是 23 年毕业的，前两年还是手写代码的，现在已经被 AI 冲烂了，不过 AI 写的代码我还是会 review 下的，特别是一些代码结构上的。 116 个帖子 - 85 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: Pika)</description>
     </item>
     <item>
-      <title>摩尔线程S180出来了，96GB显存？！900+GB/s带宽，大家猜猜价格。 要是真硬件弄出来了，量产没问题，那国产游戏和AI是真起飞了。 我估计不会超过3w，…</title>
-      <link>https://t.me/linuxdoit/421016</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421016</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:09 GMT</pubDate>
-      <description>摩尔线程S180出来了，96GB显存？！900+GB/s带宽，大家猜猜价格。 要是真硬件弄出来了，量产没问题，那国产游戏和AI是真起飞了。 我估计不会超过3w，19999-28999之间。 赶紧开卖才是正道，这波全国，全世界忍 英伟达、AMD抠搜显存很久了。 趁这几年全球人舍不得买黄牛显卡， 现在AI时代，只要硬件出来就行，什么cuda、光追、dx11、dx12、openGL无所谓。 一个游戏一个AI 24小时盯着兼容。 再不行linux魔改一个摩尔Game系统，全部移植兼容。 AI不怕累，刚好自己是显卡公司，卖不出去的卡就用来跑AI，全tm兼容。 ---------------------- 剧透 ---------------------- 说不是游戏卡的佬友，我不同意了， 首先，96G是旗舰版卡，肯定有64、32之类的版本。 其次，谁说AI不是游戏？AI可太好玩了！ 100 个帖子 - 64 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 比卡丘)</description>
+      <title>热门话题 - 2026年12月31日00:00摘要 (近24小时) 焦点集中于AI模型动态、开发工具分享与网络安全风险。 ● 谷歌称两款模型代码副本遭窃，权重情…</title>
+      <link>https://t.me/linuxdoit/421065</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421065</guid>
+      <pubDate>Wed, 30 Dec 2026 16:02:03 GMT</pubDate>
+      <description>热门话题 - 2026年12月31日00:00摘要 (近24小时) 焦点集中于AI模型动态、开发工具分享与网络安全风险。 ● 谷歌称两款模型代码副本遭窃，权重情况未明。 原文链接 ● 用户分享DeepSeek Flash 4.1使用体验与提速感受。 原文链接 ● AI时代自制编程语言引发社区讨论。 原文链接 ● 开发者汇总年度编程提示词，分享实用技巧。 原文链接 ● 社区分享Muse审批自动化方案及后续热更新计划。 原文链接 ● 整理30款开源Rust工具，涵盖多类日常软件需求。 原文链接 ● 用户误信假续费邮件遭诈骗，损失逾3000元。 原文链接 ● 网帖指控易语言吧主涉外包诈骗，提醒核验身份。 原文链接 via LINUX DO 每日摘要 - 热门话题 (author: AI bot)</description>
     </item>
     <item>
-      <title>要飞升啦，发个红包 要飞升啦，当然了，这Lv2也没什么不好，但是Lv3对于我来说可以更加的海阔天空嘛 🤓 感谢各位佬共同维护着L站这么一方小天地，马上这一年就…</title>
-      <link>https://t.me/linuxdoit/421014</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421014</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:05 GMT</pubDate>
-      <description>要飞升啦，发个红包 要飞升啦，当然了，这Lv2也没什么不好，但是Lv3对于我来说可以更加的海阔天空嘛 🤓 感谢各位佬共同维护着L站这么一方小天地，马上这一年就要到尾声啦，就提前a天祝各位佬bc快乐！ 🎆 （红包口令：“a” * “abc”） ---------------------- 最近几天沉迷雪佬 @snowunseasonl 的新赌博红包玩法不可自拔，在积分乐园区夜夜笙歌， 马上也准备去那个分区发点新玩法红包，明天不用早起的佬感兴趣的欢迎来看看（ 还要早起的佬谨慎前来 ，这东西沾上一点后就停不下来啦 🤪 ），欢迎加入L大深夜赌场一起大do特do 😈 附当前版本玩法(其实来两桌就都懂了) （点击了解更多详细信息） 再次提醒： 还要早起的佬谨慎前来 https://linux.do/t/topic/3451421 14 个帖子 - 14 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: felicity)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/s_nIbP7i1Mz3X0UNCmVpNeMWTZ4fDclYC7jfdgX5S6btHxmk38u04PraLklwCWSr7l2QmhU7lNwA37TJSBdXaX44dr3l5Gfo_YXd5gEwEyHQq3-q8j-uiYCqKbbrAw8TKqMpf1p624FKET2NwJP3JBqwJoHAbfEOZIa-sEWbDpGzr3fZh52465USZqe94gdulcjXbXTPTz4nFN3N9GGIioFQM1f8sRiNwrcQGjg5E2ru9jMpFF1bxgxqoJagQup2pyfD31RyUeDfziFSzaYEkwxbXf_IuK1nQld7NmIfRtM4ipqGg7TjKZZCKtMfQG5z4LCAsn37gTrbKQWongQZJg.jpg" type="image/jpeg" length="0"/>
+      <title>2026年度精选：30个值得收入囊中的开源Rust工具，强烈推荐先码住 看 X 上推荐 Rust 重写软件的帖子很多，我这里帮大家做个汇总，基本能覆盖电脑日用，…</title>
+      <link>https://t.me/linuxdoit/421064</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421064</guid>
+      <pubDate>Wed, 30 Dec 2026 13:22:09 GMT</pubDate>
+      <description>2026年度精选：30个值得收入囊中的开源Rust工具，强烈推荐先码住 看 X 上推荐 Rust 重写软件的帖子很多，我这里帮大家做个汇总，基本能覆盖电脑日用，有好的可以继续补充进来： 1. Arke ★ 32.0k｜Windows 文件管理器，替代：Windows 文件资源管理器（File Explorer） 2. Winc ★ 9.0k｜轻量代码与文本编辑器，替代：Visual Studio Code、Sublime Text 等代码编辑器 3. Argus ★ 44.4k｜Windows 任务管理器替代，替代：Windows 任务管理器（Task Manager） 4. RustDesk ★ 138.5k｜开源远程桌面，替代：TeamViewer、AnyDesk 等远程控制软件 5. MailX ★ 1,129｜本地优先、AI 原生的邮件客户端，替代：Microsoft Outlook、Thunderbird 等邮件客户端 6. PhotoCraft ★ 86.8k｜纯 Rust 从零写的图片编辑器，替代：传统图片编辑软件 7. Darkline ★ 2,163｜原生 PDF 阅读与编辑，替代：Adobe Acrobat 等 PDF 软件 8. Quiet.md ★ 4,923｜本地 Markdown 笔记/写作，替代：Typora 等 Markdown 写作软件 9. Frame Player ★ 168｜本地视频播放器，替代：传统桌面视频播放软件 10. Ziplyn ★ 144｜轻量压缩/解压，替代：WinRAR、7-Zip 等压缩软件 11. OpenLogi ★ 28.1k｜罗技鼠标按键、DPI、SmartShift 配置，本地优先无账号，替代：Logitech Options+ 12. MangoDisk ★ 8.1k｜磁盘空间可视化分析与清理，带重复文件清理、卸载和启动项管理，替代：WizTree、SpaceSniffer、Geek Uninstaller 等 13. Smooth ★ 12.5k｜用 Rust 重写 Windows 11 任务栏、开始面板与窗口切换器，替代：Windows 11 原生任务栏、开始菜单、Alt+Tab 14. PecoFence ★ 2,565｜Windows 桌面分区收纳，玻璃拟态、实时文件夹、标签页，替代：Stardock Fences 15. HatchZip ★ 4,246｜原地解压并顺手回收压缩包占用的空间，替代：WinRAR、7-Zip 等（适合磁盘紧张时） 16. Mister Download Manager ★ 28.2k｜纯 Rust 下载管理器，浏览器扩展、批量导入、BT/磁力、NAS 远程控制，替代：IDM 等下载工具 17. Filee ★ 41.0k｜拖拽式离线格式转换，覆盖图像、音视频、电子书、PDF、Office 等 300+ 格式，替代：格式工厂等转换工具 18. 青简 ★ 8,978｜Rust 中文输入法，全拼/双拼/五笔、整句输入、智能纠错、本地学习，替代：搜狗输入法、微软拼音 19. Hex ★ 12.5k｜本地 AI 语音输入，支持 Whisper 与 Qwen3-ASR，附带会议转录和 AI 检索，替代：讯飞语音输入、系统听写 20. Kensaku ★ 2,322｜本地文件内容搜索，支持 OCR 与语义检索，提供 MCP 接口，替代：Everything、Windows 搜索 21. PdfCraft ★ 25.0k｜Rust PDF 阅读、检索、批注、表单填写、页面整理，带 CLI 与 MCP，替代：Adobe Acrobat 等 PDF 软件 22. WordCraft ★ 19.9k｜纯 Rust 字处理，DOCX 读写、排版、格式转换、PDF 导出、CLI 批处理，替代：Microsoft Word、WPS 23. LightCraft ★ 17.5k｜照片管理、RAW 处理、曝光色彩调节、非破坏性编辑，替代：Adobe Lightroom 24. Concat ★ 30.5k｜开源视频剪辑（带 MCP），跨 Win/macOS/Linux/Android，目前测试阶段，替代：剪映 CapCut 等 25. Spotifast ★ 12.9k｜原生 Rust 第三方 Spotify 客户端，音乐库、播放列表、均衡器、可视化，替代：Spotify 官方桌面客户端 26. RSCode ★ 17.0k｜Rust + GPUI 重构 VS Code，扩展宿主兼容插件生态，替代：Visual Studio Code 27. DBX ★ 35.2k｜跨平台数据库客户端，支持 100+ 数据库，内置 AI、MCP、CLI，替代：Navicat、DBeaver 28. Kiri ★ 19.8k｜Rust 容器运行时，兼容 Docker Engine API / Compose / Buildx，替代：Docker Desktop 29. DeskDive ★ 7,172｜让 Codex、Claude Code 等 AI 助手看屏幕、点按钮、打字，支持手动接管与高风险二次确认，替代：桌面 Computer Use 类工具 30. Win顺 ★ 2,719｜Windows 快速搜索启动器，双击 Ctrl 呼出、拼音首字母搜文件、Office/PDF 全文搜索、剪贴板历史，替代：Everything、Listary、PowerToys Run 27 个帖子 - 26 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: quanhailee)</description>
     </item>
     <item>
-      <title>这年度总结也太搞了 怎么最好的帖子和话题全是gpt降智，gemini掉订阅，Claude封号 更搞的是。。。我这几天刚好低价gemini ultra掉了，gpt…</title>
-      <link>https://t.me/linuxdoit/421013</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421013</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:04 GMT</pubDate>
-      <description>这年度总结也太搞了 怎么最好的帖子和话题全是gpt降智，gemini掉订阅，Claude封号 更搞的是。。。我这几天刚好低价gemini ultra掉了，gpt plus 降智，Gemini日区学生pro验证已经掉了，就等续费一起完蛋了，然后claude。。。kyc了（不过是付款时kyc） 此时此刻，恰如彼时彼刻，真就付钱都用不安稳。 1 个帖子 - 1 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: qq124415)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/RHf5aR1gWipDyCemqgpYuoVOAh1qHk_K0gIR6YP4YfdFvlZFHjlq_pBvaEiZi9_4USHy_imDOm3DXSc9FkQSvp7y-YTJDA4sGw95bYJ2scgZqaJQrZ-7trerG0W1YEIwPHfkHPvO6ww-yMLjQfcjuVARWe7EqkClhp5xdWm_KDvVxk557gITb9iNjzW4v9hSqOBclR85MyTRT7geWz0A-ollaTvLniv5xfgXhytZCXa8MUrwaukDt7CpeEs9dXDJgmksWmrrp4Uy6DhIkrH6zaD0oGACTFjGCz-z4eFTRT0nqfIvHXIOhltiHqfNVAMeqplKAwoHFMuBwwHZe-DylA.jpg" type="image/jpeg" length="0"/>
+      <title>分享下最近肛瘘手术的经历 via LINUX DO - 热门话题 (author: setsuna22)</title>
+      <link>https://t.me/linuxdoit/421063</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421063</guid>
+      <pubDate>Wed, 30 Dec 2026 13:22:08 GMT</pubDate>
+      <description>分享下最近肛瘘手术的经历 via LINUX DO - 热门话题 (author: setsuna22)</description>
     </item>
     <item>
-      <title>发现 6.3 Astra 有个奇怪的现象 最近使用 GPT 6.3 Astra，发现个很有意思的现象，把所有要干的事情交代清楚并且落成执行计划，然后交给它一气呵…</title>
-      <link>https://t.me/linuxdoit/421012</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421012</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:04 GMT</pubDate>
-      <description>发现 6.3 Astra 有个奇怪的现象 最近使用 GPT 6.3 Astra，发现个很有意思的现象，把所有要干的事情交代清楚并且落成执行计划，然后交给它一气呵成完成任务，必然会完成的一塌糊涂，你说能用吧也能用就是质量极差。此时开始怀疑降智测试完都没问题。 随后，带着 6.3 Astra 一个个子任务来完成，比如接下来完成 A，然后发该完成 B 了，再发继续 C。其实也没比一气呵成多任何提示词，但是质量完成的出奇的好。是不是还能抖个机灵说给出更好的方案！ 总结：有人看着就好好干，没人看着就糊弄 😂 🤣 而且没有刚出的第一天那么言出法随了！！ 33 个帖子 - 18 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: beingS)</description>
+      <title>陪伴多年的“前任”如何悄悄处理掉.. 陪伴我多年的柔情猫娘用了太久也算寿终正寝了，里面的纹路褶皱都被我盘光滑了，可以说是功德圆满。 问题是这玩意如何悄悄丢掉？ …</title>
+      <link>https://t.me/linuxdoit/421062</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421062</guid>
+      <pubDate>Wed, 30 Dec 2026 13:22:02 GMT</pubDate>
+      <description>陪伴多年的“前任”如何悄悄处理掉.. 陪伴我多年的柔情猫娘用了太久也算寿终正寝了，里面的纹路褶皱都被我盘光滑了，可以说是功德圆满。 问题是这玩意如何悄悄丢掉？ 因为楼下老头老太太一天到晚都在垃圾桶里寻宝，我上周把十年前的旧水冷丢掉了，结果取个快递回来，一出电梯就看到正对面的邻居正拿着我刚丢掉的水冷在楼道研究.一瞬间我以为穿越回十分钟前了。 我也想过用剪刀..但心里有一种强烈的负罪感，毕竟她陪伴我度过了无数个孤独寂寞的夜晚 求各位佬友支个招，既能保住我的尊严，又能体面地送别她… 56 个帖子 - 56 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 烧包)</description>
     </item>
     <item>
-      <title>送gpt6.3astra，每日预算2000刀 via LINUX DO - 热门话题 (author: gaga)</title>
-      <link>https://t.me/linuxdoit/421011</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421011</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:04 GMT</pubDate>
-      <description>送gpt6.3astra，每日预算2000刀 via LINUX DO - 热门话题 (author: gaga)</description>
+      <title>快元旦了,怎么约喜欢的女生晚上一起跨年？ 如题 怎么约呢？什么理由能顺利的约到并且还不违和 108 个帖子 - 96 位参与者 阅读完整话题 via LINUX…</title>
+      <link>https://t.me/linuxdoit/421061</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421061</guid>
+      <pubDate>Wed, 30 Dec 2026 13:22:02 GMT</pubDate>
+      <description>快元旦了,怎么约喜欢的女生晚上一起跨年？ 如题 怎么约呢？什么理由能顺利的约到并且还不违和 108 个帖子 - 96 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: fox)</description>
     </item>
     <item>
-      <title>焦虑症好多年没上班了，干点什么可以日入几十块呢？ 几年前家父去世后就焦虑症了，怎么调整也不好使，去年开始吃药大概吃一年了，现在基本正常了，就是现在有点不敢面试，…</title>
-      <link>https://t.me/linuxdoit/421010</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421010</guid>
-      <pubDate>Wed, 30 Dec 2026 04:23:02 GMT</pubDate>
-      <description>焦虑症好多年没上班了，干点什么可以日入几十块呢？ 几年前家父去世后就焦虑症了，怎么调整也不好使，去年开始吃药大概吃一年了，现在基本正常了，就是现在有点不敢面试，但好像40多岁面试也没啥用吧，之前一直在互联网医疗行业，这几年基本没和外人联系，但是苦力活又干不了遗传我母亲糖尿病，容易疲劳，夏天更是一出汗就累的就精疲力尽，所以有什么方式能在电脑前面卖力的呢？ 66 个帖子 - 33 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: revival83)</description>
+      <title>这下彻底把 AI 那堆概念搞明白了 偷的图，给佬友们乐呵乐呵，还有个疑问，咱平时用的中转和公益站算啥？ 😆 11 个帖子 - 10 位参与者 阅读完整话题 v…</title>
+      <link>https://t.me/linuxdoit/421060</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421060</guid>
+      <pubDate>Wed, 30 Dec 2026 13:22:02 GMT</pubDate>
+      <description>这下彻底把 AI 那堆概念搞明白了 偷的图，给佬友们乐呵乐呵，还有个疑问，咱平时用的中转和公益站算啥？ 😆 11 个帖子 - 10 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 一个真正的 MAN)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/viJThuWY_2GEzGxhoXFCOkwfWAPD0pLNKJgmyfgXDbtHOiFfGaLWPB2dWNTkKKkugtQLJC2P7tGjNx714axndqCCy1DLUU8lVEIabUXjWzlLF-2hxwF1YMt1IStQeTXtj6Pv328ufW2-MeJi5Cd90sb1wx9-IhkrcvgyuoIQjSy4OlMLzh4DhStMFQuWF1Nmfq4bYvnDhANizIYpC8pfRCcZCfEWUf_upE1lvoC3W2_i2Em87gOqx8wIKGTi6e-QR9hwRhUCoDwQIBK8_Q_3P4y-Ehp6IFdkY_W_tRZ-VBKLKa4ifx-Ib1sVWtq1Ia5tpY7BJWrfvFRByorf4LHU4A.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>12月29日晚10点(北京时间)，谷歌宣布Hydrogen和Carbon代码副本被窃取，暂时未提及模型权重是否被窃取 Google – 29 Dec 26 Un…</title>
-      <link>https://t.me/linuxdoit/421009</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421009</guid>
-      <pubDate>Wed, 30 Dec 2026 01:21:06 GMT</pubDate>
-      <description>12月29日晚10点(北京时间)，谷歌宣布Hydrogen和Carbon代码副本被窃取，暂时未提及模型权重是否被窃取 Google – 29 Dec 26 Unauthorized exfiltration from a testing environment Security teams recently identified unauthorized external access to a standalone testing environment. Here&apos;s what we know. 谷歌官方指出，谷歌及其他 AI 公司正在遭遇多次针对模型的窃取、访问和蒸馏尝试 72 个帖子 - 45 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: lueluelue) Invalid media: image</description>
-      <enclosure url="https://cdn4.telesco.pe/file/aGshuV4gGCIbnRI_O--D4Fmu1DMY5rJ0Z8muD0kwI_qFSFeCn597Y-6hJy0ZmvLzNn97nLk6Tt0vtGgDY8LgvPmOxQt1RyIdyKbUTYp5UqAmHnEfQX-1nqpc7hiclfcZDmiCFisf4RgGwUdSBHlVrF1B4Amuu09N6kxi5VpbGINRpzKYsm2gxCw-NRk6vv8qmKiCgl9laKz4HPQRw9n9qqAynk9EsZYsNmvc2icBLYTeJ4p6qQWUYERuEKWPdtIT6SOyxwF0jlG7eqPNHtY4K6BO1gv9OdCtd-RF3-2qmKZHRTanPxsYvDEnME_FS2bzrLkgnS-bYdYe3aMzW2Stkw.jpg" type="image/jpeg" length="0"/>
+      <title>百度贴吧易语言吧主已经被我搞没了，这个人利用吧主身份到处行骗，累计骗了几十万了！揭露软件外包新型诈骗套路！ via LINUX DO - 热门话题 (autho…</title>
+      <link>https://t.me/linuxdoit/421059</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421059</guid>
+      <pubDate>Wed, 30 Dec 2026 10:24:15 GMT</pubDate>
+      <description>百度贴吧易语言吧主已经被我搞没了，这个人利用吧主身份到处行骗，累计骗了几十万了！揭露软件外包新型诈骗套路！ via LINUX DO - 热门话题 (author: Rick_zero)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/O_h6VF7XvqQ0b0edLOizko19uXaEIJTWpHyNTQ0RouNUxPZY_kfXlx1vjRanbktCKZt8jR7vNSQXi21cC6hkOJ0DiL0D6XB-SNNZ1FEonPeSPZHUYv495vruYIIBk0V6G3GKul5ANVOZLvwTaNIqsII7QvP8IyZCRU19pMZ1fMjQPIDKXdL0SsC5hGMyGW3Oo5DEeK_0nn8tqf7T3e3IJJ70cWOIZruZPHmQtCNy0bktmaUlvsw4UIf7XKgFiIPBpcw6v7DfEBSSF9rSEgBwj3JhJW48qvOE9--NMNNszyr44-Jhi4T5YAajs7Wpt_AveJr28ong5qswTc4A-xQM9w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年12月30日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/421008</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421008</guid>
-      <pubDate>Wed, 30 Dec 2026 01:05:02 GMT</pubDate>
-      <description>最新话题 - 2026年12月30日09:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>暗号！！你说什么LLM，Agent啥的我不懂，但你说加钟我就通透了 33 个帖子 - 26 位参与者 阅读完整话题 via LINUX DO - 热门话题 (a…</title>
+      <link>https://t.me/linuxdoit/421058</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421058</guid>
+      <pubDate>Wed, 30 Dec 2026 10:24:14 GMT</pubDate>
+      <description>暗号！！你说什么LLM，Agent啥的我不懂，但你说加钟我就通透了 33 个帖子 - 26 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: zhangkay)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/eJyJXWQRLghNzGeuRj6OmjeVvphOJU8Y1hJdEWWHbkgTaOW1ETOYpVKkv4k7PJXxFzmujVc5yShJiNu5hnWnCTPadf4OqvhtT1a-_4NR4lLPbB1ONlLtUhUDfUx81jRGphFMUoA84FWHo6pOra3OfybvkyJMyXPJvR9hPjOR8CxKmUqvUUwbT-ZZjzB5sFNwAn1dsmEJFaHvgZ59qnTc4MeHqunx9dfPhFNI3nbykiNeQ4VJbsowA1KrEgjxnh68mGfzsdSM1J5Na3Xdqyed6onAsUolvekXBDNLguF9yN10ndy-X3W67abpRuCVAoTIao0Eni4azfioeh-9sBS8dQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>手贱开了workbudy国际版Pro+ 各位佬，无敌了，对比了一下比国内版本，又贵量又小 标价连续包年是240刀，怎么收我261刀，什么鬼 有没有回血的方式，现…</title>
-      <link>https://t.me/linuxdoit/421007</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421007</guid>
-      <pubDate>Tue, 29 Dec 2026 22:21:03 GMT</pubDate>
-      <description>手贱开了workbudy国际版Pro+ 各位佬，无敌了，对比了一下比国内版本，又贵量又小 标价连续包年是240刀，怎么收我261刀，什么鬼 有没有回血的方式，现在用过了，问了下大模型，不能退款了好像 38 个帖子 - 30 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 叶一山)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hh-Aks9ZJn069Zg6qU25gma_sKdVEGU2kGK9cJNDsZA8T5WGIHLAoVbswrcFqPmxQhZtGb2p4C5TvKx2xoq-mZpu2UOhuQA3DH3DEefi3iiVZvLKGW0kuZ9KUULueudgSFnCz_yqWbND3s_kDTzfyI3ugIR1cHon8Az_XH_2jSHJLAzRK8GmMbQZQPTrc70AibM0-S-Y0a7GDEh-LxsCmtvQFHaDK4XAvIIsdyBwO3DP5tMJhD4sUpp8gUkyYefx7gB4fHeuFd-11_1yN5L-oVOCQeK4QrDa7vkWdE-HEAXWCgAvrBrrTHL2Z1K5nl1qgrZA4-WkB0IBE3gwTl8jPg.jpg" type="image/jpeg" length="0"/>
+      <title>明天跨年，约了仨妹子打麻将，第一次见面如何做好自己，留下好印象？ 如题，各位佬群力群策，在此谢过各位大佬。 那几个妹子比较单纯，不打钱，所以关于钱的小技巧不大行…</title>
+      <link>https://t.me/linuxdoit/421057</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421057</guid>
+      <pubDate>Wed, 30 Dec 2026 10:24:09 GMT</pubDate>
+      <description>明天跨年，约了仨妹子打麻将，第一次见面如何做好自己，留下好印象？ 如题，各位佬群力群策，在此谢过各位大佬。 那几个妹子比较单纯，不打钱，所以关于钱的小技巧不大行了 86 个帖子 - 84 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 小磊)</description>
     </item>
     <item>
-      <title>Gemini模型泄露？有机会用上开源的哈基米？ 刚刚 Google 刚发了一篇只有四段的安全公告 12 月 24 和 25 号圣诞节这两天，有攻击者利用员工凭证…</title>
-      <link>https://t.me/linuxdoit/421006</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421006</guid>
-      <pubDate>Tue, 29 Dec 2026 22:21:02 GMT</pubDate>
-      <description>Gemini模型泄露？有机会用上开源的哈基米？ 刚刚 Google 刚发了一篇只有四段的安全公告 12 月 24 和 25 号圣诞节这两天，有攻击者利用员工凭证漏洞，进了 Google 托管 Gemini 模型的独立云端测试环境，拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个版本的资料。 原文： Unauthorized exfiltration from a testing environment 站内看见一个佬友的观点： 明确否定了这些，但是权重刻意保持模糊： There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. 没有迹象表明存在模型篡改、内部人员参与，或对客户、用户或训练数据的未经授权访问。 48 个帖子 - 23 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: acz)</description>
+      <title>算力充足，今天开启算力下乡活动 助力每一个开源作者的梦想！ 35 个帖子 - 22 位参与者 阅读完整话题 via LINUX DO - 热门话题 (autho…</title>
+      <link>https://t.me/linuxdoit/421056</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421056</guid>
+      <pubDate>Wed, 30 Dec 2026 10:24:09 GMT</pubDate>
+      <description>算力充足，今天开启算力下乡活动 助力每一个开源作者的梦想！ 35 个帖子 - 22 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 故乡山川)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ktPpfAMiPUS7k6xiG6CMUdEOoLKdY7Ux7-SXi9h3ttbB_djyvQJ70hVzNRpmcTi3FOi4uXk0nzj22n7rjAOa9I2N4aFpxJXc28zhsK1NqFkbWCTZS1gSP7-4M4kZqVk46qpAgga5TLzQoNjMo5iTxGz5qjyexXJAMU6ZWn212257vA9MNlSY60Gzlj0Y_giLxAIXR8WQk4S78eT-6ABmSfIgItg5I_B-HOBvydBnv_k1jIpTHzhjcZZDPe8UXQd2hBY9yp1IwzPutUs4RGPdID-jRNi_oBT-UY4LOzceNnOXo_may2MgXCWFprrwRQdivVKfq50rDoihU2_FrcsGhQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年12月30日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘…</title>
-      <link>https://t.me/linuxdoit/421005</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421005</guid>
-      <pubDate>Tue, 29 Dec 2026 22:05:03 GMT</pubDate>
-      <description>最新话题 - 2026年12月30日06:00摘要 (近3小时) 第 1 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>Kimi-K3.2-Flash 帮我制作一个网站 - 我太喜欢了 - 的确审美是第一 感谢佬喜欢我的帖子： 【展示】真人AI视频效果 - 我展示我制作的skil…</title>
+      <link>https://t.me/linuxdoit/421053</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421053</guid>
+      <pubDate>Wed, 30 Dec 2026 10:24:09 GMT</pubDate>
+      <description>Kimi-K3.2-Flash 帮我制作一个网站 - 我太喜欢了 - 的确审美是第一 感谢佬喜欢我的帖子： 【展示】真人AI视频效果 - 我展示我制作的skill的效果 今天介绍我刚做的网站： kling-extreme-showcase.app.workbuddy.host 可灵极端表演 Kling Extreme Performance · 45秒短片导演级提示词专家 可灵 Kling 4.5 Preview 45 秒短片导演级提示词 Skill「可灵极端表演」官方作品集：8 条真机成片、导演拉片室、演出系统八件套、五步出词法与提示词骨架工坊。 也许是我少见多怪，但是我是第一次知道，一句话可以制作这么美的网站，功能也齐全！佬平时是怎样制作的！Kimi-K3.2-Flash 可以！ 58 个帖子 - 40 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: liangdabiao)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/pn7hec9aa-lfjqe-K7aLjBr7QdaZMbeiEb2T6hvbxRHzM5xgbqRyIu5r8_xgxaNdmQYUL5Eg51YliaFd__bvJOmU-mqtMaKZ9zpe0RyXpBDISvn0OK8NPsS2Z8jCV_34IuzvIsk5Rf64JnOqhF71qkKNPULvhI7TIc5QjVNBL1VbL5yOjt4J3FKbw4NhRjfuQDT4eSi9HTxGy8Nt7G_sTg4dvYT9FqyE0BgqqXsb7ZiP6QdDkr69TvZFCwhC83rBtZB0a057aHOFpKx2TI7yZHfRqzZayteR7z-88LsY_cgF4rSpUoFcW1P9yO5gtQgYpoYRLMDPNSoUJio2AOvWlw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>这周只上四天班？！ 嘿嘿嘿 🤤 佬们上班是不是更有动力了 我应该不会是最后一个知道的吧？ iframe (linux.do) 21 个帖子 - 19 位参与者…</title>
-      <link>https://t.me/linuxdoit/421004</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421004</guid>
-      <pubDate>Tue, 29 Dec 2026 19:21:03 GMT</pubDate>
-      <description>这周只上四天班？！ 嘿嘿嘿 🤤 佬们上班是不是更有动力了 我应该不会是最后一个知道的吧？ iframe (linux.do) 21 个帖子 - 19 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: lafish)</description>
+      <title>接 上次分享Muse免审后，准备过几天发布热更新破甲Muse。 https://linux.do/t/topic/3368513 聊聊目前 Muse 自动审批的…</title>
+      <link>https://t.me/linuxdoit/421050</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421050</guid>
+      <pubDate>Wed, 30 Dec 2026 10:24:04 GMT</pubDate>
+      <description>接 上次分享Muse免审后，准备过几天发布热更新破甲Muse。 https://linux.do/t/topic/3368513 聊聊目前 Muse 自动审批的最优解 之前分享过利用云电脑内置浏览器实现自动审批的方案，看到很多佬也在用 VPS 挂浏览器，或者直接在自己电脑上开个浏览器挂油猴脚本。 但这两种方式长期运行下来，稳定性还是差点意思。 一方面是 Muse 的审批卡片种类繁多，另一方面 Meta 也在持续更新卡片类型和权限机制，很难靠一套固定的脚本覆盖所有场景。 所以我个人认为， 现阶段最优解还是云电脑内置方案，让 Muse 自己维护自己的审批脚本。 整个思路也很简单： ● 脚本运行时自动记录日志。 ● 遇到新卡片、漏审批或异常情况时，保留相关信息。 ● Muse 根据日志分析原因，更新脚本。 ● 更新后的脚本继续运行、记录日志，进入下一轮优化。 脚本记录问题，Muse 解决问题，循环迭代，持续进化。 Meta 在更新，脚本也跟着更新。这样既能减少人工维护的成本，也能让脚本在实际使用中越来越完善。 让 AI 自己维护服务于自己的工具，我觉得这才是最有意思的地方。 关于 Muse 破甲，聊聊最近在测试的新思路。 Muse 目前有云端审核和内容审核机制，相信不少佬都遇到过，今天改完文件还能用，可能睡一觉起来，第二天就失效了。 最近在测试一套新的热处理方案，思路来源于 agent-purge ，主要想解决频繁更新导致方案失效的问题。 目前实际使用下来的体感只能用两个字形容——暴力。 稳定性远超我的预期，现阶段测试过程中还没遇到明显的限制回退，日常使用体验也非常丝滑。 不过，能不能做到长期有效，目前还需要时间验证。尤其是账号风控、封号风险，以及后续 Meta 更新带来的影响。 所以暂时先不放出来，我自己再当几天小白鼠，看看会不会翻车。 如果接下来几天依旧稳定，账号也没有出现异常，再来跟大家分享完整的测试结果和使用体验。希望大家给个小心心和一个关注。附几张图。 11 个帖子 - 11 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 那边现在是几点)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/A4t4pYIruq3DSzSgUoK57aHTctbmMxTq1YW9N54D4_xOzGoVy1-s1CP9n7XwEZgJLQucuzLvuLnCDztOB2lOVXqmHwUKj0r4LfefK0wTrVIUx4qY5TbjI6GBkwrh-v-QxK8M83EmxLYk30IML0a3RnvJqqW9BXlV2RMY7QCpxaD9GdiTfEMPXGP10HJLe9AFKoL8ABZcKk_UKS1samvW35MGPvhSJFQGAUUv1Sx9tPBcyALvK5YOovD2iUASq7mQxzC9cqxG0I0446IoptmwA-HU1xLW1GOyotKoxnGIqR7aHQbYVJ__f4_TabgfTLtAsIovzDQOuhfuxVQ001aUow.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>电信口令兑换话费 年末电信发2个话费口令，抽0.66～100元话费 ❶口令：羊帆电信❷口令： 福羊添翼 路径：电信app——我的——我的奖券——口令兑换——输入…</title>
-      <link>https://t.me/linuxdoit/421002</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421002</guid>
-      <pubDate>Tue, 29 Dec 2026 19:21:03 GMT</pubDate>
-      <description>电信口令兑换话费 年末电信发2个话费口令，抽0.66～100元话费 ❶口令：羊帆电信❷口令： 福羊添翼 路径：电信app——我的——我的奖券——口令兑换——输入口令——手动点立即使用 29 个帖子 - 28 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: JohnsonZhang)</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Tqt7mfBKlNfzXUjW76P6uBZzFXN13GME6JfjJEJQsZT7fZvVgLx-KfFyBB7gIjJmOcp3W6b3dQh29QsQWqWCQf2OqYkb0uMCJwsO4oRIOEWAr9sJsESAGYazHP9w1V0fRkuFgORGRLN3A5fiprfU74SH9KdQtPFr6RoKLW-nel1OGYO34f3VqZy0U8PbtXfph9Uebr7psvJCbR8Nr1fYJt9TRMU6vt50Al9aeBEvmrGjXmNal2fHMg7zMODl5748rJSyR5UCThXjOA2uOf3WrfkofBEr3cWSUfUwuJ3SDzT3qcBgvYiW8k1a2l4kcBQe16BWi1FwM7lharD16E07cg.jpg" type="image/jpeg" length="0"/>
+      <title>就在刚刚被骗了3000多，各位佬友一定注意！！ 今天本来想试试Muse批量注册，就想着用icloud隐私邮箱，结果发现同步错误。以为是icloud到期了，正好q…</title>
+      <link>https://t.me/linuxdoit/421046</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421046</guid>
+      <pubDate>Wed, 30 Dec 2026 10:24:03 GMT</pubDate>
+      <description>就在刚刚被骗了3000多，各位佬友一定注意！！ 今天本来想试试Muse批量注册，就想着用icloud隐私邮箱，结果发现同步错误。以为是icloud到期了，正好qq垃圾邮件里有一个icloud的6元续费通知，我没多想， 也没仔细看发件人 。 就想着去支付，结果发现电脑上跳转不了，还以为是链接问题， 还特地去手机上QQ邮箱里支付 。 结果刚输入支付信息，就被招行打电话了，核实后， 立刻给我卡停了 ，说是会尝试追回。我真的没想过还会被这种简单伎俩给骗到。真的是忙晕头了。 ---------------------- 省流版本： ● 想批量注册muse ● 正好icloud邮箱会员有问题 ● 看到邮箱里有icloud续费邮件 ● 直接没看就支付 ● 被骗3000多人民币 ---------------------- 刚刚收到招行短信了，应该是没事了把，不需要我支付？ 【招商银行】尊敬的客户，您反映的信用卡疑问交易仍在入账中，我行已跟进处理， 款项暂无需您支付 。如后续处理需要您的配合，我行会与您联系。 顺便搜了一下这个商户 52 个帖子 - 40 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 莫依莫依)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/NYbO6eRZksMOfjfp3f9IUW5kZzF1j8KAUD6mbD1lUqMGiYaimCe9dgt53tjeF7KJqM4o6YFr1F2bOpava2LmLHcAU1zPSU8J3nYOv-S5UUpndAHxzERhmuThulcszwyY7pP8VNqo9w0_Xn4q9rX2ab4ijkORy1hJwsuFXufycGLr9g1SqpIML6gRIPrhpxqKCIFbVh2hC3bydPglHcgxQcAUQJs1UfOOhWMUUSbdYFB9uqDOgy-9s_xvXIXboO_CUl-tm-ZwZhOXzpLM6g9MKFPztrJBoeR8gPTvCCsz0DiIC2GUfIXMhm5D7P9tYPdTP4tSCtcDyEcs7DGwpP7GPg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>最新话题 - 2026年12月30日03:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Fou…</title>
-      <link>https://t.me/linuxdoit/421001</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/421001</guid>
-      <pubDate>Tue, 29 Dec 2026 19:05:02 GMT</pubDate>
-      <description>最新话题 - 2026年12月30日03:00摘要 (近3小时) 综合摘要生成失败，以下是各批次内容： 第 1 批处理失败: HTTP 404: Not Found --- 第 2 批处理失败: HTTP 404: Not Found via LINUX DO 每日摘要 - 最新话题 (author: AI bot)</description>
+      <title>人民日报一会要采访我 一会两点钟参加人民日报的专访，主题是创业创新，想看看小人物的奋斗史。 还是准备了不少东西的，希望能把创业以来较好的一面展示出来吧。 哈哈不…</title>
+      <link>https://t.me/linuxdoit/421045</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421045</guid>
+      <pubDate>Wed, 30 Dec 2026 07:21:23 GMT</pubDate>
+      <description>人民日报一会要采访我 一会两点钟参加人民日报的专访，主题是创业创新，想看看小人物的奋斗史。 还是准备了不少东西的，希望能把创业以来较好的一面展示出来吧。 哈哈不知道命运的齿轮是不是开始转动了，这一年太累了。 114 个帖子 - 107 位参与者 阅读完整话题 via LINUX DO - 热门话题 (author: 学术海)</description>
     </item>
     <item>
-      <title>TG必备的搜索引擎，快搜 kuai 帮你发现有趣群组、频道、视频、音乐、电影、新闻 | Find cool stuff all in one bot! 机器人：…</title>
-      <link>https://t.me/linuxdoit/420999</link>
-      <guid isPermaLink="true">https://t.me/linuxdoit/420999</guid>
-      <pubDate>Tue, 29 Dec 2026 17:25:27 GMT</pubDate>
-      <description>TG必备的搜索引擎，快搜 kuai 帮你发现有趣群组、频道、视频、音乐、电影、新闻 | Find cool stuff all in one bot! 机器人： @kuai 👉 https://t.me/kuai?start=a_DR79GD</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FqHEHL7V-OMMeCTHf3b1CffGASthHJCqrnyNgP-Kteybol3_qGSkHLHxYUQlJAA5PtQeALNXasMRd2FMqV1QSklv8qQSdX6Lg__jv5euyMJzLe9EHIm6ybFTcD-uvE8NSugiSu6kcLgWLref6CWFShPurJa4DYUwEzzGkd9pw41f-3mMXpaPXDZDXczQeP_6l0lBDSuHkBiM87J5GmLpxOVoMT9uAjpkQrQ4BsqJvxS-wqpW74Wgsf6FDcCy_NSoGjldbZuYEFKFDnGm0uaZKWv-H8ijs78Lwgv6fn3wznSy9sQUdkGtBoaJT5rXYxY-lcIPWb6zEnjBbY-qhHG2bQ.jpg" type="image/jpeg" length="0"/>
+      <title>年底了，盘点一下今年个人收藏的“神级”开发相关的提示词 via LINUX DO - 热门话题 (author: czm)</title>
+      <link>https://t.me/linuxdoit/421044</link>
+      <guid isPermaLink="true">https://t.me/linuxdoit/421044</guid>
+      <pubDate>Wed, 30 Dec 2026 07:21:23 GMT</pubDate>
+      <description>年底了，盘点一下今年个人收藏的“神级”开发相关的提示词 via LINUX DO - 热门话题 (author: czm)</description>
+      <enclosure url="https://cdn4.telesco.pe/file/rLvfEeUDtKfe-c_2qtB_rexi8uZRycCz5G2DVSbkGYusr5QyyW8kKJplA-mO7DmgQOEKzzjvtZqhtodtLccC2i8-lWQ0TGihVaO_YSJ04095BcCPLrhLwhc6g2z9Q3XWC4q6sh6zUFcY1doG_LjA1mF2iS9Q6-iPztWK76CKCDnn1kL8WFBWqJlnCXuNT2q5uu0xCBqsaPmX4-EFbjwo5qand5DiYt5b_fakb8UY6mjDoMzqN8g_De5vknvvHW3TthHIFmnX9zz8oxteoWJayl2njn6tb1H8tBWYpFz4LV74KVATTjtxNCnVWiB_jg36LKtD0z3CYr4nywCuNCHtog.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

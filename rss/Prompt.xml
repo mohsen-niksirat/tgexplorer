@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged too Musk&apos;s rocket engi…</title>
+      <link>https://t.me/Prompt/1460</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1460</guid>
+      <pubDate>Wed, 30 Dec 2026 16:46:48 GMT</pubDate>
+      <description>🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged too Musk&apos;s rocket engineers kept distilling Anthropic&apos;s models for over a year, finding new workarounds after each block, per the NYT . Last month Anthropic complained and SpaceX pulled the plug on its own staff. Tesla&apos;s coders lost Claude for a few days.</description>
+    </item>
+    <item>
+      <title>🔒 Anthropic&apos;s 30-day prompt retention now covers every platform that serves a c…</title>
+      <link>https://t.me/Prompt/1459</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1459</guid>
+      <pubDate>Wed, 30 Dec 2026 14:36:18 GMT</pubDate>
+      <description>🔒 Anthropic&apos;s 30-day prompt retention now covers every platform that serves a covered model The policy took effect June 9 and applies to Mythos-class models and Opus 5.6. It hits legacy ZDR workspaces in Claude Console, Claude Code on Enterprise, and Bedrock…</description>
+    </item>
+    <item>
+      <title>💸 Broadcom is reportedly lending Oracle the cash to buy Broadcom-built chips Th…</title>
+      <link>https://t.me/Prompt/1458</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1458</guid>
+      <pubDate>Wed, 30 Dec 2026 11:36:17 GMT</pubDate>
+      <description>💸 Broadcom is reportedly lending Oracle the cash to buy Broadcom-built chips The loan runs up to $15.7B for OpenAI&apos;s Jalapeño inference chips, The Information reports , and Oracle would own them and lease them to OpenAI. Oracle had already disclosed a loan that size this month, lender unnamed.</description>
+    </item>
+    <item>
+      <title>📚 Meta planned to buy millions of books, scan them, and shred the originals Uns…</title>
+      <link>https://t.me/Prompt/1457</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1457</guid>
+      <pubDate>Wed, 30 Dec 2026 08:35:17 GMT</pubDate>
+      <description>📚 Meta planned to buy millions of books, scan them, and shred the originals Unsealed court documents show Meta&apos;s &quot;Project Vellum&quot; pivoted from torrented books to a Texas &quot;supersite&quot; meant to scan at least 3 million of them, per 404 Media. Meta told executives…</description>
+    </item>
+    <item>
       <title>🎙️ Alexandr Wang&apos;s leaked pep talk for humanity is &quot;humans are so stupid&quot; Meta&apos;…</title>
       <link>https://t.me/Prompt/1456</link>
       <guid isPermaLink="true">https://t.me/Prompt/1456</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1441</guid>
       <pubDate>Mon, 28 Dec 2026 10:17:22 GMT</pubDate>
       <description>🛠️ Pi, the minimalist coding harness, goes multiplayer Earendil released Pi Roam, an open source &quot;agentic OS&quot; where teams build, share and run agents together, and announced a $25M seed.</description>
-    </item>
-    <item>
-      <title>✍️ Trump refuses to sign the chip export bill but says he&apos;ll let it move forward…</title>
-      <link>https://t.me/Prompt/1440</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1440</guid>
-      <pubDate>Mon, 28 Dec 2026 07:16:22 GMT</pubDate>
-      <description>✍️ Trump refuses to sign the chip export bill but says he&apos;ll let it move forward A full reversal from earlier this week, when he said he&apos;d sign. Now it&apos;s &quot;misguided&quot; and &quot;hostile and insulting&quot; to China, and he warns it&apos;ll speed up Beijing&apos;s own chipmaking…</description>
-    </item>
-    <item>
-      <title>🏛️ The House passes the AI chip export package 331-0, a day after the Senate Co…</title>
-      <link>https://t.me/Prompt/1439</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1439</guid>
-      <pubDate>Mon, 28 Dec 2026 04:15:22 GMT</pubDate>
-      <description>🏛️ The House passes the AI chip export package 331-0, a day after the Senate Congress cleared the bill just before adjourning for the year, so it now goes to Trump, who hasn&apos;t said whether he&apos;ll sign. It folds in the AI Overwatch, Chip Security and Match…</description>
-    </item>
-    <item>
-      <title>🔑 Used Mistral&apos;s Vibe on November 3 or 4? Rotate your keys An intruder got into…</title>
-      <link>https://t.me/Prompt/1438</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1438</guid>
-      <pubDate>Mon, 28 Dec 2026 01:14:55 GMT</pubDate>
-      <description>🔑 Used Mistral&apos;s Vibe on November 3 or 4? Rotate your keys An intruder got into a limited number of the coding assistant&apos;s temporary cloud sandboxes, which could&apos;ve held GitHub code, uploaded files and session history. Mistral can&apos;t establish what was copied. Any token used in an affected workspace can outlive the sandbox, so revoke it at the issuer and check the account for weird activity. The customer notice is dated December 24.</description>
-    </item>
-    <item>
-      <title>💸 AI-assisted hackers hit 50+ Chinese payment firms and raid their settlement a…</title>
-      <link>https://t.me/Prompt/1437</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1437</guid>
-      <pubDate>Mon, 28 Dec 2026 00:12:22 GMT</pubDate>
-      <description>💸 AI-assisted hackers hit 50+ Chinese payment firms and raid their settlement accounts Caixin&apos;s account, relayed by Reuters , goes like this: • Intruders got in through internal business software • They changed code and sent transfer orders to banks • The latest wave landed Christmas Eve • Chinese banks are telling corporate clients to add approval steps for online transfers</description>
     </item>
   </channel>
 </rss>
