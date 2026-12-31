@@ -7,6 +7,14 @@
     <description>🌈 The world is changing Iran Ai Community: @AiCommunityIR 🚀 The invention of this AI is as important as the internet itself 😍 Mr. ChatGPT helps you understand this new world better 🌻 Contact me @HelloMrChatGPT 👇 Website mrchatgpt.org</description>
     <language>en</language>
     <item>
+      <title>علی‌بابا می‌گوید مدل Qwen-Image-3.5 بعد از بیش از ۱۰۰ دور ویرایش هم بخش‌های دست‌…</title>
+      <link>https://t.me/mrchatgpt_ir/7336</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7336</guid>
+      <pubDate>Thu, 31 Dec 2026 18:14:43 GMT</pubDate>
+      <description>علی‌بابا می‌گوید مدل Qwen-Image-3.5 بعد از بیش از ۱۰۰ دور ویرایش هم بخش‌های دست‌نخوردهٔ عکس را سالم نگه می‌دارد. این مدل تا ۱۰ تصویر مرجع می‌گیرد و خروجی RGBA با پس‌زمینهٔ شفاف می‌دهد؛ برای لوگو، آیکن و عکس محصول. قیمت API در جدول بین‌المللی: ۰٫۰۱۲ دلار برای هر خروجی ۱K و ۰٫۰۲۴ دلار برای ۲K. هر تصویر ورودی هم ۰٫۰۰۸ دلار حساب می‌شود. مدل فقط روی ابر علی‌بابا اجرا می‌شود و وزن‌هایش منتشر نشده است. در مقالهٔ کامل جدول قیمت، رتبه‌ها و محدودیت‌ها را آورده‌ایم؛ از جمله اینکه فارسی در فهرست زبان‌های اعلام‌شدهٔ متن‌نویسی نیست. برای داغ‌ترین اخبار هوش مصنوعی، ما رو دنبال کنید 👇 📄 نسخهٔ کامل مقاله در سایت ➖ ➖ ➖ ➖ ➖ @MrChatGPT_IR</description>
+      <enclosure url="https://cdn4.telesco.pe/file/itjUI8r91jvUBCe1AdzZ2s3d-C2GQ75mizt5VOYpORKyqpJd5Vb-_ixPeBWykXlWzUDqWlWFc89NRmWSC8-m4CCRycwOZJpyGHjh0J424er9rdCvCVUvA1HVjQktzg0DKSnfuP_lohMzHFHFsC7afc9s_hujiLRZf6vnaeEW_H2R4I2r0PNxcb-bwbHQNusLoOByJEvIh4TZXyXlzUP873IGGeknaGgTxMKh1OWe5Ut9q466RgiywphMUmO7nzGO7ymwV0_jyOKxKLx_QLT49HeXTY73yM1BHcT6uvPMqj8H84k8ZHybvC1Qr71B5BB_Q3-uJWVFrzyK_E9qsHuUVQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>https://cast.nabuxai.com/ یک سایت ساختم که تمام پادکست های معروف جهان با مدل های…</title>
       <link>https://t.me/mrchatgpt_ir/7335</link>
       <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7335</guid>
@@ -26,7 +34,7 @@
       <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7333</guid>
       <pubDate>Wed, 30 Dec 2026 20:33:19 GMT</pubDate>
       <description>وقتی به ChatGPT پیام می‌دی چه اتفاقی می‌افته؟ می‌نویسی «پایتخت ایران کجاست؟» و چند لحظه بعد جواب تیکه‌تیکه روی صفحه میاد. ولی مدل اصلاً جمله‌ی تو رو به شکل جمله نمی‌بینه. مسیرش این شکلیه: ۱. مرحله‌ی Tokenizer: متن به تیکه‌های کوچیک به اسم token شکسته می‌شه و هر تیکه یه شماره می‌گیره. همین سؤال کوتاه با tokenizer متن‌باز OpenAI (نسخه‌ی o200k_base) شد ۸ تا token. مثلاً «ایران» یه token کامله، ولی «پایتخت» سه تیکه می‌شه ۲. مرحله‌ی Embedding: هر شماره تبدیل می‌شه به یه بردار؛ یعنی یه لیست بلند از عددها که معنای اون تیکه رو نشون می‌ده ۳. مرحله‌ی Transformer: بردارها از کلی لایه رد می‌شن و هر تیکه به تیکه‌های قبلی خودش نگاه می‌کنه. اینجاست که مدل می‌فهمه «پایتخت» و «ایران» به هم ربط دارن ۴. احتمال: مدل به همه‌ی tokenهایی که بلده امتیاز می‌ده و می‌گه احتمال اینکه تیکه‌ی بعدی کدوم باشه چقدره. درصدهای توی تصویر نمایشی‌ان ۵. انتخاب و Stream: یکی از محتمل‌ها انتخاب می‌شه، همون لحظه نشونت داده می‌شه و به ته ورودی می‌چسبه. بعد همه‌چیز برای تیکه‌ی بعدی تکرار می‌شه @mrchatgpt_ir</description>
-      <enclosure url="https://cdn4.telesco.pe/file/hU6vOtl5YBdo_Lamhwm3AbXd1oms1hLxBdwZdk4p7uvDve9aAUw3quEXThBYT8lzYEUPbG2q2qdmrOt9ZVJ9ElN2Kr2KdqOgDcheoYwnVxMAZHMyWGlKENfunhmka-IN1JhoDlWbdc8f05Kc55v0Gg677jwxTROHWIk8H8kwpLpMOGrjunYygoPs2D7EwhhftqeTWoZ3vtQAwA7pWgMTrAkpt7qje31usNHEBNlRM1eWEzjvgc_r3cvT3FgdafqjUnWXQle1_cFRwAj6Y9w397FDrohEM2d3u4iynqjW1PpJiTM7HPPwUkVeaRp-594k8Co0qXiz3kb3ltkkgipXsw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/H7C0QzWRPTQULVABu9uZPJZPhdHmYL1ZVN4BjqGX_mnKGiT8WEZpTiqbgb5-tiRG-uIcFgmn_uW1f2rXRnWQPXXJECcwBwOMJxRq3pucTBXyf3q1lGZ1HNvZxHpgj6TWXv6srvsIDu9zOzAbdtRkYnZtr0kZUA_5oBBjdjK5eN4T0WkbVsgGSG18HvjKmhwCk2aYANYeXJd8AHgtLvFa9m-TCap9nZNHvsksqyf06nGCfjqZnidqE6x2H0ajS4nxnxwWRydhHo2IGqXSWin_wt_MiMUdOJGgxbscvye2cDMn9pNeL3gpdJQVIj4Mni-WVNRfIT6Mg7obFKXHHP6Mxw" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>شرکت OpenAI روز ۲۸ دسامبر اعلام کرد: حالا می‌شود اپ iPhone را از روی خود iPhone …</title>
@@ -34,7 +42,7 @@
       <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7332</guid>
       <pubDate>Wed, 30 Dec 2026 18:33:13 GMT</pubDate>
       <description>شرکت OpenAI روز ۲۸ دسامبر اعلام کرد: حالا می‌شود اپ iPhone را از روی خود iPhone ساخت و بدون نصب Xcode پیش‌نمایش زنده‌اش را دید. پیش‌نمایش کنار گفت‌وگو و داخل مرورگر باز می‌شود؛ کامپیوتر را خود OpenAI در ابر فراهم می‌کند. قابلیت برای کاربران ChatGPT Plus، Pro و Business با دسترسی به Codex Cloud معرفی شده است. اما نصب اپ واقعی روی گوشی هنوز Mac با Xcode می‌خواهد و فقط بخشی از SwiftUI پشتیبانی می‌شود. یعنی برای امتحان سریع ایده عالی است، نه جایگزین کامل Xcode. مراحل کار، محدودیت‌ها و نکتهٔ کاربر ایرانی را در مقاله بخوان؛ آنجا هست و اینجا نیست. برای داغ‌ترین اخبار هوش مصنوعی، ما رو دنبال کنید 👇 📄 نسخهٔ کامل مقاله در سایت ➖ ➖ ➖ ➖ ➖ @MrChatGPT_IR</description>
-      <enclosure url="https://cdn4.telesco.pe/file/KY8JLSD2DUBizGyFNNkjaRd_dJfFrYhHqjyVu7fPoQtQ7Oi-U0HW8lSSBm0HgBL4B5SXxAm52eGsDqAkqd1ngN5tBwvZpzOaHjxLIhhUOFsD2pqQAoQ7tzM8qgTpFDCzwJkiK7_3SLbDZcEr-51xwpVGrpgRhFkK74QexyHa-sSt9GxA4lHwZpBi7tKJbR3Sc5cYZpxfs97-yAJWF3KRCAarVEe-ts1EPbzWvYWK7f1skfhLNsjy02rn0x0lp5e_CfEx16gy11LNPPX8rvECSAnpO-lOtdQo9y-NccMMurvsE3gwi9X_tPA6avspk9b_SLbvmf9lsgnyxJApUr6T2w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/QcwVv8shNKqW_AnIJqcob0J-BtFjSIZl01vXRJsIz8ILGyyhptOFipnKgENXgKk8-Bp-zvRXS75wwe-g4L1xBJocgWJpI6KTfJmcNNVBCR9d1x1t8rYkCfID3-RVxUQ_s5ZIy4aXUHcmCNj3rF49xOlYf6P6pu_rdYYc-RxwVfootlKgypK3je2gJldFckmHnagzMtGV45AeMFQ14ZDX7f3BMPcqYdZsedzHsWK0usQJMAcwO_t9IA53UIchNxylquKhf6SO-6qNrVstvbD60ZV5fmPruWq-mtH7Rm8895zYwdmZZ-ECFXKSGSZCf83_K2VY_KtRXhBGwzHWMUocFA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>تو این دمو به موهای مجسمه دقت کن 👀 در Three.js نسخهٔ r188، می‌شه به‌جای تعویض ن…</title>
@@ -42,7 +50,7 @@
       <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7331</guid>
       <pubDate>Wed, 30 Dec 2026 17:03:58 GMT</pubDate>
       <description>تو این دمو به موهای مجسمه دقت کن 👀 در Three.js نسخهٔ r188، می‌شه به‌جای تعویض ناگهانی مدل سبک و سنگین، یکی رو کم‌کم محو کرد تا دیگری جاش رو بگیره. دمو رو توی مرورگری که از WebGPU پشتیبانی می‌کنه باز کن. می‌تونی لحظهٔ تغییر مدل رو تشخیص بدی؟ https://threejs.org/examples/webgpu_lod_transition.html جزئیات فنی https://github.com/mrdoob/three.js/pull/35956 @mrchatgpt_ir</description>
-      <enclosure url="https://cdn4.telesco.pe/file/mj8FH-Cm8LV6HN7LCvHEEECokXTlrK6TDNzSOFHWl9I7J4XJXQTDXvrY3RlvSm6ZLDUIBy_Hgpr79bBCgbTGWnruBOQ7OUS-CfjwcbXmFhp9uLNT4m_obgyZW7AGhRZKDD-sH7onsi5jbfwCIJ6jdJbw7Qb7p-brd6Ys8_79FH67JlFHzhAUALmfgJuenmJA6_DulsqKmxYoIFZIWQo8hswzNjYQZBsGdmOX1cHuUQwn7YMr67j80PwrpBaTK2TTA7AO65avnC3_gNfQuKSnKAdlS-S58y9OdVcPkkGDiL5R1Q_5Xw4vk9NCPq3xqZxhc-R6JPEvWm1dtVBUgYkK9w" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/k-U9FiYQsdVx-8OKkDR5P-bLwmsjwDWG7qldCV7duUTfXAtvGe2wg8Sdqxo428Vrdcfza75lV7-4vAPnddy1nVtb0M9BlbYBSF36rNVZrXI2tmfP3RlmtGpH4z_6TNd-xr1C-AvcMRywItjTYmqiV0AIiwTbUtVOvxpVt_bFfE6WaEeQJtBkT7X74noT4hopGmcf7ZurWs8uYPcjn-QGLu7mot2eFLo35DMoYa1HmYs044A0s6gH8dS5aOoj5C3T9lJAJSnH_woQ81yEwhWJAhOOpK_16kv_yDIQ8JKDDdRLXXc7piI_O8c94wR6yVxCL2NdDFty1uKRwCclsr1cLQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>@MojCastFarsiBot با این ربات میتونید پادکست های مختلف جهان گوش کنید با زبان فارس…</title>
@@ -81,7 +89,7 @@
       <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7326</guid>
       <pubDate>Tue, 29 Dec 2026 15:11:24 GMT</pubDate>
       <description>🎁 هدیه کریسمس ChatGPT؛ ریست رایگان سهمیه مصرف کاربران ادامه داره 💬 تیم Open AI به مناسبت تعطیلات پایان سال، طی چند روز گذشته چندین بار سهمیه مصرف کاربران ChatGPT و Codex رو به‌صورت رایگان ریست کرده.حالا تیبو، مدیر تیم Codex، اعلام کرده که در تاریخ ۲۹ دسامبر به وقت آمریکا، یک ریست رایگان دیگه انجام خواهد شد. این یعنی کاربرانی که این هدیه رو دریافت میکنن، بدون نیاز به صبر کردن تا زمان ریست هفتگی، دوباره به سهمیه مصرف خودشون دسترسی پیدا میکنن. ⏳ هنوز مشخص نیست این هدیه تا چه زمانی ادامه خواهد داشت. 🔸 🔸 🔸 💭 @mrchatgpt_ir</description>
-      <enclosure url="https://cdn4.telesco.pe/file/n3VlpLQ_Bol7uMjWnD02peckwDUqYJg-h4iBlCYL51fSLJ4aM7Rpe-X31q46Aw6DoZKYrvTA3NwGLgvvu3OZ6vZZDuod1MAOfNdABKUk1z4DD0M3hU5_PmbubYZwFEHTB_7ziPEST6JIP82HTR8EpOh4c0VQS-8llXvIW50vrPuHFNpvegxhT_WIOkJ7bSNqn-5ge4jplIZ4rWi7VH_J6lMoSgwCqDfF7APqIYGFaSk6YN0ChItDnIIMGE7HXXoYw2p_v1tcw0fdIkRg7B24jtbtX16GK0GckwDWKgG2rPWgVNhYDpQz1HIIJmOEkFFh74ePPBnaw1jlPmCPo7Q1vQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/gYsOBmwuBdrsbXd2n8uLW-aJ1L8MrDTRBI5s_Ofvmci6BvBLfMIxV88e3d4K6r-9GGOfBqHxwwwNpb_NTPMgQXSin6b62VCWIMo6dG0r-RCz7izU2zC90DhLVmJVJbjagsqGopoue5Un7gkS20EKwWv2HHSpyDqXqSkiP53eYrVGpyckoqmZBTQekgQ75Mqm49D45uSjqo4rHGI5f1NCViiWI5sLZIiRoYhpkBMq7RB5iSybiHnoQjauvoLFNkOI2huPgFGZCDjln4fQlzPiGp6XPfcSNGw3SbLl9FBVdqG6UHHSSYpKeAbtjAkRfhEPmTHTUcpkncAH6E5vPIMX6g.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

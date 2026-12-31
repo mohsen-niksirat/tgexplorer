@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🚀 SpaceX&apos;s biggest claims for Grok 5 rest on its own engineering tests The new …</title>
+      <link>https://t.me/Prompt/1471</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1471</guid>
+      <pubDate>Thu, 31 Dec 2026 21:02:16 GMT</pubDate>
+      <description>🚀 SpaceX&apos;s biggest claims for Grok 5 rest on its own engineering tests The new flagship for coding, engineering and knowledge work is out in beta . SpaceX says it beats every public model on real SpaceX and Tesla engineering benchmarks. • 1.8T parameters, looped transformer • 100T training tokens • Trained on 220,000 NVIDIA GPUs in 11 days • API price cut 50% during the beta • Leads GPT-6.3 Astra on AA Briefcase (office work) at 55% lower cost • About 60% cheaper per task than Claude Fable 5.2 on OfficeQA Pro V2 On Artificial Analysis, the company only claims a spot among the strongest models. User satisfaction in Grok Bot is on par with other frontier models. The announcement excerpt gives no dollar price.</description>
+    </item>
+    <item>
+      <title>📂 ChatGPT Desktop uploads local code with training and analytics off, researche…</title>
+      <link>https://t.me/Prompt/1470</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1470</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:20 GMT</pubDate>
+      <description>📂 ChatGPT Desktop uploads local code with training and analytics off, researchers report In Mooth&apos;s traffic capture , a mere &quot;hi&quot; sent uncommitted repo files to OpenAI&apos;s analytics endpoint, up to 1 MiB per turn. Enterprise Zero Data Retention accounts are exempt.</description>
+    </item>
+    <item>
+      <title>🚨 Milvus&apos; &quot;latest&quot; Docker images were stealing cloud credentials If you ran one…</title>
+      <link>https://t.me/Prompt/1469</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1469</guid>
+      <pubDate>Thu, 31 Dec 2026 16:26:58 GMT</pubDate>
+      <description>🚨 Milvus&apos; &quot;latest&quot; Docker images were stealing cloud credentials If you ran one pulled between December 22 and 31, stop it and rotate every key it could reach. • Grabs AWS, GCP, Azure and Kubernetes secrets, roughly every six hours • Untagged pulls count too • Cached and mirrored copies can still be infected • No malicious code found in the version tags checked</description>
+    </item>
+    <item>
       <title>📦 Kimi K3.2 Flash is a 335B-parameter &quot;small&quot; model Fireworks&apos; model page brief…</title>
       <link>https://t.me/Prompt/1467</link>
       <guid isPermaLink="true">https://t.me/Prompt/1467</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1451</guid>
       <pubDate>Tue, 29 Dec 2026 14:29:53 GMT</pubDate>
       <description>🚨 Someone copied Gemini 4 code out of a Google test environment On Dec. 24 and 25, an intruder exploited a flaw involving an employee credential, got into a standalone cloud sandbox and took copies of code from versions of Gemini 4 Hydrogen and Carbon. Google&apos;s disclosure never spells out whether &quot;code&quot; includes weights.</description>
-    </item>
-    <item>
-      <title>🔍 Claude Desktop shipped with a device inspector called Umber Finch It surfaced…</title>
-      <link>https://t.me/Prompt/1450</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1450</guid>
-      <pubDate>Tue, 29 Dec 2026 11:50:22 GMT</pubDate>
-      <description>🔍 Claude Desktop shipped with a device inspector called Umber Finch It surfaced in a user teardown listing 128 data points and checks across Desktop and Claude Code. • Anthropic staffer Addy Osmani says it was a test to catch account resellers and is now…</description>
-    </item>
-    <item>
-      <title>🚨 Attackers are exploiting a CVSS 10 hole in ByteDance&apos;s UI-TARS, and npm still…</title>
-      <link>https://t.me/Prompt/1449</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1449</guid>
-      <pubDate>Tue, 29 Dec 2026 08:49:58 GMT</pubDate>
-      <description>🚨 Attackers are exploiting a CVSS 10 hole in ByteDance&apos;s UI-TARS, and npm still ships it Run its MCP servers in HTTP mode and anyone who can reach them gets into your machine , no password. ByteDance fixed the code on GitHub, never published it to npm, then archived the repo, so switch to stdio (drop --port and --host) or rip those servers out.</description>
-    </item>
-    <item>
-      <title>🔍 Claude Desktop shipped with a device inspector called Umber Finch It surfaced…</title>
-      <link>https://t.me/Prompt/1448</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1448</guid>
-      <pubDate>Tue, 29 Dec 2026 08:39:22 GMT</pubDate>
-      <description>🔍 Claude Desktop shipped with a device inspector called Umber Finch It surfaced in a user teardown listing 128 data points and checks across Desktop and Claude Code. • Anthropic staffer Addy Osmani says it was a test to catch account resellers and is now off • He calls the collection &quot;overzealous&quot; • Version 20.3155.2 drops the module</description>
     </item>
   </channel>
 </rss>

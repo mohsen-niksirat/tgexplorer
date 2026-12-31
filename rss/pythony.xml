@@ -6,6 +6,13 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/pythony.xml" rel="self" type="application/rss+xml"/>
     <description>Here I share my programming related resources during working or at my free times ☺️ Talk to me if you have any query: @Mojtabaeuler</description>
     <language>en</language>
-
+    <item>
+      <title>شبکه رو تو خود مرورگر یاد بگیرین، بدون نصب 🌐 روتر و سوییچ و سرور رو به هم وصل م…</title>
+      <link>https://t.me/pythony/2609</link>
+      <guid isPermaLink="true">https://t.me/pythony/2609</guid>
+      <pubDate>Thu, 31 Dec 2026 18:43:42 GMT</pubDate>
+      <description>شبکه رو تو خود مرورگر یاد بگیرین، بدون نصب 🌐 روتر و سوییچ و سرور رو به هم وصل می‌کنین، دستور می‌زنین و می‌بینین هر پکت کجا می‌ره و چرا گیر می‌کنه. 🔹 دوره کامل CCNA، فارسی و رایگان: ۴۹ درس و ۶۰ لب سندباکس، بدون ثبت‌نام: https://packetspan.com/fa/sandbox شروع دوره: https://packetspan.com/fa/learn @SamnetInternet</description>
+      <enclosure url="https://cdn1.telesco.pe/file/PDpxPsD74UYOzGtaoKB5xwebxEuuiD9902BlzOSIp4tRSafavHXpg14wZUQLSVh8f3w1VC8o51DbmLFcvoOWpvI7S6bn3kYb5jLrjQzb3xDt6ApDzzcsJQ7OJZeGMk4V3PAPj-Il8HnHqOautu9YfEVsNjAez3Y0Gk2WKTHb-cTYVzQVao8HaBptNV7OdydGHlgHapDs-mJricqsHAGRjnZh1Ft-tr3rEfwmImyAqh5ffGfHL50s3pbiF144k49E4KLf9N96cxlRGYSuSJ4lWy2JuDw_4Nn_B42SQpP01iy2vD9RJKd8-SrlgIF6DlzR0-Gg8lmzV2s0hUqMA83pMA.jpg" type="image/jpeg" length="0"/>
+    </item>
   </channel>
 </rss>

@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🪟 Windows NT 4.0 Now Boots on a PlayStation 2 A Christmas break project gets th…</title>
+      <link>https://t.me/Freelancer/1171</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1171</guid>
+      <pubDate>Thu, 31 Dec 2026 15:15:26 GMT</pubDate>
+      <description>🪟 Windows NT 4.0 Now Boots on a PlayStation 2 A Christmas break project gets the MIPS edition of Windows NT 4.0 Workstation running on the PS2. The console&apos;s chip is only technically MIPS and lacks instructions NT calls regularly. Low-level routines catch those gaps and effectively emulate a MIPS4000 processor. ✔ Boots stock NT 4.0 without patching ✔ Custom firmware acts like a BIOS ✔ Drivers talk to the PS2&apos;s second MIPS core ✔ Runs recompiled DOOM and Wolfenstein 3D ✔ Code published on GitHub To try it, you need the console and a valid copy of NT 4.0 Workstation. ▶ Visit the website Finally, a PS2 game with a Start menu. 💻 @internet</description>
+    </item>
+    <item>
       <title>🐧 A 26-Year-Old glibc Bug Gives Root on Linux A local user can get root through…</title>
       <link>https://t.me/Freelancer/1170</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1170</guid>

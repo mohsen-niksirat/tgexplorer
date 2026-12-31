@@ -7,6 +7,22 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Droidspaces запускает полноценные дистрибутивы Linux в виде контейнеров на телеф…</title>
+      <link>https://t.me/github/12159</link>
+      <guid isPermaLink="true">https://t.me/github/12159</guid>
+      <pubDate>Thu, 31 Dec 2026 19:34:44 GMT</pubDate>
+      <description>Droidspaces запускает полноценные дистрибутивы Linux в виде контейнеров на телефоне с root-доступом или на ПК с Linux. Каждый контейнер запускает собственную систему инициализации, будь то systemd, OpenRC или любая другая, на ядре хоста. Эмуляция и виртуальные машины не используются , поэтому программы работают с исходной скоростью. Все это делает один статический бинарный файл размером около 450 КБ, а приложение для Android запускает этот бинарный файл, так что для начала работы вам не понадобится терминал. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/FGBayvz2Bo2MB7pvBgKpEoTqS-9vM21EBRTQ30TF05amL8nMyu_tduBbpRZP55omsGLiLVWN7mRrRMqSw7VQPyVfvXxyLDx0J-YRnh8zubuz3BX02Eo_x81kw23VoOEmU8wS79v2mCLb8e2lmRF-P6Q35kyhWJG7t2zQm9AeZeYnCQt9OScridW9GOpipPw3gqLMRVY3iCbmUs9RThx8u6_bQC1fvZRqqY3x9C9OjbA5N14AecHS-yFOGShLZIGSZmt5utYmCgmoy15nWjNvOQDldlpSomMATqTYBdSi0aOEY_AyXqc0jdYDzaGVF-r7vsg86bLNBshiuBMJJ0wQJQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pin — приложение для повышения личной продуктивности для Android и Windows: зада…</title>
+      <link>https://t.me/github/12158</link>
+      <guid isPermaLink="true">https://t.me/github/12158</guid>
+      <pubDate>Thu, 31 Dec 2026 17:34:36 GMT</pubDate>
+      <description>Pin — приложение для повышения личной продуктивности для Android и Windows: задачи, привычки, таймер концентрации и планы. Работает в автономном режиме, сохраняя данные в виде собственных файлов Markdown, с возможностью синхронизации через Google Диск или общую папку. Kotlin, Jetpack Compose, Compose Desktop. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/UalM0_Z31E4SUfS2M_7wwqBxyUgUsOsHsFT-2VCF2NfNsw856LSRVn8rVQaWQJsobKMzRr5-Mk0r7b0fcq7J20x8llS1n5l8E786u5wOlDoZNS5JsdmqWFMdyeL3Rte_mmx118yk4XdnkbDL6mR64kH6NaFfnDQHXLgXuLLxYayhuUlYaa7ywzGV8M1n26bdJ8f9wX4iDqAVr3UWRUY9EVhqoV8Y0Fe2Tuv0IFYvW9FNYT08lgfjYokYXDyzOcAAPvcD7mysxukd1F6whzoaeVmkUxQlKJVMF8WoMWtUAJbOEbTK1YRpSBG9CQhMLZSqmRV-7oXtiJYsCvQLmofbLQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Astryx Expert — это комплексный агент для создания, настройки, отладки и поддерж…</title>
       <link>https://t.me/github/12157</link>
       <guid isPermaLink="true">https://t.me/github/12157</guid>
@@ -52,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12151</guid>
       <pubDate>Wed, 30 Dec 2026 19:32:41 GMT</pubDate>
       <description>Legendary_OSINT — список инструментов и ресурсов OSINT для (мошеннических) расследований, CTI-аналитиков, KYC, AML и других. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/eqA7_nbt3J4NaDZhhWOADerDiAods1t-RI0K2GCyb6u2GwKuWZvZBMB35a7BCLe9Xk5wtiuFL-VTp_bXpbUfor8cP6D4x-xE4vwu8H9HS2l00osDuZy4TiNmqKVrVaD1x7KDZNVFAXSF6I66IJ4RwyZEP5In3l_iMzlGu1SwTDZqhEM4UNirbVGw57Z6jjy9p_NjzTTDW9O-jqTeUi_UQ6ZlI7HbMMOERPv8L8CXGDS5Yd-vHg50jl9W59-FKqwtBYq17kjfic2s9TPuUhkEDUzt8puMQe0iOBWWr13lsekEsHrV-C9k1-oG84DB4APSOwZK8MDNKWBeyTtiWNX86w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/sB-SUFBD2PQE5FO0PunlRF6hasSKEQvo16CIDQx5QiCosAG5YogUBm9t_ksIhWC3QpWBeNLx1aKNPOPAktu1KflW2VPV2GcK_pJGyjTHQVRfE-uLyM7zpEy6EMLblFijKMWjCo1RqIKE6D2ZxhjgIA_hYD6KPfZk7N4F24K9jNRuCDyt6yNYpsiv6IdjTwja6QGbL-BeiJF1cvZG93gTQCK2ABjr7wvpqh9tcGiS0fDkxOJfZ4SBhHnIKxdNsXQ9f8OpTTqFLQ3UuzZ2yOKxG8WiYognTkpYT1HvHGmM0aHg8G2G85PfPGvVoE9zN2hvnf9wZo1_f01OwLzll0zkWw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>1Hosts — расширенный DNS-фильтр/черные списки для обеспечения конфиденциальности…</title>
@@ -60,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12150</guid>
       <pubDate>Wed, 30 Dec 2026 17:33:27 GMT</pubDate>
       <description>1Hosts — расширенный DNS-фильтр/черные списки для обеспечения конфиденциальности, безопасности и чистого просмотра. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/a24-CsQWO3AYxpAUl_QRlCV6FLed7pVODv81yXgt_XxET-aXZaMDKlRkk9nIp51z9ao-ODA3FC6NpVjt9qa-QL_52CKuNGgRJYQ273TiOe3BPi2F-Zyvds9rihORBNeySk-CdXL9H7k2OIv74vY-R3bNWhe4nLaw_CwbE33oFk5RvvGubY5GN-VZ8PKIETZ1_EvZ0awplc7pNBbCu2qurq6Yu_yv9QLemITh18ROAIPheHrEgpVn3rlA2MzpWzIhV4gu2EdNszUG2RbtvcAX5ZchAUioHWH4WidOTYmbH2d05A-osVcMuYQF-VdIjqnF5aiOmhocIwQiPR-Dz15-uQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/pnxbzFbbrdcR_miwm_EgkYjnEOgLY9zlTLN2O8k3eneqk8KaK0FyRYhgQTZy8MsRkH8SZvCx-MEhThkGtdPQem9wNuJJs-exuvW2fhX_RrXlBg1znYpy3uXm4MtYQojFmkdwnxvCqxb1L7Xf5onVV8SEf8ULqrWt_5VRHEB0wkPzakCtj6jePoljvI-2Ik2rk8TJmDWxHHOzMupyVm6sOiIStDUNLZW6cwQgnhFa75txnLT6dEXEgpvbnLNAnAobgZuxisMDk0cGaxGaAcuvB8Z9Z8VDlXROwxq6Ib5IGQ9D5Na09-zv2A74oAm7NXyic-ht72mLpNXFAbMKy1uFag.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>SigDigger — бесплатный цифровой анализатор сигналов для GNU/Linux и macOS, предн…</title>
@@ -100,7 +116,7 @@
       <guid isPermaLink="true">https://t.me/github/12144</guid>
       <pubDate>Tue, 29 Dec 2026 21:45:11 GMT</pubDate>
       <description>Lap — это офлайн-менеджер фотографий с открытым исходным кодом, предназначенный для организации и просмотра больших локальных библиотек изображений. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/sDyzy9R6C4-Us_bF4rhR4wegTGqpb0k4X1PukP3ECkOGvmfpyqcGZtV3MaYN09cHFI7fgI5g2JKVIxCio3bS0iEPSCHM2vy5vrdk3jViy_mMv5zDd3hoDwuD1jY8rCynEzc3LTti0D0ERM8gg5XaWdFNG3RdRsS6enjqfb82FvP32xfvzfkBUTD60ATFVaORNBcNjv7gLv6pPmcVtJnIzETuZ_RXNnh4qPMH6X6ReyaH2ncDNvn3LQXw4tJTgIGUy5RPJHipbXhOhvhPYqVH0QnFrT1-BLfiP7QkfjRFFUXN2_EW-_xG430IiDnbAIwUMn3if36dmlmoTFVUlHJKXA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ZZtrZgO3AQ9ZS9iwTebfz81KZfJrSLvXs3zVrmfoqkcvF8P2nDPbwxE4xXic8gEBrfyq70aE2aZweTceGy-RQiQYxRPgEJHSjVoTioCH6T7QUiFvJ6qn7qR37GXdYdLt79XhAhXecyyPiqaBwa3bxkbreb2Gv37EfyUsLB6hZn7J1UXNvehB7mpkYOo4cG2a1TJ5dZJiRNbeOrQlwxS_5pNzE7Z1VSVy7KPrsX9_-Nx6hEq-KTKjkNLgX2xbOfNAkUXzNN0Jkk_voRQY_c4-nFcEcvJz29UmMvs0BWePc2ykDc2BoiC65ZEC3Sv2LYMlVrz4TDiAXaw8Yvtw0Gt1mQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Upscayl — позволяет увеличивать и улучшать изображения с низким разрешением с по…</title>
@@ -108,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/12143</guid>
       <pubDate>Tue, 29 Dec 2026 18:56:41 GMT</pubDate>
       <description>Upscayl — позволяет увеличивать и улучшать изображения с низким разрешением с помощью передовых алгоритмов искусственного интеллекта. Увеличивайте изображения без потери качества. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qXqmum4BB-KTVCe1hu_mrMsg8xcjey4dXU1qwZP_4Jc_A69WiotZkPVnru918ttlLFRclBlYuKlFaYS7cOr0VSn9Xeax8-yoJMEkMt_aAiANGbu7C2ouLBhiP68LIXP8hus_KLvqtPjmeWadHnzbM5nyuL85BCQQp1Pxh9jqM904C35bs9yVtlOTvVt1DJSwG-v_kJXRc4YEbaSAwXsYmc09OO6QMYZFQzGyMHLLNd2F_-b4QXOBE1MdyPXgZcab_PiGk0prqrkmS56nPsMJ01fM9m0AzCmTjzCkZ4qGgTsMv-nnBPXGKVCitoCd6Xgd2Kqz1lqrA5rK1Re-nhhPJQ" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/rdY9vDwU4Pw5Y1rzyudHqGuKPoQNX7RbvhOQLqWVRAPhdDIbKaHIohiAV_uFmLG1Lhwnn87CmfhgVAkFFwtZkMI3uKp_taMEsZ2q01TigqbdRTAkdx2oUsT0J7ivWrxuLoewz8yoBX64uuHbuDKDuLpem3dXqvmDgmTSPbJcuWNjBFkP3NUI51Dma9htfxVK37OsgqnNz53HxHa_iLORAAxCKf6HvLCxRN1WRoij6MFSjNxmQgMJXHgitaaKAtwRID-n34Slazx1uM80qhhzQ_-POyxzkft3seiM4t75nTnoBDv_CxnJT2iJGdpjchAXH-cY2_41trdsX2RlGKzweQ" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>⚡️ У тебя iPhone, а нужных приложений нет? Вернем Сбер, Т‑Банк, ВКонтакте и друг…</title>
@@ -116,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/github/12141</guid>
       <pubDate>Tue, 29 Dec 2026 17:12:43 GMT</pubDate>
       <description>⚡️ У тебя iPhone, а нужных приложений нет? Вернем Сбер, Т‑Банк, ВКонтакте и другие! 790₽ за приложение — только один платёж, без подписки, оплата российской картой. Сервис под личную рекомендацию админа. Выбирай, какого приложения не хватает 👇</description>
-      <enclosure url="https://cdn4.telesco.pe/file/dcpDo4e8HZfuvubxjWyYmy6YNYaYLoTB_O1ec4sbHWR12AqTFrmTufC5aOfiF_TDiTsEozo0U9zT-hW4Icbmpw6kQ-4S0Ilq3eIogRrc9VFP1KHt0xa7XSyHb6_sNsofEoZ8BX-tIAg7tVrebUhvEQ-wc69UZ94n1rngA3SZkZYxISWVw-rIqr8YLjD_SFm2IyL5GspTgXz60wcbzDrrxWo567S5QFqGWLOo0-UCb7ghMt4EHDmGIINj3tlfgfDQtNtCpG0LMwvbT8P2wO0kD9bYv1oYO31DqHdvY7LMDxnT4b65gXja_zPZUj9MoHRrpcXEU7imPKUwgIna706Dhw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/fRdRC-4np7jv0GmnybLRm1Erj5LY6YbBCakJK5EgIUZS6dVAHui3KcMFVXnr3MiROc-6VqguH8nbu5lIVQVCJ9r_LRzoxQK6Fn6egihE7EqQXfWuIdVDd87_QxFtVDMmy9LotEKOLy42lRGkU0cj--hu0A4RuImvykXYOmV7901T0xvTW9mrR_COyypGqR4rc0abfKB5Rsrv5-bejYKek_LMYfK7jc7FIHmkkiUaMUMPlk-guHq79wU6x1QjA6tGSPYmtG79C5omrVYEAF-lnDLdw7jlTQihTANTtulPSMlTF0MoQac5VwxHX9K8FzBa2nD84e-VaD3R-RJAP2Nw6A" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Telegram перешёл на вайбкодинг: новую нейронку для мессенджера написал Claude Te…</title>
@@ -124,7 +140,7 @@
       <guid isPermaLink="true">https://t.me/github/12140</guid>
       <pubDate>Tue, 29 Dec 2026 16:46:50 GMT</pubDate>
       <description>Telegram перешёл на вайбкодинг: новую нейронку для мессенджера написал Claude Telegram выпустил TinyASR — модель для расшифровки речи весом всего 32 МБ. Она работает прямо в браузере, знает 75 языков, сама расставляет знаки препинания и на русском языке ошибается вдвое реже Apple и Google (5,1% против ~11%). В GitHub-репозитории Android-версии Telegram (13.3.0 – 13.4.0) нашли коммиты с авторством Claude: интеграцию этой диктовки и настройку сборки разработчики полностью поручили ИИ. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/g22iGEgZh03YrsFDRdAvEjUs1Jl7qQJQEybjn7392Iab8eCjDveQVJWN90QzHsd9GTea2y6wK69rwmOvDRnPRPm-TG0A78hbBT-eVgUKTcPPyP0S0DA7TVqpflxVd1Ktb4PLr4BI5JrkfsfPc5c2jM83N9lwkbs11TjrqSqH3NJ5a4uzuyhMBQcJFDw53-1mGOD0FQDgp28K0bLAIbTS7rLf2FR-y0x_XXJa8Iuewqu-GUzHx6wrDtHTUVgGP3h6jegTtW4YW80972N6hQSwGKagZgWMNzcxranh1cGJJZ7rgAsNW-6aBK359QBes8Iq3puTYTCv-mxlQ0un9sMLNg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Fu-Gaqd2lI1UygnPqyjwWosFOaNFvYsgZ_zMKeuffr21Dca_bK5Iavt5f5xq1Hi4dQgZWqDTxxm5DxhB_WuaDHJeNJWsNSDeZUjhSwRcrdsdhW46Nx71PYYtgTouF1s89AE7SXVjo2uSesykaZ0PsXmLoPRYmbx629FKX4ZpyggwhWKLGOrfdgsXM58LT7wtK73BbPew3luML7-ASOWYhSr0_Y-OSX-fdM0I1GwsWhPsIcOVtC-AC2OFbsXifS1QACjUNJde8Y5XwwFMQfAPxA7SZHV1S5AiZPvxOHZpdPJGhb1q8MHpf_ICbjKoOTiMW0lG-lzUkwwWZFRUZJjrDQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>React-bits — крупнейшая библиотека с открытым исходным кодом, содержащая анимиро…</title>
@@ -149,22 +165,6 @@
       <pubDate>Tue, 29 Dec 2026 08:34:10 GMT</pubDate>
       <description>CozyPixels — коллекция эстетичных обоев, собранная за год! Темы Catppuccin, Nord, One Dark и уютная атмосфера. Бесплатно для всех @github</description>
       <enclosure url="https://cdn4.telesco.pe/file/aqj5e5Fy7KYJPoAsTOlJ-Jwd0tG4VghnJewJvL1gPP9K1w2UsuFDQPeOJwSrjhcjthdBydxKujK1GwIDZ8-iCwUGdxzNvByO4g9Nb7T8oT-UNvf8B5V0LZaXWvo0k7u4JQ95wxISQgvh_I057eC5UPoAddJ3JK61o3TX2V2_jZICs7XHqOArIL5LxMeUYUMz3XinLMvDE5r1h9OK374S-7cy98qw5kku_PcKkoSuYgD0tP_38rYyWBUyRgKuTrMc9RyN6UdDZs0Z5hEaTZC-JVEPkjDO_j1IpyExHETvw5JRNcVyYolNGtbrYBGNjgfc4wdOs0og5qwPsIVez3Dfmw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>System Informer — бесплатный мощный многоцелевой инструмент, который помогает от…</title>
-      <link>https://t.me/github/12136</link>
-      <guid isPermaLink="true">https://t.me/github/12136</guid>
-      <pubDate>Tue, 29 Dec 2026 05:30:29 GMT</pubDate>
-      <description>System Informer — бесплатный мощный многоцелевой инструмент, который помогает отслеживать системные ресурсы, отлаживать программное обеспечение и обнаруживать вредоносное ПО. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bGSKhOc8S5MbNf5eJG9bXlXIaDlWOWQj5NYBpM7T7xo3b_WigpWQ8Y1hl2GTwv-F1FlqR_65dh2Wkw-O9I_4IZiDeES1JNG5T-9H88xZHavNBDJq1wL74LiGw8ax1240NsnBq_PISUY7Kx9NGo3eoeCcwqq4-0ajLV3CaEQBvkA0xhdvZh1xuvAa3kB8wBkZjc7m1pBhE1Zt7UNEN0NQn1Yh12sFL_3hUc4uFkhPatdU2eWNgs4xKDtMa6MfbWj4Ipa5D0BolFlK9B6e0NZq96135lcMXnKNRMvcTIGXcVqX693sNS6IjAOHfLs9wIOZGj2RR7CLEfSFrYi2jX4vig.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Web-to-app — самый многофункциональный инструмент для создания приложений на And…</title>
-      <link>https://t.me/github/12135</link>
-      <guid isPermaLink="true">https://t.me/github/12135</guid>
-      <pubDate>Mon, 28 Dec 2026 21:45:07 GMT</pubDate>
-      <description>Web-to-app — самый многофункциональный инструмент для создания приложений на Android, полноценный APK, который полностью работает на вашем телефоне @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bU52R_zofzuHbdeKLUG9NMQuFyX2M2WNYybGOZE-y_i6NvWKUHdJmHw53VqJd1qKO7ad3gUDgtE0OjZfJkA_3HJbZM2JO1Qpev4YIwf2P5ZTbeqRXGj59lHx6e-8jf8GNUiBxE2o1EnhKfaJQ8mXg2qW1Y4Hwnl1N0d5WYbqEU3i6ukUbyZS0ZaYM-zaOjIJOXuar70PbnPaAbHXLPYiiBxuloxC7UAkoZO0DUJILee3rbvGk7q9LTp578JwBEa037dnr9j5-hBnFd-ukhWsM8AZAQfScM9_oW8JC9neYbB-t8Je1TkwBmCvjl9-V-I9iblOisc9uP9vZA95zWZzMw.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
