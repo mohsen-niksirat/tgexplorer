@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>📝 AI judges love the rewrites that humans can&apos;t stand Run Opus 4.8 essays throu…</title>
+      <link>https://t.me/Prompt/1464</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1464</guid>
+      <pubDate>Thu, 31 Dec 2026 04:50:18 GMT</pubDate>
+      <description>📝 AI judges love the rewrites that humans can&apos;t stand Run Opus 4.8 essays through 16 rounds of revision and Claude judges pick the final draft 98-100% of the time. Humans pick it just 8% of the time.</description>
+    </item>
+    <item>
+      <title>🧮 A WSJ columnist is now a published mathematician, and he says AI did the solv…</title>
+      <link>https://t.me/Prompt/1463</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1463</guid>
+      <pubDate>Thu, 31 Dec 2026 01:49:18 GMT</pubDate>
+      <description>🧮 A WSJ columnist is now a published mathematician, and he says AI did the solving Ben Cohen describes cracking a math problem that had been open for decades. He&apos;s upfront that the machine deserves the credit. It&apos;s been that kind of year. In May, an OpenAI model settled the 80-year-old unit distance problem, and by October the company was releasing 300+ new math findings in a single day.</description>
+    </item>
+    <item>
       <title>🕵️ The FBI is now investigating the Gemini code theft The Financial Times broke…</title>
       <link>https://t.me/Prompt/1462</link>
       <guid isPermaLink="true">https://t.me/Prompt/1462</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1445</guid>
       <pubDate>Mon, 28 Dec 2026 23:36:22 GMT</pubDate>
       <description>🎤 Meta&apos;s new stem splitter pulls vocals that listeners rate as highly as the originals Stem Fission, now on GitHub , breaks a song into vocals, drums, bass and other instruments. • Weights and inference code are MIT-licensed • Meta&apos;s team reports a new state of the art on MUSDB18-HQ • The vocal result comes from hundreds of blind human ratings • Those listeners scored it well above earlier models</description>
-    </item>
-    <item>
-      <title>🔒 Geoffrey Hinton wants powerful open-weight models banned He likens the weight…</title>
-      <link>https://t.me/Prompt/1444</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1444</guid>
-      <pubDate>Mon, 28 Dec 2026 20:35:22 GMT</pubDate>
-      <description>🔒 Geoffrey Hinton wants powerful open-weight models banned He likens the weights to bomb-grade nuclear material, and told ABC News that 2027 might bring AI&apos;s Chernobyl. Amazon cloud boss Matt Garman had already called the nuclear analogy &quot;really dangerous&quot; on December 9. Amazon released its own open-weight model, Ergo, this month.</description>
-    </item>
-    <item>
-      <title>🚨 Ansible Galaxy got hacked, and version pins may not save you Security firm La…</title>
-      <link>https://t.me/Prompt/1443</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1443</guid>
-      <pubDate>Mon, 28 Dec 2026 17:34:51 GMT</pubDate>
-      <description>🚨 Ansible Galaxy got hacked, and version pins may not save you Security firm Lava says an attacker used a zero-day to compromise the official registry. Galaxy&apos;s offline during the investigation. Check anything pulled since December 7, including from mirrors and caches. Compare saved archives with the SHA-256 you recorded at approval.</description>
     </item>
   </channel>
 </rss>

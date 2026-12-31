@@ -7,12 +7,67 @@
     <description>🌈 The world is changing Iran Ai Community: @AiCommunityIR 🚀 The invention of this AI is as important as the internet itself 😍 Mr. ChatGPT helps you understand this new world better 🌻 Contact me @HelloMrChatGPT 👇 Website mrchatgpt.org</description>
     <language>en</language>
     <item>
+      <title>وقتی به ChatGPT پیام می‌دی چه اتفاقی می‌افته؟ می‌نویسی «پایتخت ایران کجاست؟» و چ…</title>
+      <link>https://t.me/mrchatgpt_ir/7333</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7333</guid>
+      <pubDate>Wed, 30 Dec 2026 20:33:19 GMT</pubDate>
+      <description>وقتی به ChatGPT پیام می‌دی چه اتفاقی می‌افته؟ می‌نویسی «پایتخت ایران کجاست؟» و چند لحظه بعد جواب تیکه‌تیکه روی صفحه میاد. ولی مدل اصلاً جمله‌ی تو رو به شکل جمله نمی‌بینه. مسیرش این شکلیه: ۱. مرحله‌ی Tokenizer: متن به تیکه‌های کوچیک به اسم token شکسته می‌شه و هر تیکه یه شماره می‌گیره. همین سؤال کوتاه با tokenizer متن‌باز OpenAI (نسخه‌ی o200k_base) شد ۸ تا token. مثلاً «ایران» یه token کامله، ولی «پایتخت» سه تیکه می‌شه ۲. مرحله‌ی Embedding: هر شماره تبدیل می‌شه به یه بردار؛ یعنی یه لیست بلند از عددها که معنای اون تیکه رو نشون می‌ده ۳. مرحله‌ی Transformer: بردارها از کلی لایه رد می‌شن و هر تیکه به تیکه‌های قبلی خودش نگاه می‌کنه. اینجاست که مدل می‌فهمه «پایتخت» و «ایران» به هم ربط دارن ۴. احتمال: مدل به همه‌ی tokenهایی که بلده امتیاز می‌ده و می‌گه احتمال اینکه تیکه‌ی بعدی کدوم باشه چقدره. درصدهای توی تصویر نمایشی‌ان ۵. انتخاب و Stream: یکی از محتمل‌ها انتخاب می‌شه، همون لحظه نشونت داده می‌شه و به ته ورودی می‌چسبه. بعد همه‌چیز برای تیکه‌ی بعدی تکرار می‌شه @mrchatgpt_ir</description>
+      <enclosure url="https://cdn4.telesco.pe/file/hU6vOtl5YBdo_Lamhwm3AbXd1oms1hLxBdwZdk4p7uvDve9aAUw3quEXThBYT8lzYEUPbG2q2qdmrOt9ZVJ9ElN2Kr2KdqOgDcheoYwnVxMAZHMyWGlKENfunhmka-IN1JhoDlWbdc8f05Kc55v0Gg677jwxTROHWIk8H8kwpLpMOGrjunYygoPs2D7EwhhftqeTWoZ3vtQAwA7pWgMTrAkpt7qje31usNHEBNlRM1eWEzjvgc_r3cvT3FgdafqjUnWXQle1_cFRwAj6Y9w397FDrohEM2d3u4iynqjW1PpJiTM7HPPwUkVeaRp-594k8Co0qXiz3kb3ltkkgipXsw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>شرکت OpenAI روز ۲۸ دسامبر اعلام کرد: حالا می‌شود اپ iPhone را از روی خود iPhone …</title>
+      <link>https://t.me/mrchatgpt_ir/7332</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7332</guid>
+      <pubDate>Wed, 30 Dec 2026 18:33:13 GMT</pubDate>
+      <description>شرکت OpenAI روز ۲۸ دسامبر اعلام کرد: حالا می‌شود اپ iPhone را از روی خود iPhone ساخت و بدون نصب Xcode پیش‌نمایش زنده‌اش را دید. پیش‌نمایش کنار گفت‌وگو و داخل مرورگر باز می‌شود؛ کامپیوتر را خود OpenAI در ابر فراهم می‌کند. قابلیت برای کاربران ChatGPT Plus، Pro و Business با دسترسی به Codex Cloud معرفی شده است. اما نصب اپ واقعی روی گوشی هنوز Mac با Xcode می‌خواهد و فقط بخشی از SwiftUI پشتیبانی می‌شود. یعنی برای امتحان سریع ایده عالی است، نه جایگزین کامل Xcode. مراحل کار، محدودیت‌ها و نکتهٔ کاربر ایرانی را در مقاله بخوان؛ آنجا هست و اینجا نیست. برای داغ‌ترین اخبار هوش مصنوعی، ما رو دنبال کنید 👇 📄 نسخهٔ کامل مقاله در سایت ➖ ➖ ➖ ➖ ➖ @MrChatGPT_IR</description>
+      <enclosure url="https://cdn4.telesco.pe/file/KY8JLSD2DUBizGyFNNkjaRd_dJfFrYhHqjyVu7fPoQtQ7Oi-U0HW8lSSBm0HgBL4B5SXxAm52eGsDqAkqd1ngN5tBwvZpzOaHjxLIhhUOFsD2pqQAoQ7tzM8qgTpFDCzwJkiK7_3SLbDZcEr-51xwpVGrpgRhFkK74QexyHa-sSt9GxA4lHwZpBi7tKJbR3Sc5cYZpxfs97-yAJWF3KRCAarVEe-ts1EPbzWvYWK7f1skfhLNsjy02rn0x0lp5e_CfEx16gy11LNPPX8rvECSAnpO-lOtdQo9y-NccMMurvsE3gwi9X_tPA6avspk9b_SLbvmf9lsgnyxJApUr6T2w.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>تو این دمو به موهای مجسمه دقت کن 👀 در Three.js نسخهٔ r188، می‌شه به‌جای تعویض ن…</title>
+      <link>https://t.me/mrchatgpt_ir/7331</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7331</guid>
+      <pubDate>Wed, 30 Dec 2026 17:03:58 GMT</pubDate>
+      <description>تو این دمو به موهای مجسمه دقت کن 👀 در Three.js نسخهٔ r188، می‌شه به‌جای تعویض ناگهانی مدل سبک و سنگین، یکی رو کم‌کم محو کرد تا دیگری جاش رو بگیره. دمو رو توی مرورگری که از WebGPU پشتیبانی می‌کنه باز کن. می‌تونی لحظهٔ تغییر مدل رو تشخیص بدی؟ https://threejs.org/examples/webgpu_lod_transition.html جزئیات فنی https://github.com/mrdoob/three.js/pull/35956 @mrchatgpt_ir</description>
+      <enclosure url="https://cdn4.telesco.pe/file/mj8FH-Cm8LV6HN7LCvHEEECokXTlrK6TDNzSOFHWl9I7J4XJXQTDXvrY3RlvSm6ZLDUIBy_Hgpr79bBCgbTGWnruBOQ7OUS-CfjwcbXmFhp9uLNT4m_obgyZW7AGhRZKDD-sH7onsi5jbfwCIJ6jdJbw7Qb7p-brd6Ys8_79FH67JlFHzhAUALmfgJuenmJA6_DulsqKmxYoIFZIWQo8hswzNjYQZBsGdmOX1cHuUQwn7YMr67j80PwrpBaTK2TTA7AO65avnC3_gNfQuKSnKAdlS-S58y9OdVcPkkGDiL5R1Q_5Xw4vk9NCPq3xqZxhc-R6JPEvWm1dtVBUgYkK9w" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>@MojCastFarsiBot با این ربات میتونید پادکست های مختلف جهان گوش کنید با زبان فارس…</title>
+      <link>https://t.me/mrchatgpt_ir/7330</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7330</guid>
+      <pubDate>Wed, 30 Dec 2026 16:51:05 GMT</pubDate>
+      <description>@MojCastFarsiBot با این ربات میتونید پادکست های مختلف جهان گوش کنید با زبان فارسی</description>
+    </item>
+    <item>
+      <title>از کجا بفهمیم میکروفون واقعاً صدات رو می‌گیره؟ 🎙 موجی که همیشه تکون می‌خوره می‌…</title>
+      <link>https://t.me/mrchatgpt_ir/7329</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7329</guid>
+      <pubDate>Wed, 30 Dec 2026 14:33:23 GMT</pubDate>
+      <description>از کجا بفهمیم میکروفون واقعاً صدات رو می‌گیره؟ 🎙 موجی که همیشه تکون می‌خوره می‌تونه گمراه‌کننده باشه. برای طراحی بهتر، اندازهٔ موج رو به شدت صدای ورودی وصل کن و موقع قطع میکروفون متوقفش کن. در dotLottie Web نسخهٔ ۰٫۸۶٫۰، اجرای اسکریپت داخل فایل انیمیشن به‌صورت آزمایشی به پخش‌کنندهٔ WebGPU اضافه شده. اتصال به میکروفون با خود برنامه‌ست. نمونه‌های پخش‌کننده https://lottiefiles.github.io/dotlottie-web/ تغییرات نسخه https://github.com/LottieFiles/dotlottie-web/releases @mrchatgpt_ir</description>
+      <enclosure url="https://cdn4.telesco.pe/file/bRfZLZiUZ2MjsSs769FMs-9vSQkuH23rFvy_8uWLkQEGLnsg9lqLdwwRHQjVVEAEQEwFrtC1gRSMWLh6jIb2J8AOx4CY6n8gXwvW8wsrRzhehC_N4LDWLxcLUwRkgEb1ZNLv1bAhoiSJgg9QHdxMeEDfkGp3FRjv6qC2wdf_hXTPJonPSKy63EJiRN3E2L1CQ6RGs2DrZmnTeDuadSYEZFzUuMY-wU5fAIB0KIf4X6YJiP-wqsHk-dw0vpZ3ONlRziUZR-DvFbFnDEucsTO1tHY6DH2cXsveCGCnDbaToW0TkBGLcSPcDXWxJEVFhiomDa44MGAb9eFV3qSVnxbEsw" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>اگه زمان وایسه و دوربین حرکت کنه چی می‌بینیم؟ 🎥 توی دموی SeedWorld، قطره‌های رن…</title>
+      <link>https://t.me/mrchatgpt_ir/7328</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7328</guid>
+      <pubDate>Wed, 30 Dec 2026 12:02:46 GMT</pubDate>
+      <description>اگه زمان وایسه و دوربین حرکت کنه چی می‌بینیم؟ 🎥 توی دموی SeedWorld، قطره‌های رنگ وسط هوا می‌مونن و دوربین دورشون می‌چرخه. مدل برای زاویه‌هایی که در ویدیوی اصلی ثبت نشده‌اند تصویر می‌سازه. دسترسی نسخهٔ پیش‌نمایش فعلاً دعوتیه. تصویر استوری برای توضیح ایده طراحی شده. ویدیوی واقعیِ دمو رو اینجا ببین 👇 https://seed.bytedance.com/en/blog/world-model-seedworld-launch تو کدوم لحظه رو انتخاب می‌کنی؟ برای بادکنک آب ❤️ ، قهوه 🔥 یا موج 👍 بزن. @mrchatgpt_ir</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Iz3HPU4xHjmVlLAc3Uq3K8Hryury8ihEmlppY0EGRfkKKVyOam01RVEkNIoQ_DQleruT2JpOczihwZrCC18G1K7_q1Jhffl8dsJqfPB1VeEqdPlTmpHjVDrfNC0bkTDMLlq7foDqJIux1OnxpkzrlL2OdH-bvTUO0egsO6nBViF7uahWvVKzg7tv3byd---aYjuwuDG62Wt8QKHKMY_Ax_bM8QZ2j0TaWqvb0jyUiQ1yz7kxozK_e5hKjr_-kqWaI9YPceppl0P0jkOwf9vC29Qe7xS4MoAdGcUvN32LYgwi5FB-MS4c7QCWd-RMW83XOh3YIOVVMdXC2Q3ygt-v4A" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ادیت عکس با یک سنت؟ 🧴 در ارزیابی Arena، میانهٔ هزینهٔ ویرایش تک‌عکس با Qwen-Ima…</title>
+      <link>https://t.me/mrchatgpt_ir/7327</link>
+      <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7327</guid>
+      <pubDate>Wed, 30 Dec 2026 09:33:26 GMT</pubDate>
+      <description>ادیت عکس با یک سنت؟ 🧴 در ارزیابی Arena، میانهٔ هزینهٔ ویرایش تک‌عکس با Qwen-Image-3.5 یک سنت بوده. هزینهٔ واقعی به سرویسی که استفاده می‌کنی بستگی داره. این پرامپت رو روی عکس محصولت امتحان کن 👇 «فقط پس‌زمینه را به سنگ تیره تبدیل کن. نور گرم از چپ بتابد. شکل شیشه، رنگ عطر و نوشته‌های روی آن را دقیقاً حفظ کن.» بعد روی نوشته‌ها زوم کن و با اصل عکس مقایسه کن. نتایج آزمون https://arena.ai/leaderboard/image/image-edit/single-image @mrchatgpt_ir</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Q84kGpbrTl2LD8fdeWiZz7zRV4lE1zrZtOrZlp-yAbYIhgaaz4JEi7Qy__KMZC0v0zEN63XhdEKCyeSgSPBW3dnY8NUgRlV-dgvXrQhldAfUeHFSOz8ouyYfiAf8u6ge5b4LIeCC-jbjS_7PC3CwOiKDeYHTNUa2tLu8uTqvpH_VbzXytaHcSrS8DBDbPTY8Q3SB4Pr_rV2F7s-dyNA5Iz8C-WuuQ3X1H_7-OwdUPV_fkVf8tEUfM2eZl_qlOs-KjkTcyC336ny_M4zhCiORPJRRL6USZMZq9Hp-Cw0odRu24-P02kwgpe5Jg4m55swY8GaPt7XTVoNDGaZEF8ClLg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>🎁 هدیه کریسمس ChatGPT؛ ریست رایگان سهمیه مصرف کاربران ادامه داره 💬 تیم Open AI…</title>
       <link>https://t.me/mrchatgpt_ir/7326</link>
       <guid isPermaLink="true">https://t.me/mrchatgpt_ir/7326</guid>
       <pubDate>Tue, 29 Dec 2026 15:11:24 GMT</pubDate>
       <description>🎁 هدیه کریسمس ChatGPT؛ ریست رایگان سهمیه مصرف کاربران ادامه داره 💬 تیم Open AI به مناسبت تعطیلات پایان سال، طی چند روز گذشته چندین بار سهمیه مصرف کاربران ChatGPT و Codex رو به‌صورت رایگان ریست کرده.حالا تیبو، مدیر تیم Codex، اعلام کرده که در تاریخ ۲۹ دسامبر به وقت آمریکا، یک ریست رایگان دیگه انجام خواهد شد. این یعنی کاربرانی که این هدیه رو دریافت میکنن، بدون نیاز به صبر کردن تا زمان ریست هفتگی، دوباره به سهمیه مصرف خودشون دسترسی پیدا میکنن. ⏳ هنوز مشخص نیست این هدیه تا چه زمانی ادامه خواهد داشت. 🔸 🔸 🔸 💭 @mrchatgpt_ir</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BLmkJTZERYKqQ4TszydIjjlYqBidUKm66srbaKQ-cvid1bPEcYXP1O_VEBnqTSn6uXX0HUqSXa8Fsv7DXoPU3aBrD8E0T7jauK_9bcS9yBAleDP2zFjxdf1l3JxaJmuoaLeO73t1CiOZA-cSuhD01FoAbgGxl9hMPT3PjkP1JiHaQwY2evWRWsrruB_Ys-iursQj-AReMx9D2pvn-v3fe8hMjSiy8ipuQ9QVf_d1Z2sU74tfcL61GFxiY7NV7FPctzozskeG3EuTk_hcU5S_x3MSExl19Thf-pArpsH8aeFCMBSVfYEaOhlQWFqOp2P6z9iMKvlUHIWTjRvO7zB-hw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/n3VlpLQ_Bol7uMjWnD02peckwDUqYJg-h4iBlCYL51fSLJ4aM7Rpe-X31q46Aw6DoZKYrvTA3NwGLgvvu3OZ6vZZDuod1MAOfNdABKUk1z4DD0M3hU5_PmbubYZwFEHTB_7ziPEST6JIP82HTR8EpOh4c0VQS-8llXvIW50vrPuHFNpvegxhT_WIOkJ7bSNqn-5ge4jplIZ4rWi7VH_J6lMoSgwCqDfF7APqIYGFaSk6YN0ChItDnIIMGE7HXXoYw2p_v1tcw0fdIkRg7B24jtbtX16GK0GckwDWKgG2rPWgVNhYDpQz1HIIJmOEkFFh74ePPBnaw1jlPmCPo7Q1vQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

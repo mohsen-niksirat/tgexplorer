@@ -75,7 +75,7 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4775</guid>
       <pubDate>Tue, 29 Dec 2026 05:25:55 GMT</pubDate>
       <description>Теперь можно создавать и тестировать приложения для iPhone прямо с самого iPhone! 💪 На компьютере или смартфоне опишите в Codex Cloud, какое приложение для iOS хотите создать. В чате появится интерактивный предпросмотр, с которым можно сразу взаимодействовать и дорабатывать приложение на ходу. Здесь используется совместимая с iOS среда выполнения для браузера, поэтому Xcode не нужен. На тарифах ChatGPT Plus, Pro и Business достаточно выбрать облачное окружение в Codex и можно приступать к разработке. https://learn.chatgpt.com/docs/cloud Прощай, 40 ГБ, которые занимал Xcode.</description>
-      <enclosure url="https://cdn4.telesco.pe/file/gAFy2iAOVUC0Pg9wxQl_Yecrhkkfjb8tltsiuWX4NKBQJJTwCmoHH27QKWqMXyoSvxcT4EsiOUfK-c7FVd33f4ncPk_w7GUeilRDg5BVnU6_SCpS5g-yXTUS-LXN3eqYeFMfFRT2x9N0rVz2_jnJAjg9e8heTeOZ4GzBIQnVNUFV2b9nSQgnWazp6mb2szhHIxMVrnHTkUrVS_Ch8AgSnyovSm-H7U-SlNZoXvgVdp6NXkHp0cIXL5EMX5wSbGorBzT23e5WJ2jmYJKwiHAEP0yv_Cs-3WWa4QKOQbXUuftF-ZUozvbujI_WnJ1slyR7X3Ulg2suwIFgWUinxnxfQw" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/UZtESdQdwOi9XBxVWPNKkniLrlDndhcJ4zaCz-rRgqkUo105KAxj6nvg5Iz1k1gzbKuM_do9deSHLl0NQadJ3e4TrG1R8bIxyjPIzmXz4h5Tqs2kHdPYHfI3-ANF5crDgw-1xmQnRGtClWeoXI8UFVoCzElGednL08s5Q43_O18jz9-wf0RS4H0298OL0J3EEdCGIk1onxiYQOxfpr3SnO96tlgrNghyeouertnWcjprFQGPgOahIDRYvQcbHhlrsp5LvmkKIYG670tyjPKU5b9Q6QIDShcWAOiholAqx1UwgqRrJlEdDhb857JUlJeDFKpkz2HBD6vJAYBSfNja6Q" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Вайбкодинг. Начало.</title>
@@ -99,14 +99,6 @@
       <guid isPermaLink="true">https://t.me/vibecoding_tg/4772</guid>
       <pubDate>Mon, 28 Dec 2026 07:54:01 GMT</pubDate>
       <description></description>
-    </item>
-    <item>
-      <title>Telegram выпустила TinyASR — собственную опенсорс модель распознавания речи, нап…</title>
-      <link>https://t.me/vibecoding_tg/4771</link>
-      <guid isPermaLink="true">https://t.me/vibecoding_tg/4771</guid>
-      <pubDate>Mon, 28 Dec 2026 04:12:27 GMT</pubDate>
-      <description>Telegram выпустила TinyASR — собственную опенсорс модель распознавания речи, написанную на Rust. &gt; Около 34 МБ на языковой пакет. &gt; Поддержка 75 языков. &gt; Полностью автономная работа на смартфонах, Mac и прямо в браузере через WebAssembly. &gt; Не требует подключения к облаку или обращения к API. По результатам собственных тестов Telegram, TinyASR в среднем допускала меньше ошибок при распознавании речи, чем Whisper Large v3 от OpenAI, занимающая 3,1 ГБ. https://huggingface.co/TelegramMessenger/TinyASR</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Kw5CVsOCAdgf-rJ9FMU8UkTP_FIKXxYPFD1l8ST-BCn3CO21SoaRnoWOpTljfA-D9mHUgUJm_cDvifhmUwuOnGvivOAApn_EoTdyvlVqcSjKTelmPfR8WB0zSCzMIeScMeNgaEruxANvmNhBOKArDLuUoRFZx1yqQJvLIrnWQ-yMYB_6TC--ivFcsrc2GlDoX1boMl8jjZTOEx_DLSnnor0dGehFVErJhnJYr4012SAdZ7K4jcMOYHFoHMjJ4UiEWdt9GbmcflDVMHNOBnwYpdRw9mycDIPrHQb_8nGV-nTlnoVBHucpXgBqdLZOzQvC-XjxoWb0zp2OusRPcmjSIQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
