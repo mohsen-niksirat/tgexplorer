@@ -59,13 +59,5 @@
       <description>شرکت Vercel یه سرویس جدید راه انداخته که خودش مدل هوش مصنوعی رو انتخاب می‌کنه. یعنی دیگه برنامه‌نویس لازم نیست بگه از کدوم مدل استفاده کنه هر سؤال میره پیش مدلی که خودش تشخیص بده کدوم مدل برای اون سؤال مناسبه. کارش جالبه: هر سؤال رو بر اساس سختی توی یکی از چهار دسته قرار میده: ساده، معمولی، پیشرفته و خیلی سخت. سؤال ساده میره سراغ مدل ارزون‌تر و سؤال سخت میره سراغ مدل قوی‌تر خود Vercel میگه هزینه‌ی اضافه نداره و تا وقتی کش گرمه، گفتگو روی همون مدل می‌مونه که گرون نشه. ولی دو تا نکته رو قبل از استفاده چک کن: - هنوز نگفتن خود تصمیم‌گیری چقدر خرج داره. - خودشون نوشتن که فعلاً نمی‌شه کلید API خودت رو استفاده کنی (BYOK). vercel.com/changelog/auto-routing-now-available-on-ai-gateway @Ai_Tv</description>
       <enclosure url="https://cdn4.telesco.pe/file/SpNExPyk42NhZeEPycpeU0WK8tSS9_m9KsQA9vXPNuEk9Wr0XhZMk5tk1tEn4fUhAI-Etlm2b_L8BKIVlMJDOIE7dllA34fddg87_HWP185pB-sbys08mGQJZyEbBE-MifUONHdm7nXOg0Tk_KMy4z_tZ5xxExjk6W4XjlF5SjYWv34BQNl5x6uR4D8z_atj9GItWW8ogtkfqTFUiQdH7kcuDRwcxkSg9lKv25DD4w4BHnN9onIQHHSMYwSaPm7SZy-pHgHGD-rXZox4OX_OsXXd1MnmnxrTlV9RGAEzkYbTL7K_Qsd4zcpm47Dl1gHkIkdoEN9DqnjaGogZsw4toQ.jpg" type="image/jpeg" length="0"/>
     </item>
-    <item>
-      <title>کوچک‌ترین مدل Classifier دنیا — با دقت ۹۵٪ کار می‌کنه! و اینم کد پایتونش: from n…</title>
-      <link>https://t.me/ai_tv/9655</link>
-      <guid isPermaLink="true">https://t.me/ai_tv/9655</guid>
-      <pubDate>Mon, 28 Dec 2026 10:07:02 GMT</pubDate>
-      <description>کوچک‌ترین مدل Classifier دنیا — با دقت ۹۵٪ کار می‌کنه! و اینم کد پایتونش: from numpy import* d=gradient p=argmin([*b&quot;+0GZe1hI-YUmra./_J&amp;UyWxx=xq3f+2_e|#p&amp;fw&amp;0 &amp;SsG-R.b%]Ho@9P&quot;]**c_[11:21]@ fft.irfftn(X*d(d(X))).T[:,:3].flat[:57]) @Ai_Tv</description>
-      <enclosure url="https://cdn4.telesco.pe/file/d3SE2qSRkYZ6ZQOsQZ0nWdKOcl7lB4YHSACBQ4UGO63sIRtKDhBYtEoZ0vPHzV7l6Sj8DJIUD6fQRp3O_jjf3BeVl9G525Ob_nYRJGkxfm56zuW4WHRViIwJER7B7k0D_aO4J-s7JDaCAHJKRhbdNS9ztSLlDS23y_ng0NVEzdi8ZcIGO0F2iKz4I1g8e0Cyad47dHcyPSW9aogCwOSkobGa_bCUxMUJeAoaXBPKkSTQgTWjHFgHWnbWXEQMR11EwcU0a9xHzv1bBeHYqp8IIaTlqH_vEKIV9PkcDwLh14qEbyDWOO8bmn0LSpBzilOX1iVX8Lssm8NXYVL-r3EqAg" type="image/jpeg" length="0"/>
-    </item>
   </channel>
 </rss>

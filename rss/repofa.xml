@@ -7,6 +7,84 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>پروژه lfs-fa ترجمه فارسی و متن‌باز کتاب مرجع Linux From Scratch برای یادگیری ساخ…</title>
+      <link>https://t.me/repofa/1561</link>
+      <guid isPermaLink="true">https://t.me/repofa/1561</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:18 GMT</pubDate>
+      <description>پروژه lfs-fa ترجمه فارسی و متن‌باز کتاب مرجع Linux From Scratch برای یادگیری ساخت لینوکس از صفر است. این مخزن با هدف ساده‌سازی دسترسی فارسی‌زبانان به یکی از معتبرترین منابع آموزشی لینوکس ایجاد شده تا دانشجویان و علاقه‌مندان بتوانند ساختار درونی سیستم‌عامل و مراحل کامپایل بسته‌ها را به‌طور عمیق بیاموزند. ارائه مستندات گام‌به‌گام به زبان فارسی مانع زبانی یادگیری این مسیر فنی را برطرف می‌کند. https://github.com/iamnotmamad/lfs-fa 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/H4WbGQPB9fQYJ0bKCfqiKP9Jvgbdz5ly90kIEFSFtaX3Fhrw0ujRrUdUyRu0V7EIwLOiOhfMFeGRJRqVTdf-OSwlaUTiLKhNsxQsXvSXVAtU7jQSVPV48gUntVhmGX_iNwdIoTf57iTW4-AxXWXLpy9entB5eLs01po9U8gNcwokhiys5Jm-FhhI1la9VmFNDBObqmTyo4XUcFCq_Mz0zGvMAQx7r5ZhLRmEBxXpARGCsdTUsm2SLmNnryMrovqqWxMfUwS6W6VZ7PzBdGKNG0xmIQoXhCtO4Yi5cMoohvZCi3CnoPk4UiQN_qFSPejXBUcrqI1bwUnKChXczsIgow.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ایزی‌کال (EZcall) راهکاری متن‌باز برای برقراری تماس و ارسال پیامک با سیم‌کارت گو…</title>
+      <link>https://t.me/repofa/1559</link>
+      <guid isPermaLink="true">https://t.me/repofa/1559</guid>
+      <pubDate>Thu, 31 Dec 2026 13:14:37 GMT</pubDate>
+      <description>ایزی‌کال (EZcall) راهکاری متن‌باز برای برقراری تماس و ارسال پیامک با سیم‌کارت گوشی اندرویدی از طریق یک آیفون یا اندروید دوم است. این پروژه با ایجاد ارتباط بلوتوث رمزنگاری‌شده میان دو گوشی، امکان پاسخ به تماس‌ها، شماره‌گیری و مدیریت پیامک را بدون نیاز به سیم‌کارت یا اینترنت در گوشی دوم فراهم می‌کند. بی‌نیازی از حساب کاربری و سرور واسط، انتقال امن داده‌ها در بستر محلی بلوتوث و پشتیبانی هم‌زمان از کلاینت‌های iOS (SwiftUI) و اندروید (Kotlin) از ویژگی‌های آن است. https://github.com/ehsatn/EZcall 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/WFasopsJ3xYxHM3lQz4wNFMuim8XQLFJwocw_hcDBNPRj9Wriu4vyzuT5ZZ7w0ywkIXUYyk69elOfA08nQwfw3x9dLT_v5Ish9HU_6ZBjddFRLQGcxLxwXKgPSYQUXSwu79bp-dHTRr1iuja8YRNxYqFyaXxpzlwfaSlgtYBx20ZDL_3X-70BI2UK5GoY958nI4cxgOyAjEA0uvQoCl5iIvrS2u_sCQKnuD68EELRIChSr7LrFS88oRGDJ5ycODTln2RyaDlIK0FZ6NL3sGg0dEvk5O91PdENDAVvxUpZd6wnhHbo7O_fDOocFazH0hLFAWCj-zuBfk1JZSgki_6Ig.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>یک کلاینت VPN و پروکسی چندسکویی مبتنی‌بر فلاتر و هسته‌های قدرتمند Xray و mihomo …</title>
+      <link>https://t.me/repofa/1558</link>
+      <guid isPermaLink="true">https://t.me/repofa/1558</guid>
+      <pubDate>Thu, 31 Dec 2026 12:29:01 GMT</pubDate>
+      <description>یک کلاینت VPN و پروکسی چندسکویی مبتنی‌بر فلاتر و هسته‌های قدرتمند Xray و mihomo است. این برنامه یک محیط یکپارچه برای مدیریت اشتراک‌ها، پیکربندی سرورها و مسیریابی هوشمند ترافیک در دستگاه‌های اندروید، اندروید تی‌وی، ویندوز، لینوکس و مک‌اواس فراهم می‌کند. پشتیبانی گسترده از پروتکل‌های مدرن مانند VLESS، Trojan، WireGuard، Hysteria2 و AmneziaWG در کنار رابط کاربری یکدست فلاتر از مزیت‌های اصلی این کلاینت است. https://github.com/Lemonochka/keqdroid 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/YBapbjiodBnkkmH89VQBsAUxB8f52p-2FfdETL6pDhUXZ4-zv0BEx8MOToz1FELRuzIdJFbByFY6rHRfz7ZVzw34juHpIdWB2zfkyOch3apGop0TJy8Vqegruh9OXxhllLbsEyJQJWj7Tkw-lMAFxP1D4hLRCWHTDaGp4cXYQRl2Gt9HV4OHuPk_VC98fiAMMtOJl2p0mnjwXe_5vP2ZBXeJHT6TSwud9IDDzFqyiUc_REfdsqHsRvR9n1ZIdSh3YBiU06KYuaYF9LRYGudalAJP0Lpve0xguKyJ0S2gVwfpLRWhzKJ1KwGPv93fX-vcE-4g-ow5MspJlMxCoDSc0g" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>قبل از اینکه ریپوتون رو پابلیک کنید، یه بار از نظر امنیتی بررسیش کنید. مطمئن بشی…</title>
+      <link>https://t.me/repofa/1557</link>
+      <guid isPermaLink="true">https://t.me/repofa/1557</guid>
+      <pubDate>Thu, 31 Dec 2026 11:45:22 GMT</pubDate>
+      <description>قبل از اینکه ریپوتون رو پابلیک کنید، یه بار از نظر امنیتی بررسیش کنید. مطمئن بشید API Key، توکن ربات، رمز عبور، اطلاعات دیتابیس یا داده‌های شخصی داخل کد و تاریخچه Commitها باقی نمونده باشن. برای تنظیمات حساس از Environment Variable استفاده کنید و فایل‌هایی مثل .env.example رو بدون اطلاعات واقعی داخل ریپو قرار بدید. اگه قبلاً کلید یا توکنی رو منتشر کردید، صرفاً حذف کردن فایل کافی نیست و باید اون کلید رو هم باطل یا جایگزین کنید. 🐙 @RepoFA | #GitHub@RepoFA</description>
+    </item>
+    <item>
+      <title>این قلب رنگارنگ فقط یه طرح گرافیکی نیست؛ خودش یه کد قابل خوندنه! مکس ولف با پروژ…</title>
+      <link>https://t.me/repofa/1556</link>
+      <guid isPermaLink="true">https://t.me/repofa/1556</guid>
+      <pubDate>Thu, 31 Dec 2026 10:44:02 GMT</pubDate>
+      <description>این قلب رنگارنگ فقط یه طرح گرافیکی نیست؛ خودش یه کد قابل خوندنه! مکس ولف با پروژهٔ qoolr یه نوع کد تصویری شبیه QR ساخته که می‌تونه از چند رنگ و شکل دلخواه برای ذخیرهٔ متن یا فایل‌های کوچیک استفاده کنه. روش تصحیح خطاش هم کمک می‌کنه در بعضی شرایط، حتی بعد از آسیب‌دیدن یا برش خوردن بخشی از تصویر، اطلاعات بازیابی بشن. برای خوندن این کدها باید از ابزار qoolr استفاده کنید؛ اسکنر معمولی QR نمی‌تونه بازشون کنه. نسخهٔ تحت وب، کتابخونه‌های Rust، Python و JavaScript هم داره. github.com/minimaxir/qoolr 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/J4tyIruy2NymtkQ5vX9yyh7ksRyviuvayM3SyvDmixsktBksk58-GL5DDhRk8y7mNelUXdSLRWQ_vmdzET4XT-p8jZ2s4fsprpb789H624rhooVLkmKoLlk52I0gIllrTBQ7X51VgJmb9vSLPv68XrEJHSA9ZwD_M3jDejC7VrL5Mo7KXTGpLzcaZGgE08v16sQFkMc8jsLOFkJY44H_wNcINTfXC-1F568GY-0NfiTSxdRMmYh-7bDRZdHqnkHnpRpQ-SLjVGpS6LRrMiSuPzadF7usOK-522S0UhNfqxYhHLzjoG9vod-gEp5S4vo8wIJyvnfoH2P6p7KKSnkm7w.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>این نقشه با کد JavaScript ساخته شده! 🗺️ کتابخونه Battlemat Atlas برای ساخت نقشه…</title>
+      <link>https://t.me/repofa/1555</link>
+      <guid isPermaLink="true">https://t.me/repofa/1555</guid>
+      <pubDate>Thu, 31 Dec 2026 09:43:01 GMT</pubDate>
+      <description>این نقشه با کد JavaScript ساخته شده! 🗺️ کتابخونه Battlemat Atlas برای ساخت نقشه‌های خیالی، شهرها، جنگل‌ها و محیط‌های بازی طراحی شده. بهش مختصات و اجزایی مثل کوه، جاده، رودخونه و ساختمان می‌دید و خروجی رو به‌صورت SVG تحویل می‌گیرید. می‌تونید نقشه رو با تغییر پارامترها دوباره بسازید یا با کمک Chromium به PNG و WebP تبدیلش کنید. برای بازی‌سازها و پروژه‌هایی که نقشه‌های اختصاصی نیاز دارن جالبه. github.com/battlecorp/battlemat-atlas 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/jQs5OJmUMuQe_mONsfiF5QkGz5ZxlyZEOFlYQ_GotzbTXWdhrVRaAzY72jQ5jS2r813wsr58qqEdksNrdvrm6NxG9_IYYR5KLP9rMMGaGAdAP_H9Y2WmdCB6rIwzVFrK5yyG7XObAIvSfN0Nt6YJk87ZpDfoeJwqwuSbeUg0hiWMCyf_t__8iiCDfwQu6BHho8YBcxKAZ5ZVbSayztF6saEJKZeMOnL_lguK1S0qoD0tci6BE9TCQ0L1_BT19kwHwdph2RWyT-Dby6qkuD-P6TExDpIQq83lHqzohTigf8er-FRSQoYuEfhWve5SZ5QfiGBrXQapezztUuhqs5w9Aw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>همه افرادی که توی کامیونیتی پرشین گیت‌هاب هستن، برنامه‌نویس نیستن و قرار هم نیست…</title>
+      <link>https://t.me/repofa/1554</link>
+      <guid isPermaLink="true">https://t.me/repofa/1554</guid>
+      <pubDate>Thu, 31 Dec 2026 08:58:32 GMT</pubDate>
+      <description>همه افرادی که توی کامیونیتی پرشین گیت‌هاب هستن، برنامه‌نویس نیستن و قرار هم نیست باشن. ممکنه یکی برای اولین بار بخواد یه پروژه رو از گیت‌هاب دانلود و اجرا کنه و درباره ساده‌ترین مراحلش سؤال داشته باشه. چیزی که برای شما بدیهیه، ممکنه برای یه نفر دیگه کاملاً جدید باشه. اگه جواب سؤالی رو می‌دونید، با صبر و حوصله راهنمایی کنید. اگه هم وقت یا حوصله پاسخ دادن ندارید، هیچ اجباری نیست؛ ولی کسی رو به خاطر چیزی که بلد نیست مسخره نکنید. ممنون از همه دوستانی که برای راهنمایی بقیه وقت می‌ذارن و تجربه‌هاشون رو به اشتراک می‌ذارن. ❤️ 🐙 @RepoFA | #GitHub@RepoFA</description>
+    </item>
+    <item>
+      <title>کتابخانه Cachebox سریع‌ترین ابزار کشینگ و مموسازی در اکوسیستم پایتون است که با ز…</title>
+      <link>https://t.me/repofa/1553</link>
+      <guid isPermaLink="true">https://t.me/repofa/1553</guid>
+      <pubDate>Thu, 31 Dec 2026 08:42:02 GMT</pubDate>
+      <description>کتابخانه Cachebox سریع‌ترین ابزار کشینگ و مموسازی در اکوسیستم پایتون است که با زبان Rust نوشته شده است. این کتابخانه برای رفع محدودیت سرعت کش‌های استاندارد پایتون ساخته شده و با استفاده از PyO3 عملکردی نزدیک به کد بومی را بدون پیچیدگی اضافی در اختیار برنامه‌های پایتونی قرار می‌دهد. پشتیبانی از الگوریتم‌های متنوعی مانند TTL، LRU، LFU، FIFO و RR، ایمنی کامل در محیط‌های چندنخی و مصرف حافظه بسیار بهینه از مهم‌ترین ویژگی‌های Cachebox است. https://github.com/awolverp/cachebox 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/BoaNWLiVAn3xvV-JX_888zGf-97DDAHZftYhTTnrfn0Sps3SJTln4-X2X39as0rZuw9mOj6vQvUsA4dLZroOV-gFRxvCiE2Vm-5dlRwyqHKFp_aM5XgdWJmg36StkCQPMH83mHiFrUu8O7YIbN8zzUkBgFIMUmD_-WGYnrdMfEsVrXtZdE1ADNZD0kwsqmRdl6a-9KDSPzDBqyxDVzztS17d3D44Eo7L6UabXzNYEdoW4UvVi_gucMh_kQpB0u5px7DQ4IDhPecZwPvNJgByaTjBJZJRqUka6H4OebzUf08TmiDJcJ-UhwijL2vRAzZW3eRU1NBG3d-KWx87zHZLvg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>متین سنپای یه پروژهٔ متن‌باز به اسم SenPai Academy ساخته که دستیار هوش مصنوعی‌تو…</title>
+      <link>https://t.me/repofa/1552</link>
+      <guid isPermaLink="true">https://t.me/repofa/1552</guid>
+      <pubDate>Thu, 31 Dec 2026 08:05:58 GMT</pubDate>
+      <description>متین سنپای یه پروژهٔ متن‌باز به اسم SenPai Academy ساخته که دستیار هوش مصنوعی‌تون رو به یه معلم خصوصی تبدیل می‌کنه. مثلاً اگه هدفتون یادگیری پایتون باشه، بر اساس سطح و نیازتون مسیر آموزشی می‌سازه، تمرین می‌ده و به‌جای اینکه فوراً جواب درست رو بگه، مرحله‌به‌مرحله راهنمایی‌تون می‌کنه. یادداشت‌ها و پیشرفت دوره هم می‌تونن توی فایل‌های Markdown ذخیره بشن تا با Obsidian یا حتی یه دستیار دیگه ادامه بدید. خود پروژه رایگانه، ولی هزینهٔ دسترسی به مدل هوش مصنوعی به سرویس انتخابی‌تون بستگی داره. github.com/MatinSenPai/senpai-academy 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/BLNfPeupB6qOEml39QUqgo8ZtSPIkIn4e71OcgyhyJ0DTMFdbVvDM4O0VUfaUCapOQvqaBW5Alxl4H5quMypK4sPWayme8GICXAlvBgm0m8O-0wR8ddIX_NAWkGtx4DAWEZY_Po0wRocqplZa8-w3SyHCFm9gTy3Ehda-yegCle-J_fxHDCWEKkg9_XHjsiIcewkXgHBMqH44oOfYYVJ_Kkw6QIxRLJUHzPCK4JYPYJYI5aDeRj_79unYJgRCH79u6sZksR3_rHh6gqQlV8HdHMWnoaYfJoj8zoTROGIqbU2T8oCZ_3PXZqMmgV0idOaqYJawQIZ2b_50pYHNILJaA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>کلاینت متن‌باز usque-app یک ابزار پرسرعت به زبان Rust برای اتصال به شبکه Cloudfl…</title>
+      <link>https://t.me/repofa/1551</link>
+      <guid isPermaLink="true">https://t.me/repofa/1551</guid>
+      <pubDate>Thu, 31 Dec 2026 07:29:24 GMT</pubDate>
+      <description>کلاینت متن‌باز usque-app یک ابزار پرسرعت به زبان Rust برای اتصال به شبکه Cloudflare WARP با پروتکل MASQUE است. این برنامه امکان استفاده از کانفیگ‌های WARP را بدون نیاز به حساب کاربری کلودفلر فراهم می‌کند و ترافیک سیستم یا برنامه‌ها را از طریق VPN و پروکسی محلی برای عبور از محدودیت‌ها هدایت می‌نماید. پشتیبانی از حالت TUN، پروکسی‌های SOCKS5 و HTTP، قابلیت زنجیره‌سازی پروکسی (Chain Proxy)، مسیریابی هوشمند (Bypass Geo) و اجرا روی ویندوز، مک، لینوکس و اندروید از ویژگی‌های آن است. https://github.com/GeorgeXie2333/usque-app 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/YwFTkuMs6mcDYipfcD-J6rg99cHYt8AAtY3PI2b6pieKF4cRbRMQrN3ybRJdj2ZMmFYP56QyXsqaT7mrfOtFkJQ2xfrcINb00rWubbkHX9Ol7zCX_LsE0GXs17RUmz8Y45KizpV0TYj9hIgNVZluC9NEIcAZ-ORLyrLDXgz3AyZgjGjSzpMZv2BToZI0H2U0u5LKq8tpjI5ex7lyrx_PNEf69m7HPtSg3V5BINESTgXB1p60sTRJKqiv2dZLs412n84OgokpWyIDogzoaQXXJEpq9fwd5KEvbIovp6OryDVfzh8MxsQexRAQw79grpAB-ZKxP3uwjAi-nFq6J7cL0w.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>اگه یه اپلیکیشن یا ابزار کاربردی روی گیت‌هاب منتشر می‌کنید، بهتره نسخه‌های قابل …</title>
       <link>https://t.me/repofa/1550</link>
       <guid isPermaLink="true">https://t.me/repofa/1550</guid>
@@ -41,7 +119,7 @@
       <guid isPermaLink="true">https://t.me/repofa/1546</guid>
       <pubDate>Wed, 30 Dec 2026 11:05:22 GMT</pubDate>
       <description>قصه‌ساز یه استودیوی متن‌بازه که متن داستان فارسی رو به نمایش رادیویی چندصدایی تبدیل می‌کنه. برنامه شخصیت‌ها و گویندهٔ هر جمله رو تشخیص می‌ده و برای نقش‌ها صدای جدا انتخاب می‌کنه. خودتون هم می‌تونید لحن، مکث و تلفظ جمله‌ها رو اصلاح کنید یا از صدای ضبط‌شدهٔ خودتون استفاده کنید. برای تولید قصه با صداهای آماده از مدل Pokka کمک می‌گیره و خروجی MP3 یا WAV می‌ده. نسخهٔ مرورگر و ویندوز داره؛ قبل از انتشار نتیجه بهتره یه بار کامل گوشش کنید. github.com/yaadestan/ghessesaz 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/lbyQKZme7NIflNyc7sz27lSBHgCboTY7EkQDKwpZryhb1lbkyRljlQ7xM3mqLj0sp8SoKEnPo6LwZbfEmWGIIV0ybxr43TXnzXM-ttfT4bnh79W-vza5_TN1mptjus8RzQPGJbK0baQZdrbbnq-Mrj3D6EjhiOwuV1_AjJdlEBpU6umtTIeGUH8Pde6PzW2n3J1JP_6U3xBfvSIjzBmgi2EiVJzWwneQUw5SDLqdXOATTBw7jbo3vwzdeNp80_U_l9LLMatA5J4lFwjrDULlmslNhWq3uR-pltu8NjGC6Is80gVpL_8YSeCerbeEkt2mnYDn8cwlFYl3fSfjXhfhTQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/R9O1tpNy7QWkQ3sjUBMph8ncnt9rXF-ZUP4CD0ToISvYaZ87AMdCY7H4ni2JAM4gjG7-kG2EPXhaDw_xkHIcHNCtcvBFofYlBaAF3DrkljZroc-nJ0fNWIt8sHYtC7kjSmS_tu-d5Lf6UedUs2vdlji5yJvtuEY253AO7D9-47WwIMIktzTwGnAuagPcOOnR06sgvgnc45bmPv0t7c96xZb-bo5nbxN0UKXQ6yxbl80M_a_dMYdj5kk0za9v9ezlrtAL0key_l4XLDvv7X3ThllmAUpNWdJ1NGbw165dNrlhoHirU-A5yQsLt8u9VcegqEWxwWDgwRAG61W924tiCQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>وقتی پروژه‌ای رو روی گیت‌هاب منتشر می‌کنید، سعی کنید چندتا اسکرین‌شات یا یه ویدی…</title>
@@ -79,82 +157,6 @@
       <pubDate>Tue, 29 Dec 2026 20:58:02 GMT</pubDate>
       <description>از یه ویدیوی فارسی ۳۰ تا ۶۰ دقیقه‌ای، تا ۱۰ ریلز آماده انتشار بساز! این Reel Factory یه ابزار متن‌بازه که با کمک ۶ ایجنت هوش مصنوعی، بخش‌های جذاب ویدیو رو پیدا می‌کنه و براشون تدوین، زیرنویس فارسی، موشن‌گرافیک، کاور و کپشن آماده می‌کنه. قبل از خروجی نهایی هم می‌تونی پیش‌نمایش هر ویدیو رو ببینی و تغییرات دلخواهت رو اعمال کنی. github.com/ashkanRmk/reel-factory 🐙 @RepoFA</description>
       <enclosure url="https://cdn4.telesco.pe/file/ZwVcUUarMzFQlduMg3XqojDlrf34lTF-_5n2T8kWNj5wyPSvsbMwlw6szV6cAdPlBARvikaihGaqIm-KRQfA6lkhEJUiLNPvDAY_CZTqwp3Z2omBhpZJN1ZpPKzYt1lIYLZkF9SnvOcmtfgoj3VUdyuzMbtt_JFWnDdRmqDBkRDtEM3vi0Y3H2uLUlw7kku2TORTra4Gktuz3nw2y9fhQlzLQryc40gZ_MoNHHRncHwrsAv4tIlp1yj71Ffhuwz4mFbKkgJoA-Fg4C8tgdBBP_8vRVOzFRzkJZiFreBACmePIOkCCDiYs5eA3pimGkwjmSLoGdaELJXrLbFIuWBCBA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>قبل از اینکه یه پروژه جدید رو شروع کنید، کمی توی گیت‌هاب بگردید! ممکنه چندین پرو…</title>
-      <link>https://t.me/repofa/1539</link>
-      <guid isPermaLink="true">https://t.me/repofa/1539</guid>
-      <pubDate>Tue, 29 Dec 2026 19:45:33 GMT</pubDate>
-      <description>قبل از اینکه یه پروژه جدید رو شروع کنید، کمی توی گیت‌هاب بگردید! ممکنه چندین پروژه متن‌باز وجود داشته باشن که دقیقاً همون مشکلی رو حل می‌کنن که شما قصد حل کردنش رو دارید. اگه پروژه مشابهی پیدا کردید، ببینید می‌تونید به توسعه اون کمک کنید یا قابلیتی بهش اضافه کنید. اگه هم تصمیم گرفتید از اول بسازید، سعی کنید مشکل جدیدی رو حل کنید یا نسبت به نمونه‌های موجود مزیت مشخصی داشته باشید. البته ساخت پروژه‌های تکراری برای یادگیری هیچ ایرادی نداره؛ بحث ما درباره ساخت محصولیه که قراره دیگران هم ازش استفاده کنن. :) 🐙 @RepoFA | #GitHub@RepoFA</description>
-    </item>
-    <item>
-      <title>درود رفقا، امیدوارم حالتون خوب باشه ❤️ برای اینکه ریپوهایی که از طریق ربات گیت‌ه…</title>
-      <link>https://t.me/repofa/1538</link>
-      <guid isPermaLink="true">https://t.me/repofa/1538</guid>
-      <pubDate>Tue, 29 Dec 2026 18:28:15 GMT</pubDate>
-      <description>درود رفقا، امیدوارم حالتون خوب باشه ❤️ برای اینکه ریپوهایی که از طریق ربات گیت‌هاب لنز ارسال می‌کنید سریع‌تر و دقیق‌تر بررسی بشن، یه سیستم مبتنی بر AI Agent پیاده‌سازی کردیم که پروژه‌ها رو از نظر کیفیت کد، کاربردی بودن، مستندات، نمونه‌های مشابه و موارد دیگه…</description>
-    </item>
-    <item>
-      <title>درود رفقا، امیدوارم حالتون خوب باشه ❤️ برای اینکه ریپوهایی که از طریق ربات گیت‌ه…</title>
-      <link>https://t.me/repofa/1537</link>
-      <guid isPermaLink="true">https://t.me/repofa/1537</guid>
-      <pubDate>Tue, 29 Dec 2026 18:00:11 GMT</pubDate>
-      <description>درود رفقا، امیدوارم حالتون خوب باشه ❤️ برای اینکه ریپوهایی که از طریق ربات گیت‌هاب لنز ارسال می‌کنید سریع‌تر و دقیق‌تر بررسی بشن، یه سیستم مبتنی بر AI Agent پیاده‌سازی کردیم که پروژه‌ها رو از نظر کیفیت کد، کاربردی بودن، مستندات، نمونه‌های مشابه و موارد دیگه بررسی می‌کنه و بهشون امتیاز می‌ده. فرایند زمان‌بندی انتشار پست‌ها هم به کمک همین سیستم انجام می‌شه. البته یکم بیشتر از چیزی که انتظار داشتیم سخت‌گیری کرده و از ۱۲۵ ریپوی بررسی‌شده، ۱۰۶ تا رو رد کرده! 😂 با بررسی دلایل رد شدن پروژه‌ها متوجه شدیم که بخش زیادی از ایرادهای مطرح‌شده منطقی بودن؛ با این حال قراره سیستم ارزیابی رو بهبود بدیم تا بررسی‌ها منصفانه‌تر و دقیق‌تر انجام بشن. اگر پروژه‌ای ارسال کردید و پیامی همراه با دلایل رد شدنش دریافت کردید، لطفاً بعد از بررسی و رفع موارد گفته‌شده، مجدداً از طریق ربات ارسالش کنید. از این به بعد بررسی پروژه‌ها با سرعت بیشتری انجام می‌شه و نیازی به پیام دادن برای پیگیری نیست. توی روزهای آینده هم سعی می‌کنیم نکاتی رو درباره بهبود کیفیت پروژه‌های متن‌باز باهاتون به اشتراک بذاریم. راستی، جدا از این موضوع یه آپدیت دیگه هم در راه داریم که در آینده متوجهش می‌شید. :) 🐙 @GitHubLensBot 🐙 @RepoFA</description>
-    </item>
-    <item>
-      <title>موقع ضبط آموزش برنامه‌نویسی یا طراحی، خیلی وقت‌ها مخاطب نمی‌فهمه دقیقاً چه کلیده…</title>
-      <link>https://t.me/repofa/1536</link>
-      <guid isPermaLink="true">https://t.me/repofa/1536</guid>
-      <pubDate>Tue, 29 Dec 2026 15:11:56 GMT</pubDate>
-      <description>موقع ضبط آموزش برنامه‌نویسی یا طراحی، خیلی وقت‌ها مخاطب نمی‌فهمه دقیقاً چه کلیدهایی رو زدید. ابزار متن‌باز Keyviz کلیدهای فشرده‌شده و حرکت‌هایی مثل کلیک ماوس رو هم‌زمان روی صفحه نمایش می‌ده. توی تنظیماتش حتی می‌تونید تعداد دفعات فشردن یه کلید و رنگ کلیدهای ترکیبی مثل Ctrl رو مشخص کنید یا نمایش رو فقط به میانبرها محدود کنید. موقع وارد کردن رمز عبور یا اطلاعات خصوصی، نمایش کلیدها رو موقتاً غیرفعال کنید. github.com/mulaRahul/keyviz 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Ez_M-K3KBek-tcWQ-_Q0LZvNPE5AOHSRV6SuGOcUDJWyNqQf7ZjO4FJn0E8M2ZFF6zHhakJ_drTWmjiEVAUgXPkUK8y1RhoSDpgmQRd-qbbgez1MLGLNs-JNNw-qutr1soOXMJQ5sOENfPg4Cq-P7ft_Ka1rgq4x0aBJJ-65N6Sfb6f33k9Z8bWphgG-YMG8Y5NsjYfJ29GuUElJDYIgZpu3bWTpvz2LGYapRkVpOcB5ZcO8nMSLjvzsUigUA7DKum20h6JRNL0hm8iNSDUNeI-owbGgOjq1mLX08-n7c0rXQvBL6brgc8Ym6TJGy20n0ezmjB3AnjA_J14H_Z-OKw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>پروژه Pulse یک دانلود منیجر متن‌باز و چندسکویی ایرانیه که با ترکیب موتور دانلود …</title>
-      <link>https://t.me/repofa/1535</link>
-      <guid isPermaLink="true">https://t.me/repofa/1535</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:02 GMT</pubDate>
-      <description>پروژه Pulse یک دانلود منیجر متن‌باز و چندسکویی ایرانیه که با ترکیب موتور دانلود چنداتصالی، تورنت، دانلود ویدئو و ابزارهای متنوع، امکاناتی فراتر از دانلود فایل‌های معمولی رو در دسکتاپ و اندروید ارائه می‌ده. https://thegreatazizi.github.io/Pulse-Download-Manager https://github.com/TheGreatAzizi/Pulse-Download-Manager @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/e8nrH1nchsk-4ZLmJmYGKMqLQH4FiI_-5TGTumZ-WZWF_b49pGlkcwoLInrECiI71RFfKGhk4NIP6skTSHQKnue8c7RHFWHjYWudmnaYEq0T4BjcjAAUzNqFoHYynMfDewfCynenKlT-d0raBAbLFke5UDin82Ric-qNwFXYAmpxPh1YFS4TJWnD83Lh-dERKWR9G7KmYNDIfRtB72XDXH5GzzMQyy55PxGyc04R3QQvKGsENgLUHxuoHS4no1l3D1e_NotjFVCqjPR1MRHCwAaWjfQDxTDtxplMxDRL7hK9f1njooLrnOyo31w8glrUiuS1FrdxKDa6v4o01P-CbA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>سرعتی که روی جعبهٔ SSD نوشته شده، معمولاً مربوط به خواندن و نوشتن ترتیبی (Sequen…</title>
-      <link>https://t.me/repofa/1534</link>
-      <guid isPermaLink="true">https://t.me/repofa/1534</guid>
-      <pubDate>Tue, 29 Dec 2026 11:57:46 GMT</pubDate>
-      <description>سرعتی که روی جعبهٔ SSD نوشته شده، معمولاً مربوط به خواندن و نوشتن ترتیبی (Sequential) داده‌هاست و لزوماً عملکرد اون در استفادهٔ روزمره رو نشون نمی‌ده. ابزار متن‌باز KDiskMark برای سنجش سرعت حافظه‌های ذخیره‌سازی در لینوکسه. مثلاً توی تصویر، سرعت خواندن ترتیبی ۵۰۹ مگابایت بر ثانیه‌ست، اما در تست خواندن تصادفی بلوک‌های کوچک به حدود ۴۴ مگابایت می‌رسه. پس برای مقایسهٔ دو SSD، بهتره نتایج هر دو نوع تست رو بررسی کنی، نه فقط بالاترین عدد رو. github.com/JonMagon/KDiskMark 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/GJ4hs9LhZfoInSB7Fb1cdjMSsb-PUcZ1dGK5mwWEpaiorQT6odm44P-3BFMLj6ZamG4mIKT-tvHK7ogitQbNYjbhGji3exuKru2Cmef9zdBXO6QjzBIaRJaM8OqikeTkS6zuvXLwSFNRfRM5xcil1g6r9N89JqZ0IlmmHIwEDFYE9oLCJ8csrOmEEtviPSXH6iq7JcVPlc8eqiSYWNBBWg8cIB_5E5SQctQUO0h7JF4wR0XJlKZNaF5cq1gB0J_dZaBD91r1pA8CV-SVflEVHSMQPDFfEVsDTaJc7XcNHi05kAq0Noksk-gbsJM4oo8cPoEESE6v1XrP0YysY8m_QQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>بهتره قبل از اینکه کاربرها خبر بدن سایت از دسترس خارج شده، خودتون متوجه قطعی بشی…</title>
-      <link>https://t.me/repofa/1533</link>
-      <guid isPermaLink="true">https://t.me/repofa/1533</guid>
-      <pubDate>Tue, 29 Dec 2026 08:40:33 GMT</pubDate>
-      <description>بهتره قبل از اینکه کاربرها خبر بدن سایت از دسترس خارج شده، خودتون متوجه قطعی بشید. ابزار متن‌باز Uptime Kuma رو می‌تونید روی سرور خودتون اجرا کنید تا هر چند وقت یک‌بار سایت‌ها، سرویس‌ها و APIهاتون رو بررسی کنه و در صورت قطعی، مثلاً از طریق تلگرام یا ایمیل خبر بده. توی داشبورد نمونه، نوارهای سبز و قرمز وضعیت سرویس‌ها رو نشون می‌دن و نمودار پایین تغییر زمان پاسخ‌گویی سایت رو نمایش می‌ده؛ حتی وقتی سایت هنوز در دسترسه، می‌تونید کند شدنش رو ببینید. github.com/louislam/uptime-kuma 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/OwvGMfhyozhLyKyRszZ90g7xglZd3LLCwHesp3G1MRZiPErfL7CYtDIpE3KkqepYjYIZVa_VcyjztFeURBVZA_X6Z92ga0iMUMQ9yillToW9feMoqnVZHciPTUgTRstJNvxBlzFjBM3Rl3vGyG-sT9r6P0_yOsFPtab5mKk4LCnNd-rLGGVLO05W-q1y06P5BHATSEmIFL9E11NdutLxKIDdsXEbvfSgcQbKUgsV7wX1xHbguLJdXGWhQ5swfPVSHO0p2XhLOxd8Z4k7BsXmuvNYpOFyuzgkof1CGg2cFda-5wp4j1ynK97qjabPI-A_uCyUqFxAcXXy0aAuqEBeQQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>ابزار دسکتاپ ZentraDeck مدیریت کامل سرورهای لینوکسی را تنها از طریق SSH و بدون ن…</title>
-      <link>https://t.me/repofa/1532</link>
-      <guid isPermaLink="true">https://t.me/repofa/1532</guid>
-      <pubDate>Mon, 28 Dec 2026 23:52:55 GMT</pubDate>
-      <description>ابزار دسکتاپ ZentraDeck مدیریت کامل سرورهای لینوکسی را تنها از طریق SSH و بدون نصب هیچ ایجنتی ممکن می‌کند. این اپلیکیشن فوق‌سبک با ترکیب Go، Wails و React ساخته شده تا به‌صورت زنده منابع سرور، ترمینال تعاملی، داکر و فایل‌ها را در یک پنجره نمایش دهد. هسته کم‌مصرف آن با استفاده از تنظیمات SSH موجود روی سیستم، جایگزینی رایگان و سریع برای ابزارهای سنگین ارائه می‌دهد. فایل‌منیجر SFTP با ویرایش مستقیم و امن فایل‌ها، کنترل کانتینرهای داکر و سرویس‌های Systemd و هشدارهای بومی در پس‌زمینه از امکانات کلیدی آن است. رمزنگاری محلی با کلیددان سیستم‌عامل، پشتیبانی از پروکسی SOCKS5 و رابط فارسی راست‌چین بر ارزش این پروژه افزوده است. https://github.com/CyberRhythm/ZentraDeck 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/qfoxBEzSZxJjPhREUp2V0OOsV26BdPlnPv72o9UgO0XukmvV8O8yZXkr5YbQWMJ7fG-VSFJGFP3YTPeNp9zFoT9ILt8Elf7b_ypjxVsI1ftHc9VozSZ11JLWW53fb97CCEWTSj1nArBjrPur4sX_9eubdPtOFMaTRuNEaYK5JiqqD2I0RvZZcH16QdBmc59sidOpnqscCWtjnR9t3f12ya3W4Otp-2esdbH4q-j9i8Xsc2S8n8FfKjkd4Vss28E9HgGlRrFAcKAOL7keaURaaOUALZiWd5sbaZG1fzBsTv0dpupmLZCEYaVhe9jMRTohsPp_9R83KWZd2bPOmPX30g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>صفحه پرشین گیت‌هاب در 𝕏 (توییتر سابق) هم ۶ هزار نفره شد. ممنونم از همراهی و حما…</title>
-      <link>https://t.me/repofa/1531</link>
-      <guid isPermaLink="true">https://t.me/repofa/1531</guid>
-      <pubDate>Mon, 28 Dec 2026 15:53:13 GMT</pubDate>
-      <description>صفحه پرشین گیت‌هاب در 𝕏 (توییتر سابق) هم ۶ هزار نفره شد. ممنونم از همراهی و حمایتتون :)) ❤️ 🕊 x.com/PersianGitHub</description>
-    </item>
-    <item>
-      <title>یک اپلیکیشن اندرویدی رایگان و متن‌باز برای تماشای فیلم و سریال بدون تبلیغات و بد…</title>
-      <link>https://t.me/repofa/1530</link>
-      <guid isPermaLink="true">https://t.me/repofa/1530</guid>
-      <pubDate>Mon, 28 Dec 2026 15:26:06 GMT</pubDate>
-      <description>یک اپلیکیشن اندرویدی رایگان و متن‌باز برای تماشای فیلم و سریال بدون تبلیغات و بدون نیاز به ثبت‌نام است. این برنامه با Kotlin و Jetpack Compose ساخته شده و تجربه‌ای روان برای مرور آرشیو فیلم‌ها و سریال‌ها، مشاهده جزئیات و پخش آنلاین محتوا روی اندروید ۷ به بالا ارائه می‌دهد. پخش‌کننده اختصاصی مبتنی بر ExoPlayer، انتخاب کیفیت‌های مختلف برای پخش یا دانلود، مدیریت لیست علاقه‌مندی‌ها و رابط کاربری مدرن از ویژگی‌های برجسته آن است. https://github.com/DarkNamaTv/DarkNamaApp 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YxPR-k1WbTtiOqgy89Ya76Ke6OkmNanW--gL6eChfp_5MFim-_7fDGjogNubdXei78nWigQuoETQ9BOrmuclXM8I_9mfTC4Curipo52zY4xA1n0foxmPOFHVQwNYz9fykJzTi6uIUIqSJX7HNfBD6gp05qwcc-319dUQ7b0c1EaAiqoQTWw9xy7QzIxOF7lpx5WAvmuD9k5RKCplHS8pt74bpvqka4Rll9kxiOVv0RsntCiAIi4AY2AgANR5WFmRYW6cPt0sCoirfEX7fSM7AHqDvxflVKa6cRfXQZPuHdJg2oaxrBIz7SqKHsiPWPVxTLmLwNl3IyzAtA1io9ZHOQ.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

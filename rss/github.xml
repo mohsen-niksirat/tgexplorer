@@ -7,6 +7,30 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Astryx Expert — это комплексный агент для создания, настройки, отладки и поддерж…</title>
+      <link>https://t.me/github/12157</link>
+      <guid isPermaLink="true">https://t.me/github/12157</guid>
+      <pubDate>Thu, 31 Dec 2026 14:33:12 GMT</pubDate>
+      <description>Astryx Expert — это комплексный агент для создания, настройки, отладки и поддержки React-приложений с помощью Astryx . Он предоставляет агентам для написания кода на основе искусственного интеллекта повторяющийся рабочий процесс для поиска реальных API в установленной версии, создания нативных компонентов, работы с темами и проверки готовых интерфейсов. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/dT5Oil1X-q2BJnjZKydvMpgETudqspjlk51KpImxjXJ-CjWfcgsM_nq2J6dfWzvUVYOR9BomgT7kZstiTCEFEe61jaWscQXlyvR_yx21sjFf3cpfrJH5dBHMDrJbyt2XKV6Q3WTVBf06FBG9C9pdsNm581aq4I5aaPXieOp-vwPrWG0ZyWVB0awmgob7TkiA3AHNbDo4M1mHrx0sKXgFm5d4DDydVrRgDBR0xRF2mlNfeaQT4lrhwMMT76j0NGpc3OFbw5UI2bHvccqWrDs2Hq0TAED74bB9PBAZsQnblkCQf141K2e1NWG2fSyJTAJrL2nUN8PCoSbBDezXyFT_fA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Telegram-mini-app-template — шаблон мини-приложения для Telegram: Django, React,…</title>
+      <link>https://t.me/github/12156</link>
+      <guid isPermaLink="true">https://t.me/github/12156</guid>
+      <pubDate>Thu, 31 Dec 2026 11:32:04 GMT</pubDate>
+      <description>Telegram-mini-app-template — шаблон мини-приложения для Telegram: Django, React, aiogram, card, Stars и платежи TON, Docker. Работает без токена бота. Поддерживает Claude и Cursor. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/sBxfFMt04KzmS_sIow-g5QWSIMbBiORh0mtqAUgH6jtAHAM_TXUB_WEXqElGZ4e1YQK3fgqCHfYT-ZXAv86rlMp4NJ09yTPHprOh5L4WMSf2EBRaXM17F2PKBT47X7lsEPPEcsK3m-jWO9DKvuXOgnEE5_kYudbkkq1I4QOBCxq0RWjlvmWekqcPxCQ1-9hpA_DocrHDHnb7QL0p15YpBqV1eo1aOM9i0FaO2DxHrEqbWUFnUTfj6yvVY51DNc6nbWAMHjTYyKRhO8aRErEF4c1386reFNh1lohBbGTB1Oim2-I0ApC8L8dn8GrEeUhv_hiuiRQ905yjpwbsdMpbqw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>INIForge — библиотека для чтения и редактирования INI-конфигов на C/C++ Если раб…</title>
+      <link>https://t.me/github/12155</link>
+      <guid isPermaLink="true">https://t.me/github/12155</guid>
+      <pubDate>Thu, 31 Dec 2026 08:30:21 GMT</pubDate>
+      <description>INIForge — библиотека для чтения и редактирования INI-конфигов на C/C++ Если работаешь с INI-файлами в своих проектах, присмотрись к INIForge . Это лёгкая библиотека с полноценной поддержкой C++ и простой архитектурой: Для C — достаточно одного заголовочного файла iniforge.h . Никаких внешних зависимостей. Для C++ — предусмотрена отдельная обёртка iniforge.hpp , которая позволяет удобно использовать библиотеку в C++-проектах. Как всё устроено? В основе — ядро на C, отвечающее за основную логику. Для C++ поверх него реализована тонкая обёртка. Без дублирования кода и лишней сложности. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/jBFiaYL2qGW42VJeif2W0djfRoYLpGD_axFbq5_Z8XGx8nThPx45VtEoKmc8LMEC_S-gqXdP6nrzFR2W4-0Jv52jnigL-49Yt6ZzythIPUxamu4jaA7GwxiX2u8bxw8REBImX5M8nwkbFJJFwne6L1LnIAS9uwLFNq34LZ17jLn5bG5DPmkwALstfm61ooeFMWo9SdtuTZHsLsWgnG4jv8yX4peG80Avwf3HltjFjdRgX-xWFDJp3JAhdnBexsQ911CLKV7UlUzTiRPBshS7nrQ845uUPZgvTBnC9N0XQaXEb5WFigzE1UtGkezTe-B1B1_8IAIgMOlb6z814eiH2Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Perklings — пиксельные питомцы на рабочий стол для ваших AI-агентов. Каждый аген…</title>
       <link>https://t.me/github/12154</link>
       <guid isPermaLink="true">https://t.me/github/12154</guid>
@@ -44,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12149</guid>
       <pubDate>Wed, 30 Dec 2026 14:33:00 GMT</pubDate>
       <description>SigDigger — бесплатный цифровой анализатор сигналов для GNU/Linux и macOS, предназначенный для извлечения информации из неизвестных радиосигналов. Он поддерживает различные SDR-устройства через SoapySDR и позволяет настраивать демодуляцию сигналов FSK, PSK и ASK, декодировать аналоговое видео, анализировать пакетные сигналы и прослушивать аналоговые голосовые каналы (все в режиме реального времени). @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/bSq_qqnEeG3mxbIYEKZmd5BS1M2VIO-RQkfEM7GO5wkHJqKn_-cY_-Ol_PcCZ6lYkbs4IZmnflBL9PZJxpSYN17_AaBKh_eLl5mZjx0CUoz_2EBeFiv-oFKvoCKipSsXbSxuxZKPsyKs4an0qOaHQz_wENRG9zNy6b3Q5e91RUnGH5V0qpAqldr-vVNJHcWUDl7TlCEWLKDCplXPpB1e4XI89_2sOl0E3tymxm2HkZuIJVP7G4nZLLgJzzDQ8XCmcX_qgIuXZgA9nKusVRCP-kB2Ikb_0BSqI-fByVFm5qvadq-WmAXzpOpBNn1JZVxhoHmz4z970dsHxhNmkYzHNg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/HOmfnjQSw5r-Eh5_gQbIBrvsWJYuD1glKxPet_LZo2lmtBdu6k2ZkjIdKUHZxXlEUsEnhBE8qGLm-GTA36UPCkrVrkl2twa5IbdhnrbIByYyc8JkTVEa_1WeSlgUlyhJUIH3b329VzY3EACriRUo2qomzKQf1M34HVzEfBFel_-tBdtnxqrlay8BYkzpmhQCb7Q3FHhM-VJ_3Wy2Pwt_TBEBAeC20ZQ7R5AnjKtHs3CUSc9M3xMgVSotAQnbG-HPWAJKCwmUvHPdAwFUwx-mpO7E3HvbfENbVoOrLTISiEm6ltMaWGugviP10HNrq77QCDzNbFmNCf2f3t_5K7fAQg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Look4Sat — спутниковый трекер и предиктор прохождения для Android, вдохновленный…</title>
@@ -52,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12148</guid>
       <pubDate>Wed, 30 Dec 2026 11:30:52 GMT</pubDate>
       <description>Look4Sat — спутниковый трекер и предиктор прохождения для Android, вдохновленный Gpredic @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/vLUcUOY7QqrCdIAWfxYE0VVZBH1INsc6qAmMGJQKwOjNFxeOdnNf-og3uCpCSjcNjBIu9byzPXIIZuD-lDbCYB1qXMBOEiA7LViZ3pjjCmPmTc4oOccp49dysXBbMLxWYvjzbYM89DXH6UfhLLw7XZzyysfnSFap7wJ_lFQUYOODwFjUX10ZywgD5-daJHnk1rvbcuNrUmLFZs3c0dhPeTbhVl4s9N8lpio1zBFizlYgRIZhb9BxwJcLMy5WVmeeyeDR1Iv_xiuTxpAwBY0UPZNImXj3E8QbJ8M_TAU_RpUHmLB0bp27WC6Wrpt36jH2oY2485-8rM_Ipx8O_Mzpvw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/E2VNp-4lANsr_tT6vr7Geeba4_WO-_e5XGNg8-d5m41elsNDx-lVry4-wws3U9JaB0X63iIwzkDtjf_TSzHMV-Lq8ff9g3aMbx9pgJ44EWG_65eUwdbXxibatbVbxb74cR37BVH18yQNbelgDtdYk41hY2HIkmeeUMSUYgeoArl4HoRrnoOKfsPa0-cDcHdhlAZa2OHM37IwKP78F5IkE5EP_y26eINE12hr2X4ZpF-7KiPncXy9yXCdSXvu9A6CgW66r3vyZ04kN21uSTmy94V1XZX5Z3vyXtOqU50t9-jf0MAMZhRTVK0brLnsl_tuWfXHOGixdEkb2eQdsvLQMQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>AndroidForensics — набор инструментов для автоматизированной криминалистической …</title>
@@ -60,7 +84,7 @@
       <guid isPermaLink="true">https://t.me/github/12147</guid>
       <pubDate>Wed, 30 Dec 2026 08:33:19 GMT</pubDate>
       <description>AndroidForensics — набор инструментов для автоматизированной криминалистической экспертизы Android: извлечение информации об устройстве, приложениях, контактах, журналах вызовов, SMS, системных журналах и т. д. с помощью ADB для аудита безопасности и расследований. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FNfVlXu9kp-D3iQlg1DXDRVNZu4ICnZ4qzSw9u_GA0ydr5pt6aj0n6l5rN1IO6w9octc_cwhUZ5Ua80ViVfmwYkD3NnqOCmoQtBo5IyuZcrws6HohkQeiss8bkW9CxDPGxQ6myrR-umtnxhL4hUgoPcXXPnC1bZQr4GFpQTrx1jbK9CnBVJ3Y2EYxuL1Fl6s09RvcNZq9KP-0Zkiwh1VUYNxwfdRbOujoZGgvwKL3bYDAgOrJj2jdQnbRXHAhGLeUnsq4v-uKDpIZTe2vuPWtI14_31uwCvOY1DIudo9Tr3HJIW6zHgI9_XsqctJogHd68XitwnbmUoD3l0XG4DEnA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Yh2a8r3qa9j8hE_Vt7YQTNJU79aCHJ8mtk2DT0qt-GF-hlTcBwmm9VqrpCWox04fxeDFjA_I7W4G8Go9kYpD6y032yB2O1z-G4F4PTHHoxoXbECTE-nTdl7Idf2ISNmFPVh3LhwXekLqClQi8sQzvBhQ_ou4FDfRPgcmRSNAvkxSwbq0qlccQ2HGbF0WfH0gHPh_qq_8tOwZGEGVfS07foJ9OGHQ5yDpohmj8oC2pfgyglir-gDwBMCZbgAnOL5EfLway0uAi4rhiPPeVxmhShSGWhIDMX-aOM5f3nWiEGrHi4XmnXDbj0HsNtYEOI4SFkHletJCYYoTk4wE5y8SRQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>TrollNFC — универсальный инструмент для чтения, записи, управления и эмуляции NF…</title>
@@ -108,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/github/12139</guid>
       <pubDate>Tue, 29 Dec 2026 14:33:32 GMT</pubDate>
       <description>React-bits — крупнейшая библиотека с открытым исходным кодом, содержащая анимированные, интерактивные и настраиваемые компоненты React и Next. js для создания уникальных веб-продуктов и сервисов. Создано для людей и ИИ-агентов. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Hx9xw5xRfp4zLi-evE3bBq2lJDy69v79i4rWOI_sNGip9w_cJBFzwu3HzI7BzU3TJ-7lBhwNPK2NeEDEsbNWITndGvFsDQHo2TX2v67vItxdp1UZS_EqZyYq8bn3xfoO251pezg3AFqEK4wO2PXHdG4H3gTDkgNubA-0mPB3XdInOhIhbopJvHvOw_HgN7a0e9X01nGt-QgG98qXzW5YRu0LChSZvVBQDly2UzE-Hjhg-PvZFCL5ESGLtya1Sy89f5vXdNw1un0R9w2w03QWcaOsbUZEt12JxJdf8WEX41e1EzztTDBo-DQrXOzi7bBx7ysuOpWE166TIfaQlcyAJw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GWsnZ95Xdsz2peWbWSYUMp6Zmf8LgmSoKXByN70jm78qHQ7ltPCQo-_Gua44RgW98QChsbCeyHZJl6EugVCYuvwZDa139OQbhS2IoyrR_guupfHkv9DmRU3ARSS5bIlqbqNz6AFgxnp-aISRnUhuhfYHwVEBJX2VzwgIeF1snKvj-7uf755AosmFG-CJabJLLndQToCaGrU6UwPcSVPejHNpf5Zft3x2nq3BI7IYlGNzFkfQqDhgsfRZ4pO74B4bYLTuypsSevOL4tKir65muB8DsLbOQNUehjCxpUKYamoUUK2t1_mN7wnpqxt9zdNqXXRTIEKDBJ6l34Qhq5fjNA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Koharu представляет локальный рабочий процесс для перевода манги, используя возм…</title>
@@ -116,7 +140,7 @@
       <guid isPermaLink="true">https://t.me/github/12138</guid>
       <pubDate>Tue, 29 Dec 2026 11:33:10 GMT</pubDate>
       <description>Koharu представляет локальный рабочий процесс для перевода манги, используя возможности машинного обучения для автоматизации процесса. Он сочетает в себе функции обнаружения объектов, оптического распознавания символов, восстановления текста и больших языковых моделей для обеспечения бесперебойного перевода. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iulfgoN0QIL34wpnQ5ObKv_EBUbpLR30m7iGNdYRXnl5kPo1iQcmhnYKcWLqsiNSHMGcaJce1C9_zwgFbEHVeDKOYH4wztT9v0aRKMsQZ2_cu5I2ut1MoAf0aZAueyNVGfUrx3aEGjTxT-YnFdSAwYLgr65Wl5o6_ZXNYugoM8JoERnIIdcQbaWA94r4Nek9EpdieXL45VeieD5_mDXpxiFviPRI-1pnTkUIgpmfcl_Pg21Ekid9bl2ct5et10UnKEI2EYcDw1BalQpr0h0_tkX2KFyZ7OyDrqNvwLFxSJdNuAPBqK_ZREJltHJyzSziqrzdBajtwzOrC9J5486wsA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ibJNwOtA1TpjB7efv2isbT_FxF5p5A-kYAXKxmHwGEiBzdstkes1KplXqxy0_8ZwM_-1-Vt7hSFHGJeFTF7bEZdQVn4QUNXu8UbqVhMWWuxDJIpJzz4ubIzMzYGf7zN0eOsram5xvcRGh05MpYUcwuXZkBJz_h1OtYOmWC3pWM5JKx4BYct8u2O9LhM9eKtKcllctJq2d2-clYZxcsWJgs_xEdRjsTcPsgg1DfngEsLDzqGCQny6giQbYmconkVZvctgH7qsuwP1wjykbCjNm9rrm9ReAEWb6fny_OMH4Mx1FG2igrz81fPisXwNME5Ca4JCZKxJsgVnR9MN5sCA2Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>CozyPixels — коллекция эстетичных обоев, собранная за год! Темы Catppuccin, Nord…</title>
@@ -124,7 +148,7 @@
       <guid isPermaLink="true">https://t.me/github/12137</guid>
       <pubDate>Tue, 29 Dec 2026 08:34:10 GMT</pubDate>
       <description>CozyPixels — коллекция эстетичных обоев, собранная за год! Темы Catppuccin, Nord, One Dark и уютная атмосфера. Бесплатно для всех @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Kzww4TchHsBqJNp7GKa_V5LWzWkbO__gbYcO-rLtzBYtZ8Ujph35bsfWHyiqX8cPX-owFtsHqJjICoL-CSR3-Cap0AB8CRqTmlgTc4q3LOrKcs3Anu9no_Z1yCSWLs8Yi5OHiVpL9XXH1TCt200GzAF79ywc398semVIpLOxV0Ikw-5j3IOV_xrnr0WiZqetS-_NDeJiYM6oqa4nPcIQss30AZOy8k8VDn-vkxnZEdoC0M6pxqr-KKHQax9sAdOp1nsoAN90j-VEOesyBmPHWEM0BUO7HJbxoaX3WP1K7zGn6dr1EFmVXnRPeDLtGhScthrjYK8DerNl2--7D0P8sg.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/aqj5e5Fy7KYJPoAsTOlJ-Jwd0tG4VghnJewJvL1gPP9K1w2UsuFDQPeOJwSrjhcjthdBydxKujK1GwIDZ8-iCwUGdxzNvByO4g9Nb7T8oT-UNvf8B5V0LZaXWvo0k7u4JQ95wxISQgvh_I057eC5UPoAddJ3JK61o3TX2V2_jZICs7XHqOArIL5LxMeUYUMz3XinLMvDE5r1h9OK374S-7cy98qw5kku_PcKkoSuYgD0tP_38rYyWBUyRgKuTrMc9RyN6UdDZs0Z5hEaTZC-JVEPkjDO_j1IpyExHETvw5JRNcVyYolNGtbrYBGNjgfc4wdOs0og5qwPsIVez3Dfmw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>System Informer — бесплатный мощный многоцелевой инструмент, который помогает от…</title>
@@ -141,30 +165,6 @@
       <pubDate>Mon, 28 Dec 2026 21:45:07 GMT</pubDate>
       <description>Web-to-app — самый многофункциональный инструмент для создания приложений на Android, полноценный APK, который полностью работает на вашем телефоне @github</description>
       <enclosure url="https://cdn4.telesco.pe/file/bU52R_zofzuHbdeKLUG9NMQuFyX2M2WNYybGOZE-y_i6NvWKUHdJmHw53VqJd1qKO7ad3gUDgtE0OjZfJkA_3HJbZM2JO1Qpev4YIwf2P5ZTbeqRXGj59lHx6e-8jf8GNUiBxE2o1EnhKfaJQ8mXg2qW1Y4Hwnl1N0d5WYbqEU3i6ukUbyZS0ZaYM-zaOjIJOXuar70PbnPaAbHXLPYiiBxuloxC7UAkoZO0DUJILee3rbvGk7q9LTp578JwBEa037dnr9j5-hBnFd-ukhWsM8AZAQfScM9_oW8JC9neYbB-t8Je1TkwBmCvjl9-V-I9iblOisc9uP9vZA95zWZzMw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Mcp-ssh-manager — сервер MCP для SSH. Позвольте Claude Code, Claude Desktop и Op…</title>
-      <link>https://t.me/github/12134</link>
-      <guid isPermaLink="true">https://t.me/github/12134</guid>
-      <pubDate>Mon, 28 Dec 2026 19:31:12 GMT</pubDate>
-      <description>Mcp-ssh-manager — сервер MCP для SSH. Позвольте Claude Code, Claude Desktop и OpenAI Codex (или любому другому клиенту MCP) работать на ваших реальных серверах — выполнять команды, перемещать файлы, запрашивать базы данных, создавать резервные копии, проверять работоспособность — и наблюдайте за их работой. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/PvgPjb26ej4_uhsjjqM9GnA0KgGWBOXETyI_YYxeTqn7M6jhTSkO12kDUGS4vrfQ5PpqSmLsNumGJ9eUE0fRiLn4dms9rDsVZ-QWTS2QpOmyyfaiom2hLN0uPDsksdzWMErXFJG6xQTXYMr0nbQZ_rig40pZRoVQZK1jL-Tg_auAHQ9Bzb_Kt5zTsXO6GOc51cL_VHZYtCYAKFyz9ZuXeos8D-5IMngnt0s2Lvrm3IEeKz5j-jQRR0ejz_Csyxh6Li5mysb8gYofnNqLxsL4rraT7usBaykIaa_Wfc6ftrjUGsnrKoVifImu-nLAhSj-7CRFeaIPuiUOgzBiXevYag.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>FreeDomain — бесплатная регистрация доменов и практические ресурсы для изучения …</title>
-      <link>https://t.me/github/12133</link>
-      <guid isPermaLink="true">https://t.me/github/12133</guid>
-      <pubDate>Mon, 28 Dec 2026 15:38:01 GMT</pubDate>
-      <description>FreeDomain — бесплатная регистрация доменов и практические ресурсы для изучения DNS для всех. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/k_OPFJzFnHqb-Jz-D9TSEJog9p4y5D_3AOY9lXnRn2nlYc8QNOw6NNmvXihd2j7MqOxaDVh0mWFYmX3BJPo0xN9JZ6Cj_3ADs5qLZQWsMQfOM9XrcEm1pq4IM6pvpOlcS13TJQnbVEne9zUhU5agIxdsl-iJSytH7Ttxyfgctk-O_cuAZ75Oi2H93cFQG1zT6RK3Vj7LG57g-qNjp-ItaGYqk5jLWMx8ZCQ_Xxghrx6CBF0lY2oK_e6t04vcd6HXLoEYWbl6152MH0Ndy9emj7ss6mgHvuvOYsi4-AtQyi9lxVcvijRBlvIfuxLYtAgnV0janx7HiFLbnokbVu0JeA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Сбер представил GreenVLA 2.0 — новое поколение физического ИИ Что общего у челов…</title>
-      <link>https://t.me/github/12132</link>
-      <guid isPermaLink="true">https://t.me/github/12132</guid>
-      <pubDate>Mon, 28 Dec 2026 14:37:00 GMT</pubDate>
-      <description>Сбер представил GreenVLA 2.0 — новое поколение физического ИИ Что общего у человекоподобного робота, четвероногого курьера и беспилотного автомобиля? Всеми ими может управлять искусственный интеллект, разработанный в Центре робототехники Сбера. В линейку входят модели разного размера: флагманская GreenVLA 2.0 (5B параметров) и компактная GreenVLA 2.0 Lite (1.5B), рассчитанная на работу прямо на борту и быстрые эксперименты. Для обучения собрали около 60 тысяч часов записей. Более четверти из них — видео повседневных действий людей от первого лица. Благодаря этому искусственный интеллект перенимает человеческий опыт взаимодействия с физическим миром и использует его для решения самых разных задач. Что умеет GreenVLA 2.0? • Управлять всем телом человекоподобного робота, координируя движения рук, ног и корпуса. • Планировать действия, разбивать сложные задачи на этапы и запоминать расположение предметов, даже если они исчезают из поля зрения. Благодаря механизмам планирования и памяти компактная версия модели стала почти вдвое чаще успешно выполнять задачи. • Учиться на собственных ошибках. Специальная модель-оценщик помогает отличать успешные действия от промахов и учит робота исправлять их. На международном бенчмарке RoboColiseum Season II от AgiBot GreenVLA 2.0 заняла первое место среди моделей управления роботами во всех четырёх категориях, опередив разработки Xiaomi, Physical Intelligence и NVIDIA. Отрыв от ближайшего конкурента, модели Xiaomi-Robotics-1, составил 18,3% — 23,29 балла против 19,69. А как это работает за пределами лаборатории? На AI Journey робот Грин самостоятельно обслуживал покупателей в магазине и заработал первые деньги. С переходом на GreenVLA 2.0 доля успешно выполненных заказов выросла с 65% до 80%, при этом для дообучения потребовалось почти в семь раз меньше примеров. А компактная GreenVLA 2.0 Lite уже управляет четвероногим Роботом-курьером на городских улицах. Он самостоятельно следует по маршруту, останавливается перед пешеходами, проезжает узкие участки и объезжает неожиданные препятствия. Подробности доступны тут и тут .</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YVlTYU9mzaTruiaVlFF4UF4m1FI8LEPIBkTiQ2Yu2U_XcoEX5B4RlXzgSBqzQ5Z21PzPFhNXN9Z9KUBkb5-Ca2wVm5xqAcEZOMaN55yuboe0akYqomZcQvZXbhcD_8G8FJvQ8CY5h6Hx9qUwN1daY5OVOldfFGTP3V_yIsuMkt1C0gb6wleGvFdckonI-_0vKV04iMpJQvK-8eod4vknaMXZOIHqFB7XKiVhKfYpfAPfWy0DDaZk4M6KYdhUvPH4u7DjGSlYOolBkiyjzkpT9XjqcPla6gxDR_gb8n-Sfz781amK97ObQ8dwh-7XG2_IrcGzDs5sZE4OT3WHBAOByA" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

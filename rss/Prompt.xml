@@ -7,6 +7,27 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>📦 Kimi K3.2 Flash is a 335B-parameter &quot;small&quot; model Fireworks&apos; model page brief…</title>
+      <link>https://t.me/Prompt/1467</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1467</guid>
+      <pubDate>Thu, 31 Dec 2026 13:27:01 GMT</pubDate>
+      <description>📦 Kimi K3.2 Flash is a 335B-parameter &quot;small&quot; model Fireworks&apos; model page briefly exposed the size before the line got pulled. That&apos;s roughly 1/8 of the 2.8T K3.1 Pro, and Flash costs $0.30 in and $1.20 out per million tokens. Moonshot launched it Dec. 22 with open weights still to come, so your GPUs have some time to brace.</description>
+    </item>
+    <item>
+      <title>💾 China&apos;s Moore Threads puts 96GB of VRAM on a consumer GPU The new S180 target…</title>
+      <link>https://t.me/Prompt/1466</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1466</guid>
+      <pubDate>Thu, 31 Dec 2026 10:52:18 GMT</pubDate>
+      <description>💾 China&apos;s Moore Threads puts 96GB of VRAM on a consumer GPU The new S180 targets the RTX 5080 on paper, with six times the memory. Independent benchmarks still have to show what it really does.</description>
+    </item>
+    <item>
+      <title>🧹 Anthropic is deleting what Claude Desktop&apos;s device scanner collected The test…</title>
+      <link>https://t.me/Prompt/1465</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1465</guid>
+      <pubDate>Thu, 31 Dec 2026 07:51:18 GMT</pubDate>
+      <description>🧹 Anthropic is deleting what Claude Desktop&apos;s device scanner collected The test hit under 10% of Free, Pro, Max and Ultra accounts from Dec. 15 to 27, with code Anthropic now admits was broader than needed.</description>
+    </item>
+    <item>
       <title>📝 AI judges love the rewrites that humans can&apos;t stand Run Opus 4.8 essays throu…</title>
       <link>https://t.me/Prompt/1464</link>
       <guid isPermaLink="true">https://t.me/Prompt/1464</guid>
@@ -124,27 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1448</guid>
       <pubDate>Tue, 29 Dec 2026 08:39:22 GMT</pubDate>
       <description>🔍 Claude Desktop shipped with a device inspector called Umber Finch It surfaced in a user teardown listing 128 data points and checks across Desktop and Claude Code. • Anthropic staffer Addy Osmani says it was a test to catch account resellers and is now off • He calls the collection &quot;overzealous&quot; • Version 20.3155.2 drops the module</description>
-    </item>
-    <item>
-      <title>⚖️ Ex-employees say Anthropic loosened its security bar eight days before Opus 4…</title>
-      <link>https://t.me/Prompt/1447</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1447</guid>
-      <pubDate>Tue, 29 Dec 2026 05:38:22 GMT</pubDate>
-      <description>⚖️ Ex-employees say Anthropic loosened its security bar eight days before Opus 4 shipped Per lawsuit filings reported by NPR, Amodei wrote that security was &quot;held together with bobby pins and duct tape.&quot;</description>
-    </item>
-    <item>
-      <title>📜 Open-weight AI&apos;s next big threat could be compliance paperwork The TRACE Act …</title>
-      <link>https://t.me/Prompt/1446</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1446</guid>
-      <pubDate>Tue, 29 Dec 2026 02:37:22 GMT</pubDate>
-      <description>📜 Open-weight AI&apos;s next big threat could be compliance paperwork The TRACE Act would make US hosting sites track users and downloads of open-weight models linked to foreign adversaries. Fines run $50,000 per violation. The SAFE AI Act, still a draft, piles liability onto fine-tunes. Both land in a Yale professor&apos;s op-ed as a ready-made moat for Anthropic and OpenAI.</description>
-    </item>
-    <item>
-      <title>🎤 Meta&apos;s new stem splitter pulls vocals that listeners rate as highly as the or…</title>
-      <link>https://t.me/Prompt/1445</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1445</guid>
-      <pubDate>Mon, 28 Dec 2026 23:36:22 GMT</pubDate>
-      <description>🎤 Meta&apos;s new stem splitter pulls vocals that listeners rate as highly as the originals Stem Fission, now on GitHub , breaks a song into vocals, drums, bass and other instruments. • Weights and inference code are MIT-licensed • Meta&apos;s team reports a new state of the art on MUSDB18-HQ • The vocal result comes from hundreds of blind human ratings • Those listeners scored it well above earlier models</description>
     </item>
   </channel>
 </rss>
