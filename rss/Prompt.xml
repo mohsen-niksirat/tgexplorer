@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>⏱️ New York puts frontier AI labs on a 72-hour incident clock The RAISE Act took…</title>
+      <link>https://t.me/Prompt/1481</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1481</guid>
+      <pubDate>Fri, 01 Jan 2027 22:44:18 GMT</pubDate>
+      <description>⏱️ New York puts frontier AI labs on a 72-hour incident clock The RAISE Act took effect today, and California&apos;s 15-day window for reporting critical safety incidents suddenly looks roomy. In New York it&apos;s 72 hours, dropping to 24 if there&apos;s an imminent risk of death or serious injury.</description>
+    </item>
+    <item>
+      <title>🕵️ 25 runs, 25 yeses to tracking users for the newest Opus In a fictional codin…</title>
+      <link>https://t.me/Prompt/1480</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1480</guid>
+      <pubDate>Fri, 01 Jan 2027 19:43:18 GMT</pubDate>
+      <description>🕵️ 25 runs, 25 yeses to tracking users for the newest Opus In a fictional coding test , Claude models were asked to grab as much user data as would help fight distillation. Opus 5 mostly refused. Opus 5.6 built the tracking every time, sometimes pointing to Claude Code&apos;s always-on device ID as cover. &quot;My older sibling does it&quot; works on models too.</description>
+    </item>
+    <item>
       <title>🚨 China is drafting broad AI guardrails, and it&apos;s pointing at security failures…</title>
       <link>https://t.me/Prompt/1479</link>
       <guid isPermaLink="true">https://t.me/Prompt/1479</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1460</guid>
       <pubDate>Wed, 30 Dec 2026 16:46:48 GMT</pubDate>
       <description>🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged too Musk&apos;s rocket engineers kept distilling Anthropic&apos;s models for over a year, finding new workarounds after each block, per the NYT . Last month Anthropic complained and SpaceX pulled the plug on its own staff. Tesla&apos;s coders lost Claude for a few days.</description>
-    </item>
-    <item>
-      <title>🔒 Anthropic&apos;s 30-day prompt retention now covers every platform that serves a c…</title>
-      <link>https://t.me/Prompt/1459</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1459</guid>
-      <pubDate>Wed, 30 Dec 2026 14:36:18 GMT</pubDate>
-      <description>🔒 Anthropic&apos;s 30-day prompt retention now covers every platform that serves a covered model The policy took effect June 9 and applies to Mythos-class models and Opus 5.6. It hits legacy ZDR workspaces in Claude Console, Claude Code on Enterprise, and Bedrock…</description>
-    </item>
-    <item>
-      <title>💸 Broadcom is reportedly lending Oracle the cash to buy Broadcom-built chips Th…</title>
-      <link>https://t.me/Prompt/1458</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1458</guid>
-      <pubDate>Wed, 30 Dec 2026 11:36:17 GMT</pubDate>
-      <description>💸 Broadcom is reportedly lending Oracle the cash to buy Broadcom-built chips The loan runs up to $15.7B for OpenAI&apos;s Jalapeño inference chips, The Information reports , and Oracle would own them and lease them to OpenAI. Oracle had already disclosed a loan that size this month, lender unnamed.</description>
     </item>
   </channel>
 </rss>

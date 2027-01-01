@@ -7,6 +7,30 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Autopilot — локальный инструмент, который разбирает бэклог вашего проекта, пока …</title>
+      <link>https://t.me/github/12167</link>
+      <guid isPermaLink="true">https://t.me/github/12167</guid>
+      <pubDate>Fri, 01 Jan 2027 21:45:18 GMT</pubDate>
+      <description>Autopilot — локальный инструмент, который разбирает бэклог вашего проекта, пока вы спите. Задачи кончились? Придумает новые, исходя из целей проекта. Внутри целая команда ИИ-агентов: ПМ, техревьюер, исполнители и субагенты, параллельная работа идёт через git worktree. Каждая правка проходит проверки проекта, а неисправимые поломки откатываются. Кончился лимит в Claude? Autopilot сам переключится на Codex или другого провайдера. Лимиты кончились у всех? Дождётся сброса и продолжит. Всё запускается на вашем компьютере через CLI ваших агентов, внешняя база данных не нужна. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/NVggc0AoJMowOlOLNHDEyM2oqSvVmnytk5rhmUCcyAR4P0ws4jHFoZf28ziFBvyKRET5aEVw6yiihBDOZRZUNX0KB-_MgKh8h4jiQn9gtUAo8Sl_T2KMn3F-GuKYgUC3Lo7MlsW58v4QtlUMo6_fRK_tahE40XU_0--3UF7QK9l0a3WyFeNWx7-flH0KuhJVktmPkqXCHhtaA4hltYgy5Mbw50tQ7OOJpWsQMRMgJ3Ks6iLp5T0YvoFE7jc_060THSt-nvjBkFMRmAJhg38CrvnuJBzLlw4PInwSBgYV_D6-J6i6zTd-4cz7QWLQ9-QHzirJyXv_u8yFSdTkZMPSsQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>VeyShell — SSH, SFTP, RDP, VNC и Telnet на вкладках в Windows. Мониторинг сервер…</title>
+      <link>https://t.me/github/12166</link>
+      <guid isPermaLink="true">https://t.me/github/12166</guid>
+      <pubDate>Fri, 01 Jan 2027 19:33:14 GMT</pubDate>
+      <description>VeyShell — SSH, SFTP, RDP, VNC и Telnet на вкладках в Windows. Мониторинг серверов и синхронизация профилей на вашем хосте. Создано на Rust, Win32, Direct2D и DirectWrite. Доступно на английском и русском языках. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/Y2XKEIkqfT4ltGQWZBpGkJrBilNJmpK9XfFYY5U3_q8AYjfPN9KQ_P-CLfqtvyoii1YEMSvpCiiMYkzyqod4waCe1D3Hhyg3zlvk9qbwe-O8_t_mKPYoMBq1Xd77aNx_pvsLniaBruKbemu_fAwG7yYWqPnkQjTguIAVIkgmuUvJaCbpkb8LGxpOlCBGiZKftl4y1_OK5vNO7rXMgKC7K82KggzPvRnYeifCge_52g0agGogIMuwS1XUjMiIHkae2hsaeMDFRkmZnQ4kEBJotHzATe3X61aPVOHZmf0xWkhJy_7Zp0oEBeD_5GmtsDJa973PHVIbX357xDP4n03fzg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>TouchGrass — приложение для тех, кто садится за компьютер на пять минут, а встаё…</title>
+      <link>https://t.me/github/12165</link>
+      <guid isPermaLink="true">https://t.me/github/12165</guid>
+      <pubDate>Fri, 01 Jan 2027 17:32:45 GMT</pubDate>
+      <description>TouchGrass — приложение для тех, кто садится за компьютер на пять минут, а встаёт через восемь часов. Маленький 3D-персонаж напоминает о воде, устраивает полноэкранные перерывы и помогает вовремя отвлекаться от компьютера. Написано на Rust, без Electron и WebView. Весит всего 8 МБ @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/SLHRr6lGJ5lpGtbg8sGn6JBl2zodu_i5ELmPmtjDcJT7Ri1bjWdLnfw0MWi-J651O6tt0gHhRxWnyl6qL5I3dJlKBKszq_B4DW8dOHSMWJxd8d82EZwoWu6zuWvwtIspFgk0sfHRCmZKSMXYRNVqg7rwTzDp1LaUD6aD6Me23VybTEIjWeAtZozokoUZD0U17EyznQN2i8F-uYIAUgTWBm4WXwO2CyE__CDIXKS71QuSGJVzvfMYBhq7vp6oXX12AXToQznum8uP087A2aA7jgr5dmR0aaU-ECrJ9DUJ7Z2op2P6zyBwwVtHgIQgCW4bUBNBkNU9FYWFgnJOYzwIyQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Finet — децентрализованный P2P-мессенджер: личные и групповые чаты, файлы, звонк…</title>
       <link>https://t.me/github/12164</link>
       <guid isPermaLink="true">https://t.me/github/12164</guid>
@@ -44,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12160</guid>
       <pubDate>Thu, 31 Dec 2026 21:45:20 GMT</pubDate>
       <description>AiPanel — веб-панель для локальных сессий Claude Code, opencode, Codex и DeepSeek Harness (DSH): в браузере видно состояние каждой сессии и её ленту, из браузера можно отправить в сессию новое сообщение, ответить на запрос инструмента (разрешение или вопрос с вариантами), прервать работу или запустить новую сессию Claude Code, opencode, Codex или DSH в выбранном каталоге. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cRmeOLa6kfWimHPcQ0gRFB0T1if_ivWyJrYWx77ATWjUo-2Ax8LHuMgwqdJp_s6bAqVDNjVGY5A-HJu-AInu8-_Mo2R22qO73bEr-qmE9teV16n99ga-bgCRdnpuOxKI1phQNlR6ARvtltt09oZUeIc5eM3xpTvWF90KDMAXJQxU8o8GD5JobdcxcfmZADzwetW7_-KqQUqG5Yh90kYcNCjcKLW5WZrT8IjQjvYS2LGzkuVUy4ufakHIh2EDdelffPoJDoueTDJTT4PgQafwUBxwIP5gCQfJWPkAK8s_5OQFfZhUjG6QVFOHWfsQiLaqJbsTHG9MkEAoOZXo7pLK-w.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/qMwp1V0CLXNiZ0U5uYnHO3IJOXWVRi_0Km8bJIFgszgGpg_GgWi97PiWrEU_eSgVIZq2zFsaAZ62I9SHjY1V0m6Ux-28EAvOgbR0fc1uzH2nvvS8T7W9sNM85OT-B5qyjIiiSc5r2HR09T1n2ytrcDG3XrE4acC6vhc2OxD371h3b0asds7oxcjMKKe-QVU3F9QuYQ-HjQz3XBbbr2SmpNTnH2Nsk0n0wWbYEID67kx3WndM4_Anlgu0ZGkS34bTRoozkTWRYeds9_vlXPwPu1HI_SpifMeu81dBlpjqiwK8BvowOhBibZowWttxIKa4FsG_gMvqOyMO1uPvcaHp5w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Droidspaces запускает полноценные дистрибутивы Linux в виде контейнеров на телеф…</title>
@@ -52,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12159</guid>
       <pubDate>Thu, 31 Dec 2026 19:34:44 GMT</pubDate>
       <description>Droidspaces запускает полноценные дистрибутивы Linux в виде контейнеров на телефоне с root-доступом или на ПК с Linux. Каждый контейнер запускает собственную систему инициализации, будь то systemd, OpenRC или любая другая, на ядре хоста. Эмуляция и виртуальные машины не используются , поэтому программы работают с исходной скоростью. Все это делает один статический бинарный файл размером около 450 КБ, а приложение для Android запускает этот бинарный файл, так что для начала работы вам не понадобится терминал. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/FGBayvz2Bo2MB7pvBgKpEoTqS-9vM21EBRTQ30TF05amL8nMyu_tduBbpRZP55omsGLiLVWN7mRrRMqSw7VQPyVfvXxyLDx0J-YRnh8zubuz3BX02Eo_x81kw23VoOEmU8wS79v2mCLb8e2lmRF-P6Q35kyhWJG7t2zQm9AeZeYnCQt9OScridW9GOpipPw3gqLMRVY3iCbmUs9RThx8u6_bQC1fvZRqqY3x9C9OjbA5N14AecHS-yFOGShLZIGSZmt5utYmCgmoy15nWjNvOQDldlpSomMATqTYBdSi0aOEY_AyXqc0jdYDzaGVF-r7vsg86bLNBshiuBMJJ0wQJQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/Mcd8DmJonS7HFdNgVytsUx3hsOuthj1JA2muwc1qbD7GEvt5ATGH3tnsVrusFH6Nz6foO5mk0GBOvOHctdWpcrdiVjHYG3IO0NPMJxEjcAFh77JIcaDEqSvjpun0himWyGlmOUggpHm_attDs0HJTu7qcMGFUrrVX2wUE__jlysnZa3l6xHEUg-I2m6aSaFl_fQi8Y7r3Fa3WPazvyrdbNKVmXra7in6tV7eeykkRdjtndyDC9szkp6bIjOmVqoM0tu1ByB2x7-lDcZZ3ewWRYnF-bfU-qzpcwnpxrQk3mZY8R621TcmYRICIc1Y74-Ng4zTq3QzhDxZFj6wsLOP1w.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Pin — приложение для повышения личной продуктивности для Android и Windows: зада…</title>
@@ -100,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/12152</guid>
       <pubDate>Wed, 30 Dec 2026 21:45:13 GMT</pubDate>
       <description>Agentcall — ваша точка ChatGPT на телефоне Ваша собственная точка ChatGPT звонит вам на телефон своим голосом, используя собственную память, когда вам что-то нужно; и вы можете позвонить своей точке с телефона. Это та же точка, с которой вы общаетесь в ChatGPT — никакой второй модели, никакого преобразования текста в речь, никакого распознавания речи, никакого чтения с экрана. Небольшой домашний сервер преобразует голосовой вызов точки в обычный SIP-вызов. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/B28PFXEqBFPsAimZq47HowIjKE_kz5s5TgFHQiM9u5pCcV6egh6D3YpAPUZJBQKjwcgvd4iUuJcKCQsSoOenjWYJPYVTzSlC7cNc2K1n66j7PNkUbInTkNzdBGQWhX0_n9v9FxjAr_mioYK3kB9ie1KSdhWJ6kFGrAP0BkczHY25rtsGEgQZiQDlePiIUghqBZZwZaUgtRSjl-IUdOo9HZFKWZi-wEWV3y-XU5E2wYdVnJlsQTpb3If3OLqvDPL9gGn__vkWl5b1APyVLk75wcOX5z_k-EmwML7IbN_rnM_jeibbq2JQmqf5AKipP569AiaEg7usG6yVnQRfc_HfrQ.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/GNPgpIlNjsYYEkri5Y3v5wZ2hf7zCygAhOJojl0IwN4ebhyPcNKasK6fw-3_5xpHbKdsnTUHE88jEFu_gmahjdQzM_SXZPZQDD-L_hbnPn5zBRwkAdJqVul8SoLKv6EVaToc7KOig6ZH16Iayfm1oozuSlw1HCDbRBE8emPKts7r6fRSR48pGqWMhec5UwEzJaF6BT_b51w5gSHdrX2VmQ7yLeDl1D2YbkeNUAw7B7YcyWnQ1ccWAF-kEh8wqiNga6Vov4H-QA5-CjyHcTuUe30r-mZVMCd9IhgV0O1wz5JZvcpI3WR_eUlMt66NyUKRLMSIsDeccx5L2j_QPIqN4Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Legendary_OSINT — список инструментов и ресурсов OSINT для (мошеннических) рассл…</title>
@@ -108,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/github/12151</guid>
       <pubDate>Wed, 30 Dec 2026 19:32:41 GMT</pubDate>
       <description>Legendary_OSINT — список инструментов и ресурсов OSINT для (мошеннических) расследований, CTI-аналитиков, KYC, AML и других. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/sB-SUFBD2PQE5FO0PunlRF6hasSKEQvo16CIDQx5QiCosAG5YogUBm9t_ksIhWC3QpWBeNLx1aKNPOPAktu1KflW2VPV2GcK_pJGyjTHQVRfE-uLyM7zpEy6EMLblFijKMWjCo1RqIKE6D2ZxhjgIA_hYD6KPfZk7N4F24K9jNRuCDyt6yNYpsiv6IdjTwja6QGbL-BeiJF1cvZG93gTQCK2ABjr7wvpqh9tcGiS0fDkxOJfZ4SBhHnIKxdNsXQ9f8OpTTqFLQ3UuzZ2yOKxG8WiYognTkpYT1HvHGmM0aHg8G2G85PfPGvVoE9zN2hvnf9wZo1_f01OwLzll0zkWw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/cnxR8R0kWVAgp6e6ML8uMjBzt76pJggqEtGg_imkAHqSDmZgHxVBIYChZ4MTSC_fBqrSoYfouyJrP7zLqKbT7o9WI_HcNJW4RMCMCfcELncO1ycGk4utgUOjCGFtwzC9AyjFhm7dCjUUp6e3IXIYuptjAocD6v8PknJ1HX08X9OD0-jTQ6EbBn5Bsh_QrsHAEx6Xhahxk1Ti82ONRN3YDGz7fqjomDGuBU18knV6lpDogbQEb4zYpPWWeRr7hGirBIIcd1Ctap00Q8RlGchFCy23f77d1UG4zdVzbEslfilSp0LGSm4PDLb5TF__F5z1y30-z-w-1YphKaIgH-n6sQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>1Hosts — расширенный DNS-фильтр/черные списки для обеспечения конфиденциальности…</title>
@@ -141,30 +165,6 @@
       <pubDate>Wed, 30 Dec 2026 08:33:19 GMT</pubDate>
       <description>AndroidForensics — набор инструментов для автоматизированной криминалистической экспертизы Android: извлечение информации об устройстве, приложениях, контактах, журналах вызовов, SMS, системных журналах и т. д. с помощью ADB для аудита безопасности и расследований. @github</description>
       <enclosure url="https://cdn4.telesco.pe/file/iWxqqiOeOvXXWneRt_1K_NR_rl5knTeT_A-iEv4-BUr9KXNtiP4PatDXeYOgK0LrmX7j9s5wsRO4YKzv9ybm5yAGPpxAOV4Rf-bO6acSa6tTIVJS7pmoyCeCk59f-DDD-zJvBpqKjDjBhwVCYZCwYPu7JpjaxJUSocYXFDFP1AqAsNQEeB5U3WmW0_hmUHiGCmBW-FGLsu28Xf_ewmYTjYA2N0GvfX1EjJ3Ik9Q_FBzDVHngSzT9GE1C1FAnsfMdt6sN_CE1g_4EKQSKwxueLDRWXQYlXZhfcYVslJDnUZ5j-8iUdURBOClCncfMJiDX9S-LqwZVBSPPPQA7iPrgqg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>TrollNFC — универсальный инструмент для чтения, записи, управления и эмуляции NF…</title>
-      <link>https://t.me/github/12146</link>
-      <guid isPermaLink="true">https://t.me/github/12146</guid>
-      <pubDate>Wed, 30 Dec 2026 05:30:20 GMT</pubDate>
-      <description>TrollNFC — универсальный инструмент для чтения, записи, управления и эмуляции NFC-карт на вашем iPhone. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/QupYCG8NF8XKK58xNSq131R-o8zNy13xPKAhoRV9jeEDUdu1yeGTc-c094UoD7VLXMnvgBkAIhsMAt0WNhiJB2sg7Vc3UnICkqKZxPkKrRC7_w0S62S1VXouBlyPW-rsoNGLg8yfozCeA322DXE-PHHXPWT4KeEvNunk5qcfPw-Xj9tgAGlbjMz3xs_VsiK87K8vht0hTWkcBPwpdy5OB9RPF3WrOvPl5Jgd8vi5OfZcQDYzRlP2NrBalD8B0Sbl50mmkkkJiR_m4XCpiXyo0ALibAd2KG6XHvdXIfPJBxGZzHViDNa8YZrleFmDSzz_1YIAiFPkW-GI-AV-_QEduw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Lap — это офлайн-менеджер фотографий с открытым исходным кодом, предназначенный …</title>
-      <link>https://t.me/github/12144</link>
-      <guid isPermaLink="true">https://t.me/github/12144</guid>
-      <pubDate>Tue, 29 Dec 2026 21:45:11 GMT</pubDate>
-      <description>Lap — это офлайн-менеджер фотографий с открытым исходным кодом, предназначенный для организации и просмотра больших локальных библиотек изображений. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ZZtrZgO3AQ9ZS9iwTebfz81KZfJrSLvXs3zVrmfoqkcvF8P2nDPbwxE4xXic8gEBrfyq70aE2aZweTceGy-RQiQYxRPgEJHSjVoTioCH6T7QUiFvJ6qn7qR37GXdYdLt79XhAhXecyyPiqaBwa3bxkbreb2Gv37EfyUsLB6hZn7J1UXNvehB7mpkYOo4cG2a1TJ5dZJiRNbeOrQlwxS_5pNzE7Z1VSVy7KPrsX9_-Nx6hEq-KTKjkNLgX2xbOfNAkUXzNN0Jkk_voRQY_c4-nFcEcvJz29UmMvs0BWePc2ykDc2BoiC65ZEC3Sv2LYMlVrz4TDiAXaw8Yvtw0Gt1mQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Upscayl — позволяет увеличивать и улучшать изображения с низким разрешением с по…</title>
-      <link>https://t.me/github/12143</link>
-      <guid isPermaLink="true">https://t.me/github/12143</guid>
-      <pubDate>Tue, 29 Dec 2026 18:56:41 GMT</pubDate>
-      <description>Upscayl — позволяет увеличивать и улучшать изображения с низким разрешением с помощью передовых алгоритмов искусственного интеллекта. Увеличивайте изображения без потери качества. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/rdY9vDwU4Pw5Y1rzyudHqGuKPoQNX7RbvhOQLqWVRAPhdDIbKaHIohiAV_uFmLG1Lhwnn87CmfhgVAkFFwtZkMI3uKp_taMEsZ2q01TigqbdRTAkdx2oUsT0J7ivWrxuLoewz8yoBX64uuHbuDKDuLpem3dXqvmDgmTSPbJcuWNjBFkP3NUI51Dma9htfxVK37OsgqnNz53HxHa_iLORAAxCKf6HvLCxRN1WRoij6MFSjNxmQgMJXHgitaaKAtwRID-n34Slazx1uM80qhhzQ_-POyxzkft3seiM4t75nTnoBDv_CxnJT2iJGdpjchAXH-cY2_41trdsX2RlGKzweQ" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

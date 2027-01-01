@@ -7,6 +7,20 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>The magic of the city after sunset.</title>
+      <link>https://t.me/nature/21073</link>
+      <guid isPermaLink="true">https://t.me/nature/21073</guid>
+      <pubDate>Fri, 01 Jan 2027 19:24:17 GMT</pubDate>
+      <description>The magic of the city after sunset.</description>
+    </item>
+    <item>
+      <title>My little comb.</title>
+      <link>https://t.me/nature/21072</link>
+      <guid isPermaLink="true">https://t.me/nature/21072</guid>
+      <pubDate>Fri, 01 Jan 2027 17:32:07 GMT</pubDate>
+      <description>My little comb.</description>
+    </item>
+    <item>
       <title>They’re teasing!</title>
       <link>https://t.me/nature/21071</link>
       <guid isPermaLink="true">https://t.me/nature/21071</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/21054</guid>
       <pubDate>Wed, 30 Dec 2026 09:38:12 GMT</pubDate>
       <description>An approaching sandstorm in China.</description>
-    </item>
-    <item>
-      <title>Iceland is not only a land of fire and ice, but also a land of fjords.</title>
-      <link>https://t.me/nature/21053</link>
-      <guid isPermaLink="true">https://t.me/nature/21053</guid>
-      <pubDate>Wed, 30 Dec 2026 07:36:10 GMT</pubDate>
-      <description>Iceland is not only a land of fire and ice, but also a land of fjords.</description>
-    </item>
-    <item>
-      <title>Little greedy one.</title>
-      <link>https://t.me/nature/21052</link>
-      <guid isPermaLink="true">https://t.me/nature/21052</guid>
-      <pubDate>Wed, 30 Dec 2026 05:37:07 GMT</pubDate>
-      <description>Little greedy one.</description>
     </item>
   </channel>
 </rss>
