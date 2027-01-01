@@ -6,6 +6,12 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/GPT3_Demos.xml" rel="self" type="application/rss+xml"/>
     <description>Check out the mind blowing 🤯 posts.</description>
     <language>en</language>
-
+    <item>
+      <title>Introducing Grok 5</title>
+      <link>https://t.me/GPT3_Demos/342</link>
+      <guid isPermaLink="true">https://t.me/GPT3_Demos/342</guid>
+      <pubDate>Fri, 01 Jan 2027 00:06:13 GMT</pubDate>
+      <description>Introducing Grok 5</description>
+    </item>
   </channel>
 </rss>

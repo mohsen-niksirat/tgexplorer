@@ -7,6 +7,13 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>An incredible view of the Dolomites, Italy.</title>
+      <link>https://t.me/nature/21067</link>
+      <guid isPermaLink="true">https://t.me/nature/21067</guid>
+      <pubDate>Fri, 01 Jan 2027 05:35:08 GMT</pubDate>
+      <description>An incredible view of the Dolomites, Italy.</description>
+    </item>
+    <item>
       <title>A 3.9 km journey through the mountainous region of Hangzhou, China.</title>
       <link>https://t.me/nature/21066</link>
       <guid isPermaLink="true">https://t.me/nature/21066</guid>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/21048</guid>
       <pubDate>Tue, 29 Dec 2026 13:34:07 GMT</pubDate>
       <description>Come sail away with me!</description>
-    </item>
-    <item>
-      <title>A dizzying date: in Brazil, people enjoy picnics while suspended over a waterfal…</title>
-      <link>https://t.me/nature/21047</link>
-      <guid isPermaLink="true">https://t.me/nature/21047</guid>
-      <pubDate>Tue, 29 Dec 2026 11:30:08 GMT</pubDate>
-      <description>A dizzying date: in Brazil, people enjoy picnics while suspended over a waterfall.</description>
     </item>
   </channel>
 </rss>

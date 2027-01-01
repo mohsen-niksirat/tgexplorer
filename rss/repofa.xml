@@ -7,6 +7,81 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>از روی یه نمودار کلی ترافیک نمی‌شه فهمید کدوم سایت‌ها واقعاً برای کاربران ایران …</title>
+      <link>https://t.me/repofa/1588</link>
+      <guid isPermaLink="true">https://t.me/repofa/1588</guid>
+      <pubDate>Fri, 01 Jan 2027 06:44:01 GMT</pubDate>
+      <description>از روی یه نمودار کلی ترافیک نمی‌شه فهمید کدوم سایت‌ها واقعاً برای کاربران ایران باز هستن. پروژهٔ Iran Censorship Monitor یه داشبورد متن‌باز فارسی و انگلیسیه که داده‌های OONI، Cloudflare Radar و IODA رو کنار هم قرار می‌ده تا بشه وضعیت دسترسی به سرویس‌ها، اختلال شبکه و کیفیت اتصال رو بررسی کرد. برای هر نتیجه تاریخ و منبع داده رو مشخص می‌کنه و وقتی داده کافی نیست، به‌جای حدس زدن همین موضوع رو اعلام می‌کنه. برای توسعه‌دهنده‌ها خروجی JSON هم داره. github.com/RoyalLionSun/Iran-Censorship-Monitor 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/vx6sVTV3xCQbL_zr-7meB7uu4V2mRdykpW7PguiydfVdVBEJ-2MtHmdPdE5aibamhxRLY2se-NAj0Y4T-CCHv-4E2jj2O2crPOjEJRZBK_hLeZJ2uGPULlKkRMEcw-JhkQTd03IIh9ymFPTOK2xxiQMWDis-M-U2QOEEaFGqD2NbryvS91jmRI9BcjVcupUoYNbRKYHh4X3ZVJwCxA4Fd_8qF4kg6FH9hvvPRWQR1UurFD6wot4p9jxXfwt0CIVXvoFOz28oxbMAt1r_f_dyHxXOdUllfcuiZiYfpuWQGPdK92hv2MTyq29va4XyP17PZL0fi9NjRa3Texl_XNBISw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پروژهٔ متن‌باز NexTalk با هدف ساخت زیرساخت ارتباطی مستقل از سرویس‌های متمرکز توس…</title>
+      <link>https://t.me/repofa/1587</link>
+      <guid isPermaLink="true">https://t.me/repofa/1587</guid>
+      <pubDate>Thu, 31 Dec 2026 23:34:23 GMT</pubDate>
+      <description>پروژهٔ متن‌باز NexTalk با هدف ساخت زیرساخت ارتباطی مستقل از سرویس‌های متمرکز توسعه پیدا کرده. این پروژه از ترکیب الگوریتم‌های رمزنگاری کلاسیک و پساکوانتومی استفاده می‌کنه و امکان ارسال پیام، انتقال فایل و ارتباط آفلاین رو فراهم می‌کنه. معماری ماژولار پروژه هم به توسعه‌دهنده‌ها اجازه می‌ده روش‌های جدیدی برای انتقال داده بهش اضافه کنن، بدون اینکه نیاز باشه منطق اصلی ارتباطات رو تغییر بدن. البته پروژه هنوز در مرحلهٔ تحقیق و توسعه‌ست و ممیزی امنیتی مستقلی روی اون انجام نشده. NexTalk: github.com/erfanheydarzade/NexTalk Relay: github.com/erfanheydarzade/NexTalk-Relay FileRelay: github.com/erfanheydarzade/NexTalk-FileRelay 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/KBkoT_iBUDaABMCSe08jaXCmp6tdGDUnv5YuT1udgiKz6eiKkEp_ucTs45q9m6nLHZ0DH8J3vtKcjnMAXhK_BA0a6Md7IQVPX-gyiPrXP5D7F4s2TB1rXMHAWHufD9kCAkpXyGgXkpkT9km_5PaXnmHn3T_goFeI76q2GzHJHDeJ7MIyWWOueh-NDmw2aukZ8BSsrxfRBJkb5YdwKv9vO5dgZEiVwl7oxSPVn0Ln2Vlii95uezC-3FPZhCqzKuKwC6RBEnbcbXz1YZdhfoKPK6jYI1G2ofjvLwhR4UA3o5ZynvRLoFoaEF73_kO6rXWG8hrS4YvZxwjp6aEcvv7bsA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>برنامهٔ Tomato VPN یه کلاینت متن‌باز و غیررسمی برای اتصال به سرورهای سرویس Tomat…</title>
+      <link>https://t.me/repofa/1585</link>
+      <guid isPermaLink="true">https://t.me/repofa/1585</guid>
+      <pubDate>Thu, 31 Dec 2026 23:22:11 GMT</pubDate>
+      <description>برنامهٔ Tomato VPN یه کلاینت متن‌باز و غیررسمی برای اتصال به سرورهای سرویس Tomato VPN روی اندروید، ویندوز و لینوکسه. از sing-box برای مدیریت ترافیک استفاده می‌کنه و امکان عبور اتصال از چند VPN یا پروکسی به‌صورت زنجیره‌ای رو هم داره. github.com/iamnotmamad/tomato-vpn 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/fQYaaTzBwNmEhAWc82Y15YkmIpnUcYvvnRpP8zdjsMtmZ3i9m0YwxcLPQORdGkxX-ngfA3qPcdQ1cI_INCilkUDjOy_zf0zFJMN8LvYi961kIw5s2ZxVDn2zRgbvlGm-zBSmjDKaYnWmZe5oJ9VmuvQ5jNpC2T8ooDUHZJuqPTiaQjuI4Zw7jiKLvA0xszSwli9giWskk-YPzJl8HCGBPUWeqn1SYIvC16QTJE-LIbgScTGxgoHkk5zuoXglAypHl9oFqqPEzBn71TE5NTEsAZsLXm4K8upUvjpdFkxChZrkCYWSD4KwDQ933MiqX5cjx1iV9s3FeEBlD-72r2mJ0A.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پیام‌رسان متن‌باز Songbird برای افرادی طراحی شده که می‌خوان سرویس پیام‌رسان خودش…</title>
+      <link>https://t.me/repofa/1583</link>
+      <guid isPermaLink="true">https://t.me/repofa/1583</guid>
+      <pubDate>Thu, 31 Dec 2026 23:15:20 GMT</pubDate>
+      <description>پیام‌رسان متن‌باز Songbird برای افرادی طراحی شده که می‌خوان سرویس پیام‌رسان خودشون رو روی سرور شخصی راه‌اندازی کنن. امکاناتی مثل چت خصوصی، گروه، کانال، ارسال فایل، پیام صوتی و تماس صوتی و تصویری با رمزنگاری سرتاسری رو داره. یکی از قابلیت‌های جالبش Mirror کردن کانال‌های تلگرامه که اجازه می‌ده محتوای اون‌ها رو داخل Songbird دنبال کنید. این پیام‌رسان از زبان فارسی، تنظیم پروکسی و نصب به‌صورت وب‌اپلیکیشن (PWA) هم پشتیبانی می‌کنه. github.com/bllackbull/Songbird 🐙 @RepoFA</description>
+    </item>
+    <item>
+      <title>اگه برای دسترسی به گیت‌هاب یا دانلود فایل‌های منتشرشده در بخش Releases مشکل داری…</title>
+      <link>https://t.me/repofa/1582</link>
+      <guid isPermaLink="true">https://t.me/repofa/1582</guid>
+      <pubDate>Thu, 31 Dec 2026 23:13:52 GMT</pubDate>
+      <description>اگه برای دسترسی به گیت‌هاب یا دانلود فایل‌های منتشرشده در بخش Releases مشکل دارید، می‌تونید از ربات تلگرام ما استفاده کنید. 🐙 @GitHubLensBot گروه تلگراممون: 🐙 @RepoFaGP</description>
+    </item>
+    <item>
+      <title>موتور جست‌وجوی «بگرد» یه پروژهٔ متن‌بازه که با زبان Rust توسعه پیدا کرده و تمرکز…</title>
+      <link>https://t.me/repofa/1581</link>
+      <guid isPermaLink="true">https://t.me/repofa/1581</guid>
+      <pubDate>Thu, 31 Dec 2026 23:00:53 GMT</pubDate>
+      <description>موتور جست‌وجوی «بگرد» یه پروژهٔ متن‌بازه که با زبان Rust توسعه پیدا کرده و تمرکز اصلیش روی جست‌وجوی محتوای فارسیه. این پروژه به‌جای نمایش نتایج سایر موتورهای جست‌وجو، خودش صفحات وب رو جمع‌آوری، فهرست‌بندی و رتبه‌بندی می‌کنه. تفاوت حروف فارسی و عربی، نیم‌فاصله و غلط‌های املایی رو هم در جست‌وجو در نظر می‌گیره و امکان اجرا روی سرور شخصی رو داره. github.com/iamnotmamad/begard-search-engine 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/fdQ0zIquauPTgmyshjwzFNZ1d5bMnGLpACMtAwYkNMpoJbu03-KX61e5zRbxRFFgaYUado11NhmbvYR-82nkPv9N566k8wQmEfWcMTL8vLbRZspPKErkEHV140blWIaDzhNlAValqB415vHvWRdyb1DP71Zcnridjjh-VT3J654AgjZqnifeoYSnyJ_UfIqn0AOTQtLR___yx_2PKyaNRO3lkEJlkpd2LF8q3Q6z1cuiw0CZRTBFabjqSH46Alrr6oibwcMo3e4_ySYn5R_cj1XYM0Cd8LyTuXtej6WbrFWhmlvnMY2NcuJVuj2ZZGTQjxrST1M7MNCIVi6JE03wPw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>از اندروید ۱۲ به بعد، امکان اتصال مستقیم به سرورهای VPN با پروتکل‌های PPTP و L2T…</title>
+      <link>https://t.me/repofa/1579</link>
+      <guid isPermaLink="true">https://t.me/repofa/1579</guid>
+      <pubDate>Thu, 31 Dec 2026 22:45:35 GMT</pubDate>
+      <description>از اندروید ۱۲ به بعد، امکان اتصال مستقیم به سرورهای VPN با پروتکل‌های PPTP و L2TP قدیمی از تنظیمات سیستم‌عامل حذف شده. اپلیکیشن متن‌باز TunnelForge برای برگردوندن همین قابلیت ساخته شده و روی اندروید ۹ به بالا قابل استفاده‌ست. این برنامه امکاناتی مثل تعیین برنامه‌هایی که ترافیکشون از VPN عبور کنه (Split Tunneling)، تنظیم DNS اختصاصی، پروکسی HTTP و SOCKS5 و مدیریت چندین پروفایل اتصال رو هم داره. البته اتصال PPTP به روت نیاز داره و به‌دلیل ضعف‌های امنیتی این پروتکل، استفاده از اون برای انتقال اطلاعات حساس توصیه نمی‌شه. github.com/evokelektrique/tunnel-forge 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/NL_xFsaJI6Vqy_iqdAYlntAwIWn4dFFoY2XSNLMIduL47wwkrRR93v_G8xYCm4hvpMSN6pAyP5jc40abLcrQinqTraZg--LOj6mlE4-CeHX2wUntUggk06ejZYG2MgnhBVffa_fxB-EVCpRt-ac6BDEHCZ3aVJLC8gMTsQwWGO5TbJzx9VZZ2DBsaD96gEZUcXSvTi9a3uWHjF5mxIM_u_QiExKCJose0ytyFdAPmEZRyjTiT7sMlLTirhA1itMo81i6bojzZ7-qYzFEv4MsGqEUXBE2TgDnnP1yKfnM62vrqCxHZ2RI97W4PT5EKG6Qn4JR4jy9TxNB84ly0pc1vQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>#موقت خب رفقا از این دوتا #ساب برای شرایط فعلی استفاده کنید. 🔗 ساب لینک خودم:(ف…</title>
+      <link>https://t.me/repofa/1578</link>
+      <guid isPermaLink="true">https://t.me/repofa/1578</guid>
+      <pubDate>Thu, 31 Dec 2026 22:42:01 GMT</pubDate>
+      <description>#موقت خب رفقا از این دوتا #ساب برای شرایط فعلی استفاده کنید. 🔗 ساب لینک خودم:(فورک از پترنیها اما منابع بیشتر قرار گرفته و میگیره) https://raw.githubusercontent.com/xsparvin/xsparvin-config/main/configs.txt ریپو گیتهاب خودم 🔗 ساب لینک دوم:(یکی از بچها اینترنت آزاد) https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/iran/configs.txt ریپو ساب لینک پروژه 💡 آموزش اتصال این لینک ها رو کپی و در اپ هایی مثل pattng/v2box و... وارد کنید. دانلود pattng مستقیم نکته مهم:از ساب برای رفتن به سایت های بانکی و اطلاعاتی که شخصی هست استفاده نکنید و فقط جهت وبگردی و #اتصال به تلگرام استفاده کنید همچنین از روش های امن که قبلا معرفی شده استفاده کنید نه اپ های متفرقه و بی هویت. 🔗 روش های متصل امن در شرایط سخت و قطعی با تشکر از: @Raydikalx @patt_channel_x 🖤 به یاد مسعود ذات پرور و پدربزرگ و مادربزرگم... @xsfilterrnet 👑</description>
+    </item>
+    <item>
+      <title>ابزار DNSProbe Studio برای پیدا کردن سرورهای قابل استفاده با DNSTT و شناسایی پرو…</title>
+      <link>https://t.me/repofa/1577</link>
+      <guid isPermaLink="true">https://t.me/repofa/1577</guid>
+      <pubDate>Thu, 31 Dec 2026 22:30:45 GMT</pubDate>
+      <description>ابزار DNSProbe Studio برای پیدا کردن سرورهای قابل استفاده با DNSTT و شناسایی پروکسی‌های باز SOCKS و HTTP در زمان اختلال و قطعی اینترنت توسعه داده شده. علاوه بر اسکن رنج IPهای عمومی، می‌تونید کانفیگ‌های V2Ray و پروکسی‌های تلگرام رو هم وارد کنید تا عملکردشون روی اینترنت خودتون بررسی بشه. کافیه هر کانفیگ یا پروکسی رو در یک خط جداگانه قرار بدید. این ابزار پنل تحت وب محلی داره و روی ویندوز، لینوکس و اندروید (از طریق Termux) قابل اجراست. راهنمای نصب و اجرا هم داخل ریپازیتوری قرار گرفته. github.com/Farzad867/dnsprobe-studio 🐙 @RepoFA</description>
+    </item>
+    <item>
+      <title>با توجه به شرایط فعلی کشور و اختلال‌ها و قطعی‌های اینترنت، لطفاً پروژه‌های مرتبط…</title>
+      <link>https://t.me/repofa/1576</link>
+      <guid isPermaLink="true">https://t.me/repofa/1576</guid>
+      <pubDate>Thu, 31 Dec 2026 21:42:35 GMT</pubDate>
+      <description>با توجه به شرایط فعلی کشور و اختلال‌ها و قطعی‌های اینترنت، لطفاً پروژه‌های مرتبط با اینترنت آزاد رو به‌جای ربات، مستقیماً به دایرکت چنل ارسال کنید تا در اولویت بررسی قرار بگیرن و سریع‌تر منتشر بشن. t.me/RepoFA?direct</description>
+    </item>
+    <item>
       <title>انتشار یه پروژه روی گیت‌هاب پایان کار نیست! اگه قراره دیگران از پروژه‌تون استفاد…</title>
       <link>https://t.me/repofa/1575</link>
       <guid isPermaLink="true">https://t.me/repofa/1575</guid>
@@ -82,82 +157,6 @@
       <guid isPermaLink="true">https://t.me/repofa/1557</guid>
       <pubDate>Thu, 31 Dec 2026 11:45:22 GMT</pubDate>
       <description>قبل از اینکه ریپوتون رو پابلیک کنید، یه بار از نظر امنیتی بررسیش کنید. مطمئن بشید API Key، توکن ربات، رمز عبور، اطلاعات دیتابیس یا داده‌های شخصی داخل کد و تاریخچه Commitها باقی نمونده باشن. برای تنظیمات حساس از Environment Variable استفاده کنید و فایل‌هایی مثل .env.example رو بدون اطلاعات واقعی داخل ریپو قرار بدید. اگه قبلاً کلید یا توکنی رو منتشر کردید، صرفاً حذف کردن فایل کافی نیست و باید اون کلید رو هم باطل یا جایگزین کنید. 🐙 @RepoFA | #GitHub@RepoFA</description>
-    </item>
-    <item>
-      <title>این قلب رنگارنگ فقط یه طرح گرافیکی نیست؛ خودش یه کد قابل خوندنه! مکس ولف با پروژ…</title>
-      <link>https://t.me/repofa/1556</link>
-      <guid isPermaLink="true">https://t.me/repofa/1556</guid>
-      <pubDate>Thu, 31 Dec 2026 10:44:02 GMT</pubDate>
-      <description>این قلب رنگارنگ فقط یه طرح گرافیکی نیست؛ خودش یه کد قابل خوندنه! مکس ولف با پروژهٔ qoolr یه نوع کد تصویری شبیه QR ساخته که می‌تونه از چند رنگ و شکل دلخواه برای ذخیرهٔ متن یا فایل‌های کوچیک استفاده کنه. روش تصحیح خطاش هم کمک می‌کنه در بعضی شرایط، حتی بعد از آسیب‌دیدن یا برش خوردن بخشی از تصویر، اطلاعات بازیابی بشن. برای خوندن این کدها باید از ابزار qoolr استفاده کنید؛ اسکنر معمولی QR نمی‌تونه بازشون کنه. نسخهٔ تحت وب، کتابخونه‌های Rust، Python و JavaScript هم داره. github.com/minimaxir/qoolr 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/J4tyIruy2NymtkQ5vX9yyh7ksRyviuvayM3SyvDmixsktBksk58-GL5DDhRk8y7mNelUXdSLRWQ_vmdzET4XT-p8jZ2s4fsprpb789H624rhooVLkmKoLlk52I0gIllrTBQ7X51VgJmb9vSLPv68XrEJHSA9ZwD_M3jDejC7VrL5Mo7KXTGpLzcaZGgE08v16sQFkMc8jsLOFkJY44H_wNcINTfXC-1F568GY-0NfiTSxdRMmYh-7bDRZdHqnkHnpRpQ-SLjVGpS6LRrMiSuPzadF7usOK-522S0UhNfqxYhHLzjoG9vod-gEp5S4vo8wIJyvnfoH2P6p7KKSnkm7w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>این نقشه با کد JavaScript ساخته شده! 🗺️ کتابخونه Battlemat Atlas برای ساخت نقشه…</title>
-      <link>https://t.me/repofa/1555</link>
-      <guid isPermaLink="true">https://t.me/repofa/1555</guid>
-      <pubDate>Thu, 31 Dec 2026 09:43:01 GMT</pubDate>
-      <description>این نقشه با کد JavaScript ساخته شده! 🗺️ کتابخونه Battlemat Atlas برای ساخت نقشه‌های خیالی، شهرها، جنگل‌ها و محیط‌های بازی طراحی شده. بهش مختصات و اجزایی مثل کوه، جاده، رودخونه و ساختمان می‌دید و خروجی رو به‌صورت SVG تحویل می‌گیرید. می‌تونید نقشه رو با تغییر پارامترها دوباره بسازید یا با کمک Chromium به PNG و WebP تبدیلش کنید. برای بازی‌سازها و پروژه‌هایی که نقشه‌های اختصاصی نیاز دارن جالبه. github.com/battlecorp/battlemat-atlas 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jQs5OJmUMuQe_mONsfiF5QkGz5ZxlyZEOFlYQ_GotzbTXWdhrVRaAzY72jQ5jS2r813wsr58qqEdksNrdvrm6NxG9_IYYR5KLP9rMMGaGAdAP_H9Y2WmdCB6rIwzVFrK5yyG7XObAIvSfN0Nt6YJk87ZpDfoeJwqwuSbeUg0hiWMCyf_t__8iiCDfwQu6BHho8YBcxKAZ5ZVbSayztF6saEJKZeMOnL_lguK1S0qoD0tci6BE9TCQ0L1_BT19kwHwdph2RWyT-Dby6qkuD-P6TExDpIQq83lHqzohTigf8er-FRSQoYuEfhWve5SZ5QfiGBrXQapezztUuhqs5w9Aw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>همه افرادی که توی کامیونیتی پرشین گیت‌هاب هستن، برنامه‌نویس نیستن و قرار هم نیست…</title>
-      <link>https://t.me/repofa/1554</link>
-      <guid isPermaLink="true">https://t.me/repofa/1554</guid>
-      <pubDate>Thu, 31 Dec 2026 08:58:32 GMT</pubDate>
-      <description>همه افرادی که توی کامیونیتی پرشین گیت‌هاب هستن، برنامه‌نویس نیستن و قرار هم نیست باشن. ممکنه یکی برای اولین بار بخواد یه پروژه رو از گیت‌هاب دانلود و اجرا کنه و درباره ساده‌ترین مراحلش سؤال داشته باشه. چیزی که برای شما بدیهیه، ممکنه برای یه نفر دیگه کاملاً جدید باشه. اگه جواب سؤالی رو می‌دونید، با صبر و حوصله راهنمایی کنید. اگه هم وقت یا حوصله پاسخ دادن ندارید، هیچ اجباری نیست؛ ولی کسی رو به خاطر چیزی که بلد نیست مسخره نکنید. ممنون از همه دوستانی که برای راهنمایی بقیه وقت می‌ذارن و تجربه‌هاشون رو به اشتراک می‌ذارن. ❤️ 🐙 @RepoFA | #GitHub@RepoFA</description>
-    </item>
-    <item>
-      <title>کتابخانه Cachebox سریع‌ترین ابزار کشینگ و مموسازی در اکوسیستم پایتون است که با ز…</title>
-      <link>https://t.me/repofa/1553</link>
-      <guid isPermaLink="true">https://t.me/repofa/1553</guid>
-      <pubDate>Thu, 31 Dec 2026 08:42:02 GMT</pubDate>
-      <description>کتابخانه Cachebox سریع‌ترین ابزار کشینگ و مموسازی در اکوسیستم پایتون است که با زبان Rust نوشته شده است. این کتابخانه برای رفع محدودیت سرعت کش‌های استاندارد پایتون ساخته شده و با استفاده از PyO3 عملکردی نزدیک به کد بومی را بدون پیچیدگی اضافی در اختیار برنامه‌های پایتونی قرار می‌دهد. پشتیبانی از الگوریتم‌های متنوعی مانند TTL، LRU، LFU، FIFO و RR، ایمنی کامل در محیط‌های چندنخی و مصرف حافظه بسیار بهینه از مهم‌ترین ویژگی‌های Cachebox است. https://github.com/awolverp/cachebox 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BoaNWLiVAn3xvV-JX_888zGf-97DDAHZftYhTTnrfn0Sps3SJTln4-X2X39as0rZuw9mOj6vQvUsA4dLZroOV-gFRxvCiE2Vm-5dlRwyqHKFp_aM5XgdWJmg36StkCQPMH83mHiFrUu8O7YIbN8zzUkBgFIMUmD_-WGYnrdMfEsVrXtZdE1ADNZD0kwsqmRdl6a-9KDSPzDBqyxDVzztS17d3D44Eo7L6UabXzNYEdoW4UvVi_gucMh_kQpB0u5px7DQ4IDhPecZwPvNJgByaTjBJZJRqUka6H4OebzUf08TmiDJcJ-UhwijL2vRAzZW3eRU1NBG3d-KWx87zHZLvg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>متین سنپای یه پروژهٔ متن‌باز به اسم SenPai Academy ساخته که دستیار هوش مصنوعی‌تو…</title>
-      <link>https://t.me/repofa/1552</link>
-      <guid isPermaLink="true">https://t.me/repofa/1552</guid>
-      <pubDate>Thu, 31 Dec 2026 08:05:58 GMT</pubDate>
-      <description>متین سنپای یه پروژهٔ متن‌باز به اسم SenPai Academy ساخته که دستیار هوش مصنوعی‌تون رو به یه معلم خصوصی تبدیل می‌کنه. مثلاً اگه هدفتون یادگیری پایتون باشه، بر اساس سطح و نیازتون مسیر آموزشی می‌سازه، تمرین می‌ده و به‌جای اینکه فوراً جواب درست رو بگه، مرحله‌به‌مرحله راهنمایی‌تون می‌کنه. یادداشت‌ها و پیشرفت دوره هم می‌تونن توی فایل‌های Markdown ذخیره بشن تا با Obsidian یا حتی یه دستیار دیگه ادامه بدید. خود پروژه رایگانه، ولی هزینهٔ دسترسی به مدل هوش مصنوعی به سرویس انتخابی‌تون بستگی داره. github.com/MatinSenPai/senpai-academy 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/BLNfPeupB6qOEml39QUqgo8ZtSPIkIn4e71OcgyhyJ0DTMFdbVvDM4O0VUfaUCapOQvqaBW5Alxl4H5quMypK4sPWayme8GICXAlvBgm0m8O-0wR8ddIX_NAWkGtx4DAWEZY_Po0wRocqplZa8-w3SyHCFm9gTy3Ehda-yegCle-J_fxHDCWEKkg9_XHjsiIcewkXgHBMqH44oOfYYVJ_Kkw6QIxRLJUHzPCK4JYPYJYI5aDeRj_79unYJgRCH79u6sZksR3_rHh6gqQlV8HdHMWnoaYfJoj8zoTROGIqbU2T8oCZ_3PXZqMmgV0idOaqYJawQIZ2b_50pYHNILJaA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>کلاینت متن‌باز usque-app یک ابزار پرسرعت به زبان Rust برای اتصال به شبکه Cloudfl…</title>
-      <link>https://t.me/repofa/1551</link>
-      <guid isPermaLink="true">https://t.me/repofa/1551</guid>
-      <pubDate>Thu, 31 Dec 2026 07:29:24 GMT</pubDate>
-      <description>کلاینت متن‌باز usque-app یک ابزار پرسرعت به زبان Rust برای اتصال به شبکه Cloudflare WARP با پروتکل MASQUE است. این برنامه امکان استفاده از کانفیگ‌های WARP را بدون نیاز به حساب کاربری کلودفلر فراهم می‌کند و ترافیک سیستم یا برنامه‌ها را از طریق VPN و پروکسی محلی برای عبور از محدودیت‌ها هدایت می‌نماید. پشتیبانی از حالت TUN، پروکسی‌های SOCKS5 و HTTP، قابلیت زنجیره‌سازی پروکسی (Chain Proxy)، مسیریابی هوشمند (Bypass Geo) و اجرا روی ویندوز، مک، لینوکس و اندروید از ویژگی‌های آن است. https://github.com/GeorgeXie2333/usque-app 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/YwFTkuMs6mcDYipfcD-J6rg99cHYt8AAtY3PI2b6pieKF4cRbRMQrN3ybRJdj2ZMmFYP56QyXsqaT7mrfOtFkJQ2xfrcINb00rWubbkHX9Ol7zCX_LsE0GXs17RUmz8Y45KizpV0TYj9hIgNVZluC9NEIcAZ-ORLyrLDXgz3AyZgjGjSzpMZv2BToZI0H2U0u5LKq8tpjI5ex7lyrx_PNEf69m7HPtSg3V5BINESTgXB1p60sTRJKqiv2dZLs412n84OgokpWyIDogzoaQXXJEpq9fwd5KEvbIovp6OryDVfzh8MxsQexRAQw79grpAB-ZKxP3uwjAi-nFq6J7cL0w.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اگه یه اپلیکیشن یا ابزار کاربردی روی گیت‌هاب منتشر می‌کنید، بهتره نسخه‌های قابل …</title>
-      <link>https://t.me/repofa/1550</link>
-      <guid isPermaLink="true">https://t.me/repofa/1550</guid>
-      <pubDate>Wed, 30 Dec 2026 21:52:14 GMT</pubDate>
-      <description>اگه یه اپلیکیشن یا ابزار کاربردی روی گیت‌هاب منتشر می‌کنید، بهتره نسخه‌های قابل استفاده اون رو توی بخش Releases قرار بدید. همه کاربرها برنامه‌نویس نیستن که بتونن سورس پروژه‌تون رو دانلود، کامپایل و اجرا کنن. انتشار نسخه‌های مشخص، فایل‌های اجرایی (در صورت نیاز) و توضیح تغییرات هر نسخه یا همون Changelog باعث می‌شه استفاده از پروژه و دنبال کردن روند توسعه‌ش راحت‌تر بشه. 🐙 @RepoFA | #GitHub@RepoFA</description>
-    </item>
-    <item>
-      <title>یه README خوب لزوماً یه README طولانی با کلی Badge و ایموجی نیست! وقتی کسی وارد …</title>
-      <link>https://t.me/repofa/1549</link>
-      <guid isPermaLink="true">https://t.me/repofa/1549</guid>
-      <pubDate>Wed, 30 Dec 2026 16:39:30 GMT</pubDate>
-      <description>یه README خوب لزوماً یه README طولانی با کلی Badge و ایموجی نیست! وقتی کسی وارد ریپوتون می‌شه، باید بتونه جواب چندتا سؤال ساده رو پیدا کنه: • این پروژه چیه و چه مشکلی رو حل می‌کنه؟ • چطور نصب و اجرا می‌شه؟ • چه امکاناتی داره؟ • چطور می‌تونم ازش استفاده کنم؟ • چطور می‌تونم توی توسعه‌ش مشارکت کنم؟ سعی کنید مستندات پروژه با چیزی که واقعاً پیاده‌سازی کردید مطابقت داشته باشه، نه قابلیت‌هایی که قراره شاید در آینده اضافه بشن. 🐙 @RepoFA | #GitHub@RepoFA</description>
-    </item>
-    <item>
-      <title>#موقت مافیای فیلترینگ مجدد برای #گران کردن #بسته های فیلترنت تصمیم گرفتن این ماف…</title>
-      <link>https://t.me/repofa/1548</link>
-      <guid isPermaLink="true">https://t.me/repofa/1548</guid>
-      <pubDate>Wed, 30 Dec 2026 16:10:55 GMT</pubDate>
-      <description>#موقت مافیای فیلترینگ مجدد برای #گران کردن #بسته های فیلترنت تصمیم گرفتن این مافیا فقط یک تصمیم دارن قطعی اینترنت و هزینه های زیاد برای پروژه اینترنت داخلی(که به گور خواهند برد) به زودی به دلایلی #فیلترنت رو گران خواهند کرد تا هر چقدر میتوانن پول مهندسای چینی،سود فیلترینگ و... رو از جیب ملت در بیارن و ملت رو از اینترنت آزاد زده کنن. شما قشر الان رو نبینید خیلی از عزیزان نمیتونن حتی بسته همین فیلترنت رو بگیرن چه برسی به فیلترشکن... اینها همان قاتلانی هستند که از آبان ۹۸ تا دی ماه خونین اینترنت رو قطع کردن تا به مردم آگاهی نرسه اینها نشانه ترس از آگاهی و اینترنت است برای امثال اینها تنها کاری که شما عزیزان میتونید کنید که از ابزار هایی که حکومت پشتیبانی میکنه مثل هوشا و... استفاده نکنید و تا حد امکان از روش های رایگان استفاده کنید(وارپ،sni spoof) و به دوستان و خانواده خود معرفی کنید این کار کوچیک شما #میلیارد ها ضرر به دیتاسنتر ها و مافیای فیلترینگ میزنه،البته در کنارش من و بچهای اینترنت آزاد سعی میکنیم هر روشی هست منتشر کنیم و جلوی این قتل خاموشی اینترنت رو بگیریم. 💬 توییتر آرزوی قطعی اینترنت و داخلی شدن رو به گور خواهند برد! @xsfilterrnet 👑</description>
-      <enclosure url="https://cdn4.telesco.pe/file/cbLNk84-RCbKzbjn7CSnzw5cW_qxfJhEr1YsV-62fngdQjhsO0GKaqlXcWIeGROXLSIq2r944lBYLV8K8LiXdJ5YZ_Wiz3l8ivrNJtlfzwso_q-Sn4wCa6loH11xvTpFpYSs9sDpHIor83rEOHXZKNK0c54DqX5zvAXN7cArPn2xRQW864DlSszWwJd9WVDp3Cn_Dz56CVoe1XDzJ1sYGiCh7ImCfYJlJe5HUKrLKsSLtjA20sdbXSXIZH5el1c_1VrZ9XmjKwSruTHNqW448p3CLUdlTUqIM9Z6hPQtgMWFv_g7jemzCJO_v3BV9Z3Ili5l2pcpgcmTTSOwvCrbew.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اگه توی پروژه‌تون از کد، فونت، تصویر، موسیقی یا بخشی از یه پروژه دیگه استفاده می…</title>
-      <link>https://t.me/repofa/1547</link>
-      <guid isPermaLink="true">https://t.me/repofa/1547</guid>
-      <pubDate>Wed, 30 Dec 2026 13:51:56 GMT</pubDate>
-      <description>اگه توی پروژه‌تون از کد، فونت، تصویر، موسیقی یا بخشی از یه پروژه دیگه استفاده می‌کنید، حتماً شرایط مجوزش رو بررسی کنید. حذف نام توسعه‌دهنده اصلی، تغییر غیرمجاز لایسنس یا قرار دادن فونت‌های تجاری بدون مجوز بازنشر داخل یه ریپوی عمومی، با فرهنگ Open Source سازگار نیست. متن‌باز بودن به معنی بی‌صاحب بودن نیست. به همون اندازه که دوست داریم زحمات خودمون دیده بشه، باید به حقوق و زحمات بقیه هم احترام بذاریم. ❤️ 🐙 @RepoFA | #GitHub@RepoFA</description>
     </item>
   </channel>
 </rss>
