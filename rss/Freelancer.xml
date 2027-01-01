@@ -7,6 +7,13 @@
     <description>🔵 Freelancing articles, tips, and trick optimizing your workflow for better efficiency and higher earnings. Buy Ads: @strategy</description>
     <language>en</language>
     <item>
+      <title>🟧 Claude Helps Revive Abandoned Hardware AI tools are helping make cloud-depend…</title>
+      <link>https://t.me/Freelancer/1172</link>
+      <guid isPermaLink="true">https://t.me/Freelancer/1172</guid>
+      <pubDate>Fri, 01 Jan 2027 14:35:26 GMT</pubDate>
+      <description>🟧 Claude Helps Revive Abandoned Hardware AI tools are helping make cloud-dependent devices from defunct companies useful again. One hacker who cut a wireless energy meter off the cloud found Claude helpful with the software. Their takeaway: the feedback loop matters more than the model. ✔ Let the model test and see results ✔ A webcam can show it a hanging badge ✔ echo-dot-assist turns Echos into Home Assistant satellites ✔ The Unshittify Database lists solved problems Opening the case, examining the circuit board and soldering still take a person who knows the work. ▶ Visit the website For owners of working hardware stuck with uncooperative software. 💻 @internet</description>
+    </item>
+    <item>
       <title>🪟 Windows NT 4.0 Now Boots on a PlayStation 2 A Christmas break project gets th…</title>
       <link>https://t.me/Freelancer/1171</link>
       <guid isPermaLink="true">https://t.me/Freelancer/1171</guid>
@@ -19,13 +26,6 @@
       <guid isPermaLink="true">https://t.me/Freelancer/1170</guid>
       <pubDate>Wed, 30 Dec 2026 15:50:29 GMT</pubDate>
       <description>🐧 A 26-Year-Old glibc Bug Gives Root on Linux A local user can get root through su , before any password prompt. Wakefield Research says it helped glibc fix the bug, but most systems are still vulnerable. glibc did not check the OUTPUT_CHARSET variable in setuid programs. With UTF-7 chosen there, an encoding flaw lets attacker input act as a format string. ✔ Tracked as CVE-2026-136270 ✔ Reproduced on Debian, Ubuntu and RHEL ✔ Also reproduced on Fedora, Amazon Linux, Arch ✔ The missing check dates to 1999 ▶ Visit the website Check today whether your distro has shipped a glibc fix for this CVE. 💻 @internet</description>
-    </item>
-    <item>
-      <title>🛠 Matt Pocock&apos;s Agent Skills for Real Engineering These are the skills Matt Poc…</title>
-      <link>https://t.me/Freelancer/1169</link>
-      <guid isPermaLink="true">https://t.me/Freelancer/1169</guid>
-      <pubDate>Tue, 29 Dec 2026 15:33:24 GMT</pubDate>
-      <description>🛠 Matt Pocock&apos;s Agent Skills for Real Engineering These are the skills Matt Pocock uses every day with coding agents, for engineering rather than vibe coding. They are small, easy to adapt and work with any model. With /grill-with-docs , the agent questions you in detail about a change and helps build a shared project vocabulary. ✔ /tdd writes a failing test, then fixes it ✔ /diagnosing-bugs runs a phased debugging loop ✔ /triage uses your own ticket labels ✔ Plugins for Claude Code, Codex and Copilot ✔ Also installs in Gemini CLI and Cursor ✔ MIT licence ▶ Open on GitHub For developers who want agent help while keeping control of the process. 💻 @internet</description>
     </item>
   </channel>
 </rss>

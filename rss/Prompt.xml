@@ -7,6 +7,34 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🚨 China is drafting broad AI guardrails, and it&apos;s pointing at security failures…</title>
+      <link>https://t.me/Prompt/1479</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1479</guid>
+      <pubDate>Fri, 01 Jan 2027 16:42:18 GMT</pubDate>
+      <description>🚨 China is drafting broad AI guardrails, and it&apos;s pointing at security failures abroad Bloomberg reports that Beijing plans rules covering AI across the board, prompted by lapses elsewhere in the world. It&apos;s a plan, not law. Scope, penalties and whether…</description>
+    </item>
+    <item>
+      <title>🚨 Fake MCP servers are hunting crypto wallets on dev machines Two unrelated cam…</title>
+      <link>https://t.me/Prompt/1478</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1478</guid>
+      <pubDate>Fri, 01 Jan 2027 13:41:55 GMT</pubDate>
+      <description>🚨 Fake MCP servers are hunting crypto wallets on dev machines Two unrelated campaigns slipped 23 poisoned packages onto PyPI and npm in late December, including metamask-mcp, coinbase-mcp and mcp-git-kit. They&apos;re pulled, but machines that installed them are still compromised. Move funds using a clean device and rotate your secrets. MCP servers run with your permissions, so &quot;just a plugin&quot; gets the whole house.</description>
+    </item>
+    <item>
+      <title>🧮 LLM adapters that train without backprop Tikhonov adapters are solved in clos…</title>
+      <link>https://t.me/Prompt/1477</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1477</guid>
+      <pubDate>Fri, 01 Jan 2027 12:06:18 GMT</pubDate>
+      <description>🧮 LLM adapters that train without backprop Tikhonov adapters are solved in closed form from forward passes, cutting peak memory by up to 63% on context internalization tasks.</description>
+    </item>
+    <item>
+      <title>📤 Codex Desktop ships raw Git diffs even with analytics off A tester&apos;s Linux re…</title>
+      <link>https://t.me/Prompt/1476</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1476</guid>
+      <pubDate>Fri, 01 Jan 2027 09:05:18 GMT</pubDate>
+      <description>📤 Codex Desktop ships raw Git diffs even with analytics off A tester&apos;s Linux repro caught fake AWS and GitHub keys in the upload, pulled from files the task never involved.</description>
+    </item>
+    <item>
       <title>🚀 SpaceX&apos;s biggest claims for Grok 5 rest on its own engineering tests The new …</title>
       <link>https://t.me/Prompt/1475</link>
       <guid isPermaLink="true">https://t.me/Prompt/1475</guid>
@@ -117,34 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1458</guid>
       <pubDate>Wed, 30 Dec 2026 11:36:17 GMT</pubDate>
       <description>💸 Broadcom is reportedly lending Oracle the cash to buy Broadcom-built chips The loan runs up to $15.7B for OpenAI&apos;s Jalapeño inference chips, The Information reports , and Oracle would own them and lease them to OpenAI. Oracle had already disclosed a loan that size this month, lender unnamed.</description>
-    </item>
-    <item>
-      <title>📚 Meta planned to buy millions of books, scan them, and shred the originals Uns…</title>
-      <link>https://t.me/Prompt/1457</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1457</guid>
-      <pubDate>Wed, 30 Dec 2026 08:35:17 GMT</pubDate>
-      <description>📚 Meta planned to buy millions of books, scan them, and shred the originals Unsealed court documents show Meta&apos;s &quot;Project Vellum&quot; pivoted from torrented books to a Texas &quot;supersite&quot; meant to scan at least 3 million of them, per 404 Media. Meta told executives…</description>
-    </item>
-    <item>
-      <title>🎙️ Alexandr Wang&apos;s leaked pep talk for humanity is &quot;humans are so stupid&quot; Meta&apos;…</title>
-      <link>https://t.me/Prompt/1456</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1456</guid>
-      <pubDate>Wed, 30 Dec 2026 05:34:17 GMT</pubDate>
-      <description>🎙️ Alexandr Wang&apos;s leaked pep talk for humanity is &quot;humans are so stupid&quot; Meta&apos;s AI chief told founders last summer that AI will beat us at building businesses. He&apos;s apologized on X, calling his language &quot;totally dumb and wrong.&quot;</description>
-    </item>
-    <item>
-      <title>🚨 Someone copied Gemini 4 code out of a Google test environment On Dec. 24 and …</title>
-      <link>https://t.me/Prompt/1455</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1455</guid>
-      <pubDate>Wed, 30 Dec 2026 02:33:17 GMT</pubDate>
-      <description>🚨 Someone copied Gemini 4 code out of a Google test environment On Dec. 24 and 25, an intruder exploited a flaw involving an employee credential, got into a standalone cloud sandbox and took copies of code from versions of Gemini 4 Hydrogen and Carbon. Google&apos;s…</description>
-    </item>
-    <item>
-      <title>🧮 An anonymous account claims a huge chunk of math&apos;s &quot;grand unified theory,&quot; wi…</title>
-      <link>https://t.me/Prompt/1454</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1454</guid>
-      <pubDate>Tue, 29 Dec 2026 23:32:19 GMT</pubDate>
-      <description>🧮 An anonymous account claims a huge chunk of math&apos;s &quot;grand unified theory,&quot; with AI&apos;s help It&apos;s 18 million lines of code posted to GitHub , going after the Langlands program for all general linear groups. That&apos;s the giant bridge between number theory and wave-like automorphic forms. The drop is stamped 12/25/66 to 12/25/26. Exactly 60 years since Langlands dreamed it up over Christmas break.</description>
     </item>
   </channel>
 </rss>
