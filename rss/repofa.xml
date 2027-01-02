@@ -7,6 +7,63 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>R2vpn اینترنت آزاد، پایدار در سخت‌ترین شرایط... توضیحات : 🧠 چندموتوره: Xray · s…</title>
+      <link>https://t.me/repofa/1651</link>
+      <guid isPermaLink="true">https://t.me/repofa/1651</guid>
+      <pubDate>Sat, 02 Jan 2027 13:37:37 GMT</pubDate>
+      <description>R2vpn اینترنت آزاد، پایدار در سخت‌ترین شرایط... توضیحات : 🧠 چندموتوره: Xray · sing-box · WireGuard/WARP · تونل DNS اختصاصی ⚡️ انتخاب هوشمند مسیر: اتصال خودکار به سریع‌ترین و پایدارترین مسیر 🛡 ضد اختلال شدید: پایدار در اینترنت ملی و اختلالات گسترده 🌐 پروتکل‌های مدرن: VLESS · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · WireGuard · SSH · OpenVPN 🔍 اسکن هوشمند نودها: حذف خودکار مسیرهای ناپایدار 🔒 بدون لاگ: حریم خصوصی کامل کاربران 📱 رابط فارسی، سبک و سریع — اندروید ۸ به بالا لینک پروژه در گیت هاب: https://github.com/mwhammadrez/r2vpn دانلود مستقیم: mmdrlx.ir/downloads 🐙 @RepoFA</description>
+    </item>
+    <item>
+      <title>Sni spoof relay iran: شما نیاز به یک کانفیگ ورکر/cdn نیاز دارید. آموزش ساخت کانف…</title>
+      <link>https://t.me/repofa/1650</link>
+      <guid isPermaLink="true">https://t.me/repofa/1650</guid>
+      <pubDate>Sat, 02 Jan 2027 09:33:13 GMT</pubDate>
+      <description>Sni spoof relay iran: شما نیاز به یک کانفیگ ورکر/cdn نیاز دارید. آموزش ساخت کانفیگ ورکر این روش عملا از یه یک سری ip اسکنر هایی که تانل ایران هستن استفاده میکنه. (پس یعنی هنوز اسکنری عمومی برای پیدا کرنن ip منتشر نشده) پس از ساخت کانفیگ ورکر: ip: 185.129.213.244 port:8443 and 443 dialmode: Decoy222.auto.chatgpt.com Decoy222.auto.chess.com و... برای این که بهتر باشه proxy socks روی لوکال 127.0.0.1 رو پورت 10808 راه بندازید. متاسفانه این روش محدود هست و من پترنیها،پارسا ۲۴ ساعت دنبال یک راه امن و متصل هستیم قطعا اگر ip و پایداری رسید منتشر میکنم یا من یا پترنیها.(ولی این مثل اوایل cdn-fronting که ip ها اومد میتونه کمک خیلی زیادی کنه) با تشکر از: @hping3 فقط صبوری کنید و تا وضعیت قطعی پیش بریم سوراخ باز میشه تا اون موقع پروکسی و کانفیگ ها که متصل باشه رو میزارم براتون. @xsfilterrnet 👑</description>
+    </item>
+    <item>
+      <title>برنامه متن‌باز UAC SNI Spoofer برای اتصال به اینترنت آزاد روی اندروید و ویندوز س…</title>
+      <link>https://t.me/repofa/1649</link>
+      <guid isPermaLink="true">https://t.me/repofa/1649</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:55 GMT</pubDate>
+      <description>برنامه متن‌باز UAC SNI Spoofer برای اتصال به اینترنت آزاد روی اندروید و ویندوز ساخته شده و برای شروع نیازی به خرید سرور یا تهیه کانفیگ شخصی نداره. این برنامه چهار موتور اتصال مختلف از جمله Xray و Tor داره و می‌تونه کانفیگ‌ها و بریج‌ها رو به‌صورت خودکار آزمایش کنه. امکان عبور انتخابی برنامه‌ها از VPN و باز کردن مستقیم سایت‌های ایرانی رو هم فراهم می‌کنه. رابط کاربری فارسی داره؛ با این حال نتیجه اتصال به وضعیت شبکه و اپراتور بستگی داره و کارکردش در قطعی فعلی تضمین‌شده نیست. github.com/Floxu1/UAC-SNI-Spoofer-Android 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/UiGJhWsazDiM5O7Uca4pRU5n3_OdNetEq8Lpzzcd4eg2jtrZsXol9v-W0atN_-Kh8zM686RXEkF362TvMOyYlEyhBq83CxQPj1zMGd5pTOI7DUuZLGi2qwvzdJyYurEWTEOV2ZYdaOnLbBUts8nlsoVOVYspWGEn3DYPDWLdwq7BSCkT9nWXVHhgvRTPwRABNfLtv3Ot7Rr5-clTe3v_AMeLMyUhS4Uacx3SYRw1PvL3ITqgIy7BWq4pRN-j_MRd2TiZ97CwRfxh4Koy_LwVyfD9Ey8QOP3Nb3QF1CMljNdN8cHYgWjZfrncQ8Kg0KteXXSgvR0GHTL1Fwuh8PxsRw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>آموزش سریع WhiteDNS 📱 آموزش سریع WhiteDNS (اندروید) ۱. ورود لینک کانفیگ لینک کا…</title>
+      <link>https://t.me/repofa/1647</link>
+      <guid isPermaLink="true">https://t.me/repofa/1647</guid>
+      <pubDate>Sat, 02 Jan 2027 08:42:24 GMT</pubDate>
+      <description>آموزش سریع WhiteDNS 📱 آموزش سریع WhiteDNS (اندروید) ۱. ورود لینک کانفیگ لینک کانفیگ (مثل soar://... یا cottendns://... ) را کپی کنید. در برنامه وارد تب Profiles ← بخش Connection شوید. روی Add + و سپس Import بزنید، لینک را جای‌گذاری (Paste) کرده و Import را بزنید. ۲. افزودن دستی ریزالور در تب Profiles وارد بخش Resolver شوید. روی Add + ← Create بزنید. یک نام وارد کنید، روی Clear بزنید، آدرس ریزالورها را (هر آدرس در یک خط) وارد کرده و Save را بزنید. ۳. ورود ریزالور از فایل در بخش Resolver روی Add + ← Create بزنید و یک نام انتخاب کنید. روی Import file بزنید، فایل ریزالور (مثلاً part_3.txt ) را انتخاب کنید و Save را بزنید. در پایان به تب Connect برگردید و دکمه اتصال را بزنید. 💻 آموزش سریع WhiteDNS (ویندوز) ۱. ورود لینک کانفیگ از منوی سمت چپ وارد Connections شوید. روی Import بزنید، لینک کانفیگ را جای‌گذاری کرده و روی Import کلیک کنید. ۲. افزودن دستی ریزالور از منوی سمت چپ وارد Resolvers شوید. روی New + کلیک کنید، نام پروفایل و آدرس ریزالورها (هر آدرس در یک خط) را وارد کرده و Save را بزنید. ۳. ورود ریزالور از فایل در بخش Resolvers روی Import file کلیک کنید و فایل ریزالور (مثلاً part_3.txt ) را انتخاب کنید. پس از بارگذاری لیست، روی Save کلیک کنید. در پایان وارد Dashboard شوید و روی Connect کلیک کنید. @whitedns ---------- #آموزش #WhiteDNS #Android #Windows</description>
+    </item>
+    <item>
+      <title>اگه گوشی اندرویدی روت‌شده دارید، پروژه Passwall Android بهتون اجازه می‌ده اتصال …</title>
+      <link>https://t.me/repofa/1646</link>
+      <guid isPermaLink="true">https://t.me/repofa/1646</guid>
+      <pubDate>Sat, 02 Jan 2027 08:29:36 GMT</pubDate>
+      <description>اگه گوشی اندرویدی روت‌شده دارید، پروژه Passwall Android بهتون اجازه می‌ده اتصال پروکسی گوشی رو از طریق Hotspot یا USB با لپ‌تاپ و دستگاه‌های دیگه به اشتراک بذارید. این پروژه بر پایه Xray-core توسعه داده شده و امکاناتی مثل مدیریت کانفیگ‌ها، تست سریع‌ترین سرور، تنظیم DNS، مسیریابی ترافیک داخلی و Split Tunneling رو از طریق یک پنل تحت وب ارائه می‌ده. github.com/Incognito-Coder/passwall-android 🐙 @RepoFA</description>
+    </item>
+    <item>
+      <title>اگه دانلود فایل از گیت‌هاب براتون مشکل داره! میتونید از ربات گیتهاب لنز برای دان…</title>
+      <link>https://t.me/repofa/1645</link>
+      <guid isPermaLink="true">https://t.me/repofa/1645</guid>
+      <pubDate>Sat, 02 Jan 2027 07:55:19 GMT</pubDate>
+      <description>اگه دانلود فایل از گیت‌هاب براتون مشکل داره! میتونید از ربات گیتهاب لنز برای دانلود سورس کد و Releaseهای ریپو استفاده کنید 👇🏻 @GitHubLensBot کافیه ربات رو استارت کنید ← «جزئیات مخزن» رو بزنید ← آدرس ریپو رو بفرستید ← «دانلود ریلیز/دانلود مخزن» رو انتخاب کنید.</description>
+    </item>
+    <item>
+      <title>https://t.me/proxy?server=85.133.219.139&amp;port=8443&amp;secret=EERighJJvXrFGRMCIMJdCQ…</title>
+      <link>https://t.me/repofa/1644</link>
+      <guid isPermaLink="true">https://t.me/repofa/1644</guid>
+      <pubDate>Sat, 02 Jan 2027 07:32:01 GMT</pubDate>
+      <description>https://t.me/proxy?server=85.133.219.139&amp;port=8443&amp;secret=EERighJJvXrFGRMCIMJdCQ https://t.me/webproxy?server=yas.goleyasaman.co.uk&amp;secret=ddb3cffe2f7cd93b6b4014e6049c387666 https://t.me/proxy?server=62.60.184.142&amp;port=8880&amp;secret=EERighJJvXrFGRMCIMJdCQ https://t.me/proxy?server=62.60.184.139&amp;port=8880&amp;secret=EERighJJvXrFGRMCIMJdCQ https://t.me/proxy?server=62.60.190.253.suser.ir&amp;port=2020&amp;secret=AAAAAAAAAAAAAAAAAAAAAA== https://t.me/proxy?server=213.207.241.28&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09 https://t.me/proxy?server=62.60.184.133&amp;port=8880&amp;secret=EERighJJvXrFGRMCIMJdCQ https://t.me/proxy?server=85.133.224.133&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09 https://t.me/proxy?server=85.133.224.133&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09 https://t.me/proxy?server=62.60.184.184&amp;port=8880&amp;secret=104462821249bd7ac519130220c25d09 https://t.me/proxy?server=62.60.184.124&amp;port=2096&amp;secret=79e344818749bd7ac519130220c25d09 https://t.me/proxy?server=62.60.184.232&amp;port=8880&amp;secret=104462821249bd7ac519130220c25d09 https://t.me/proxy?server=85.133.219.128&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09 https://t.me/proxy?server=85.133.219.147&amp;port=8443&amp;secret=EERighJJvXrFGRMCIMJdCQ https://t.me/proxy?server=213.207.241.14&amp;port=8443&amp;secret=1603010200010001fc030386e24c3add https://t.me/proxy?server=62.60.190.252.suser.ir&amp;port=2020&amp;secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D https://t.me/proxy?server=85.133.219.137&amp;port=8443&amp;secret=EERighJJvXrFGRMCIMJdCQ https://t.me/proxy?server=85.133.219.139&amp;port=8443&amp;secret=EERighJJvXrFGRMCIMJdCQ https://t.me/proxy?server=85.133.224.133&amp;port=8443&amp;secret=104462821249bd7ac519130220c25d09 https://t.me/proxy?server=62.60.190.253.suser.ir&amp;port=2020&amp;secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D https://t.me/proxy?server=62.60.184.125&amp;port=2083&amp;secret=79e344818749bd7ac519130220c25d09 🐙 @RepoFA</description>
+    </item>
+    <item>
+      <title>اگر پروکسی دارید بفرستید تو کامنت ها :))</title>
+      <link>https://t.me/repofa/1643</link>
+      <guid isPermaLink="true">https://t.me/repofa/1643</guid>
+      <pubDate>Sat, 02 Jan 2027 07:24:29 GMT</pubDate>
+      <description>اگر پروکسی دارید بفرستید تو کامنت ها :))</description>
+    </item>
+    <item>
       <title>یه مخزن داخلی برای اف-دروید که باهاش میتونید برنامه‌های کاربردی اندروید رو راحت …</title>
       <link>https://t.me/repofa/1642</link>
       <guid isPermaLink="true">https://t.me/repofa/1642</guid>
@@ -97,68 +154,6 @@
       <guid isPermaLink="true">https://t.me/repofa/1627</guid>
       <pubDate>Fri, 01 Jan 2027 23:31:42 GMT</pubDate>
       <description>اگر مشکل گیتهاب داشتید از ربات استفاده کنید: 🐙 @GitHubLensBot</description>
-    </item>
-    <item>
-      <title>برنامه TunRay یک کلاینت فوق سریع رایگان و متن‌باز است که با زبان Rust نوشته شده …</title>
-      <link>https://t.me/repofa/1626</link>
-      <guid isPermaLink="true">https://t.me/repofa/1626</guid>
-      <pubDate>Fri, 01 Jan 2027 23:27:04 GMT</pubDate>
-      <description>برنامه TunRay یک کلاینت فوق سریع رایگان و متن‌باز است که با زبان Rust نوشته شده و برای ویندوز، macOS، لینوکس و اندروید در دسترس قرار دارد. این برنامه از لینک‌های اشتراک و کانفیگ‌های آماده پشتیبانی می‌کند و رابط کاربری فارسی دارد. یکی از قابلیت‌های اصلی این برنامه، Smart Scanner است که به‌صورت خودکار روش‌های مختلف اتصال را بررسی می‌کند و می‌تواند WARPهای قابل اتصال Cloudflare و روش Decoy با متد Patterniha را پیدا کند بدون اینکه کاربر نیاز به اضافه کردن دستی سرور یا کانفیگ داشته باشد. https://github.com/Mahan-Imanian/tunray 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Fnd3zwp8307HZrcM6gb73jODSoshBfLVuaLqYbOzJBVrUtp5i-PNHfUmOfNltHeiHYjyjLmJd5aiHk2FxZYqh2kzXnTP5aNPFdsowlg4pHjIZGwFiiuK-NTfmwzyoDtQjMF6dqYm3tljBRse47Eulw4JAqvOuyZzKtjKFVp1fU9FOvJbTIxJzrUDgcuYtoSPcKMUD56YsnH4YgIOsvDbNTnzRC2O5TjWDBSy0lt09alRPLPYP-5kOXlroFgS8cjV0JebJeeAXEOY78ro1zCX04ZAWcTVhcAfzk2B4Lqyf3OBKh19wcXtLjznjYN6HdNP0e1U18upUPOhKhqByaoBqg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اگه برای خودتون یا چند نفر دیگه سرور لینوکسی دارید، پنل مدیریت WhiteDNS بهتون کم…</title>
-      <link>https://t.me/repofa/1624</link>
-      <guid isPermaLink="true">https://t.me/repofa/1624</guid>
-      <pubDate>Fri, 01 Jan 2027 23:14:39 GMT</pubDate>
-      <description>اگه برای خودتون یا چند نفر دیگه سرور لینوکسی دارید، پنل مدیریت WhiteDNS بهتون کمک می‌کنه سرویس‌های تونل DNS رو یک‌جا راه‌اندازی و مدیریت کنید. این پنل از موتورهای Soar، Cotten و MasterDNS پشتیبانی می‌کنه و امکان ساخت حساب کاربری، مدیریت سهمیه و مشاهده آمار ترافیک رو فراهم می‌کنه. برای نصب و استفاده هم مستندات فارسی داره. خود پنل متن‌بازه و روی Ubuntu و Debian قابل اجراست. کارکرد تونل‌ها در زمان قطعی به نوع محدودیت شبکه بستگی داره. github.com/WhiteDNS/Soar-Server 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/wBY29xTRx3qMFTGM1sEcN5tHv74isZdyU4Xg1gMWufG7sTBb6NMNZLONEwcuMl1GA-ZbTZRzlaTJJIc0ttVXS-nzdTGE5z42mZAUBRtT2fosJi8aznIyU4KQ665rFRUsaL2I1Xez8xwTiqn7un6DI4k9p7fqXUl-3VqXab9liTUWRBpw6hAcYuvJtGcxWf2XK6s7LcY1tHcMN2sTxKGiFKHWgduWGKbUVDlO1RY9cBzQ2mI0SOrQUKm9MoDc1QkkPsxUS2RuAiE-kt9Ms_o2PnQ_5qpBLAPfQE1uvQmI7BCWzOcmo3-cUO8vnmtDn5rmwJmYvBf49aflB6TT_Sq4JQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>😄 مفیدترین پروژه‌های دسترسی به اینترنت آزاد همراه با ابزارهای متفرقه: ✅ تانل گو…</title>
-      <link>https://t.me/repofa/1623</link>
-      <guid isPermaLink="true">https://t.me/repofa/1623</guid>
-      <pubDate>Fri, 01 Jan 2027 23:00:06 GMT</pubDate>
-      <description>😄 مفیدترین پروژه‌های دسترسی به اینترنت آزاد همراه با ابزارهای متفرقه: ✅ تانل گوگل به vps ✅ آموزش راه اندازی سرور slipnet ✅ متد Mhr ✅ آموزش تانل به گوگل ✅ متد Flowdrive ✅ قابلیت های Mahsang ✅ رادار وضعیت فیلترنت ✅ پروژه پیام رسان داخلی(شخصی) ✅ اپ فیلم و سریال(رایگان) ✅ انتقال فایل ها(داخلی) ✅ گوگل درایو(داخلی) ✅ متد Mhr و توضیحات ✅ آموزش متد Goose ✅ جلسه آنلاین با نت داخلی ✅ کانال های تلگرامی داخلی ✅ آموزش Mhr-Cfw ✅ سایت رایگان فیلم و سریال ✅ پروژه vps ✅ اخطار cloudflare ✅ روش thefeed ✅ وایت دی ان اس ✅ پروژه های Azizi ✅ جادی(g2ray) ✅ تانل با Cpanel ✅ پروژه Mitm ✅ اپ tunnelx ✅ شیر و خورشید ✅ سرور less ✅ روش تانل بله ✅ نتورک چکر ✅ همه sni spoof ✅ لینک ساب های متصل ✅ گروه ها ✅ پروژه نهان ✅ جام جهانی ✅ آموزش پنل zeus ✅ پروژه psg ✅ فرگمنت ✅ کاوه ✅ اینترا(یوتوب بدون تبلیغ) ✅ پروژه وارپ(بنی) ✅ پروژه oblivion ✅ تمام روش های dns ✅ بهترین سایت آرشیو قطعی ✅ اپ و روش های کلودفلر ✅ امنیت ip شما (تقریبی) ✅ سارتو اخبار زمان ملی لیست بروز میشود 🍿 @xsfilterrnet 🙂</description>
-    </item>
-    <item>
-      <title>پروژهٔ MoaV برای راحت‌تر کردن راه‌اندازی چند روش اتصال به اینترنت آزاد روی یه سر…</title>
-      <link>https://t.me/repofa/1622</link>
-      <guid isPermaLink="true">https://t.me/repofa/1622</guid>
-      <pubDate>Fri, 01 Jan 2027 22:55:30 GMT</pubDate>
-      <description>پروژهٔ MoaV برای راحت‌تر کردن راه‌اندازی چند روش اتصال به اینترنت آزاد روی یه سرور شخصی ساخته شده. این مجموعهٔ متن‌باز از پروتکل‌هایی مثل WireGuard، Xray و تونل‌های DNS پشتیبانی می‌کنه و امکان مدیریت کاربران و تولید تنظیمات اتصال رو فراهم می‌کنه. به سرور و مسیر ارتباطی قابل استفاده نیاز داره و در قطعی کامل تضمینی برای اتصال وجود نداره. github.com/MotherofallVPNs/MoaV 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fM7rqmFAF8D33cxYKLhoNkvhsRSBPnkUM86EAi-025WUJQ5QFEQN6YH33G3OG97AKXx8EL6nFh7neL6gsyhRKhc30IIR_4itlxcuay1p2pyX7gElvc-I0dLw_xbyhIFtyrc-wwPA0Wdoaxnqa33dLSbS6lbw-W-X3F8uzjbFWIZb1sScagJCYLymzSs_bhEycbNBQNSFaGB4GsVS6t3DXFSIbMYZHbMnnNXz2zUESOj8jgJb5_I_-r4V1uKGkL2Vs7HPzloVvik3C1pSj31fVVhjHzqQjplmB0PfYSAU2cFt8etT5lS5cPqdaSnZPpgRhftrrzR7bSNQbywYO3vUxA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>قطع اینترنت فقط دسترسی به چند سایت رو نمی‌گیره؛ ارتباط، آموزش و کار مردم هم مختل…</title>
-      <link>https://t.me/repofa/1621</link>
-      <guid isPermaLink="true">https://t.me/repofa/1621</guid>
-      <pubDate>Fri, 01 Jan 2027 22:47:22 GMT</pubDate>
-      <description>قطع اینترنت فقط دسترسی به چند سایت رو نمی‌گیره؛ ارتباط، آموزش و کار مردم هم مختل می‌شه. این فهرست متن‌باز مجموعه‌ای از ابزارها و پروتکل‌های ارتباطی برای شبکه‌های محدود و شرایط قطع ارتباطه؛ از پیام‌رسان‌های محلی تا ارتباط رادیویی. تفاوت ابزارهای حفظ حریم خصوصی، عبور از محدودیت و ارتباط بدون زیرساخت رو توضیح می‌ده. بعضی ابزارها آزمایشی هستن؛ توضیحات هر مورد رو قبل از استفاده بخونید. github.com/gdamdam/awesome-resilient-communication 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/UDWXNYb6qg9mInJ4SXganuHMS6gTrJZJTV30RcHImCIkW-FaMZTHSMvZH4b4vzLEycV80TEoErsupqNjOlNpkVqxbuiOinLsrL-yTkFDDq0ZC8huaK3kMFi7jHzbWSPl3fV3GePUVrkeJbWwiBqSvZf4KYNwUKJPB2diHJyFjrGuon5KRSJF4y4x6EXX-bLUXbALCVy6T6REMCvXBq-B7Niu7v_sh_KFwrdXHTK_lKmkLP1IVn3eerp1Sh3NqMQoDrnwjkqCjFLGVf0wecdhQ0bAJFXdPUiQ9k9QUvpD9iC6V-iWsxQVvL7_RiBBQ1a1R_FNywozi-De5sxOB6ib8Q.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>برنامهٔ متن‌باز SlipNet چند روش تونل DNS مثل DNSTT، VayDNS و Slipstream رو در اخ…</title>
-      <link>https://t.me/repofa/1620</link>
-      <guid isPermaLink="true">https://t.me/repofa/1620</guid>
-      <pubDate>Fri, 01 Jan 2027 22:46:29 GMT</pubDate>
-      <description>برنامهٔ متن‌باز SlipNet چند روش تونل DNS مثل DNSTT، VayDNS و Slipstream رو در اختیار کاربر می‌ذاره. این روش‌ها برای شبکه‌هایی طراحی شدن که دسترسی به اینترنت آزاد محدود شده ولی هنوز بخشی از ارتباط DNS برقرار هست. برنامه راهنمای فارسی داره و نسخهٔ اندروید و کلاینت خط فرمان هم ارائه می‌کنه. برای استفاده، کانفیگ معتبر لازمه و کیفیت اتصال به شرایط شبکه بستگی داره. github.com/anonvector/SlipNet 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/asLxLuFkYWtTkodCzsklx4gLol78POphpP7DAERoc23iXnBtVQ822c1xId6NSionYpQPl4h7WAkV-BZslFFDLR-AGlUwexVjgYBzCvZ8WpvEneA3XgyUxZUPjRVubkINlBE8WPKyAVF1A3rUX6FoiZ5hBU7WBGYfk29oWnAGJT87rkruL9NwhoDc_ERi52iIWp-9FMQeUroz2SklSIyXVFZWcIBdNrNWRRxUsKz7JY15a1CXS1BETCSqQhqw49OC37g-67BRwCaxhFb9Zj2FViITEx7ksAtoDeP3vDK-qfRKTDlUr2W-BhBg6mcDnwTK_fycGO9CcY8rQ-RUcAChFw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>درکنارتون هستیم تو هر شرایطی... 🫡 ❤️ 🐙 @RepoFA</title>
-      <link>https://t.me/repofa/1619</link>
-      <guid isPermaLink="true">https://t.me/repofa/1619</guid>
-      <pubDate>Fri, 01 Jan 2027 22:44:13 GMT</pubDate>
-      <description>درکنارتون هستیم تو هر شرایطی... 🫡 ❤️ 🐙 @RepoFA</description>
-    </item>
-    <item>
-      <title>در شرایط محدودیت شدید اینترنت، اگه هنوز درخواست‌های DNS از شبکه عبور کنن، تونل‌ه…</title>
-      <link>https://t.me/repofa/1618</link>
-      <guid isPermaLink="true">https://t.me/repofa/1618</guid>
-      <pubDate>Fri, 01 Jan 2027 22:11:50 GMT</pubDate>
-      <description>در شرایط محدودیت شدید اینترنت، اگه هنوز درخواست‌های DNS از شبکه عبور کنن، تونل‌های DNS ممکنه یکی از راه‌های دسترسی باشن. ابزار متن‌باز DNSTM برای مدیریت سرورهای این نوع تونل روی لینوکس ساخته شده و امکان مدیریت DNSTT و Slipstream رو فراهم می‌کنه. راهنمای فارسی هم داره. به سرور و دامنه نیاز دارید و در قطعی کامل اینترنت تضمینی برای اتصال وجود نداره. github.com/net2share/dnstm 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/leWydwgNajy186_VQzFNFYehBsvKeZkZ7NNhp2oZtOym8d0Wx8676eKRgm4Vz3N08A6pJlSieqsFITBVt71PWyWoGPBvVXENJ6nwod97jHh8c2iJJxRr6FbkmEwmbJqq0YIyi7S4emZzYbm4DL99csqM026eP8pKjeNS_TOL4rViBlohUjKkp-ibJIYa1Hu9KnchBLOIIGIyRm2o1nAuGwVgADAbPTMnGBe8QHWXlCKpoadTCJlnR0dgOO_YzYJods_m1KBkZTuuDYhHDnI4qCGGKSAPlHJHZZqbRBahbKjjMKLtZxKw7CwJZx9sAVYPIKtm2FL5MfNrmRNQzqTvRA.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

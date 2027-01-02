@@ -7,6 +7,62 @@
     <description>分享 科技、AI、数码、互联网及前沿资讯，分享见闻与实用内容。 📌 群规 • 文明交流，理性讨论 • 禁止刷屏、广告推广、恶意引流 • 禁止黑产、色情、赌博等违规内容 • 禁止宗教政治、键政、人身攻击及恶意争吵 • 违规内容将被删除，严重者移出 📮 科技圈投稿： @zaihuabot 🛠 侵权｜申诉｜客服： @BiuAsstBot 📡 备用频道： @zaihuatg 🤝 广告合作： @zaihua_ad_bot</description>
     <language>zh</language>
     <item>
+      <title>开发者发布 TrollStore3 安装器，支持 iOS 26.4 至 26.7.5 开发者 Huy Nguyen（34306）1 月 2 日发布 TrollS…</title>
+      <link>https://t.me/zaihuapd/46162</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46162</guid>
+      <pubDate>Sat, 02 Jan 2027 13:22:55 GMT</pubDate>
+      <description>开发者发布 TrollStore3 安装器，支持 iOS 26.4 至 26.7.5 开发者 Huy Nguyen（34306）1 月 2 日发布 TrollStore3 设备端安装器，称支持 iOS 26.4 至 26.7.5 全部设备。该工具只需侧载一个应用和一份临时配置描述文件，之后无需电脑即可完成安装。 项目说明称，该描述文件仅用于关闭相机；iOS 26.0 至 26.3.1 会触发崩溃，iOS 27 及更高版本已由苹果修复。发布者提供的直接安装链接可能随机失效。 Huy Nguyen | GitHub 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 将更新隐私政策，正式引入特定情形下的实名与人脸验证，并降低向执法部门共享数据的门槛 Anthropic 将于 2026 年 7 月 8…</title>
+      <link>https://t.me/zaihuapd/46161</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46161</guid>
+      <pubDate>Sat, 02 Jan 2027 11:48:51 GMT</pubDate>
+      <description>🤖 Anthropic 将更新隐私政策，正式引入特定情形下的实名与人脸验证，并降低向执法部门共享数据的门槛 Anthropic 将于 2026 年 7 月 8 日更新隐私政策，正式明确在检测到滥用、违规或疑似未成年等情形时，对 Claude 个人用户引入实名和人脸验证。该验证流程此前已于 2026 年 4 月向部分用户推出，此次更新是将规则正式写入隐私政策。用户在需要时需通过 Persona 平台上传证件和自拍完成验证。 新规还将数据披露标准从“法律强制要求”改为基于“诚信信念”（good faith…</description>
+    </item>
+    <item>
+      <title>🤖 Anthropic 承认无意中将用户的聊天标题与位置数据共享给反欺诈供应商 Sift Anthropic 近日更新官方支持页面，承认无意中错误将用户的聊天…</title>
+      <link>https://t.me/zaihuapd/46160</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46160</guid>
+      <pubDate>Sat, 02 Jan 2027 11:28:44 GMT</pubDate>
+      <description>🤖 Anthropic 承认无意中将用户的聊天标题与位置数据共享给反欺诈供应商 Sift Anthropic 近日更新官方支持页面，承认无意中错误将用户的聊天、项目及 Artifacts 标题发送给了用于检测虚假账户与欺诈的外部供应商 Sift，并在部分情况下共享了移动设备位置数据。公司表示“Sift 不需要这些数据，我们本不应发送”，目前正在修复该问题，并正与 Sift 合作从其系统中删除相关数据。 受影响范围包括 Claude 网页版和桌面版（2024 年 6 月至 2026 年 12 月）、Claude…</description>
+    </item>
+    <item>
+      <title>报告称 ChatGPT 桌面版关闭隐私开关仍上传代码，单次最多 1 MiB Mooth 12 月 31 日的报告称，ChatGPT 桌面版在关闭训练和遥测开关后…</title>
+      <link>https://t.me/zaihuapd/46157</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46157</guid>
+      <pubDate>Sat, 02 Jan 2027 10:47:32 GMT</pubDate>
+      <description>报告称 ChatGPT 桌面版关闭隐私开关仍上传代码，单次最多 1 MiB Mooth 12 月 31 日的报告称，ChatGPT 桌面版在关闭训练和遥测开关后，仍会把本地仓库的代码改动以明文上传，单次最多 1 MiB；在 macOS 版 26.1218.102019 上只发一句“hi”也会触发。 该报告基于反编译和虚拟机抓包：事件名 codex_turn_diff_event，上传未提交改动和未被 .gitignore 排除的文件，不做敏感信息过滤。作者建议敏感仓库改用命令行版。 Mooth 🌸 …</description>
+    </item>
+    <item>
+      <title>💬 微信灰度测试聊天记录云备份？腾讯客服：目前暂无该功能 有消息称，微信近期开始灰度测试聊天记录云备份功能。12 月 30 日，新京报记者咨询腾讯客服后获悉，…</title>
+      <link>https://t.me/zaihuapd/46156</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46156</guid>
+      <pubDate>Sat, 02 Jan 2027 10:00:00 GMT</pubDate>
+      <description>💬 微信灰度测试聊天记录云备份？腾讯客服：目前暂无该功能 有消息称，微信近期开始灰度测试聊天记录云备份功能。12 月 30 日，新京报记者咨询腾讯客服后获悉，目前微信暂无该功能，具体以实际使用和微信官网公告为准。 新浪科技 更：腾讯客服回应，微信部分设备正小范围测试聊天记录同步至个人iCloud，数据存放在用户云空间，非微信云端存储。 🌸 科技圈· 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>中国发布电子产品信息清除强制性国标，2027年实施 中央网信办发布 GB 46864-2025《数据安全技术 电子产品信息清除技术要求》强制性国家标准，将于 2…</title>
+      <link>https://t.me/zaihuapd/46155</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46155</guid>
+      <pubDate>Sat, 02 Jan 2027 09:24:48 GMT</pubDate>
+      <description>中国发布电子产品信息清除强制性国标，2027年实施 中央网信办发布 GB 46864-2025《数据安全技术 电子产品信息清除技术要求》强制性国家标准，将于 2027 年 1 月 1 日起施行。 标准规定电子产品应内置信息清除功能，无法开发的需提供外部清除工具或免费清除服务。回收经营者必须对二手电子产品进行信息清除并验证效果，未清除用户数据的产品禁止再销售和运输出境。据统计，十四五期间我国手机闲置总量达 60 亿部，但仅 10% 进入二手交易平台，主要原因是消费者担忧信息泄露风险。 中央网信办 🍀 在花频道…</description>
+    </item>
+    <item>
+      <title>开源项目 iOSmony 让 iPhone 运行 HarmonyOS 7，已在 iPhone 18 Pro 上启动鸿蒙桌面。 开发者 ZONGRUICHD-Rd…</title>
+      <link>https://t.me/zaihuapd/46154</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46154</guid>
+      <pubDate>Sat, 02 Jan 2027 08:26:26 GMT</pubDate>
+      <description>开源项目 iOSmony 让 iPhone 运行 HarmonyOS 7，已在 iPhone 18 Pro 上启动鸿蒙桌面。 开发者 ZONGRUICHD-Rd 近日发布开源项目 iOSmony（原名 iDroidmony），通过 Linux 虚拟机、JIT 和 Metal 图形转换技术，在 iPhone 上运行华为 Pura 70 Pro+ 的 HarmonyOS 7 固件，无需刷机。 据项目介绍，早期版本已在运行 iOS 27.3 的 iPhone 18 Pro 上成功进入鸿蒙桌面。最新 0.2.3 版本将空闲时的 CPU 占用降低约一半，并修复浏览器闪退及桌面卡死问题，但相关改进目前仅在 M4 Mac 上的虚拟 iPhone 中完成验证。 该项目采用 AGPL-3.0 开源协议，目前仍存在卡顿、发热等问题，暂不支持通话、短信、NFC 及华为应用市场下载功能。 GitHub via 凪丨なぎ Nagi 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
+      <title>小米开启 1 月超级服务周，104 款手机换电池 8 折、47.2 元起 小米 1 月 1 日开启 1 月超级服务周，104 款手机电池更换享 8 折，最低 4…</title>
+      <link>https://t.me/zaihuapd/46153</link>
+      <guid isPermaLink="true">https://t.me/zaihuapd/46153</guid>
+      <pubDate>Sat, 02 Jan 2027 07:39:00 GMT</pubDate>
+      <description>小米开启 1 月超级服务周，104 款手机换电池 8 折、47.2 元起 小米 1 月 1 日开启 1 月超级服务周，104 款手机电池更换享 8 折，最低 47.2 元，采用官方原厂配件，活动持续至 1 月 7 日 23:59。小米提醒，部分机型可能因需求量大出现电池库存紧张，建议提前联系服务门店确认。 同期，MiCare、碎屏保、延长保等官方保障服务全场 5 折起，持续至 2 月 13 日；空调、电视、冰箱等家电以旧换新至高补贴 420 元；小米、REDMI 笔记本深度清洁保养 49.5 元。 快科技 🌸 科技圈 · 茶馆 · 投稿</description>
+    </item>
+    <item>
       <title>三部门发布小程序平台合规指引，每六个月至少核验经营者信息一次 市场监管总局办公厅、税务总局办公厅、国家网信办秘书局 12 月 31 日印发《网络交易小程序平台合…</title>
       <link>https://t.me/zaihuapd/46152</link>
       <guid isPermaLink="true">https://t.me/zaihuapd/46152</guid>
@@ -89,62 +145,6 @@
       <guid isPermaLink="true">https://t.me/zaihuapd/46140</guid>
       <pubDate>Fri, 01 Jan 2027 03:23:05 GMT</pubDate>
       <description>🤖 Claude 桌面版被曝内置检查模块，离线测试执行 153 次系统查询，收集一切的硬件身份识别信息 Anthropic 的 Claude Desktop 内置 Umber Finch 设备检查模块，在 Windows 版离线测试中执行 153 次系统查询，生成含 136 个字段的报告。收集一切的设备硬件身份识别信息。 包括列出系统语言与时区、设备唯一标识、硬件、代理与监听端口、键鼠操作、安全启动与 TPM 状态、虚拟机特征等。还会检测 7890 端口即是否使用 Clash 等代理内核。Claude…</description>
-    </item>
-    <item>
-      <title>报告称 ChatGPT 桌面版关闭隐私开关仍上传代码，单次最多 1 MiB Mooth 12 月 31 日的报告称，ChatGPT 桌面版在关闭训练和遥测开关后…</title>
-      <link>https://t.me/zaihuapd/46139</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46139</guid>
-      <pubDate>Fri, 01 Jan 2027 01:59:19 GMT</pubDate>
-      <description>报告称 ChatGPT 桌面版关闭隐私开关仍上传代码，单次最多 1 MiB Mooth 12 月 31 日的报告称，ChatGPT 桌面版在关闭训练和遥测开关后，仍会把本地仓库的代码改动以明文上传，单次最多 1 MiB；在 macOS 版 26.1218.102019 上只发一句“hi”也会触发。 该报告基于反编译和虚拟机抓包：事件名 codex_turn_diff_event，上传未提交改动和未被 .gitignore 排除的文件，不做敏感信息过滤。作者建议敏感仓库改用命令行版。 Mooth 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>🤖 马斯克称新 Grok 模型部分基准超过所有公开前沿模型，命名为 Grok 5 马斯克 12 月 31 日在 X 上称，新的 Grok 模型在部分真实的特斯…</title>
-      <link>https://t.me/zaihuapd/46138</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46138</guid>
-      <pubDate>Fri, 01 Jan 2027 01:11:45 GMT</pubDate>
-      <description>🤖 马斯克称新 Grok 模型部分基准超过所有公开前沿模型，命名为 Grok 5 马斯克 12 月 31 日在 X 上称，新的 Grok 模型在部分真实的特斯拉、SpaceX 工程基准测试上已超过所有公开发布的前沿模型，而且还在继续变好。他表示，把它叫作 Grok 5 是合理的。 他同时称，Grok 5 测试版已向少数用户开放，用于收集还有哪些粗糙之处需要处理的反馈；他没有公布具体的基准名称和测试成绩。 Elon Musk 🌸 科技圈· 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>愿大家新的一年，眼里有光，心里有梦，身边有爱。 🌸 科技圈 · 茶馆 · 投稿</title>
-      <link>https://t.me/zaihuapd/46136</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46136</guid>
-      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
-      <description>愿大家新的一年，眼里有光，心里有梦，身边有爱。 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>距离 2025 年结束还有 10 天，大家 2025 年的目标 🎯 完成的怎么样了？</title>
-      <link>https://t.me/zaihuapd/46135</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46135</guid>
-      <pubDate>Thu, 31 Dec 2026 13:00:00 GMT</pubDate>
-      <description>距离 2025 年结束还有 10 天，大家 2025 年的目标 🎯 完成的怎么样了？</description>
-    </item>
-    <item>
-      <title>多家手机厂商年末下调中高端机型价格，最高降 1000 元 12 月 31 日，华为下调 Mate 90 系列价格：Mate 90 和 Mate 90 Pro 均…</title>
-      <link>https://t.me/zaihuapd/46134</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46134</guid>
-      <pubDate>Thu, 31 Dec 2026 12:30:01 GMT</pubDate>
-      <description>多家手机厂商年末下调中高端机型价格，最高降 1000 元 12 月 31 日，华为下调 Mate 90 系列价格：Mate 90 和 Mate 90 Pro 均降 500 元，Pro Max 降 800 元，典藏版降 1000 元。小米 17 Ultra 起售价降至 6999 元，降 1000 元。 OPPO 称将于 2027 年 1 月 1 日调整 Find X10、Reno17 等机型价格，最高降 600 元；vivo 机型降价主要来自平台补贴和优惠券叠加。手机购新补贴退出后，厂商正通过自主降价和渠道优惠承接换机需求。 第一财经 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>京东物流推出“京小仓”一站式个人仓储服务，已率先落地北京 京东物流 12 月 31 日正式推出“京小仓”服务，称其为行业首个一站式个人仓储物流解决方案，可为消费…</title>
-      <link>https://t.me/zaihuapd/46133</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46133</guid>
-      <pubDate>Thu, 31 Dec 2026 10:41:30 GMT</pubDate>
-      <description>京东物流推出“京小仓”一站式个人仓储服务，已率先落地北京 京东物流 12 月 31 日正式推出“京小仓”服务，称其为行业首个一站式个人仓储物流解决方案，可为消费者提供装修物品暂存、搬家存储、换季收纳存放、毕业寄存、闲置保管、运动装备存放等场景的短期仓储、物品管理和寄递服务，帮助消费者释放居家空间。 目前该服务已率先在北京开放，仓储及配送服务覆盖北京及华北地区多个重点城市。 第一财经 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>英国机构研究称小麦、胡萝卜等部分关键营养素 60 年流失 20%–50% 英国《独立报》报道，Deep Science Ventures 的研究称，与 60 年…</title>
-      <link>https://t.me/zaihuapd/46132</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46132</guid>
-      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
-      <description>英国机构研究称小麦、胡萝卜等部分关键营养素 60 年流失 20%–50% 英国《独立报》报道，Deep Science Ventures 的研究称，与 60 年前相比，谷物、面包、胡萝卜、苹果和豌豆的几种关键营养素减少 20%–50%。如今要吃两倍的果蔬，才能获得同等水平的钾、镁、铜等矿物质。 研究将原因归于土壤质量下降，以及长期追求高产的育种和耕作方式。上世纪 60 年代以来，谷物单产增长 215%，但同期推出的面包小麦品种中，锌含量达到建议目标的不足三分之一。 The Independent 🌸 科技圈 · 茶馆 · 投稿</description>
-    </item>
-    <item>
-      <title>微软向 Win11 用户征集意见：若只能改一处，最希望变什么？ ​12 月 31 日，微软在“反馈中心”上线特别任务，向 Windows Insider 成员公…</title>
-      <link>https://t.me/zaihuapd/46131</link>
-      <guid isPermaLink="true">https://t.me/zaihuapd/46131</guid>
-      <pubDate>Thu, 31 Dec 2026 09:30:00 GMT</pubDate>
-      <description>微软向 Win11 用户征集意见：若只能改一处，最希望变什么？ ​12 月 31 日，微软在“反馈中心”上线特别任务，向 Windows Insider 成员公开征集新一年的改进建议。此次任务不再要求按步骤测试功能，而是直接发问“如果你只能改进一件事，你会选择什么”，鼓励用户反馈日常痛点与功能需求。 ​目前，Windows Insider 成员登录反馈中心后，可在“任务”栏中找到名为 你希望改进 Windows 的哪一点？ 的入口提交建议。在即将过去的 2026 年，微软已陆续恢复了可移动任务栏等呼声较高的功能，此次开放式征集也意在延续这一“听劝”路线。 Windows Latest 🌸 科技圈 · 茶馆 · 投稿</description>
     </item>
   </channel>
 </rss>

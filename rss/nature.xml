@@ -7,6 +7,20 @@
     <description>Nature journal updates</description>
     <language>en</language>
     <item>
+      <title>Amusing Sifakas in Madagascar.</title>
+      <link>https://t.me/nature/21076</link>
+      <guid isPermaLink="true">https://t.me/nature/21076</guid>
+      <pubDate>Sat, 02 Jan 2027 11:28:12 GMT</pubDate>
+      <description>Amusing Sifakas in Madagascar.</description>
+    </item>
+    <item>
+      <title>Snow Leopard.</title>
+      <link>https://t.me/nature/21075</link>
+      <guid isPermaLink="true">https://t.me/nature/21075</guid>
+      <pubDate>Sat, 02 Jan 2027 08:26:03 GMT</pubDate>
+      <description>Snow Leopard.</description>
+    </item>
+    <item>
       <title>Good musical morning.</title>
       <link>https://t.me/nature/21074</link>
       <guid isPermaLink="true">https://t.me/nature/21074</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/nature/21057</guid>
       <pubDate>Wed, 30 Dec 2026 15:34:06 GMT</pubDate>
       <description>This is how the dragon fruit—pitaya—grows.</description>
-    </item>
-    <item>
-      <title>A successful siege.</title>
-      <link>https://t.me/nature/21056</link>
-      <guid isPermaLink="true">https://t.me/nature/21056</guid>
-      <pubDate>Wed, 30 Dec 2026 13:39:01 GMT</pubDate>
-      <description>A successful siege.</description>
-    </item>
-    <item>
-      <title>Very smart dog.</title>
-      <link>https://t.me/nature/21055</link>
-      <guid isPermaLink="true">https://t.me/nature/21055</guid>
-      <pubDate>Wed, 30 Dec 2026 11:35:07 GMT</pubDate>
-      <description>Very smart dog.</description>
     </item>
   </channel>
 </rss>

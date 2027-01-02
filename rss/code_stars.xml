@@ -6,21 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/code_stars.xml" rel="self" type="application/rss+xml"/>
     <description>Track GitHub repos gaining stars in real time. Discover trending projects in AI, Python, JavaScript, React, and DevOps before they go viral. Updated hourly.</description>
     <language>en</language>
-    <item>
-      <title>constantterm/gln Language: Lean Total stars: 2042 #lean</title>
-      <link>https://t.me/code_stars/16878</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16878</guid>
-      <pubDate>Wed, 30 Dec 2026 13:16:55 GMT</pubDate>
-      <description>constantterm/gln Language: Lean Total stars: 2042 #lean</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tA7XZJXb5K7rnFGHzWgSwmwIFbZQX0DGy1cKXXpb4XgJiUKZfOk16TXszqd3gQdKI4-ysA3cGFJ4mRbZrhBaQoXa36SYNvzoTUHvHB4v4belWbIy-GsI2Li6Jw08l5iexPK4fUdNCiLYiD8mvLb03lv-SyXKp_ikchLqteiQ5Q8lvcCFsTVPH7V8Ikz4OLSQg2vV7pfpLZT8Yz5pe5seX2LXPdfUKauRtBtVmBUl9Lt31RYWip4kbOar8RZ92VNPeeuZhaj0hfxYQ4rMyVpRLYsdKxUSv6bnMVZQZBFhuxNh9_7Ecv1GmhJNUPvkrBlvEn-FYyteCkKea3s__4tGnw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>zuhairhalawa/idorbite Static scanner that flags sibling-handler authorization ga…</title>
-      <link>https://t.me/code_stars/16877</link>
-      <guid isPermaLink="true">https://t.me/code_stars/16877</guid>
-      <pubDate>Wed, 30 Dec 2026 06:17:06 GMT</pubDate>
-      <description>zuhairhalawa/idorbite Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backends — finds handlers missing the check their siblings have. Language: TypeScript Total stars: 2666 #typescript #apisecurity , #appsec , #bola , #brokenaccesscontrol , #idor , #nestjs , #nextjs , #sast , #security , #staticanalysis , #typescript , #vulnerabilityscanner</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ftOC6JzWMHpS10s_5JyQo0hLOS9NjMFYQ5IcuVxL4z5JNAqNCVLWG0ZRUnCMUrItTDeuDNy5PQWpxlW9hOD7mSsggeEZP8qXe9LPpVUVYx-eB3izDqv5w1t5pzbqe_XXdmVOOPvNIXMHMzoNMGxPBQC7vIMzqWOTDk8DFAyVUzoW_dVyez0JxAZUqpE422kOPtIOiEJoQ4keUi3nhsBXZXdBTqzZGxdbzEIHTgpoh-xIxrazp9PBIIFiigAqq9QIbHgPfRDNp1bBVRI6de8TLnkYljnTEiark9h2dork7qtEtosw6F4fZFwlAaiu8qnEPa9nHFDXHLF2oJDA08qSug.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>

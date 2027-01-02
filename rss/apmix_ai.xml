@@ -50,12 +50,5 @@
       <pubDate>Wed, 30 Dec 2026 18:22:28 GMT</pubDate>
       <description>Gemini 4 Neon, GPT 6.3 Astra or Claude Opus 5.6: which is the best model right now? 👀 It depends on the task. You can plan with one, write code with another, and read long files with the third. On apmix, all three are in the Max plan ($29.99 a month) on one API key. You switch by changing the model name, and one monthly token allowance covers all of them. Which model do you use most for coding this month? https://apmix.ai/pricing</description>
     </item>
-    <item>
-      <title>Google is changing Gemini 4 API caching on January 12, 2027. Cache writes on all…</title>
-      <link>https://t.me/apmix_ai/144</link>
-      <guid isPermaLink="true">https://t.me/apmix_ai/144</guid>
-      <pubDate>Wed, 30 Dec 2026 09:14:58 GMT</pubDate>
-      <description>Google is changing Gemini 4 API caching on January 12, 2027. Cache writes on all Gemini 4 models will cost 1.25x the normal input price. 📅 In exchange, cached reads get a default minimum 5-minute lifetime at the 95% discount. You can opt out of cache writes before the change. On apmix, input, cached input and output tokens all count the same for a given model, so there is no separate cache bill to track. Gemini 4 Hydrogen is on Pro from $14.99/mo (3.5x, 57.1M tokens a month, 1M context). https://apmix.ai/pricing</description>
-    </item>
   </channel>
 </rss>

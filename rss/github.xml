@@ -7,6 +7,22 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>GramFuzz — это платформа для динамического тестирования безопасности приложений …</title>
+      <link>https://t.me/github/12170</link>
+      <guid isPermaLink="true">https://t.me/github/12170</guid>
+      <pubDate>Sat, 02 Jan 2027 11:32:11 GMT</pubDate>
+      <description>GramFuzz — это платформа для динамического тестирования безопасности приложений (Dynamic Application Security Testing, DAST), созданная специально для экосистемы Telegram — ботов, встроенных клавиатур и мини-приложений Telegram (TMA). Она сочетает в себе автоматизированный фаззинг с реалистичным моделированием действий пользователя для выявления логических ошибок, проблем с авторизацией и уязвимостей сторонних API до того, как это сделают злоумышленники. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/ESV-9mPZQxOyIFqL1i4JiBICcXPtUTuIkEwPMA_SvMqp1IRr0WnIJesJKbgq-VmG5OobJ5VO-U3w63TYT1iWnHp1ulRH8OFm7Ifwlyb-xxQPbXztkHnHdIZdjGdhlzaEUI_EcQb-XePCv0mcdmEhbam4dcJbITCDVunih2KgsOJvrhSdLJdsn6GZ1FrBu41JWWwMAVaUAOfMuVfCHZ0QrnlYCUVwNalIUgdXeolv3iWjciaiMCKhsTJ3Ty2APdUi6Efg05o7V9ZW9uK3jM6LCSWmETFE-fSn9wXQRiC0E-0SPuS5FJf8WHS7PQUBOPoq7N_YuJ6MrFLWUvppV1LASA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Glinko — это локальный монитор для небольшого парка серверов, примерно 3–30 серв…</title>
+      <link>https://t.me/github/12169</link>
+      <guid isPermaLink="true">https://t.me/github/12169</guid>
+      <pubDate>Sat, 02 Jan 2027 08:30:18 GMT</pubDate>
+      <description>Glinko — это локальный монитор для небольшого парка серверов, примерно 3–30 серверов : Linux, Windows, macOS, FreeBSD и OpenBSD. Он считывает через SSH все, что ему нужно: неудачные и успешные попытки входа, хэши критически важных файлов, запущенные службы, основные показатели — и отображает все это на одной спокойной панели управления с информацией об инцидентах и оповещениями. На серверах ничего не устанавливается. Все работает на вашем компьютере или собственном сервере; никакие данные не отправляются в Altumptic. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/FZuE2eZEl0CixcSiYEodkpp4915u-Fa4IbytCsySO4LtbSr8RsZ4g8NNRP7Nn4pW0f8DqJHEzJRZ4IzrYYlCTJg1ZGLv3MBjh1Zps9LJahm2-MVSNoF6vltNoIny_XVPnUXAkfMn8Y6bgcQGrNvIo0KjcMlhh2M3PNfthtkCJSKhXCaac0hrD0RBe7bN0t4ZqJfD36804qZN2CPtjrqx7BvwJu1QgyHwh35gSoW22Ha5gOp5jl_EY_R9jUImHhuGwMACVFwvC0niLCIKPLXRlNuHwQu7TTl-bfI9pLc5XrIM6k10vV-OZ9Qqvg6cWY_iVOYKwBPwRWekjkkQCRZQ_Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Terrako выполняет дизассемблирование, строит графы потока управления, декомпилир…</title>
       <link>https://t.me/github/12168</link>
       <guid isPermaLink="true">https://t.me/github/12168</guid>
@@ -52,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12163</guid>
       <pubDate>Fri, 01 Jan 2027 11:31:14 GMT</pubDate>
       <description>PhoeCord — лучший нативный загрузчик модов нового поколения для Discord @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/nDJ1MJNUHUGQqCKwS9dTn8HIE_hdcGadyEmHKZhwDjX8dOdqXEaS2wOvoqz3FZRMX7KLP6c9aVJrHZp_ZiVnWZWG9ZQwrdSjyvIfSdHqzMVWjGIMs-OB8CzIVpzoi5lMc9ssvNclY_nMVToIigISlgQ5TMqB3iZ6dc7tiV3GvZq4Mos_XYYzTnvOhYUpUU3VKVCh3A9cm-CF_axlbDrf7Bcs01RC8Tjp9FEK77gEBLwKfzEUt9t6fSK_LchJWn-9RmE5zzzQkCECP67k2NBqFReIqRD3Ck1prNCzNKkWzZ0s5Jfu5GFHUSuylYbqjXpEDuIO6jboX9nxhfExlO0gvA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/ej6SQYF2wtrrTnVr0Y900yZnWGtZsxvM5cO9ML7h0n0X4m-7yj7gW6od956UqVfgPWtfGc_EG9kuyDhnd9uW0nFnUv_0FuV_3riM9QzREfgGOpLuYtg0142sGKC2ApubU9AniGtQ-CbOLRpNbD4CinSDtKeVAe9787cg1DXPodUv9fsVs9185gD-zoEN5y1A7lUyEh9VtoiFFeqN2viBIwQdYWq9C35vkREKM8eQWxJRXJ6WKoVxfPkWhblhu20N7ktd7oaSeHU3CA2HbUIr1nSgbHbhfh06JWBPKK4xAvWdohc7lfYChf3W6utXysz_sgAbkiUXJLSNv0c22y9jGg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>QVoice — локальное клонирование голоса и синтез речи на базе Qwen3-TTS для Windo…</title>
@@ -60,7 +76,7 @@
       <guid isPermaLink="true">https://t.me/github/12162</guid>
       <pubDate>Fri, 01 Jan 2027 08:30:31 GMT</pubDate>
       <description>QVoice — локальное клонирование голоса и синтез речи на базе Qwen3-TTS для Windows. Клонирует тембр по 10–15 сек записи, читает русский и английский, работает офлайн на видеокарте. Веб-интерфейс Gradio + Telegram-бот для конвертации MP3 в голосовые. Минимальная настройка, модель скачивается автоматически. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/djZ1ixqnsgB8OZar3hhY1yttm9T3h0qWhjP-0Sy9_QzpfFJjKBkGG7SReUWPtr6m6zsaGnAyfBdLEJ6FFz_iMlg2t2IJF2OxGGWJvgg8LBQXq3_Kj1hr_zQ2Vwkvs13hG59e3Zc2SXjfpCjtdmi3l57A9sCCPdLsF0xAJJW-GrICT3YfENxrKRqhMn1a2BpJz7s0By7q5TO_CETdq9Z0Pa4FanLSTOSM07mdhER2DeDfjK96xRNdPjvk8ywq7zhUzabTy9GCS2aeyf4oBf786QXLg3YXzaGxIAN5pou7ujDLClPIqoac4bIdS16Ho6hO_P6T6DPEuSzpWKD4KhcGuw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/loL9oB8ovNWtQ6smNQMLE0kaBbiMZez5JYG_ekXqhdFZLxBe0mhTu99cYfx0jKHYHD-jRLjP73nIMgzVj_XmCBl3R4TifcvN2ch3h6yTFrPXwSCgCikpSACsvkGYs3QjzZRNkgIN2lf8gheXFj1Hgt3zIeEZCjo5HrnOA4qcQvgMW_5wAXkt34An0i5PhizvQPdU_CkbHrSZPvO_FMUfvTg3LYvYCydh2nRi92gNcK31LFXo6-AKLmj6VqDQj3MHSzzJCrB4jtDM42pghr6JRS34MRm0a03YXIIUX3oL00ZZV4jkHIeMzBn-xdl2rcTK1CP-U71F_D3yv_o-IKSOQQ.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Lunal — запустите задачу, закройте ноутбук и вернитесь к внесенным изменениям.Ка…</title>
@@ -108,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/12156</guid>
       <pubDate>Thu, 31 Dec 2026 11:32:04 GMT</pubDate>
       <description>Telegram-mini-app-template — шаблон мини-приложения для Telegram: Django, React, aiogram, card, Stars и платежи TON, Docker. Работает без токена бота. Поддерживает Claude и Cursor. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/INl9fYUub03CQGokLkxg2kjWsXkOdTvG6lAYl6ZtKqZcbHr54Scu8LU7rY1mlNj9sWP0jOs18vVsyNcl1XjYydJckTgwlVfvcOTMjwem60Lq_Ejwc0qXnVA1k_eTX4u7os7yN9C2uUUbFy51XhZMGZM9CkD7pUHR1BWai5-j-zkNPrRy92aoZRq5pFVbjcFygBLo-4LhLcp72HBMKsHBiFS088_kg6YhJbkUOM7tTn9f_5Mr6icufSWVFWGhandj1POVAXLWfhFWCTX6cMgSG2FVBaB_h2qMwVyLrbNd2Rqh5BXIustWdXMdW25yQPEtXf8qWdu4K45R3ykgAcjv5A.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/EiflEZEW-jTw2aXRR1rDZrFlJEaaLhe3iq__yNbfUWD-VUs0aT5gr_t_ICkBA-zzdgB8H7aXTuWUAh3bVylVMZBpgUvBWOE8P4vbA5FR_BcBrFsmaIhKmB0_2W1t5T3R51qqRTHcykRlHrkAhcrW7_XGfM3lrKrmnRKIVHc88FalJClpobuHtc8U4qbtSTRSeVYv4PfgQwnnt_Rq8eFS0crcj9sgJsnVY5qtfAMoATjIlptmvZEapT7NWjumYxpsd-HFRsIZ3QQPtDVC6Iqqi1_43jz7GR5JEvB2CGNfL1cXu65j4h9jqE67FVrFweLMNH5ZwPyV3GIy5xNnilTxlg.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>INIForge — библиотека для чтения и редактирования INI-конфигов на C/C++ Если раб…</title>
@@ -116,7 +132,7 @@
       <guid isPermaLink="true">https://t.me/github/12155</guid>
       <pubDate>Thu, 31 Dec 2026 08:30:21 GMT</pubDate>
       <description>INIForge — библиотека для чтения и редактирования INI-конфигов на C/C++ Если работаешь с INI-файлами в своих проектах, присмотрись к INIForge . Это лёгкая библиотека с полноценной поддержкой C++ и простой архитектурой: Для C — достаточно одного заголовочного файла iniforge.h . Никаких внешних зависимостей. Для C++ — предусмотрена отдельная обёртка iniforge.hpp , которая позволяет удобно использовать библиотеку в C++-проектах. Как всё устроено? В основе — ядро на C, отвечающее за основную логику. Для C++ поверх него реализована тонкая обёртка. Без дублирования кода и лишней сложности. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Tlwd3A26aqjBVpJBmHZzK2FZgEEf1RHNuAszWWw-VjddTsa4WWh8hfIwhGjZZfL58xfw17PCBVUxDJwPwtRQKZpVi5jdHSSmq2qLEhCCV-rYcYY2PlVQ57O0D2I_aZ4LXHQEG2l7oz36GptA5IpfS_Dl2OOxLNkRtkomt7iVOYhkvNv0YnrH-5Vn50qDBpxTHrV7DW4-Izk1VfGp21WUE41dVHZ4A4laT4amr8TL9rDfttzP-QIW6_zFrOq9UXW29zC5jlHb9j5DGleSLFdHdD-VUJbL157l4HRVRKQXA9pTzzqkEr7_5TvC3W7AkRm3Zj2b54VQczBGxAu30xmVhw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/TPUKeyN1BBDhxYSliPmR5W_Soy0r7OB-NuN-MWPab98RLR0j1L9f-DrS4oMS4KaTnpuvakuM1s0aJL2klU1FWjqjuXQ35oN1Om8ZIu6rMfPuIDpvfUIuJXWl-KdvRSFMs1xuwRzSpl7wKJs7VOLrfoN5tnscMOn9if1S2pJPs0aSc1LeeFTRDpcTPjQ6osr62WAiIZsY5KBZanW7L9cPc8DCI8UM6RpO_NwX1Nf1-e3r6w42HrolQuFHLz1nBcw7ErpMlAJBd0i7JInzofkp4QCIGI4ESyWdoLL0KXVCy15PK3j22anRfHhwhGW1y70iLPoSPKISGjVudLDskKYB1Q.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Perklings — пиксельные питомцы на рабочий стол для ваших AI-агентов. Каждый аген…</title>
@@ -149,22 +165,6 @@
       <pubDate>Wed, 30 Dec 2026 17:33:27 GMT</pubDate>
       <description>1Hosts — расширенный DNS-фильтр/черные списки для обеспечения конфиденциальности, безопасности и чистого просмотра. @github</description>
       <enclosure url="https://cdn4.telesco.pe/file/kgPk-Gf30B1sPmv8M87qkWkKQ7HARmF1DTubahwJQPhvqlILiJbnRUQvSQ5ScsGc_ACBpM8oLGELH0-BYrKPAXCBqN7haA6Y2azG1D3VkjHAEbgEJFPPagfsX_7-x2jROVbUMpGC0LygyN6ThjXiSXe5NsLxgGsh1tFQdeUwzpk1YAgD62LSsmIAFJwLBoqoVldsLx38UQEdeE3tXdrce06WbnSyUNpKj9Sk1fI6H8yFdDkRR4_ttlbjuViaAdTYvBPIsOx0UiqIo_wAEdLGI5hMkQYX38B88fDWXDG-ZneHDgXRuQyUJEOOe5Mb0SPHPuNVKtP5q0EARAQFjpGcPQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>SigDigger — бесплатный цифровой анализатор сигналов для GNU/Linux и macOS, предн…</title>
-      <link>https://t.me/github/12149</link>
-      <guid isPermaLink="true">https://t.me/github/12149</guid>
-      <pubDate>Wed, 30 Dec 2026 14:33:00 GMT</pubDate>
-      <description>SigDigger — бесплатный цифровой анализатор сигналов для GNU/Linux и macOS, предназначенный для извлечения информации из неизвестных радиосигналов. Он поддерживает различные SDR-устройства через SoapySDR и позволяет настраивать демодуляцию сигналов FSK, PSK и ASK, декодировать аналоговое видео, анализировать пакетные сигналы и прослушивать аналоговые голосовые каналы (все в режиме реального времени). @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iySjKBlxOqrWLWh6qkFQFbD93R40zGQH1YggsZX2Vqj6oXAEJOMADihCvz8wBNWnigtr4c2qH-7g9OtCUjyNJ-w1Eizlh7GkDmN8UkTRvMSlRTOLaY_vTmjyovjD6Tomfi5Rre3YvKRPJbsb5w-2s9Jczoss_gKc4tAnUx5LY5ZleF77TEZ_gKqxJrP26ho1czfOU8gikgsCBhi6vUeMUgysbn8V41a9iIAF0680uDYzOM6wkX0lSF-0YmBKVf-sCeiF3eVKv1uuUXM6ZEaJQb4EC3ykR2RQYqw78QK_z_n1tzd9RsuRoLh9KFFabtFuBLgNP-8CqDTN9b56g3u0Pg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Look4Sat — спутниковый трекер и предиктор прохождения для Android, вдохновленный…</title>
-      <link>https://t.me/github/12148</link>
-      <guid isPermaLink="true">https://t.me/github/12148</guid>
-      <pubDate>Wed, 30 Dec 2026 11:30:52 GMT</pubDate>
-      <description>Look4Sat — спутниковый трекер и предиктор прохождения для Android, вдохновленный Gpredic @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/DBLKpchYtIxCOw1iQRNx_HSPH6BJmWIPE6gehRVaLTWCskUZPQIxNTZKo7s5g7lvTWR2ef06DYJMT3RH-N8XaYLh6aaOEipuJ3KRX2QC5ZQb1fucNH0iapgLUqjAr9--CAX9_ymYrH9gPPJUqGRIac9pEVbFHZNffMdctpg5HybnI6yYglwHgMHUAwW3YoqvkXuMU4sOYy35BdTBOCGbukZ67VgZw_bvUv2FrkEyjsV6vOrbjMRefCVnT8XlOEM7PKmCvRDPfejLfURtT6Zp23VRss5mWd4DnB0QYoU5J5yTQ9dcDEcn7hkDxzTAN9JizdahIRmzum_hOkCC5SJS9g.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
