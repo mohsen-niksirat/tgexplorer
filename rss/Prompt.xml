@@ -7,6 +7,20 @@
     <description>Welcome to @prompt , your go-to source for AI insights, breakthroughs, and tools shaping the future of intelligence. Contact: @LightEarendil</description>
     <language>en</language>
     <item>
+      <title>🔍 Anthropic puts its own data habits under audit after two privacy incidents in…</title>
+      <link>https://t.me/Prompt/1484</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1484</guid>
+      <pubDate>Sat, 02 Jan 2027 04:46:18 GMT</pubDate>
+      <description>🔍 Anthropic puts its own data habits under audit after two privacy incidents in a week CTO Rahul Patil apologized for how the incidents were handled and for the late notice to users, and promised fixes: • A review of data collection and vendors, with vendor findings to be reported • Published privacy principles • An end to unnecessary data collection • More staff and infrastructure to prevent repeats</description>
+    </item>
+    <item>
+      <title>🔁 Arcee&apos;s new open base model runs its middle layers three times Neo-Flash-Base…</title>
+      <link>https://t.me/Prompt/1482</link>
+      <guid isPermaLink="true">https://t.me/Prompt/1482</guid>
+      <pubDate>Sat, 02 Jan 2027 01:45:18 GMT</pubDate>
+      <description>🔁 Arcee&apos;s new open base model runs its middle layers three times Neo-Flash-Base is out with 426B total parameters, about 7B active per pass. Looping takes it from 48 layers to an effective 96. Arcee&apos;s scaling fit says the new recipe matches Trinity Large&apos;s code loss on 156x less compute. The sibling, Neo-Lite-Base, ate 65 trillion tokens.</description>
+    </item>
+    <item>
       <title>⏱️ New York puts frontier AI labs on a 72-hour incident clock The RAISE Act took…</title>
       <link>https://t.me/Prompt/1481</link>
       <guid isPermaLink="true">https://t.me/Prompt/1481</guid>
@@ -131,20 +145,6 @@
       <guid isPermaLink="true">https://t.me/Prompt/1462</guid>
       <pubDate>Wed, 30 Dec 2026 22:48:18 GMT</pubDate>
       <description>🕵️ The FBI is now investigating the Gemini code theft The Financial Times broke the news of the federal probe, and Google is working with law enforcement to unmask the intruder.</description>
-    </item>
-    <item>
-      <title>💸 Nvidia may compete with the clouds it bankrolled It says it&apos;ll rent chips to …</title>
-      <link>https://t.me/Prompt/1461</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1461</guid>
-      <pubDate>Wed, 30 Dec 2026 19:47:18 GMT</pubDate>
-      <description>💸 Nvidia may compete with the clouds it bankrolled It says it&apos;ll rent chips to customers directly instead of selling them. That&apos;s the whole business of CoreWeave, Lambda and Nebius. And many neoclouds are heading into 2027 with heavy debt, often backed by those same GPUs.</description>
-    </item>
-    <item>
-      <title>🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged too Musk&apos;s rocket engi…</title>
-      <link>https://t.me/Prompt/1460</link>
-      <guid isPermaLink="true">https://t.me/Prompt/1460</guid>
-      <pubDate>Wed, 30 Dec 2026 16:46:48 GMT</pubDate>
-      <description>🔌 SpaceX trains Grok on Claude, and Tesla gets unplugged too Musk&apos;s rocket engineers kept distilling Anthropic&apos;s models for over a year, finding new workarounds after each block, per the NYT . Last month Anthropic complained and SpaceX pulled the plug on its own staff. Tesla&apos;s coders lost Claude for a few days.</description>
     </item>
   </channel>
 </rss>

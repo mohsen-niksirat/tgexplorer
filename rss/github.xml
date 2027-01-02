@@ -7,6 +7,14 @@
     <description>Developer community and updates</description>
     <language>en</language>
     <item>
+      <title>Terrako выполняет дизассемблирование, строит графы потока управления, декомпилир…</title>
+      <link>https://t.me/github/12168</link>
+      <guid isPermaLink="true">https://t.me/github/12168</guid>
+      <pubDate>Sat, 02 Jan 2027 05:31:36 GMT</pubDate>
+      <description>Terrako выполняет дизассемблирование, строит графы потока управления, декомпилирует, отлаживает и создает скрипты с использованием ключей и имен скриптов, знакомых пользователям IDA. Программа запоминает названия функций и распознает их в следующем открываемом файле, а также сравнивает две версии программы по функциям. Она работает исключительно на вашем компьютере: без учетной записи, без телеметрии, без фонового сетевого трафика. @github</description>
+      <enclosure url="https://cdn4.telesco.pe/file/gRq1vBC0PowNRsFttFk9NhJ5B52E1O8-xGM8WyThNMTzZsJ2l9NEUVBxgMrb44sdYG5NXRyu0oX_xdn0ejFWH1z2cir-k43772Ep0djxhZkgqjbsR4cype0SYUXiTBXcLQ0ZaAu5Od-MuKj03GD2kMtLCr4E_k-F7thna_lDyOqvv6EBy0wfdZXWdiHg3ZIqbj23u5lvbTakYswqnI-0SXWhHwzbmajN257_k_VEzNqpH_vr5Q9LYNzsBH2wiXnmfXCLlzoqYvf0jzgZPNw95qGR93xJz-plJ9i9kfk6RMUJuZSVbfhfLSLnhDhy_ZhtdUm3LmSk01fO2lQSomOmdA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Autopilot — локальный инструмент, который разбирает бэклог вашего проекта, пока …</title>
       <link>https://t.me/github/12167</link>
       <guid isPermaLink="true">https://t.me/github/12167</guid>
@@ -60,7 +68,7 @@
       <guid isPermaLink="true">https://t.me/github/12161</guid>
       <pubDate>Fri, 01 Jan 2027 05:32:00 GMT</pubDate>
       <description>Lunal — запустите задачу, закройте ноутбук и вернитесь к внесенным изменениям.Каждая задача выполняется в облачной изолированной среде на вашем собственном аккаунте провайдера с использованием агентов, за которые вы уже платите. Что вы получаете ▫️ Ваши агенты: Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode и другие. ▫️ Ваши песочницы: Modal, Daytona, Vercel, CodeSandbox и многие другие провайдеры с собственным ключом. ▫️ Окружения: ваши репозитории, скрипты настройки и переменные, готовые к выполнению любой задачи. ▫️ Полноценное рабочее пространство: редактор, терминал, файлы и Git с запросами на слияние на GitHub. ▫️ Браузер и рабочий стол: откройте запущенное приложение с помощью DevTools или наблюдайте за тем, как агент использует рабочий стол Linux. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/tpdVA4dXZPAA5ojk_MZIWRI9J4Citx03CJX3hkvzi31J7iNz-AoOc7yWL5vJQ4JQ3uopWysMrkqtyZyciWYLhekSqX7KkIifrp56NwEGdBmWOHQYalXgP7upS9jGLRCNsxlQTT5q2b_07XE0KyUVAFvE7hsnxsEFK1zgNvnCK7QnKIuWZ_p7qhInyTDdmRtlcWLHCzTcxxZdjQlY7KHJX8XJEYMZBzcmaEOFVKtRG8jmEwGsM1vfnQBw7JJz9jaJYyWS9Hm2PeXYtp6vvuTCTtoyXT8NeVpMHRNtnNzK9jsCsYDV5OKw3-cbj6H8dCgU1bc9tNyRIxqPdyl-JKB9sw.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/isHTGcuqo8IKRQv-XiMX5OhtinriW5txn6bRitrT5unXJW6KkFT0PHMr63ceCNJCf5Z1xkCr73hDgCOwsTq8NzuL-SRBNkZUeEooCbdIrl_gRSpC5CPhX2aQgwqqSoBmlrRidVgWymnx9U9Q2bBRDdW1z2w4sYyyWjtICd-K3tAZgy0MC7HZI2llKzGvjsSKtVVNO0sJIPRboPRlWpPg72R-S_o_fRaJol-fK1DO35hzfxag4IOhdo1WXeom-N2VhN1LzgAgrUuKzst-YmwpbkxuomOc-Xo1nRaGKVsR_MdE1-214d9YT925ombPG6cDzJXDP4irl3VWJtfL0_AhlA.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>AiPanel — веб-панель для локальных сессий Claude Code, opencode, Codex и DeepSee…</title>
@@ -116,7 +124,7 @@
       <guid isPermaLink="true">https://t.me/github/12154</guid>
       <pubDate>Thu, 31 Dec 2026 05:32:55 GMT</pubDate>
       <description>Perklings — пиксельные питомцы на рабочий стол для ваших AI-агентов. Каждый агент получает своего питомца: Claude Code, Codex, Cursor, Gemini CLI, Grok Build, Ollama и ещё 5 инструментов. Питомец работает вместе с агентом, прыгает, когда нужен ваш ответ, радуется готовой задаче, а в перерывах играет с остальными. Всё локально, бесплатно для Windows, Mac и Linux. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/X1ttBi4jRFpOFtBs7PrCtsYOm-cA9Tpd0Ui8EOpIzyzI2dTxlBo1Jk6ZZg6qhxCvM_nbr2AP9DcNHRb2p8R1-2wBaITv51WbVhfHgXPspfTBSbzFgKcIhoax7TaCnuXBVWjNHMp3oN1ZGbKnX4snQ3_KigSJdH88G6RQN7iAYDk0wYofXkyAsfqOLClmDmZ358SLTQDjnmoPqvfEY8b018N8XFjaA7YePIC4b4DZzYeyqgrDowLUwJwKi_Tp-50R365QZvoaow0gYBEm24rER99AQKbkXQGwI-N0FtvSIzjY-IupBVSuzOt91SnvXpm16hkNIVuXw794tPmellF6gA.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://cdn4.telesco.pe/file/HAtmtz3VAnsMjeUjbI9gOmGgZ6f2f2QW7nsWjL14flty8XvZ_khL7GObqAA6ZwF2ee9SROQlnztZJQIvH5ry6pBUv6-dmPoCfzRzo6Tyaqq9g0KsTNbLp91TL3x9JBT5X1T34jAFCR3XGHWAfAzGETY1p-3v7GDx66Rh3HTP0wUQ280rIBP2DvhEvP1fWF__JLHG8WwwPqp8TkOk7DvFC9DyMfBjaJ3lZJAGTpA9LwcB48XbzXwwMKllTyOoiAuGw8Mm3fF6SpcUX2RnmEzcv9ojGmof1HbRn-20R-GB6OoaQ2NVWOw9joeLyjB1QMwGXY8VtMY7iGPq3v4OwSXKDw.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Agentcall — ваша точка ChatGPT на телефоне Ваша собственная точка ChatGPT звонит…</title>
@@ -157,14 +165,6 @@
       <pubDate>Wed, 30 Dec 2026 11:30:52 GMT</pubDate>
       <description>Look4Sat — спутниковый трекер и предиктор прохождения для Android, вдохновленный Gpredic @github</description>
       <enclosure url="https://cdn4.telesco.pe/file/DBLKpchYtIxCOw1iQRNx_HSPH6BJmWIPE6gehRVaLTWCskUZPQIxNTZKo7s5g7lvTWR2ef06DYJMT3RH-N8XaYLh6aaOEipuJ3KRX2QC5ZQb1fucNH0iapgLUqjAr9--CAX9_ymYrH9gPPJUqGRIac9pEVbFHZNffMdctpg5HybnI6yYglwHgMHUAwW3YoqvkXuMU4sOYy35BdTBOCGbukZ67VgZw_bvUv2FrkEyjsV6vOrbjMRefCVnT8XlOEM7PKmCvRDPfejLfURtT6Zp23VRss5mWd4DnB0QYoU5J5yTQ9dcDEcn7hkDxzTAN9JizdahIRmzum_hOkCC5SJS9g.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>AndroidForensics — набор инструментов для автоматизированной криминалистической …</title>
-      <link>https://t.me/github/12147</link>
-      <guid isPermaLink="true">https://t.me/github/12147</guid>
-      <pubDate>Wed, 30 Dec 2026 08:33:19 GMT</pubDate>
-      <description>AndroidForensics — набор инструментов для автоматизированной криминалистической экспертизы Android: извлечение информации об устройстве, приложениях, контактах, журналах вызовов, SMS, системных журналах и т. д. с помощью ADB для аудита безопасности и расследований. @github</description>
-      <enclosure url="https://cdn4.telesco.pe/file/iWxqqiOeOvXXWneRt_1K_NR_rl5knTeT_A-iEv4-BUr9KXNtiP4PatDXeYOgK0LrmX7j9s5wsRO4YKzv9ybm5yAGPpxAOV4Rf-bO6acSa6tTIVJS7pmoyCeCk59f-DDD-zJvBpqKjDjBhwVCYZCwYPu7JpjaxJUSocYXFDFP1AqAsNQEeB5U3WmW0_hmUHiGCmBW-FGLsu28Xf_ewmYTjYA2N0GvfX1EjJ3Ik9Q_FBzDVHngSzT9GE1C1FAnsfMdt6sN_CE1g_4EKQSKwxueLDRWXQYlXZhfcYVslJDnUZ5j-8iUdURBOClCncfMJiDX9S-LqwZVBSPPPQA7iPrgqg.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

@@ -7,6 +7,91 @@
     <description>قبل از اینکه چرخ رو دوباره اختراع کنی، یه سر به ما بزن! معرفی پروژه‌های متن‌باز و ابزارهای کاربردی. راهنمای ارسال پروژه: t.me/RepoFA/16 ربات گیت‌هاب: @GitHubLensBot گروه: t.me/RepoFaGP اکس: x.com/PersianGitHub اینستاگرام: instagram.com/persiangithub</description>
     <language>fa</language>
     <item>
+      <title>یه مخزن داخلی برای اف-دروید که باهاش میتونید برنامه‌های کاربردی اندروید رو راحت …</title>
+      <link>https://t.me/repofa/1642</link>
+      <guid isPermaLink="true">https://t.me/repofa/1642</guid>
+      <pubDate>Sat, 02 Jan 2027 01:49:54 GMT</pubDate>
+      <description>یه مخزن داخلی برای اف-دروید که باهاش میتونید برنامه‌های کاربردی اندروید رو راحت نصب و به‌روز کنید، حتی وقتی اینترنت بین‌الملل قطع یا مختل باشه چه برنامه‌هایی داریم؟ 📌 پیام‌رسان‌ها مثل دلتاچت، سیگنال، المنت، برایر و سیمپلکس 📌 ابزارهای عبور از فیلترینگ مثل سایفون، لنترن، اوربات و مولواد 📌 مرورگرهایی مثل تور، سنو و بریو 📌 ابزارهای دیگه مثل توشه، دووتا و ماستودون برنامه‌ها از منبع رسمی سازنده یا اف-دروید گرفته شدن و امضای فایل‌هاشون بررسی شده. برنامه‌های بیشتری هم به مرور اضافه میشن ❓ روش استفاده ۱- اگه اف-دروید ندارید، فایل نصبش رو از سایت مخزن بگیرید ۲- از منوی سه‌نقطه بالای اف-دروید برید توی Repositories ۳- دکمه + پایین صفحه رو بزنید و Enter repository URL manually رو انتخاب کنید ۴- این آدرس رو وارد کنید و Fetch و بعد Add رو بزنید https://fdroid.fsfp.ir/fdroid/repo?fingerprint=21834338409924C8B52BF366FD99FB4CEF8414AB8F040C94BAE55966D596BFE1 میتونید به جاش کد QR سایت رو با Scan QR code اسکن کنید. 🌐 https://fdroid.fsfp.ir منبع : شیراز لینوکس 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/V-WcmmLAL_FnUKzMuyD2YemHmdaOfkycvt8sz_pYYYJZ5oKzpIJl_GhoQioSsnrmo5CohK42DFCxmy0byVFea013VrfuvCoaivoH35FC9hlgNMQWtIojVYSU6J7h-dkAzxtBcr2eagBBTlhDikWijDV9ufTYDE3D33HF7adOaDsIl63LlpdCJE3X7QyoFMe_HSgeJoDtNndIXT1wv2R746bsNjYKSSAckIx9N9izBIsX3k2SQAgcnDMyHAg7-9uLrCEZY99MF13fDWaI3tlKyHvfNVkyJSft9XoR4y4fPPdw4pkgFIN_3QQtg1ruuOyrI1Nw2tbY4P1r4e0FTxglJQ.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>با توجه به شرایط فعلی کشور و اختلال‌ها و قطعی‌های اینترنت، لطفاً پروژه‌های مرتبط…</title>
+      <link>https://t.me/repofa/1640</link>
+      <guid isPermaLink="true">https://t.me/repofa/1640</guid>
+      <pubDate>Sat, 02 Jan 2027 01:32:21 GMT</pubDate>
+      <description>با توجه به شرایط فعلی کشور و اختلال‌ها و قطعی‌های اینترنت، لطفاً پروژه‌های مرتبط با اینترنت آزاد رو به‌جای ربات، مستقیماً به دایرکت چنل ارسال کنید تا در اولویت بررسی قرار بگیرن و سریع‌تر منتشر بشن. t.me/RepoFA?direct</description>
+    </item>
+    <item>
+      <title>🎚 آموزش ها و اسکریپت هایی که در طی این چند روز از کانال لوکال هاست قرار داده شد…</title>
+      <link>https://t.me/repofa/1638</link>
+      <guid isPermaLink="true">https://t.me/repofa/1638</guid>
+      <pubDate>Sat, 02 Jan 2027 01:09:15 GMT</pubDate>
+      <description>🎚 آموزش ها و اسکریپت هایی که در طی این چند روز از کانال لوکال هاست قرار داده شده: این پیام برای سهولت شما هستش ❤️ 1- آموزش ایجاد تانل 6to4 و ipipv6 در میکروتیک 2- اسکریپت آماه کانفیگ wireguard برای میکروتیک 3- کانفیگ cisco نرم افزار any connect برای لینوکس 4- کانفیگ open vpn برای لینوکس 5- پورت فوروارد در لینوکس، برای ارتباط سرور ایران و خارج 6- اسکریپت آماده کانفیگ wireguard برای لینوکس 7- بش اسکریپت آماده 3x-ui پنل Sanaei 8- آموزش نصب میکروتیک بر روی لینوکس 9- آموزش ساخت لینک سابسکرپشن در کلود فلیر 10- آموزش نصب پنل 3x-ui در لینوکس این پیام آپدیت میشود.</description>
+    </item>
+    <item>
+      <title>ایدهٔ پروژهٔ متن‌باز FlowDriver اینه که ارتباط بین کلاینت و سرور رو از طریق Goog…</title>
+      <link>https://t.me/repofa/1637</link>
+      <guid isPermaLink="true">https://t.me/repofa/1637</guid>
+      <pubDate>Sat, 02 Jan 2027 00:40:40 GMT</pubDate>
+      <description>ایدهٔ پروژهٔ متن‌باز FlowDriver اینه که ارتباط بین کلاینت و سرور رو از طریق Google Drive برقرار کنه. درخواست‌ها و پاسخ‌های شبکه به شکل فایل منتقل می‌شن و سمت سرور به مقصد واقعی فرستاده می‌شن. این روش به دسترسی به گوگل درایو و سرور سازگار نیاز داره و به‌خاطر ماهیت انتقال فایل ممکنه تأخیر زیادی داشته باشه. github.com/NullLatency/FlowDriver 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/tcuzZcsBu5K4bWS93X-CL8UTiwuzG1M2ITC3WuX1ml33pWH8DTnYMM39dVQLKXp8ys-XEaUD7K9azFLOY0SEDvV-7ZkzlWRyCIWfH4QFTzpXyJ8Wh1fYorG0X9EB2VfuDhXnuJHLNX2T4xpBprRz8XCWBAVXaZl81UCFUV8xCwc6wA4hRtl2khK4muYLJiLYC3EjPYt1NN01ajrhFh2iQt3icLIAXfjOTGbqlbHZlhTo61q9U-bNewl6CD-a3xLVamPFqRrYNwoUionsorG40Ljbmd7QMHlD70Dt7G4vosPappWKZpQVTJBihSOTXyeopZOU8PUEdcNSiU5lDgDFug.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پروژهٔ Sitra یه ابزار آزمایشی اندروید برای عبور ترافیک وب از طریق Google Apps Sc…</title>
+      <link>https://t.me/repofa/1636</link>
+      <guid isPermaLink="true">https://t.me/repofa/1636</guid>
+      <pubDate>Sat, 02 Jan 2027 00:38:34 GMT</pubDate>
+      <description>پروژهٔ Sitra یه ابزار آزمایشی اندروید برای عبور ترافیک وب از طریق Google Apps Script و Cloudflare Workers شخصیه؛ بدون نیاز به تهیهٔ VPS جداگانه. اما یه نکتهٔ امنیتی جدی داره: برای پردازش HTTPS گواهی CA روی گوشی نصب می‌کنه و بخش ایمیلش می‌تونه به Gmail دسترسی داشته باشه. github.com/Void-II/Sitra 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/jOLmzei-54zdI9341uqs2ZvUIZqPSimKu1atVVJWVSt-XGBe0ia-2iqfVSqLiS7Vb5Zgc7YWAMLyPSf1Y65gv3pqIIrfJuCCYiXcIwp-H-TEoBRjOzMW2RzybAqgBTfRL5J9Gyqhj720bv0weVp3hGu2MAM9tCPZE0jAIXWTKvCRShksEj2O8KnEMbMHiT7FErqfcuTHrlxEAkEjRUEdDoVJP9fL5LjR6u2PTiZ9qAb5WuvP03CV32MhzVyt5U16cna6fSS22BJSdN3lnVpDGXKZ0IrMklC9wwXsC-W2g8snxpKemGWIvWAL0_Pkqbk9JVArNkKEjt4R0PH6iKxndA.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>دفید یه برنامهٔ متن‌بازه که برای روزهای اختلال شدید اینترنت ایران ساخته شده؛ کمک…</title>
+      <link>https://t.me/repofa/1635</link>
+      <guid isPermaLink="true">https://t.me/repofa/1635</guid>
+      <pubDate>Sat, 02 Jan 2027 00:20:49 GMT</pubDate>
+      <description>دفید یه برنامهٔ متن‌بازه که برای روزهای اختلال شدید اینترنت ایران ساخته شده؛ کمک می‌کنه حتی وقتی دسترسی معمول به وب سخت شده، پست‌های عمومی تلگرام و ایکس رو از طریق DNS دنبال کنید. github.com/sartoopjj/thefeed @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/q2H_gKno5RqKVTEycUClMobAYi5Luu7xcCR--IwNEdohfNv9JU9rgU3-MvjtheemyaibNaU84nLE0xEfbFzvdCK0Q8r5K8POkhnfy1ZCzAYJmzJuNp2RlRso-ePbBxwls-O4Cu8xD5H4tL8_4ArnEs9F242YCewBHT8k58VpA_fWrKDvCNE2rGa3TTs4l1zXw6hIb7iQTiMTgWvor6O_WftvdwXxHrWd-szSmJCp_mR-MtKlX0wcy7eBBdm-MqkyiNpLGYksdAF1wFMIusepXOC3AE9rFKlFmOcRY9Q6t-maYP9rHhP0Wdyaimc4Yn1mx6QrnECggBFDgqF7q2Lj-Q.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>اگر مشکل گیتهاب داشتید از ربات استفاده کنید: 🐙 @GitHubLensBot</title>
+      <link>https://t.me/repofa/1633</link>
+      <guid isPermaLink="true">https://t.me/repofa/1633</guid>
+      <pubDate>Sat, 02 Jan 2027 00:09:00 GMT</pubDate>
+      <description>اگر مشکل گیتهاب داشتید از ربات استفاده کنید: 🐙 @GitHubLensBot</description>
+    </item>
+    <item>
+      <title>ابزار Network Checker برای بررسی وضعیت اینترنت و شناسایی اختلالات شبکه، متناسب ب…</title>
+      <link>https://t.me/repofa/1631</link>
+      <guid isPermaLink="true">https://t.me/repofa/1631</guid>
+      <pubDate>Sat, 02 Jan 2027 00:01:45 GMT</pubDate>
+      <description>ابزار Network Checker برای بررسی وضعیت اینترنت و شناسایی اختلالات شبکه، متناسب با شرایط اینترنت ایران توسعه پیدا کرده. با این ابزار می‌تونید دسترسی به دامنه‌های مختلف، وضعیت اتصال و سرعت پاسخ‌گویی DNSهای عمومی رو بررسی کنید تا راحت‌تر متوجه بشید مشکل از کدوم بخش ارتباطه. برای اندروید، ویندوز و لینوکس هم در دسترسه. github.com/mirarr-app/network-checker 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/nQiGazJXnTilosdSxjJNMiniNfwh58BNJwmTVGfcAl8wkeASzQwpqB-l3beoOv8HGqirGezpvjvPbjau9Z2Z_cXfGeG8ndSfHFTrGixw3TbOdhJA80JXBCMQ_7BJ-vS11mF9wQhCr4EQ9YSEPamkaqqafjboVxoUYK56HkS36aceB63eKpuxaCdQFXFbJeE7LRXD2Eo_BoBJ0rSmMs18iP6tnPQuDWdGikNlVHNjTC8tg2QhHKcJLjokWIUXMf9mA8hZPkzqluqSzcRt_rFfCkIDwIiZi-idSg1J77V08TLMyDZTaCHC3S1WGAXkTz_b7y4kq5OczUqUHi82sTwyOg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>پروژهٔ GooseRelayVPN یه راهکار متن‌باز برای برقراری ارتباط از طریق Google Apps S…</title>
+      <link>https://t.me/repofa/1630</link>
+      <guid isPermaLink="true">https://t.me/repofa/1630</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:36 GMT</pubDate>
+      <description>پروژهٔ GooseRelayVPN یه راهکار متن‌باز برای برقراری ارتباط از طریق Google Apps Script و سرور شخصیه. برخلاف پراکسی‌هایی که فقط درخواست وب رو منتقل می‌کنن، می‌تونه ارتباط‌های TCP برنامه‌های مختلف رو از طریق پراکسی SOCKS5 عبور بده. داده‌ها بین کلاینت و سرور شخصی رمزنگاری می‌شن. برای استفاده به VPS و دسترسی به سرویس گوگل نیاز داره و محدودیت شبکه و سهمیهٔ گوگل روی عملکردش اثر می‌ذاره. github.com/Kianmhz/GooseRelayVPN 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/sbNCmOO4zj2nW1O-fJeGOVDd8nbpWO-X78iCI_vzdFs9RrWutmtrZIk1QiFooAHY5R7ZuYyT7ipXJAYsDN-ElEqYeu3onA8dcRAoQWSLFomRLTQZ6TpR7zYkDgECQ5QpWzgUOroclp09xb1K3N_ynzVkubrPw8lYIl3dM0qvtK5M-rgOP02EB7mEq1iyAk58BRvAOGlUH2bwJUo0iOgF8p2CY9X0qlVmW4ip4LMNdpnRXIHVozcVy6fxlnsrdOBu3rYvaUH12M8AuT3SJdKhno_64ma-RyZkXrtSC75OiD5FGhxnYBOyLeXfLQRVb5iesp_v_kyXtBBEpYv9lNDIcg.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ابزار متن‌باز PYDNS Scanner برای پیدا کردن DNSهای قابل استفاده در شبکه‌های محدود…</title>
+      <link>https://t.me/repofa/1629</link>
+      <guid isPermaLink="true">https://t.me/repofa/1629</guid>
+      <pubDate>Fri, 01 Jan 2027 23:44:35 GMT</pubDate>
+      <description>ابزار متن‌باز PYDNS Scanner برای پیدا کردن DNSهای قابل استفاده در شبکه‌های محدودشده توسعه پیدا کرده. علاوه بر سرعت و پایداری اتصال، پاسخ‌های دست‌کاری‌شده، پشتیبانی از DNSSEC و سازگاری با تونل‌هایی مثل Slipstream و DNSTT رو هم بررسی می‌کنه. این ابزار رابط ترمینالی و مستندات فارسی داره و روی ویندوز، لینوکس، مک و اندروید قابل اجراست. البته خودش فیلترشکن نیست و برای بررسی و انتخاب DNS مناسب کاربرد داره. تست‌ها رو فقط روی سرویس‌های مجاز انجام بدید. github.com/xullexer/PYDNS-Scanner 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/nPfzGIjy06u80MXnDBqsQ-TTbfBRtzFYBxPm78rq6zynTm9TiXM9k9Of6xWPu5n8WLrSrqMZuFCRONwG20mV4tlTse_-cWFAhHNtXMTxoaTaJgixB8O0GOHw7bjvpfJ80iUAmqyefAp5xQIDatoinvtnAHNjZl7ESjQ-b3IlVbwW6gFPyfzTUr2UKtuzb9H5k1tq6fWuAM8sra_ViIScyXRsoq67FkPJ4NHjUpz02BOZlHJLf_zQEC56-KwnY9s6QORgnRsoEN12Zrs4bmVU23M72YmUY3cFLF063SDO-o0gQUpQPkbhD1krYqzXRFlmNuVe8BiY6b4qr00binyFFw.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>ابزار dnscan برای پیدا کردن سرویس‌های DNS قابل دسترس در شبکه‌های محدودشده ساخته …</title>
+      <link>https://t.me/repofa/1628</link>
+      <guid isPermaLink="true">https://t.me/repofa/1628</guid>
+      <pubDate>Fri, 01 Jan 2027 23:41:28 GMT</pubDate>
+      <description>ابزار dnscan برای پیدا کردن سرویس‌های DNS قابل دسترس در شبکه‌های محدودشده ساخته شده. علاوه بر پاسخ‌گویی DNSها، پایداری اون‌ها در چند درخواست متوالی و پاسخ‌های مشکوک رو هم بررسی می‌کنه. این ابزار برای پیدا کردن DNS مناسب جهت استفاده در DNS Tunnel کاربرد داره، اما خودش فیلترشکن نیست و برای برقراری تونل به سرور سازگار نیاز دارید. بررسی‌ها رو هم روی سرویس‌های مجاز انجام بدید. github.com/nightowlnerd/dnscan 🐙 @RepoFA</description>
+      <enclosure url="https://cdn4.telesco.pe/file/CO2tW67ypQcWRw4DTTZeXZgx9PjPQBgyKGxe7re3mZY2bBKaRFQuK7_l1tnsAh4F78grrClp9qQ3X9NPqGaN78j2ydpfgBXBqql9_dyzUuikM7IMz_BlTQbWIpwkRH99iw_47Q43XOj_WFCu-yZxoTLxt0EOQ-DN305W1w15N5gZHfgKwNqZMDtCmGijErLEWPRsk3-I1Gc00gojJBYNaKuIcMUpmDWLNP6At1iEUzITCIFezvi1hcDJaZc46W-k9vbq0OCwJQDyGxmHaWNuei1hBOpbP-DfXa1UWN__nPrr-Jrn55SqeKr_ClziimhPSzuSj9MhH1e7wUavGOh9ow.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>اگر مشکل گیتهاب داشتید از ربات استفاده کنید: 🐙 @GitHubLensBot</title>
       <link>https://t.me/repofa/1627</link>
       <guid isPermaLink="true">https://t.me/repofa/1627</guid>
@@ -74,92 +159,6 @@
       <pubDate>Fri, 01 Jan 2027 22:11:50 GMT</pubDate>
       <description>در شرایط محدودیت شدید اینترنت، اگه هنوز درخواست‌های DNS از شبکه عبور کنن، تونل‌های DNS ممکنه یکی از راه‌های دسترسی باشن. ابزار متن‌باز DNSTM برای مدیریت سرورهای این نوع تونل روی لینوکس ساخته شده و امکان مدیریت DNSTT و Slipstream رو فراهم می‌کنه. راهنمای فارسی هم داره. به سرور و دامنه نیاز دارید و در قطعی کامل اینترنت تضمینی برای اتصال وجود نداره. github.com/net2share/dnstm 🐙 @RepoFA</description>
       <enclosure url="https://cdn4.telesco.pe/file/leWydwgNajy186_VQzFNFYehBsvKeZkZ7NNhp2oZtOym8d0Wx8676eKRgm4Vz3N08A6pJlSieqsFITBVt71PWyWoGPBvVXENJ6nwod97jHh8c2iJJxRr6FbkmEwmbJqq0YIyi7S4emZzYbm4DL99csqM026eP8pKjeNS_TOL4rViBlohUjKkp-ibJIYa1Hu9KnchBLOIIGIyRm2o1nAuGwVgADAbPTMnGBe8QHWXlCKpoadTCJlnR0dgOO_YzYJods_m1KBkZTuuDYhHDnI4qCGGKSAPlHJHZZqbRBahbKjjMKLtZxKw7CwJZx9sAVYPIKtm2FL5MfNrmRNQzqTvRA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>یه راه ساده برای ذخیرهٔ مقاله‌ها و مستندات قبل از قطعی اینترنت، افزونهٔ متن‌باز …</title>
-      <link>https://t.me/repofa/1617</link>
-      <guid isPermaLink="true">https://t.me/repofa/1617</guid>
-      <pubDate>Fri, 01 Jan 2027 21:52:30 GMT</pubDate>
-      <description>یه راه ساده برای ذخیرهٔ مقاله‌ها و مستندات قبل از قطعی اینترنت، افزونهٔ متن‌باز SingleFile هست. این افزونه نسخه‌ای از صفحهٔ وب همراه با متن، استایل و تصاویرش رو توی یه فایل HTML ذخیره می‌کنه. بعداً می‌تونید فایل رو مستقیماً با مرورگر باز کنید یا برای بقیه بفرستید. البته قابلیت‌هایی که به سرور زنده وابسته هستن، لزوماً آفلاین کار نمی‌کنن. github.com/gildas-lormeau/SingleFile 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/jUqa24-4Rff0brO-R4QaEGYuT2XgO5CKq5Y-g71GGEBM1HTP8BrXOENFIhifv-Is8k4xaho01JyafwnXaUlVwjVz9754Mx0Vqgxk16c-9nvCSppw9Ws2DkzvcmS9wAtExB0OZC-FMqHEq0BUHBcRLmBQyI3WVu_X08aurHPosFKq51if_p55UAurAjlY2qLkm_IL1KDt8mHnuqU5oCidAtiFuVAY0MOaJyEbXJynv4e5otIN4vhQcxl98RNV85hfOXvehy3MvxWEf9j89ahzqHXj3OEojOg_MFWIaX6HKU-AF_LgGB4PaWEMywjAQMcXIZr7kN3bWMr-HawH_5rW3Q.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>برای انتقال عکس و فایل بین گوشی و کامپیوتر، حتی وقتی اینترنت جهانی قطع شده، می‌ش…</title>
-      <link>https://t.me/repofa/1616</link>
-      <guid isPermaLink="true">https://t.me/repofa/1616</guid>
-      <pubDate>Fri, 01 Jan 2027 21:36:21 GMT</pubDate>
-      <description>برای انتقال عکس و فایل بین گوشی و کامپیوتر، حتی وقتی اینترنت جهانی قطع شده، می‌شه از شبکهٔ محلی استفاده کرد. پروژهٔ PairDrop یه جایگزین تحت وب برای AirDrop هست که دستگاه‌های مختلف رو به هم وصل می‌کنه. اگه نسخهٔ شخصی اون رو روی یه کامپیوتر داخل شبکه اجرا کرده باشید، دستگاه‌ها می‌تونن بدون اتصال به سایت اصلی فایل ردوبدل کنن. برای قطعی کامل به نسخهٔ محلی نیاز دارید، نه صرفاً آدرس سایت عمومی. github.com/schlagmichdoch/PairDrop 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/reAx1BuCavGWYcfamlIkN_XgbN8YUPfo0G8Cqr8Pp1YQVW0zeHUhSWFAE2xLsYW4a4mJ7yRA_K5aDnzsUJIKCWQ3YYJSTGcYa8NLHACjNZ1U12JQQ2NKj0Zo3aGtCG4ewk2y6SlXL67JSbEr0MDU_o3m106KtcZyxx90jRJN9QUVqm-oDptr9xUiMiUX8Wkx197OiXBRniE3--Ivfv98tSpBPKeGTAj9ydSw3RpvWI0yQBR8hR3YdPnUt9vtAcysLoLNdFELpEgnb4C5w7PGWa_e1t6l9IE1TqSOhEu9brQYO9nMduByoVX0Y4H-u3yAmiAySyb1-Z0Ed0v1HFYuwA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>گروه چنل رو حتما داشته باشید. t.me/RepoFaGP</title>
-      <link>https://t.me/repofa/1615</link>
-      <guid isPermaLink="true">https://t.me/repofa/1615</guid>
-      <pubDate>Fri, 01 Jan 2027 20:22:35 GMT</pubDate>
-      <description>گروه چنل رو حتما داشته باشید. t.me/RepoFaGP</description>
-    </item>
-    <item>
-      <title>برای ادامهٔ برنامه‌نویسی موقع قطعی اینترنت، بد نیست مستندات زبان‌ها و فریم‌ورک‌ه…</title>
-      <link>https://t.me/repofa/1614</link>
-      <guid isPermaLink="true">https://t.me/repofa/1614</guid>
-      <pubDate>Fri, 01 Jan 2027 20:06:45 GMT</pubDate>
-      <description>برای ادامهٔ برنامه‌نویسی موقع قطعی اینترنت، بد نیست مستندات زبان‌ها و فریم‌ورک‌هایی که باهاشون کار می‌کنید رو از قبل ذخیره کنید. ابزار متن‌باز Zeal اجازه می‌ده بسته‌های مستندات رو دانلود کنید و بین توابع، مثال‌ها و توضیحاتشون بدون اینترنت جست‌وجو کنید. برای ویندوز و لینوکس در دسترسه و به‌خصوص وقتی دسترسی به سایت‌های مستندات ندارید خیلی کاربردیه. github.com/zealdocs/zeal 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Uj3atZYNWsUMip1uS7Nv0CDzUGbx7rSX3n1Bg0t293Wf3NwV1cMR3HejPWRluVrqilWzod94AbZC3jD7mmTrvmUOhUPPau35_pfD-oRVgGGzmU1HlYmT50jPLhKB-Ce0gvsxO6IEAYj7P39e2ml-cahLUJn1ZjrgFsj9JC9yfDFMZuyVOb_MAZ_r2O0SQfzddv0ujYdneM-YdTHsRvwzeojPqnRwi7DtZYKjB5Kk7bWpILGd8CjJ6_v_a-5v3Z5ojhNCK-KSMUbO5wlA5MISW8aogz93FLX1qOR9wH6tloeu4mdnszVrHJlrTpnG3eWrUK5qt5_t3ElzR-UxRi1soA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>اختلال اینترنت بین‌الملل حتی نصب وابستگی‌های یه پروژهٔ برنامه‌نویسی رو هم دچار م…</title>
-      <link>https://t.me/repofa/1613</link>
-      <guid isPermaLink="true">https://t.me/repofa/1613</guid>
-      <pubDate>Fri, 01 Jan 2027 19:53:30 GMT</pubDate>
-      <description>اختلال اینترنت بین‌الملل حتی نصب وابستگی‌های یه پروژهٔ برنامه‌نویسی رو هم دچار مشکل می‌کنه. میراوا (Mirava) یه پروژهٔ متن‌باز ایرانیه که فهرست آینه‌های نرم‌افزاری داخل کشور رو برای بسته‌های لینوکس، npm، PyPI، Docker و ابزارهای دیگه جمع‌آوری کرده. این پروژه اسکریپتی برای بررسی سلامت و دسترسی مخازن هم داره. برای پیدا کردن مسیر جایگزین دانلود کاربرد داره؛ موقع نصب حتماً امضا یا هش رسمی بسته رو بررسی کنید. دسترسی به میرورها هم به شبکهٔ شما بستگی داره. github.com/MiravaOrg/Mirava 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/ipqP47UhYbp2D6i1utcQwyNH5-EedUA1b_2XK3E-qx1E8SqV4jhCfwtgJXIpGGBsGvlhw2bTb96I0HBGzEtvzG4S04ELPShnMZ1-9IKJPITA8TmC7BXecc0gZmB8xjbUmQaRITiGDUh4qVfct_1mRU2-WXJ0FWFZv_BwM5m9TfdZybrVIbFaUJSWNqgPYayHa8qAzVwpRnePM1gXUFR-8u5DecgRxKBcpp6mH7SfSv7JHREfa57Kq4hbeIa8CPwYgAupfauekKcgdJJdkt94wJ_GMnR9lfVc2JVr1ykcLSUjZz41Da-g4oDf2hruPQmFbmPg9gWxdjseu-QmeZBCrg.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>گوشیت به اینترنت وصله ولی لپ‌تاپت نه؟ «رله» یه ابزار متن‌باز برای اندروید و ویند…</title>
-      <link>https://t.me/repofa/1612</link>
-      <guid isPermaLink="true">https://t.me/repofa/1612</guid>
-      <pubDate>Fri, 01 Jan 2027 19:30:27 GMT</pubDate>
-      <description>گوشیت به اینترنت وصله ولی لپ‌تاپت نه؟ «رله» یه ابزار متن‌باز برای اندروید و ویندوزه که اینترنت گوشی، حتی اتصال VPN اون رو با کامپیوتر به اشتراک می‌ذاره. برخلاف خیلی از ابزارهای پراکسی، ترافیک برنامه‌های ویندوز از طریق یه تونل رمزنگاری‌شدهٔ WireGuard به گوشی منتقل می‌شه. اتصال بین دو دستگاه می‌تونه با وای‌فای، هات‌اسپات یا کابل USB باشه؛ نیازی به روت و سرور واسط نیست. بعضی VPNها به تنظیمات اضافه نیاز دارن و نصب‌کنندهٔ ویندوز فعلاً امضای دیجیتال نداره. برای کارکردن، خود گوشی باید اینترنت داشته باشه. github.com/Mahdi-mortazavi/relay 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/i00EwCru7yrBcIq_D0lKOrXbpznfy1h2iD1YEVhzq7sClm3zq6UUtK16KJ1pKUJYgHe6UZOa2lqVyB4DbpKBgM13Xyz78Rn7uHSPeFir8ok12iUU-9DviFPdrYgXIsltGqYFkawGxMYdTKJ8LJoHXQ4CCr3zy5IoR0eRpwZgBciQg1yFSCYepXOoBVU_0swvbDWkzJ7MyYk3cW8k6Rr_x8Xfufsz_vvZBS1RehAVT7NFO1NCc4RCUvB4NpsT_b_77y1MCOoeV2KAKy9ZOZSJsFG_Pdnc5n8BJvpvn8vZbsDkmrBiX8wDGidvUlFURAPALyF_ibggdszhWdFeHQoTRw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>نسخهٔ Rust پروژهٔ MasterHttpRelayVPN امکان عبور درخواست‌های وب از طریق Google Ap…</title>
-      <link>https://t.me/repofa/1611</link>
-      <guid isPermaLink="true">https://t.me/repofa/1611</guid>
-      <pubDate>Fri, 01 Jan 2027 18:30:40 GMT</pubDate>
-      <description>نسخهٔ Rust پروژهٔ MasterHttpRelayVPN امکان عبور درخواست‌های وب از طریق Google Apps Script رو فراهم می‌کنه و برخلاف نسخهٔ پایتونی، به نصب Python نیاز نداره. برای استفاده باید به زیرساخت گوگل دسترسی داشته باشید. روش‌های مختلف این پروژه محدودیت سرعت و سهمیه دارن و بعضی حالت‌ها به نصب گواهی محلی نیاز دارن؛ نصب گواهی اعتماد روی دستگاه رو بدون بررسی امنیتی انجام ندید. github.com/therealaleph/MasterHttpRelayVPN-RUST 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/TgJHe59_A66Af_ZIozRE7skgAf_eiMACueB4-P8mE5LSBZkQTYkdkOaZwLfU-fr1gdAsuyAm45BTB9CRnVXRSMOuRYxF2MP77RMSSXvv9Eb6y6Q0yelCxIb49HQiJWkB_B7OO4BQswQF3e_SzH1SL1fyTz3BbXRLrypC6FXOK1yRUjDUX31LStMjiIyyAIOqRkC-1am-iOSUfjxl77NOHHNDkxSWyhV86SteU2jjp9GK8FCxcHPOTB9hpmvRkZfaRuSymR8oGdnetefoecJjxOg09oEssBHaWRjTvLd92wUYuJ6U2vp71zAdpqjtYuHvVSySp5GzArhUedzCzc5ggQ.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>بالاخره سرویس VPN خودمون رو با نام Bagulu Net راه‌اندازی کردیم! 😍 ❤️ می‌تونید ق…</title>
-      <link>https://t.me/repofa/1610</link>
-      <guid isPermaLink="true">https://t.me/repofa/1610</guid>
-      <pubDate>Fri, 01 Jan 2027 17:09:29 GMT</pubDate>
-      <description>بالاخره سرویس VPN خودمون رو با نام Bagulu Net راه‌اندازی کردیم! 😍 ❤️ می‌تونید قبل از خرید، سرویس رو به‌صورت رایگان تست کنید و اگه راضی بودید، اشتراک تهیه کنید. به امید روزی که دیگه نیازی به فیلترشکن نداشته باشیم. :) 🐙 Powered by Persian GitHub</description>
-    </item>
-    <item>
-      <title>پروژهٔ متن‌باز VayDNS برای انتقال ارتباط‌های TCP از طریق درخواست‌های DNS ساخته ش…</title>
-      <link>https://t.me/repofa/1609</link>
-      <guid isPermaLink="true">https://t.me/repofa/1609</guid>
-      <pubDate>Fri, 01 Jan 2027 15:00:45 GMT</pubDate>
-      <description>پروژهٔ متن‌باز VayDNS برای انتقال ارتباط‌های TCP از طریق درخواست‌های DNS ساخته شده. این ابزار از چند نوع انتقال DNS پشتیبانی می‌کنه و ارتباط بین کلاینت و سرور رو رمزنگاری می‌کنه. برای راه‌اندازی به سرور و تنظیمات مناسب نیاز دارید. اگه مسیر DNS هم مسدود باشه، تونل نمی‌تونه اینترنت ایجاد کنه. github.com/net2share/vaydns 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/fnpQECoFassM-xZKi2aumuJflK_FaU8us06uIfNL6Yjf7bt896VYH-M5fKCNe31IeIdMWBbOj2uN93bie7xwu1Akm0jDTpiOZ14XuuGiw934NXW3TFRslc37h0omV8HJJ-4Vx87agQwVugw1mIiM9eOgY7wGzQ_RN1rse1Jcb8gCJZrsjW4IuHqXWs07OheZ7nfAoTgVuPOkrCFCqntlp7QXCGwidAvV8bJPNvJxDfWUAElp-VF7sC-1ZrkyfbGUf9OHN6JBZDDXZGx7gAd0Fe1q0D1GQISS_xieEbn2cA1UkBxp8J_0ytb976_gBZmkXxZXvSWq3vLfra0upDTJFA.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>ابزار متن‌باز MasterDnsVPN برای انتقال ارتباط TCP با استفاده از درخواست‌ها و پاس…</title>
-      <link>https://t.me/repofa/1608</link>
-      <guid isPermaLink="true">https://t.me/repofa/1608</guid>
-      <pubDate>Fri, 01 Jan 2027 14:47:08 GMT</pubDate>
-      <description>ابزار متن‌باز MasterDnsVPN برای انتقال ارتباط TCP با استفاده از درخواست‌ها و پاسخ‌های DNS ساخته شده و می‌تونه در بعضی شبکه‌های شدیداً محدود کاربرد داشته باشه. تمرکزش روی حفظ اتصال در شبکه‌های پرخطا، ارسال مجدد داده‌های ازدست‌رفته و استفاده از چند حل‌کنندهٔ DNS هست. هم بخش سرور داره و هم کلاینت و راهنمای فارسی هم در ریپو موجوده. کارکردش به وجود مسیر DNS قابل استفاده بستگی داره. github.com/masterking32/MasterDnsVPN 🐙 @RepoFA</description>
-      <enclosure url="https://cdn4.telesco.pe/file/Ps9uUUTqXFnfkhic_jjq-trKx2vDfZDHD81fhhMDQRvw1A12Do8o-YfXeBqgxEQR-3_ZlhXuqqzW2bfjTWc3cGk7ZHdptUPA18LNQBy8-kjJogQfoUwjtfZRK0p1S9wos_Nq65fgGyf-dYcGIQGBnRAiFEXSi9ahlQ2bO7UDPFXgnigjMvSqPTGOvPlY1PCw9qAxOu26eFeIxmklLH-0beg1rU5qKI9siqSmD6idFMxgwMumTvRhMtaQuNc-00aEY_y2uTxOfyHhSfA1gUdJDkGxDNp17wUA8XB61tviVATiiD5yjmSMQo9rmNrKfkPRSe544_2XKxnnjPRahwcaiw.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>پنل Aras-GP برای شرایط اختلال و قطعی ساخته شده و بر پایه‌ی Domain Fronting کار م…</title>
-      <link>https://t.me/repofa/1606</link>
-      <guid isPermaLink="true">https://t.me/repofa/1606</guid>
-      <pubDate>Fri, 01 Jan 2027 14:32:21 GMT</pubDate>
-      <description>پنل Aras-GP برای شرایط اختلال و قطعی ساخته شده و بر پایه‌ی Domain Fronting کار می‌کنه. روی سیستم خودتون یه پروکسی محلی HTTP و SOCKS5 می‌سازه و ترافیک رو از مسیر Google Apps Script و Cloudflare Worker خودتون به مقصد می‌رسونه، بدون اینکه به سرور خارجی یا VPS نیاز داشته باشید. دیپلوی Worker، تولید کد Apps Script، مدیریت کاربران و سهمیه و بکاپ‌گیری، همه از داخل پنل فارسی و راست‌چینش انجام می‌شه. روی ویندوز، لینوکس و مک قابل اجراست و راهنمای کامل فارسی نصب و راه‌اندازیش هم آماده‌ست. ImArasTey.info/docs/aras-gp github.com/ArasTey/Aras-GP 🐙 @RepoFA</description>
-      <enclosure url="https://cdn1.telesco.pe/file/JFlCOyZb2eYNveslRebkntXdtU4RFnphxe0Vzkf9_GSq-IrULuDPBQc-kFX5T3k346bgRIvFRylVPhdjqbB8hYq1E6RaGI4QAHI1jYU5RAxjeqtH9oTJZnUHQWVZpsBzulPO-chn5W_9-tffOtoRv_TfEnqOGfwz5opeCJoD3xyvQxoFwF2UtsRhqNSZ2YAkO5117mlQrysu2Xp1DZBdYN9JmqWYVgH-3P5wfEPTETY63FARvyoxQz5XY55heLTxJbBS1YI81ZlLgizwpwMuInrzR828mBdJMvkDxk5TzovfwiZyjr9bMZ3ri1CJ-px5VhrhNvSWcspHfJfs86fw3A.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

@@ -6,13 +6,6 @@
     <atom:link href="https://mohsen-niksirat.github.io/tgexplorer/rss/manutd.xml" rel="self" type="application/rss+xml"/>
     <description>Manchester United news</description>
     <language>en</language>
-    <item>
-      <title>‍ Match day: Premier League TODAY - - Manchester United vs Sunderland</title>
-      <link>https://t.me/manutd/4854</link>
-      <guid isPermaLink="true">https://t.me/manutd/4854</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:13 GMT</pubDate>
-      <description>‍ Match day: Premier League TODAY - - Manchester United vs Sunderland</description>
-      <enclosure url="https://cdn4.telesco.pe/file/I18rzkQOrKMTXXn4P_QvqF9OE-81ayzQ33f01n9Y5FfNIGl-iJj0DPyd7Nq839FCvScGaKRjiiM1UYZkzk9G0tuVI7brrYLJP5xhKduPs_Jb1cLm6vL8zz8I0wEnHgrdX6jqoSDCbFElVFY1pMRJOLH7pevz6L_1LgIXKJRuKuEYOs8k59cZOSyfzEICArIOV-hHbDUBvm1JKOIkO9fEPv11O3WHsalcRWauNbyX9jYCezgMtrRyczLQDTupPLjnHRU9wpwiAGaxUAI6P1K9GuM2S97RZmW70dNDrUR18NCgT-myJqlQt8rfAcW4UzjKc_-C-yDR70wfOotUnUR5Dw.jpg" type="image/jpeg" length="0"/>
-    </item>
+
   </channel>
 </rss>
